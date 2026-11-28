@@ -1,10 +1,11 @@
-import { BadRequestException, Injectable } from '@nestjs/common';
+import { BadRequestException, Injectable, Logger } from '@nestjs/common';
 import { AppEventsService } from '../notifications/app-events.service';
 import { PrismaService } from '../../infra/prisma/prisma.service';
 import type { AuthenticatedUser } from '../auth/auth.types';
 import { UserSyncService } from '../auth/user-sync.service';
 import { UpdateProfileDto } from './dto/update-profile.dto';
 import { AppleRevokeService, type AppleRevokeResult } from './apple-revoke.service';
+import { DuelEngineService } from '../duel/duel-engine.service';
 
 /**
  * Kullanıcı işlemleri: onboarding tamamlama + KVKK hesap silme (Doc 11, Doc 13 S7).
@@ -16,7 +17,34 @@ export class UsersService {
     private readonly userSync: UserSyncService,
     private readonly events: AppEventsService,
     private readonly appleRevoke: AppleRevokeService,
+    private readonly duelEngine: DuelEngineService,
   ) {}
+
+  private readonly logger = new Logger(UsersService.name);
+
+  private async moduleOf(userId: string): Promise<string | null> {
+    const u = await this.prisma.user.findUnique({
+      where: { id: userId },
+      select: { preferredModuleId: true },
+    });
+    return u?.preferredModuleId ?? null;
+  }
+
+  /**
+   * Hedef sınav değişti: düellonun eski sınava bağlı bekleyenleri (kuyruk, davet, lobi) kapanır.
+   * Profil kaydını ASLA düşürmez — temizlik aksarsa kabul ve eşleşme anındaki sınav denetimi
+   * yine de farklı sınavdan iki adayı eşleştirmez.
+   */
+  private async sinavDegisti(userId: string, onceki: string | null, yeni: string): Promise<void> {
+    if (onceki === yeni) return;
+    try {
+      await this.duelEngine.onModuleChanged(userId);
+    } catch (err) {
+      this.logger.warn(
+        `Sınav değişimi düello temizliği: ${err instanceof Error ? err.message : String(err)}`,
+      );
+    }
+  }
 
   /** Onboarding (Doc 24 Gün 0 — 3 soru): sınav + tarih + günlük hedef; idempotent. */
   async completeOnboarding(
@@ -32,6 +60,7 @@ export class UsersService {
       where: { id: dto.moduleId, isActive: true },
     });
     if (!module) throw new BadRequestException('Geçersiz modül.');
+    const oncekiModul = await this.moduleOf(userId);
 
     const user = await this.prisma.user.update({
       where: { id: userId },
@@ -49,6 +78,7 @@ export class UsersService {
       },
       select: { preferredModuleId: true, onboardingCompletedAt: true },
     });
+    await this.sinavDegisti(userId, oncekiModul, dto.moduleId);
     void this.events.emit('onboarding_completed', userId, {
       payload: { moduleId: dto.moduleId, dailyGoal: dto.dailyGoal ?? null },
     });
@@ -68,6 +98,7 @@ export class UsersService {
       });
       if (!module) throw new BadRequestException('Geçersiz hedef sınav.');
     }
+    const oncekiModul = dto.preferredModuleId !== undefined ? await this.moduleOf(userId) : null;
 
     const updated = await this.prisma.user.update({
       where: { id: userId },
@@ -86,6 +117,9 @@ export class UsersService {
       },
       include: { preferredModule: { select: { id: true, name: true } } },
     });
+    if (dto.preferredModuleId !== undefined) {
+      await this.sinavDegisti(userId, oncekiModul, dto.preferredModuleId);
+    }
     return {
       id: updated.id,
       displayName: updated.displayName,

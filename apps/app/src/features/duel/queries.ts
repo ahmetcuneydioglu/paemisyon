@@ -22,7 +22,7 @@ export const duelKeys = {
   players: (q: string) => ["duel", "players", q] as const,
   rooms: ["duel", "rooms"] as const,
   friends: ["duel", "friends"] as const,
-  leaderboard: (mode: string, period: string, scope: string) => ["duel", "leaderboard", mode, period, scope] as const,
+  leaderboard: (period: string) => ["duel", "leaderboard", period] as const,
   review: (id: string) => ["duel", "review", id] as const,
 };
 
@@ -53,10 +53,11 @@ export function useOpenRooms(enabled = true) {
   return useQuery({ queryKey: duelKeys.rooms, queryFn: () => api<DuelOpenRoom[]>("/me/duel/rooms"), enabled, staleTime: 3_000, refetchInterval: 8_000 });
 }
 
-export function useDuelLeaderboard(mode: "duel" | "room", period: "week" | "month" | "all", scope: "module" | "all") {
+/** Tek Düello Sıralaması: bütün adaylar, 1'e 1 ve salon birlikte; yalnız dönem seçilir. */
+export function useDuelLeaderboard(period: "week" | "month" | "all") {
   return useQuery({
-    queryKey: duelKeys.leaderboard(mode, period, scope),
-    queryFn: () => api<DuelLeaderboard>(`/me/duel/leaderboard?mode=${mode}&period=${period}&scope=${scope}`),
+    queryKey: duelKeys.leaderboard(period),
+    queryFn: () => api<DuelLeaderboard>(`/me/duel/leaderboard?period=${period}`),
     staleTime: 30_000,
   });
 }

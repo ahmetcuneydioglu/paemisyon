@@ -28,7 +28,11 @@ export const DUEL_RULES = {
     /** Salon: sıra → XP; listede olmayan sıra `other` alır. */
     room: { byPlacement: [100, 70, 50] as readonly number[], other: 15 },
   },
-  rating: { start: 1000, k: 24, floor: 100 },
+  /**
+   * Lig puanı ORTAKTIR: 1'e 1 ve salon aynı puana işler. `roomFactor`: eşit güçte rakiplere karşı
+   * salon birinciliği, 1'e 1 galibiyetin (k/2) bu katını kazandırır (1,5 → +18; sonuncu −18).
+   */
+  rating: { start: 1000, k: 24, floor: 100, roomFactor: 1.5 },
   queue: {
     /** İstemci yoklaması bu kadar uzatır; yoklamayan kayıt düşer. */
     heartbeatMs: 10_000,

@@ -243,11 +243,11 @@ describe('ödüller', () => {
     expect(eloDelta(1000, 1400, 'win')).toBeGreaterThan(eloDelta(1000, 1000, 'win'));
     expect(eloDelta(105, 100, 'loss')).toBe(-5);
   });
-  it('salon puanı: eşit puanlı üç kişide birinci artar, sonuncu düşer, ortadaki sabit', () => {
+  it('salonun lig katkısı: eşit puanlı üç kişide birinci artar, sonuncu düşer, ortadaki sabit', () => {
     const o = (placement: number) => ({ rating: 1000, placement });
-    expect(roomRatingDelta(o(1), [o(2), o(3)])).toBe(24);
+    expect(roomRatingDelta(o(1), [o(2), o(3)])).toBe(18);
     expect(roomRatingDelta(o(2), [o(1), o(3)])).toBe(0);
-    expect(roomRatingDelta(o(3), [o(1), o(2)])).toBe(-24);
+    expect(roomRatingDelta(o(3), [o(1), o(2)])).toBe(-18);
   });
   it('seri: galibiyet artırır, mağlubiyet sıfırlar, beraberlik korur', () => {
     expect([nextStreak(4, 'win'), nextStreak(4, 'loss'), nextStreak(4, 'draw')]).toEqual([5, 0, 4]);

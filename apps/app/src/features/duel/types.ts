@@ -90,10 +90,10 @@ export interface DuelStats {
   winRate: number | null;
   currentStreak: number;
   bestStreak: number;
+  /** ORTAK lig puanı (1'e 1 + salon). */
   rating: number;
   rooms: number;
   roomWins: number;
-  roomRating: number;
   correctTotal: number;
   avgAnswerMs: number | null;
   xpEarned: number;
@@ -105,6 +105,8 @@ export interface DuelHub {
   settings?: { discoverable: boolean };
   friendRequestCount?: number;
   invitations: { incoming: DuelInvitation[]; outgoing: DuelInvitation[] };
+  /** Ortak lig kartı: iki modun toplamı (salonda galibiyet = birincilik). */
+  league: { rating: number; played: number; wins: number; winRate: number | null };
   stats: DuelStats;
   rules: {
     duel: { questionCount: number; secondsPerQuestion: number; players: number };
@@ -126,6 +128,8 @@ export interface DuelPlayerRow {
   online: boolean;
   inMatch: boolean;
   invited: boolean;
+  /** Aynı sınava hazırlanıyor mu? Değilse davet edilemez. Eski sunucuda alan yok (aynı sayılır). */
+  sameExam?: boolean;
   /** Arkadaşlık durumu: arkadaş · ben istedim · o istedi · yok. Eski sunucuda alan yok. */
   friend?: "friend" | "sent" | "received" | "none";
   rating: number;
@@ -155,9 +159,7 @@ export interface DuelLeaderboardRow {
 }
 
 export interface DuelLeaderboard {
-  mode: "duel" | "room";
   period: "week" | "month" | "all";
-  scope: "module" | "all";
   pointsLabel: string;
   total: number;
   top: DuelLeaderboardRow[];

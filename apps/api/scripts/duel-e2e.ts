@@ -809,7 +809,7 @@ async function main() {
     );
     ok(
       (yer(baskan).ratingDelta ?? 0) > 0 && (yer(o[2]).ratingDelta ?? 0) < 0,
-      'salon puanı: birinci artar, sonuncu düşer',
+      'salonun lig katkısı: birinci artar, sonuncu düşer',
     );
     ok(yer(o[2]).blankCount === 2 && yer(o[2]).wrongCount === 6, 'boş ve yanlış sayımı');
     const st = await prisma.duelStats.findUniqueOrThrow({ where: { userId: baskan.id } });
@@ -876,31 +876,41 @@ async function main() {
   console.log('\n6) Sıralama, oyuncu arama, engelleme');
   {
     const ben = await kullanici('Sıra Bakan');
-    const tum = await duel.leaderboard(ben, 'duel', 'all', 'module');
+    const tum = await duel.leaderboard(ben, 'all');
     ok(
       tum.top.length > 0 && tum.top.every((r, i) => i === 0 || tum.top[i - 1].points >= r.points),
-      'tüm zamanlar: lig puanına göre sıralı',
+      'tüm zamanlar: ortak lig puanına göre sıralı',
     );
     ok(
       tum.me === null && /maçın yok/.test(tum.nextLine),
       'maçı olmayan tabloda yok, cümlesi sunucudan',
     );
-    const hafta = await duel.leaderboard(ben, 'duel', 'week', 'module');
+    const hafta = await duel.leaderboard(ben, 'week');
     ok(
-      hafta.top.every((r, i) => i === 0 || hafta.top[i - 1].wins >= r.wins),
-      'haftalık: galibiyete göre sıralı',
+      hafta.top.length > 0 &&
+        hafta.top.every((r, i) => i === 0 || hafta.top[i - 1].points >= r.points),
+      'haftalık: dönem içi net lig puanına göre sıralı',
     );
-    ok(hafta.pointsLabel === 'net puan' && tum.pointsLabel === 'lig', 'sütun adı sunucudan');
-    const salon = await duel.leaderboard(ben, 'room', 'all', 'all');
-    ok(
-      salon.top.length >= 3 &&
-        salon.top.every((r, i) => i === 0 || salon.top[i - 1].points >= r.points),
-      'salon sıralaması ayrı tutulur',
+    ok(hafta.pointsLabel === 'net puan' && tum.pointsLabel === 'lig puanı', 'sütun adı sunucudan');
+    const yalnizSalon = await prisma.duelStats.findFirst({ where: { duels: 0, rooms: { gt: 0 } } });
+    const yalnizDuello = await prisma.duelStats.findFirst({
+      where: { rooms: 0, duels: { gt: 0 } },
+    });
+    const tumIds = new Set(
+      (
+        await prisma.$queryRaw<{ user_id: string }[]>`
+          SELECT user_id FROM duel_stats WHERE duels + rooms > 0`
+      ).map((r) => r.user_id),
     );
-    const diger = await kullanici('Öteki Kurumlu', digerModuleId);
     ok(
-      (await duel.leaderboard(diger, 'duel', 'all', 'module')).top.length === 0,
-      '"Kurumum" yalnız kendi modülünü gösterir',
+      !!yalnizSalon && !!yalnizDuello && tum.total === Math.min(500, tumIds.size),
+      "tek tablo: yalnız salon ve yalnız 1'e 1 oynayanlar aynı sıralamada",
+    );
+    const diger = await kullanici('Öteki Sınav Adayı', digerModuleId);
+    const digerTum = await duel.leaderboard(diger, 'all');
+    ok(
+      digerTum.total === tum.total && digerTum.top[0].userId === tum.top[0].userId,
+      'başka sınavın adayı aynı tabloyu görür (kurum süzgeci yok)',
     );
     const kazanan = await prisma.user.findFirstOrThrow({ where: { displayName: 'Kazanan Aday' } });
     const k = {
@@ -909,10 +919,23 @@ async function main() {
       roles: [],
       isPremium: false,
     } as AuthenticatedUser;
-    const benim = await duel.leaderboard(k, 'duel', 'all', 'module');
+    const benim = await duel.leaderboard(k, 'all');
     ok(
       benim.me?.isMe === true && benim.me.name === 'Kazanan Aday',
       'kendi satırım tam adımla, sıramla gelir',
+    );
+    const kSt = await prisma.duelStats.findUniqueOrThrow({ where: { userId: k.id } });
+    const kHub = await duel.hub(k);
+    ok(
+      kHub.league.rating === kSt.rating &&
+        kHub.league.played === kSt.duels + kSt.rooms &&
+        kHub.league.wins === kSt.wins + kSt.roomWins &&
+        benim.me?.points === kSt.rating,
+      'ortak lig kartı: puan, toplam maç ve galibiyet iki modun toplamı',
+    );
+    ok(
+      (await prisma.duelStats.count({ where: { roomRating: { not: 1000 } } })) === 0,
+      'salon maçı ayrı puana yazmaz: bütün kazanç ortak lig puanında',
     );
 
     const hedef = await kullanici('Zeynep Arslan');
@@ -976,6 +999,12 @@ async function main() {
       'vitrin: kilitli rozette ilerleme 1/5',
     );
 
+    // Lider artık TEK tablodan seçilir: önceki sınama koşularının eski haftalardaki maçları
+    // (aynı puanla, rozeti zaten almış liderler) pencerenin dışına itilir.
+    await prisma.duelMatch.updateMany({
+      where: { phase: 'finished', finishedAt: { lt: new Date(Date.now() - 2 * 86_400_000) } },
+      data: { finishedAt: new Date(Date.now() - 60 * 86_400_000) },
+    });
     // Haftanın lideri: geçen haftaya üç bitmiş maç taşı
     const lider = await kullanici('Haftanın Adamı');
     const rakip = await kullanici('Haftalık Rakip');
@@ -1087,6 +1116,116 @@ async function main() {
     );
     await duel.unfriend(a, c.id);
     ok((await duel.friends(a)).friends.length === 0, 'arkadaşlıktan çıkarma');
+  }
+
+  console.log('\n   Sınav değişimi (kabul anı denetimi + temizlik)');
+  {
+    const sinavDegistir = (u: AuthenticatedUser, mod: string) =>
+      prisma.user.update({ where: { id: u.id }, data: { preferredModuleId: mod } });
+
+    // a) Davet ile kabul arasında sınav değişti, temizlik ÇALIŞMADI: kabul yine de reddedilir.
+    const a = await kullanici('Davet Eden');
+    const b = await kullanici('Sınav Değiştiren');
+    const d = await duel.invite(a, b.id);
+    await sinavDegistir(b, digerModuleId);
+    const red = await hata(() => duel.respond(b, d.id, true));
+    const dSonra = await prisma.duelInvitation.findUniqueOrThrow({ where: { id: d.id } });
+    ok(
+      red?.status === 409 && /aynı sınava hazırlanan/.test(red.message) && !dSonra.matchId,
+      'farklı sınavdan iki aday davetle eşleşemez (kabul anında denetim)',
+    );
+    ok(dSonra.status === 'cancelled', 'geçersiz davet iptal edildi');
+
+    // b) Kuyruğa girdikten sonra sınav değişti, temizlik ÇALIŞMADI: eşleşmez.
+    const c = await kullanici('Kuyrukta Bekleyen');
+    const e = await kullanici('Yeni Gelen');
+    await duel.enqueue(c);
+    await sinavDegistir(c, digerModuleId);
+    ok(
+      (await duel.enqueue(e)).status === 'searching',
+      'sınav değiştiren kuyruk kaydıyla eşleşilmez',
+    );
+    await duel.cancelQueue(e);
+
+    // c) Temizlik: kuyruk, bekleyen davetler, lobi üyeliği
+    await engine.onModuleChanged(c.id);
+    ok(
+      (await prisma.duelQueue.count({ where: { userId: c.id } })) === 0,
+      'sınav değişince kuyruk kaydı silinir',
+    );
+    const baskan = await kullanici('Lobi Başkanı');
+    const uye = await kullanici('Lobi Üyesi');
+    const dis = await kullanici('Dışarıdaki');
+    const lobi = await duel.createRoom(baskan, { name: 'Geçiş Salonu', isPublic: true });
+    await duel.joinRoom(uye, lobi.matchId);
+    const giden = await duel.invite(uye, dis.id);
+    const gelen = await duel.invite(dis, uye.id);
+    yayinlar.length = 0;
+    await sinavDegistir(uye, digerModuleId);
+    await engine.onModuleChanged(uye.id);
+    const durumlar = await prisma.duelInvitation.findMany({
+      where: { id: { in: [giden.id, gelen.id] } },
+      select: { status: true },
+    });
+    ok(
+      durumlar.every((x) => x.status === 'cancelled'),
+      'gelen ve giden bekleyen davetler iptal edilir',
+    );
+    ok(
+      yayinlar.some((y) => y.event === 'invite_cancelled' && y.topic.endsWith(dis.id)),
+      'karşı tarafa iptal haberi gider',
+    );
+    let l = await duel.state(baskan, lobi.matchId);
+    ok(
+      l.phase === 'lobby' &&
+        l.players.find((p) => p.userId === uye.id)?.left === true &&
+        (await prisma.duelParticipant.count({ where: { userId: uye.id, active: true } })) === 0,
+      'başlamamış lobiden çıkarılır, salon ötekiler için açık kalır',
+    );
+    ok(
+      (await hata(() => duel.joinRoom(uye, lobi.matchId)))?.status === 403,
+      'yeni sınavıyla eski sınavın salonuna dönemez',
+    );
+    await sinavDegistir(baskan, digerModuleId);
+    await engine.onModuleChanged(baskan.id);
+    l = await duel.state(baskan, lobi.matchId);
+    ok(l.phase === 'cancelled', 'tek kalan başkan sınav değiştirince boş lobi kapanır');
+
+    // d) Başlamış maça dokunulmaz; geçmiş yeniden sınıflandırılmaz
+    const x = await kullanici('Maçtaki');
+    const y = await kullanici('Maçtaki Rakip');
+    const m = await eslesmisMac(x, y);
+    await sinavDegistir(x, digerModuleId);
+    await engine.onModuleChanged(x.id);
+    const s = await duel.state(x, m);
+    ok(
+      s.phase !== 'cancelled' &&
+        s.phase !== 'finished' &&
+        (await prisma.duelParticipant.count({ where: { userId: x.id, active: true } })) === 1,
+      'süren maç bitene kadar devam eder',
+    );
+    await duel.leave(y, m);
+    const biten = await prisma.duelMatch.findUniqueOrThrow({ where: { id: m } });
+    ok(
+      biten.phase === 'finished' && biten.moduleId === moduleId,
+      'biten maç eski sınavın maçı olarak kalır',
+    );
+
+    // e) Arkadaş listesi: farklı sınavdaki arkadaş görünür ama davet edilemez
+    const f1 = await kullanici('Arkadaş Bir');
+    const f2 = await kullanici('Arkadaş İki');
+    await duel.friendRequest(f1, f2.id);
+    await duel.friendRespond(f2, f1.id, true);
+    ok(
+      (await duel.friends(f1)).friends[0]?.sameExam === true,
+      'aynı sınavdaki arkadaş davet edilebilir',
+    );
+    await sinavDegistir(f2, digerModuleId);
+    ok(
+      (await duel.friends(f1)).friends[0]?.sameExam === false &&
+        (await hata(() => duel.invite(f1, f2.id)))?.status === 403,
+      'farklı sınavdaki arkadaş listede işaretli, davet sunucuda reddedilir',
+    );
   }
 
   console.log('\n   Veritabanı kısıtları');

@@ -65,7 +65,7 @@ export default function RakipAra() {
             {bitti ? "Şu an kimse yok" : "Rakip aranıyor"}
           </AppText>
           <AppText variant="bodySm" tone="soft" style={{ textAlign: "center" }}>
-            {bitti ? `${p.label ?? "Karışık"} seçiminde rakip çıkmadı.` : `${p.label ?? "Karışık"} · kendi sınavının adayları`}
+            {bitti ? `${p.label ?? "Karışık"} seçiminde rakip çıkmadı.` : `${p.label ?? "Karışık"} · aynı sınava hazırlanan adaylar`}
           </AppText>
         </View>
         {!bitti ? (

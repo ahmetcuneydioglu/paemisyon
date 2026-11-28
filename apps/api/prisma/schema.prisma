@@ -3194,9 +3194,9 @@ model DuelStats {
   answerMsTotal BigInt   @default(0) @map("answer_ms_total")
   rooms         Int      @default(0)
   roomWins      Int      @default(0) @map("room_wins")
-  /// 1'e 1 lig puanı (Elo); XP'den AYRI.
+  /// ORTAK lig puanı (Elo): 1'e 1 ve salon aynı puana işler; XP'den AYRI.
   rating        Int      @default(1000)
-  /// Salon puanı (SP).
+  /// KULLANILMIYOR (29 Kas 2026): salon puanı `rating`e katıldı. Sütun eski API örneği için duruyor.
   roomRating    Int      @default(1000) @map("room_rating")
   xpEarned      Int      @default(0) @map("xp_earned")
   updatedAt     DateTime @updatedAt @map("updated_at")

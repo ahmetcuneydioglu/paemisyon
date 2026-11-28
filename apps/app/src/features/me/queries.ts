@@ -81,6 +81,8 @@ export function useUpdateMe() {
       void qc.invalidateQueries({ queryKey: homeKeys.brief });
       void qc.invalidateQueries({ queryKey: ["me", "dashboard"] });
       void qc.invalidateQueries({ queryKey: ["catalog"] });
+      // Hedef sınav değişmiş olabilir: düellonun oyuncu/salon listesi, davetleri ve konuları sınava bağlıdır.
+      void qc.invalidateQueries({ queryKey: ["duel"] });
     },
   });
 }

@@ -165,3 +165,28 @@ Kalan sıra:
 - Haftalık sıralama ve "Haftanın Lideri" galibiyet sayısına bakar: çok oynayanı ödüllendirir.
   Bilinçli tercih; şikâyet gelirse en az maç eşiği ya da kazanma oranı karışımı düşünülür.
 - Yük tavanı havuz payına bağlı (Aşama 5 ölçümü); canlıda API'nin payı dört bağlantı.
+
+## 8. Sadeleştirme ve sınav bağı (29 Kas 2026, kullanıcı kararı)
+
+Tasarım korunur; kurallar sadeleşir. Dal `claude/duello-sadelestirme`, migration `20261129000000_duello_ortak_lig`.
+
+- **Sınav tek kaynaktan:** düello ayrı sınav/kurum alanı tutmaz, `users.preferred_module_id` okunur; istemciden
+  sınav bilgisi alınmaz. Eşleşme, davet, kod, salon listesi, hızlı salon ve rövanş yalnız aynı sınavın adayları
+  arasındadır. Sınav artık **kabul ve eşleşme anında da** karşılaştırılır (davet ile kabul arasında değişmiş olabilir).
+- **Ortak lig puanı:** 1'e 1 ve salon tek `rating`e işler. `room_rating` sütunu duruyor ama yazılmıyor (yayın
+  sırasında eski API örneği okur); migration salon kazancını lig puanına taşır (`rating + room_rating − 1000`).
+  Salonun ağırlığı `DUEL_RULES.rating.roomFactor = 1,5`: eşit güçte salon birinciliği +18, 1'e 1 galibiyet +12.
+- **Tek sıralama:** mod ve kurum süzgeci yok; bütün adaylar (PAEM + Misyon) aynı tabloda. Tüm zamanlar lig puanına,
+  haftalık/aylık dönem içi NET lig puanına göre (eşitlikte galibiyet, az maç). `mode`/`scope` parametreleri yok
+  sayılır. "Haftanın Lideri" aynı ölçüyle tek kişiye gider (en az üç maç, artı net puan).
+- **Merkez kartı:** iki sekmede aynı kart — Lig puanı, Toplam maç, Galibiyet, Kazanma oranı (`hub.league`). Seri,
+  salon birinciliği ve XP İstatistik ekranında.
+- **Sınav değişince** (`UsersService` → `DuelEngineService.onModuleChanged`): kuyruk kaydı silinir, gelen/giden
+  bekleyen davetler iptal edilir (karşı tarafa `invite_cancelled`), başlamamış lobiden çıkılır. BAŞLAMIŞ maç biter
+  ve eski sınavın maçı olarak kalır; geçmiş yeniden sınıflandırılmaz. Temizlik aksarsa profil kaydı düşmez.
+- **Farklı sınavdaki arkadaş** listede kalır (`sameExam: false`), davet düğmesi kapalıdır, sunucu da reddeder.
+- **Metin:** "Oyuncu kapasitesi"; kurum ifadesi yok; "aynı sınava hazırlanan adaylar".
+
+Doğrulama (yerel `paemisyon_duel_test`): e2e 194/194, birim 35/35, yük 120 oyuncu hatasız (p95 yoklama 11 ms);
+gerçek HTTP ile `PATCH /me` sınav değişiminde kuyruk kaydı silindi; simülatörde merkez, sıralama, istatistik ve
+salon kurma ekranları görüldü. Sınanmayan: koyu tema ve AX3 yeniden turu, canlı veri üzerinde migration.

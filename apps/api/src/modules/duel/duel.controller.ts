@@ -278,17 +278,11 @@ export class DuelController {
   }
 
   @Get('leaderboard')
-  leaderboard(
-    @CurrentUser() user: AuthenticatedUser,
-    @Query('mode') mode?: string,
-    @Query('period') period?: string,
-    @Query('scope') scope?: string,
-  ) {
+  /** Tek tablo: eski istemcinin `mode` ve `scope` parametreleri yok sayılır. */
+  leaderboard(@CurrentUser() user: AuthenticatedUser, @Query('period') period?: string) {
     return this.duel.leaderboard(
       user,
-      mode === 'room' ? 'room' : 'duel',
       period === 'month' ? 'month' : period === 'all' ? 'all' : 'week',
-      scope === 'all' ? 'all' : 'module',
     );
   }
 

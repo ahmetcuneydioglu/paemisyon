@@ -386,7 +386,7 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
   const review = () => router.push({ pathname: "/duello/inceleme/[id]", params: { id: state.matchId } });
   const rewards = [
     { icon: <Zap size={18} strokeWidth={1.75} color={iconColor} />, value: `+${me.xp ?? 0} XP`, label: "Kazanılan" },
-    { icon: <Trophy size={18} strokeWidth={1.75} color={iconColor} />, value: signed(me.ratingDelta ?? 0), label: room ? "Salon puanı" : "Lig puanı" },
+    { icon: <Trophy size={18} strokeWidth={1.75} color={iconColor} />, value: signed(me.ratingDelta ?? 0), label: "Lig puanı" },
     room
       ? { icon: <Check size={18} strokeWidth={1.75} color={iconColor} />, value: `${me.correctCount} / ${state.questionCount}`, label: `Doğru · ort. ${seconds1(me.avgAnswerMs)}` }
       : { icon: <Clock size={18} strokeWidth={1.75} color={iconColor} />, value: seconds1(me.avgAnswerMs), label: "Ortalama süre" },

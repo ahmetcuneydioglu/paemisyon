@@ -48,23 +48,22 @@ export default function DuelloIstatistik() {
         </Notice>
       ) : (
         <>
-          <View style={{ flexDirection: "row", gap: space.s3 }}>
-            {(
-              [
-                ["Lig puanı · 1'e 1", s.rating],
-                ["Salon puanı", s.roomRating],
-              ] as const
-            ).map(([label, value]) => (
-              <Card key={label} style={{ flex: 1, minWidth: 0, padding: space.s4, gap: 2 }}>
-                <AppText variant="bodySm" tone="soft" numberOfLines={2}>
-                  {label}
-                </AppText>
-                <AppText variant="display" numberOfLines={1} adjustsFontSizeToFit maxFontSizeMultiplier={1.15} style={{ fontSize: 34, lineHeight: 40 }}>
-                  {points(value)}
-                </AppText>
-              </Card>
-            ))}
-          </View>
+          <Card style={{ padding: space.s4, gap: 2 }}>
+            <AppText variant="bodySm" tone="soft">
+              {"Lig puanı · 1'e 1 ve salon ortak"}
+            </AppText>
+            <AppText variant="display" numberOfLines={1} adjustsFontSizeToFit maxFontSizeMultiplier={1.15} style={{ fontSize: 34, lineHeight: 40 }}>
+              {points(s.rating)}
+            </AppText>
+          </Card>
+          {grid("Genel", [
+            ["Toplam maç", s.duels + s.rooms],
+            ["Galibiyet", s.wins + s.roomWins],
+            ["Kazanma oranı", s.duels + s.rooms === 0 ? null : `%${Math.round(((s.wins + s.roomWins) / (s.duels + s.rooms)) * 100)}`],
+            ["Kazanılan XP", s.xpEarned],
+            ["Toplam doğru", s.correctTotal],
+            ["Ortalama süre", s.avgAnswerMs == null ? null : seconds1(s.avgAnswerMs)],
+          ])}
           {grid("1'e 1", [
             ["Düello", s.duels],
             ["Galibiyet", s.wins],
@@ -73,13 +72,10 @@ export default function DuelloIstatistik() {
             ["Kazanma oranı", s.winRate == null ? null : `%${s.winRate}`],
             ["Mevcut seri", s.currentStreak],
             ["En uzun seri", s.bestStreak],
-            ["Toplam doğru", s.correctTotal],
-            ["Ortalama süre", s.avgAnswerMs == null ? null : seconds1(s.avgAnswerMs)],
           ])}
           {grid("Salon", [
             ["Salon", s.rooms],
             ["Birincilik", s.roomWins],
-            ["Kazanılan XP", s.xpEarned],
           ])}
           {rozetler.length > 0 ? (
             <View style={{ gap: space.s3 }}>

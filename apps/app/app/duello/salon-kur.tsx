@@ -55,7 +55,7 @@ export default function SalonKur() {
         <Field label="Kimler girebilir">
           <ChoiceTabs variant="segmented" label="Kimler girebilir" value={isPublic ? "acik" : "ozel"} onChange={(v) => setPublic(v === "acik")} options={[{ value: "acik", label: "Herkese açık" }, { value: "ozel", label: "Özel (kodla)" }]} />
           <AppText variant="bodySm" tone="soft">
-            {isPublic ? "Sınavının adayları açık salonlar listesinde görür." : "Listede görünmez; yalnız kodu bilen ya da davet edilen girer."}
+            {isPublic ? "Aynı sınava hazırlanan adaylar açık salonlar listesinde görür." : "Listede görünmez; yalnız kodu bilen ya da davet edilen girer."}
           </AppText>
         </Field>
         <Field label="Konu">
@@ -78,8 +78,8 @@ export default function SalonKur() {
             <Field label="Soru başına süre">
               <ChoiceTabs variant="segmented" label="Soru başına süre" value={String(secondsPerQuestion)} onChange={(v) => setSecs(Number(v))} options={r.secondsOptions.map((n) => ({ value: String(n), label: `${n} sn` }))} />
             </Field>
-            <Field label="En çok oyuncu">
-              <ChoiceTabs variant="segmented" label="En çok oyuncu" value={String(maxPlayers)} onChange={(v) => setMax(Number(v))} options={players.map((n) => ({ value: String(n), label: String(n) }))} />
+            <Field label="Oyuncu kapasitesi">
+              <ChoiceTabs variant="segmented" label="Oyuncu kapasitesi" value={String(maxPlayers)} onChange={(v) => setMax(Number(v))} options={players.map((n) => ({ value: String(n), label: String(n) }))} />
             </Field>
           </>
         ) : null}

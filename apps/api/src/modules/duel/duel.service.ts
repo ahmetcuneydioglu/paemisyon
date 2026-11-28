@@ -122,7 +122,16 @@ export class DuelService {
       }),
     ]);
     const oynanan = stats ? stats.wins + stats.losses + stats.draws : 0;
+    const ligMac = (stats?.duels ?? 0) + (stats?.rooms ?? 0);
+    const ligGalibiyet = (stats?.wins ?? 0) + (stats?.roomWins ?? 0);
     return {
+      /** Ortak lig kartı: 1'e 1 ve salon birlikte (salonda galibiyet = birincilik). */
+      league: {
+        rating: stats?.rating ?? DUEL_RULES.rating.start,
+        played: ligMac,
+        wins: ligGalibiyet,
+        winRate: ligMac > 0 ? Math.round((ligGalibiyet / ligMac) * 100) : null,
+      },
       daily: { ...hak, isPremium: user.isPremium },
       settings: { discoverable: ben?.duelDiscoverable ?? true },
       friendRequestCount: istekSayisi,
@@ -139,7 +148,8 @@ export class DuelService {
         rating: stats?.rating ?? DUEL_RULES.rating.start,
         rooms: stats?.rooms ?? 0,
         roomWins: stats?.roomWins ?? 0,
-        roomRating: stats?.roomRating ?? DUEL_RULES.rating.start,
+        // Eski istemci alanı: salon puanı artık ortak lig puanıdır.
+        roomRating: stats?.rating ?? DUEL_RULES.rating.start,
         correctTotal: stats?.correctTotal ?? 0,
         avgAnswerMs:
           stats && stats.answersTotal > 0
@@ -208,6 +218,10 @@ export class DuelService {
             AND q.scope_id IS NOT DISTINCT FROM ${scope.id}::uuid
             AND q.user_id <> ${user.id}::uuid
             AND q.expires_at > ${now}
+            -- Kuyruğa girdikten sonra sınav değiştiren aday eşleşmez (kayıt anındaki modül yetmez).
+            AND EXISTS (
+              SELECT 1 FROM users u
+              WHERE u.id = q.user_id AND u.preferred_module_id = q.module_id AND u.deleted_at IS NULL)
             AND NOT EXISTS (
               SELECT 1 FROM duel_participants p WHERE p.user_id = q.user_id AND p.active)
             AND NOT EXISTS (
@@ -420,7 +434,7 @@ export class DuelService {
       where: { id: toUserId, deletedAt: null, status: 'active' },
       select: { preferredModuleId: true, duelSeenAt: true },
     });
-    // Engel, başka kurum, düellosu olmayan sürüm ve olmayan kullanıcı aynı cevabı alır.
+    // Engel, başka sınav, düellosu olmayan sürüm ve olmayan kullanıcı aynı cevabı alır.
     const ulasilamaz = new ForbiddenException('Bu kişiye şu an davet gönderilemiyor.');
     if (!hedef || hedef.preferredModuleId !== moduleId || !hedef.duelSeenAt) throw ulasilamaz;
     const cevrimici = hedef.duelSeenAt >= this.onlineSince(now);
@@ -476,6 +490,21 @@ export class DuelService {
     if (on.matchId) return this.respondRoomInvite(user, on.id, on.matchId, on.fromUserId, now);
 
     const moduleId = await this.assertCanPlay(user, now);
+    // Sınav KABUL anında yeniden karşılaştırılır: davet ile kabul arasında biri sınav değiştirmiş olabilir.
+    const gonderen = await this.prisma.user.findFirst({
+      where: { id: on.fromUserId, deletedAt: null, status: 'active' },
+      select: { preferredModuleId: true },
+    });
+    if (gonderen?.preferredModuleId !== moduleId) {
+      await this.prisma.duelInvitation.updateMany({
+        where: { id: invitationId, status: 'pending' },
+        data: { status: 'cancelled', respondedAt: now },
+      });
+      await this.engine.notifyUsers([on.fromUserId], 'invite_cancelled', { invitationId });
+      throw new ConflictException(
+        'Bu davet artık geçerli değil: düello yalnız aynı sınava hazırlanan adaylar arasında oynanır.',
+      );
+    }
     const scope = this.parseScope(on.scopeKind, on.scopeId);
     const sorular = await this.questions.pick(moduleId, scope, DUEL_RULES.duel.questionCount);
 
@@ -997,7 +1026,7 @@ export class DuelService {
     );
     return {
       onlineCount,
-      items: rows.map((u) => this.playerRow(u, { esik, bekleyen, dost, istek })),
+      items: rows.map((u) => this.playerRow(u, { esik, bekleyen, dost, istek, moduleId })),
     };
   }
 
@@ -1009,12 +1038,15 @@ export class DuelService {
       duelSeenAt: Date | null;
       duelStats: { rating: number; wins: number; losses: number; draws: number } | null;
       duelParticipations: unknown[];
+      preferredModuleId?: string | null;
     },
     ctx: {
       esik: Date;
       bekleyen: Set<string>;
       dost: Set<string>;
       istek: Map<string, 'sent' | 'received'>;
+      /** Benim sınavım; satırdaki kişinin sınavı biliniyorsa karşılaştırılır. */
+      moduleId: string | null;
     },
   ) {
     const oynanan = u.duelStats ? u.duelStats.wins + u.duelStats.losses + u.duelStats.draws : 0;
@@ -1025,6 +1057,8 @@ export class DuelService {
       online: !!u.duelSeenAt && u.duelSeenAt >= ctx.esik,
       inMatch: u.duelParticipations.length > 0,
       invited: ctx.bekleyen.has(u.id),
+      /** Aynı sınava hazırlanıyor mu? Değilse davet edilemez (arkadaş listesinde görünür). */
+      sameExam: u.preferredModuleId === undefined || u.preferredModuleId === ctx.moduleId,
       /** 'friend' | 'sent' (ben istedim) | 'received' (o istedi) | 'none' */
       friend: ctx.dost.has(u.id) ? ('friend' as const) : (ctx.istek.get(u.id) ?? ('none' as const)),
       rating: u.duelStats?.rating ?? DUEL_RULES.rating.start,
@@ -1043,6 +1077,13 @@ export class DuelService {
     await this.assertEnabled(user);
     const now = new Date();
     const esik = this.onlineSince(now);
+    const moduleId =
+      (
+        await this.prisma.user.findUnique({
+          where: { id: user.id },
+          select: { preferredModuleId: true },
+        })
+      )?.preferredModuleId ?? null;
     const rows = await this.prisma.friendship.findMany({
       where: { OR: [{ userAId: user.id }, { userBId: user.id }] },
       orderBy: { createdAt: 'desc' },
@@ -1057,6 +1098,7 @@ export class DuelService {
         displayName: true,
         avatarUrl: true,
         duelSeenAt: true,
+        preferredModuleId: true,
         duelStats: { select: { rating: true, wins: true, losses: true, draws: true } },
         duelParticipations: { where: { active: true }, select: { matchId: true }, take: 1 },
       },
@@ -1081,7 +1123,7 @@ export class DuelService {
     );
     const satir = (id: string) => {
       const k = by.get(id);
-      return k ? this.playerRow(k, { esik, bekleyen, dost, istek }) : null;
+      return k ? this.playerRow(k, { esik, bekleyen, dost, istek, moduleId }) : null;
     };
     const dolu = <T>(x: T | null): x is T => x !== null;
     return {
@@ -1249,22 +1291,16 @@ export class DuelService {
   // ── Sıralama ─────────────────────────────────────────────────────────────
 
   /**
-   * Düello sıralaması — tamamı SUNUCUDA, yalnız bitmiş maç kayıtlarından.
-   * Tüm zamanlar: lig puanına göre. Haftalık/aylık: o dönemdeki galibiyet sayısına,
-   * eşitlikte dönem içi net lig puanına göre. "Kurumum" yalnız kendi modülümün adayları.
+   * Düello sıralaması — TEK tablo, tamamı SUNUCUDA, yalnız bitmiş maç kayıtlarından.
+   * Bütün adaylar (her sınavdan) ve iki mod (1'e 1 + salon) birlikte yarışır; ölçü ortak lig puanıdır.
+   * Tüm zamanlar: lig puanı. Haftalık/aylık: o dönemdeki NET lig puanı; eşitlikte galibiyet, az maç.
    */
   async leaderboard(
     user: AuthenticatedUser,
-    mode: 'duel' | 'room',
     period: 'week' | 'month' | 'all',
-    scope: 'module' | 'all',
     now: Date = new Date(),
   ) {
     await this.assertEnabled(user);
-    const moduleId = scope === 'module' ? await this.moduleOf(user.id) : null;
-    const modul = moduleId
-      ? Prisma.sql`AND u.preferred_module_id = ${moduleId}::uuid`
-      : Prisma.empty;
     type Row = {
       user_id: string;
       display_name: string;
@@ -1275,20 +1311,12 @@ export class DuelService {
     };
     let rows: Row[];
     if (period === 'all') {
-      rows = await this.prisma.$queryRaw<Row[]>(
-        mode === 'duel'
-          ? Prisma.sql`
-            SELECT s.user_id, u.display_name, u.avatar_url, s.rating AS points, s.wins, s.duels AS played
-            FROM duel_stats s JOIN users u ON u.id = s.user_id AND u.deleted_at IS NULL
-            WHERE s.duels > 0 ${modul}
-            ORDER BY s.rating DESC, s.wins DESC, s.user_id LIMIT 500`
-          : Prisma.sql`
-            SELECT s.user_id, u.display_name, u.avatar_url, s.room_rating AS points,
-                   s.room_wins AS wins, s.rooms AS played
-            FROM duel_stats s JOIN users u ON u.id = s.user_id AND u.deleted_at IS NULL
-            WHERE s.rooms > 0 ${modul}
-            ORDER BY s.room_rating DESC, s.room_wins DESC, s.user_id LIMIT 500`,
-      );
+      rows = await this.prisma.$queryRaw<Row[]>(Prisma.sql`
+        SELECT s.user_id, u.display_name, u.avatar_url, s.rating AS points,
+               (s.wins + s.room_wins) AS wins, (s.duels + s.rooms) AS played
+        FROM duel_stats s JOIN users u ON u.id = s.user_id AND u.deleted_at IS NULL
+        WHERE s.duels + s.rooms > 0
+        ORDER BY s.rating DESC, wins DESC, played ASC, s.user_id LIMIT 500`);
     } else {
       const from =
         period === 'week'
@@ -1300,12 +1328,12 @@ export class DuelService {
                (COUNT(*) FILTER (WHERE p.outcome = 'win'))::int AS wins,
                COUNT(*)::int AS played
         FROM duel_participants p
-        JOIN duel_matches m ON m.id = p.match_id AND m.kind = ${mode}::"DuelKind"
+        JOIN duel_matches m ON m.id = p.match_id
              AND m.phase = 'finished' AND m.finished_at >= ${from}
         JOIN users u ON u.id = p.user_id AND u.deleted_at IS NULL
-        WHERE p.kicked_at IS NULL ${modul}
+        WHERE p.kicked_at IS NULL
         GROUP BY p.user_id, u.display_name, u.avatar_url
-        ORDER BY wins DESC, points DESC, played ASC, p.user_id LIMIT 500`);
+        ORDER BY points DESC, wins DESC, played ASC, p.user_id LIMIT 500`);
     }
     const satir = (r: Row, i: number) => ({
       rank: i + 1,
@@ -1325,11 +1353,9 @@ export class DuelService {
     const benim = hepsi.find((r) => r.isMe) ?? null;
     const ust = benim && benim.rank > 1 ? hepsi[benim.rank - 2] : null;
     return {
-      mode,
       period,
-      scope,
       /** Sütun adı sunucudan: tüm zamanlarda lig puanı, dönemde net kazanç. */
-      pointsLabel: period === 'all' ? (mode === 'duel' ? 'lig' : 'salon puanı') : 'net puan',
+      pointsLabel: period === 'all' ? 'lig puanı' : 'net puan',
       total: hepsi.length,
       top: hepsi.slice(0, 50),
       me: benim,
@@ -1337,11 +1363,9 @@ export class DuelService {
         ? 'Bu dönemde maçın yok. Bir maç oyna, tabloda yerini al.'
         : !ust
           ? 'Zirvedesin.'
-          : period === 'all'
-            ? `Bir üst sıraya ${Math.max(1, ust.points - benim.points + 1)} puan`
-            : ust.wins > benim.wins
-              ? `Bir üst sıraya ${ust.wins - benim.wins} galibiyet`
-              : 'Bir üst sırayla galibiyetin eşit; net puan belirliyor',
+          : ust.points > benim.points
+            ? `Bir üst sıraya ${ust.points - benim.points + 1} puan`
+            : 'Bir üst sırayla puanın eşit; galibiyet sayısı belirliyor',
     };
   }
 

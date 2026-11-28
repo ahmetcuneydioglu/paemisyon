@@ -146,7 +146,8 @@ export function DuelInviteSheet({ visible, onClose, scope, roomId }: { visible: 
     const bekleyen = outgoing.find((d) => d.userId === p.userId);
     const kalan = bekleyen ? Date.parse(bekleyen.expiresAt) - now : 0;
     const davetli = !!bekleyen && kalan > 0;
-    const durum = p.inMatch ? "Şu an maçta" : `${p.online ? "Çevrimiçi" : "Çevrimdışı · bildirim gider"} · Lig ${p.rating.toLocaleString("tr-TR")}`;
+    const baskaSinav = p.sameExam === false;
+    const durum = baskaSinav ? "Farklı sınava hazırlanıyor · davet edilemez" : p.inMatch ? "Şu an maçta" : `${p.online ? "Çevrimiçi" : "Çevrimdışı · bildirim gider"} · Lig ${p.rating.toLocaleString("tr-TR")}`;
     return (
       <DuelPlayerRow
         key={p.userId}
@@ -162,7 +163,7 @@ export function DuelInviteSheet({ visible, onClose, scope, roomId }: { visible: 
             {davetli ? (
               <Button title="Geri al" size="sm" variant="ghost" onPress={() => act.cancelInvite.mutate(bekleyen.id)} />
             ) : (
-              <Button title="Çağır" size="sm" variant={p.online ? "primary" : "secondary"} disabled={busy || p.inMatch} onPress={() => call(p.userId)} />
+              <Button title="Çağır" size="sm" variant={p.online ? "primary" : "secondary"} disabled={busy || p.inMatch || baskaSinav} onPress={() => call(p.userId)} />
             )}
           </View>
         }
@@ -222,13 +223,13 @@ export function DuelInviteSheet({ visible, onClose, scope, roomId }: { visible: 
         <Skeleton height={64} radiusKey="card" />
       ) : items.length === 0 ? (
         <AppText variant="bodySm" tone="soft">
-          {term ? "Bu adla kendi sınavından kimse bulunamadı." : "Şu an çevrimiçi kimse yok. Adını yazarak arayabilirsin; çevrimdışıysa davet bildirim olarak gider."}
+          {term ? "Bu adla aynı sınava hazırlanan aday bulunamadı." : "Şu an çevrimiçi kimse yok. Adını yazarak arayabilirsin; çevrimdışıysa davet bildirim olarak gider."}
         </AppText>
       ) : (
         <Card style={{ padding: 0, gap: 0 }}>{items.filter((p) => term || p.friend !== "friend").map(row)}</Card>
       )}
       <AppText variant="bodySm" tone="subtle">
-        Yalnız kendi sınavının, düelloyu açmış adayları çıkar. Aynı kişiye bekleyen ikinci davet gönderilmez.
+        Yalnız aynı sınava hazırlanan, düelloyu açmış adaylar çıkar. Aynı kişiye bekleyen ikinci davet gönderilmez.
       </AppText>
     </Sheet>
   );

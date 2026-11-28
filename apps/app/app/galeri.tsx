@@ -30,6 +30,7 @@ import {
   StatTile,
   TextField,
   WeekDots,
+  SelectMenu,
 } from "@/components/ui";
 import { useTheme, type ThemePreference } from "@/theme/ThemeProvider";
 import { type TypeRole } from "@/theme/tokens";
@@ -147,6 +148,7 @@ export default function GaleriScreen() {
   const router = useRouter();
   const { colors, space, preference, setPreference } = useTheme();
   const [chip, setChip] = useState<"coach" | "course" | "wrongs">("coach");
+  const [donem, setDonem] = useState<"week" | "month" | "all">("week");
   const [sheet, setSheet] = useState(false);
   const [rutbeSheet, setRutbeSheet] = useState(false);
   const [reviewSheet, setReviewSheet] = useState<"seri" | "varsayilan" | null>(null);
@@ -225,6 +227,13 @@ export default function GaleriScreen() {
             <Chip label="Ders veya konu" selected={chip === "course"} onPress={() => setChip("course")} />
             <Chip label="Yanlışlarım" selected={chip === "wrongs"} onPress={() => setChip("wrongs")} />
             <Chip label="Pasif" disabled />
+          </View>
+        </Section>
+
+        <Section title="Açılır seçim menüsü">
+          <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: space.s3 }}>
+            <AppText variant="heading">Sıralama</AppText>
+            <SelectMenu label="Dönem" value={donem} onChange={setDonem} options={[{ value: "week", label: "Haftalık" }, { value: "month", label: "Aylık" }, { value: "all", label: "Tüm zamanlar" }]} />
           </View>
         </Section>
 

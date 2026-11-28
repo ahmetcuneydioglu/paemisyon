@@ -198,13 +198,14 @@ export function eloDelta(
 }
 
 /**
- * Salon puanı (SP): her rakibe karşı ikili Elo'nun ortalaması — 8 kişilik salonda
- * birinci, 3 kişilik salondakinden fazla kazanmaz ama kimi yendiği hesaba girer.
+ * Salonun ortak lig puanına katkısı: her rakibe karşı ikili Elo'nun ortalaması — 8 kişilik salonda
+ * birinci, 3 kişilik salondakinden fazla kazanmaz ama kimi yendiği hesaba girer. `roomFactor`
+ * salonu 1'e 1'e göre tartar (eşit güçte: 1'e 1 galibiyet k/2, salon birinciliği k/2 × roomFactor).
  */
 export function roomRatingDelta(
   me: { rating: number; placement: number },
   others: readonly { rating: number; placement: number }[],
-  cfg: { k: number; floor: number } = DUEL_RULES.rating,
+  cfg: { k: number; floor: number; roomFactor: number } = DUEL_RULES.rating,
 ): number {
   if (others.length === 0) return 0;
   let toplam = 0;
@@ -213,7 +214,7 @@ export function roomRatingDelta(
     const gercek = me.placement < o.placement ? 1 : me.placement === o.placement ? 0.5 : 0;
     toplam += gercek - beklenen;
   }
-  const delta = Math.round((cfg.k * 2 * toplam) / others.length);
+  const delta = Math.round((cfg.k * cfg.roomFactor * toplam) / others.length);
   return Math.max(delta, cfg.floor - me.rating);
 }
 

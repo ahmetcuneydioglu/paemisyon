@@ -184,6 +184,38 @@ export class DuelEngineService {
     await this.realtime.send(userIds.map((id) => ({ topic: duelUserTopic(id), event, payload })));
   }
 
+  /**
+   * Hedef sınav DEĞİŞTİ (Ayarlar/onboarding): eski sınava bağlı bekleyen her şey kapanır.
+   *  · kuyruk kaydı silinir,
+   *  · bekleyen davetler (gelen ve giden) iptal edilir, karşı tarafa haber gider,
+   *  · başlamamış lobiden çıkılır (başkansa devredilir, tek kişiyse lobi kapanır).
+   * BAŞLAMIŞ maça dokunulmaz: soru seti sabittir, maç eski sınavın maçı olarak biter ve geçmişte
+   * öyle kalır (yeniden sınıflandırma yok). Tamamlanmış maç, XP ve istatistik değişmez.
+   */
+  async onModuleChanged(userId: string, now: Date = new Date()): Promise<void> {
+    await this.prisma.duelQueue.deleteMany({ where: { userId } });
+    const davetler = await this.prisma.duelInvitation.findMany({
+      where: { status: 'pending', OR: [{ fromUserId: userId }, { toUserId: userId }] },
+      select: { id: true, fromUserId: true, toUserId: true },
+    });
+    if (davetler.length > 0) {
+      await this.prisma.duelInvitation.updateMany({
+        where: { id: { in: davetler.map((d) => d.id) }, status: 'pending' },
+        data: { status: 'cancelled', respondedAt: now },
+      });
+      await this.notifyUsers(
+        [...new Set(davetler.flatMap((d) => [d.fromUserId, d.toUserId]))],
+        'invite_cancelled',
+        {},
+      );
+    }
+    const aktif = await this.prisma.duelParticipant.findFirst({
+      where: { userId, active: true, match: { phase: 'lobby' } },
+      select: { matchId: true },
+    });
+    if (aktif) await this.leave(aktif.matchId, userId);
+  }
+
   // ── Zaman: tembel ilerleme ───────────────────────────────────────────────
 
   /** Maçı `now` anına taşır. Kilit ÇAĞIRANDA olmalıdır. */
@@ -305,9 +337,9 @@ export class DuelEngineService {
         outcome = me.placement === 1 ? 'win' : 'loss';
         xp = roomXp(me.placement);
         delta = roomRatingDelta(
-          { rating: st.roomRating, placement: me.placement },
+          { rating: st.rating, placement: me.placement },
           digerleri.map((o) => ({
-            rating: istatistik.get(o.userId)!.roomRating,
+            rating: istatistik.get(o.userId)!.rating,
             placement: o.placement,
           })),
         );
@@ -351,7 +383,7 @@ export class DuelEngineService {
             : {
                 rooms: { increment: 1 },
                 roomWins: { increment: outcome === 'win' ? 1 : 0 },
-                roomRating: { increment: delta },
+                rating: { increment: delta },
               }),
         },
       });
