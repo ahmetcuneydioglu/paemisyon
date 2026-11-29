@@ -16,7 +16,7 @@ const googleIosUrlScheme = googleIosClientId.endsWith(".apps.googleusercontent.c
 const config: ExpoConfig = {
   name: "Paemisyon",
   slug: "paemisyon",
-  version: "2.0.0",
+  version: "2.1.0",
   scheme: "paemisyon",
   orientation: "portrait",
   icon: "./assets/icon.png",

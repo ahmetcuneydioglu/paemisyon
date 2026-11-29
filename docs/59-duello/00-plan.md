@@ -260,3 +260,9 @@ fazlası "Diğer"e düşer), Bugün'e kart; Çalış'taki kısayol kalır. Figma
 
 Doğrulama: e2e 194/194, koç + düello birim testleri 177/177; iOS simülatörde açık temada `find`, koyu temada `invite`.
 Bakılmayan: `limit` durumu ekranda, Android, küçük ekran ve büyük yazı.
+
+## 12. Sürüm 2.1.0 (29 Kas 2026)
+
+Düello (ve bilgi kartları derin bağlantısı) 2.1.0 ile mağazaya çıkar: `app.config.ts` sürümü 2.1.0. Bildirim hedefleri
+(`duel`, `flashcards`) `minAppVersion` 2.1.0 taşır; bu sürümde bildirime dokunmak doğrudan ilgili ekranı açar. Bayrak
+`duel.enabled` mağaza sürümü yayılmadan açılmaz.
