@@ -244,3 +244,19 @@ Boşluk: gelen davet yalnız Düello merkezi açıkken görünüyordu; başka se
 
 Doğrulama: yerel API ile iOS simülatörde Bugün sekmesindeyken davet → şerit → kabul → geri sayım. Realtime yolu yerelde
 sınanamaz (sahte auth); şerit yoklama/öne gelme yoluyla çıktı.
+
+## 11. Bugün ekranında Düello kartı (29 Kas 2026)
+
+Kullanıcı düellonun daha görünür olmasını istedi. Karar: alt menüye sekme DEĞİL (beş sekme anayasal, iOS'ta beşten
+fazlası "Diğer"e düşer), Bugün'e kart; Çalış'taki kısayol kalır. Figma: Düello sayfası "60 Bugün · Düello kartı"
+(açık 296:1735, koyu 296:1821), üç durum.
+
+- Yer: "Bugünün rotası" ile "Senin için" arasında. Koçun görev kartı ekranın tek birincil düğmesi olarak kalır; bu kartta
+  dolgulu düğme yalnız davet durumunda çıkar.
+- Veri: `GET /me/coach` → `duel` (`duel-teaser.ts`, tek sorgu; Bugün ayrı istek atmaz; "çevrimiçiyim" sinyali vermez).
+  Durumlar sunucudan: `find` (N aday çevrimiçi · Rakip bul), `invite` (… seni çağırıyor · Kabul et), `limit` (hak doldu ·
+  Premium). Düello kapalıysa `null`, kart çizilmez.
+- Davet Bugün'de kartta görünürken uygulama geneli şerit aynı daveti ikinci kez göstermez.
+
+Doğrulama: e2e 194/194, koç + düello birim testleri 177/177; iOS simülatörde açık temada `find`, koyu temada `invite`.
+Bakılmayan: `limit` durumu ekranda, Android, küçük ekran ve büyük yazı.

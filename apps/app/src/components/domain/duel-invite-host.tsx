@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useDuelActions, useDuelEnabled, useDuelInvitations } from "@/features/duel/queries";
 import { useDuelInbox } from "@/features/duel/use-duel-match";
 import { useMyId } from "@/features/duel/use-my-id";
+import { useCoachBriefCached } from "@/features/home/queries";
 import { useNow } from "@/lib/use-now";
 import { useTheme } from "@/theme/ThemeProvider";
 import { DuelInviteCard } from "./duel";
@@ -32,6 +33,8 @@ export function DuelInviteHost() {
   const up = useDuelInbox(enabled ? myId : null);
   const q = useDuelInvitations(enabled, !up);
   const act = useDuelActions();
+  // Bugün'deki Düello kartı aynı daveti gösteriyorsa şerit orada ikinci kez çıkmaz (önbelleği izler, istek atmaz).
+  const brief = useCoachBriefCached();
   const [gizli, setGizli] = useState<ReadonlySet<string>>(new Set());
   const gelen = q.data?.incoming ?? [];
   const now = useNow(1000, gelen.length > 0);
@@ -47,6 +50,7 @@ export function DuelInviteHost() {
 
   const dv = gelen.find((d) => !gizli.has(d.id) && Date.parse(d.expiresAt) - now > 0);
   if (!enabled || !dv || pathname.endsWith(HUB_PATH)) return null;
+  if (pathname === "/" && brief?.duel?.invitation?.id === dv.id) return null;
 
   const kapat = () => setGizli((s) => new Set(s).add(dv.id));
   const kabul = () =>

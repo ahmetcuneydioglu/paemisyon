@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Image, Pressable, View, type StyleProp, type ViewStyle } from "react-native";
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withTiming } from "react-native-reanimated";
-import { ArrowDown, ArrowUp, Check, Copy, Crown, Share2, WifiOff } from "lucide-react-native";
+import { ArrowDown, ArrowUp, Check, ChevronRight, Copy, Crown, Share2, Swords, WifiOff, Zap } from "lucide-react-native";
 import { AppText, Button, ProgressBar } from "@/components/ui";
 import { mmss, points, seconds1, signed } from "@/features/duel/clock";
 import type { DuelConnection } from "@/features/duel/use-duel-match";
@@ -547,5 +547,76 @@ export function DuelInviteCard({ name, avatarUrl, room, remainingMs, onAccept, o
         <Button style={{ flex: 1 }} size="sm" title="Kabul et" loading={accepting} onPress={onAccept} />
       </View>
     </View>
+  );
+}
+
+/**
+ * Bugün ekranındaki Düello kartı (Doc 59 §11 · Figma "60 Bugün · Düello kartı"). Üç durum sunucudan:
+ * `find` (rakip bul), `invite` (bekleyen davet: vurgulu zemin, "Kabul et"), `limit` (günlük hak doldu).
+ * Bugün'ün tek birincil düğmesi koçun görev kartındadır; bu kartta dolgulu düğme yalnız davet
+ * durumunda çıkar (süreli, kaçırılmaması gereken eylem). Kartın tamamı dokunulabilir.
+ */
+export function DuelTeaserCard({ state, rating, subtitle, line, remainingMs, onPress, onAction, busy = false }: { state: "find" | "invite" | "limit"; rating: number; subtitle: string; line: string; /** Davet durumunda kalan süre. */ remainingMs?: number | null; /** Karta dokunma: düello merkezi. */ onPress: () => void; /** Sağdaki eylem: rakip bul · kabul et · premium. */ onAction: () => void; busy?: boolean }) {
+  const { colors, radius, space } = useTheme();
+  const invite = state === "invite";
+  const limit = state === "limit";
+  const alt = invite ? (remainingMs != null && remainingMs > 0 ? `${mmss(remainingMs)} içinde cevapla` : "Davet bekliyor") : line;
+  const ust = invite ? line : subtitle;
+  const eylem = invite ? "Kabul et" : limit ? "Premium" : "Rakip bul";
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`Düello. ${ust}. Lig puanı ${points(rating)}. ${alt}. Düelloyu aç`}
+      onPress={onPress}
+      style={({ pressed }) => ({ gap: 14, padding: space.s4, borderRadius: radius.card, borderWidth: 1, borderColor: invite ? colors.accent : colors.line, backgroundColor: invite ? colors.accentSoft : pressed ? colors.surfaceAlt : colors.surface })}
+    >
+      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
+        <View style={{ width: 44, height: 44, borderRadius: radius.control, alignItems: "center", justifyContent: "center", backgroundColor: invite ? colors.surface : colors.accentSoft }}>
+          <Swords size={22} strokeWidth={1.75} color={colors.accentInk} />
+        </View>
+        <View style={{ flex: 1, minWidth: 0, gap: 2 }}>
+          <AppText variant="subhead">Düello</AppText>
+          <AppText variant="bodySm" tone={invite ? "accent" : "soft"} numberOfLines={2}>
+            {ust}
+          </AppText>
+        </View>
+        <View style={{ alignItems: "flex-end" }}>
+          <AppText variant="stat" maxFontSizeMultiplier={NUM_SCALE}>
+            {points(rating)}
+          </AppText>
+          <AppText variant="label" tone="subtle" maxFontSizeMultiplier={NUM_SCALE}>
+            Lig puanı
+          </AppText>
+        </View>
+      </View>
+      <View style={{ height: 1, backgroundColor: invite ? colors.accent : colors.line, opacity: invite ? 0.35 : 1 }} />
+      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
+        <View style={{ flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", gap: space.s2 }}>
+          {state === "find" ? <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: colors.success }} /> : null}
+          <AppText variant="bodySm" tone={limit ? "soft" : invite ? "accent" : "ink"} numberOfLines={2} style={{ flex: 1 }}>
+            {alt}
+          </AppText>
+        </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={eylem}
+          accessibilityState={{ busy }}
+          disabled={busy}
+          hitSlop={8}
+          onPress={onAction}
+          style={({ pressed }) =>
+            limit
+              ? { minHeight: 44, flexDirection: "row", alignItems: "center", gap: 2, opacity: pressed ? 0.6 : 1 }
+              : { minHeight: 44, flexDirection: "row", alignItems: "center", gap: 6, paddingLeft: 14, paddingRight: invite ? 14 : space.s3, borderRadius: 22, borderWidth: 1, borderColor: colors.accent, backgroundColor: invite ? colors.accent : pressed ? colors.accentSoft : colors.surface, opacity: busy ? 0.6 : 1 }
+          }
+        >
+          {state === "find" ? <Zap size={16} strokeWidth={2} color={colors.accentInk} /> : null}
+          <AppText variant={limit ? "bodySm" : "subhead"} tone={invite ? "onAccent" : limit ? "accent" : "ink"} maxFontSizeMultiplier={NUM_SCALE}>
+            {eylem}
+          </AppText>
+          {invite ? null : <ChevronRight size={limit ? 14 : 16} strokeWidth={2} color={limit ? colors.accentInk : colors.inkSoft} />}
+        </Pressable>
+      </View>
+    </Pressable>
   );
 }

@@ -3,9 +3,10 @@ import { useEffect, useState } from "react";
 import { useRouter } from "expo-router";
 import { Bell } from "lucide-react-native";
 import { Alert, View } from "react-native";
-import { ExamContextLine, ExamStrip, ForYouList, LeaderboardTeaser, LiveExamPanel, NextStepCard, RouteList, WeekSummaryLine } from "@/components/domain";
+import { DuelTeaserCard, ExamContextLine, ExamStrip, ForYouList, LeaderboardTeaser, LiveExamPanel, NextStepCard, RouteList, WeekSummaryLine } from "@/components/domain";
 import { AppText, Button, Card, IconBadgeButton, Notice, Screen, Skeleton } from "@/components/ui";
 import { homeKeys, todayIndexTr, useCoachBrief, useMe, type TodayTaskAction, type WeekDayState } from "@/features/home/queries";
+import { useDuelActions } from "@/features/duel/queries";
 import { useExams, useSetReminder } from "@/features/exams/queries";
 import { useLeaderboardTeaser } from "@/features/progress/queries";
 import { recordNotificationEvent, useUnreadCount, useUpdateNotificationSettings } from "@/features/notifications/queries";
@@ -54,6 +55,20 @@ export default function BugunScreen() {
 
   const offline = brief.isError && brief.error instanceof NetworkError;
   const data = brief.data;
+  // Düello kartı: eylem duruma göre (rakip bul · daveti kabul et · premium); kurallar sunucuda.
+  const duelAct = useDuelActions();
+  const duelNow = useNow(1000, !!data?.duel?.invitation);
+  const duelHata = (baslik: string) => (e: Error) => Alert.alert(baslik, e.message);
+  const duelMac = (id: string) => router.push({ pathname: "/duello/mac/[id]", params: { id } });
+  const duelEylem = () => {
+    const d = data?.duel;
+    if (!d) return;
+    if (d.state === "limit") return router.push("/paywall");
+    if (d.state === "invite" && d.invitation) {
+      return duelAct.respond.mutate({ id: d.invitation.id, accept: true }, { onSuccess: (r) => { void qc.invalidateQueries({ queryKey: homeKeys.brief }); if (r.matchId) duelMac(r.matchId); }, onError: (e) => { void qc.invalidateQueries({ queryKey: homeKeys.brief }); duelHata("Davet kabul edilemedi")(e); } });
+    }
+    duelAct.enqueue.mutate({ kind: "mixed", id: null }, { onSuccess: (r) => (r.status === "matched" ? duelMac(r.matchId) : router.push({ pathname: "/duello/ara", params: { scopeKind: "mixed", scopeId: "", label: "Karışık" } })), onError: duelHata("Eşleşme başlatılamadı") });
+  };
   const announcement = data?.cards?.find((c) => c.type === "announcement") ?? null;
   const task = data?.todayTask ?? null;
   const v3 = data?.homeV3 ?? null;
@@ -252,6 +267,20 @@ export default function BugunScreen() {
               footer={bugunSatiri}
               onFooter={() => router.push("/(tabs)/ben/performans")}
               onPlan={() => router.push(data.plan ? "/planim" : { pathname: "/planim", params: { kur: "1" } })}
+            />
+          ) : null}
+
+          {/* Düello kartı (Doc 59 §11): rota ile "Senin için" arasında; düello kapalıysa sunucu null döner. */}
+          {data.duel ? (
+            <DuelTeaserCard
+              state={data.duel.state}
+              rating={data.duel.rating}
+              subtitle={data.duel.subtitle}
+              line={data.duel.line}
+              remainingMs={data.duel.invitation ? Date.parse(data.duel.invitation.expiresAt) - duelNow : null}
+              busy={duelAct.respond.isPending || duelAct.enqueue.isPending}
+              onPress={() => router.push("/(tabs)/kutuphane/duello")}
+              onAction={duelEylem}
             />
           ) : null}
 

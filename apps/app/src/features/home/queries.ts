@@ -133,12 +133,31 @@ export interface CoachBrief {
   homeV3?: HomeV3;
   /** Randevu şeridi (3 Kas 2026): bugün saati gelmemiş haftalık deneme; eski sunucuda alan yok. */
   examStrip?: { examId: string; title: string; startAt: string; reminding: boolean } | null;
+  /** Bugün'deki Düello kartı (Doc 59 §11); düello kapalıysa null, eski sunucuda alan yok. */
+  duel?: DuelTeaser | null;
+}
+
+export interface DuelTeaser {
+  rating: number;
+  played: number;
+  subtitle: string;
+  state: "find" | "invite" | "limit";
+  line: string;
+  onlineCount: number;
+  invitation: { id: string; name: string; expiresAt: string; room: boolean } | null;
 }
 
 export const homeKeys = { brief: ["me", "coach"] as const, me: ["me"] as const };
 
+const coachBriefFn = () => api<CoachBrief>("/me/coach");
+
 export function useCoachBrief() {
-  return useQuery({ queryKey: homeKeys.brief, queryFn: () => api<CoachBrief>("/me/coach") });
+  return useQuery({ queryKey: homeKeys.brief, queryFn: coachBriefFn });
+}
+
+/** Koç özetinin ÖNBELLEĞİNİ izler; kendisi istek başlatmaz (Bugün dışındaki kabuk bileşenleri için). */
+export function useCoachBriefCached() {
+  return useQuery({ queryKey: homeKeys.brief, queryFn: coachBriefFn, enabled: false }).data;
 }
 
 export interface Me {

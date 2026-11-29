@@ -32,6 +32,7 @@ import { PlanService } from '../plan/plan.service';
 import { SummariesService } from '../summaries/summaries.service';
 import { FlashcardsService } from '../flashcards/flashcards.service';
 import { hedefSinavTarihi } from './hedef-sinav';
+import { duelTeaser } from '../duel/duel-teaser';
 
 export { hedefSinavTarihi };
 
@@ -272,7 +273,18 @@ export class CoachService {
       homeV3,
       // Bugün üstündeki randevu şeridi (3 Kas 2026): bugün saati gelmemiş haftalık deneme.
       examStrip: await this.examStrip(user.id, ctx.exams.todayUpcoming, ctx.exams.live != null),
+      // Bugün'deki Düello kartı (Doc 59 §11): kapalıysa null; kart hiç çizilmez.
+      duel: await this.duelKarti(user),
     };
+  }
+
+  /** Düello kartı koç özetini ASLA düşürmez: sorgu aksarsa kart gizlenir. */
+  private async duelKarti(user: AuthenticatedUser) {
+    try {
+      return await duelTeaser(this.prisma, this.settings, user);
+    } catch {
+      return null;
+    }
   }
 
   /** Randevu şeridi: canlı deneme yokken bugünkü haftalık; tercih kapalıysa null. */

@@ -253,4 +253,6 @@ export interface CoachBrief {
   /** Bugün üstündeki randevu şeridi (3 Kas 2026): bugün saati gelmemiş haftalık deneme; canlı
    *  deneme varken, tercih kapalıyken ya da deneme yokken null. */
   examStrip: { examId: string; title: string; startAt: Date; reminding: boolean } | null;
+  /** Bugün'deki Düello kartı (Doc 59 §11); düello kapalıysa null. */
+  duel: import('../duel/duel-teaser').DuelTeaser | null;
 }

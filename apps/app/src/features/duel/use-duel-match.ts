@@ -204,6 +204,8 @@ export function useDuelInbox(userId: string | null | undefined, onEvent?: (e: Du
       void qc.invalidateQueries({ queryKey: duelKeys.hub });
       void qc.invalidateQueries({ queryKey: duelKeys.queue });
       void qc.invalidateQueries({ queryKey: duelKeys.invitations });
+      // Bugün'deki Düello kartı koç özetinden beslenir: davet gelince/kapanınca o da yenilenir.
+      if (e.event !== "matched" && e.event !== "kicked") void qc.invalidateQueries({ queryKey: ["me", "coach"] });
       handler.current?.(e);
     };
     inbox.listeners.add(listener);
