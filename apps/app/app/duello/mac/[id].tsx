@@ -2,7 +2,7 @@ import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
-import { Check, Play, ScrollText, Swords, Target, Trophy, UserPlus, X, Zap } from "lucide-react-native";
+import { Check, Flag, Play, ScrollText, Swords, Target, Trophy, UserPlus, X, Zap } from "lucide-react-native";
 import { Alert, BackHandler, ScrollView, Share, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
@@ -13,6 +13,7 @@ import {
   DuelCodeBox,
   DuelInviteSheet,
   DuelPodium,
+  DuelReportSheet,
   DuelScoreboard,
   DuelStatusLine,
   DuelTimerBar,
@@ -233,6 +234,7 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
   const { colors, space } = useTheme();
   const act = useDuelActions();
   const [invite, setInvite] = useState(false);
+  const [report, setReport] = useState(false);
   const now = useNow(1000, !!state.codeExpiresAt);
   const room = state.kind === "room";
   const inside = state.players.filter((p) => !p.left);
@@ -262,6 +264,10 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
     );
 
   const quick = state.name == null;
+  // Şikâyet (§13): başkasının koyduğu salon adı ve salondaki diğer oyuncular.
+  const baskasininAdi = !quick && !me.isHost;
+  const digerleri = inside.filter((p) => p.userId !== me.userId).map((p) => ({ userId: p.userId, name: p.name }));
+  const sikayetEdilebilir = baskasininAdi || digerleri.length > 0;
   // Hızlı salonda başkan da "hazır" sayılır (düğmesi yok); kurulan salonda başkan başlatan kişidir.
   const ready = inside.filter((p) => p.isReady || p.isHost).length;
   const min = 3;
@@ -277,7 +283,7 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
 
   return (
     <View style={{ flex: 1, gap: space.s3 }}>
-      <ScreenHeader layout="inline" close backLabel="Salondan ayrıl" onBack={onLeave} title={state.name ?? "Hızlı salon"} subtitle={`${state.questionCount} soru · ${state.secondsPerQuestion} sn · ${state.isPublic ? "Herkese açık" : "Özel"}`} />
+      <ScreenHeader layout="inline" close backLabel="Salondan ayrıl" onBack={onLeave} title={state.name ?? "Hızlı salon"} subtitle={`${state.questionCount} soru · ${state.secondsPerQuestion} sn · ${state.isPublic ? "Herkese açık" : "Özel"}`} right={sikayetEdilebilir ? <IconButton icon={Flag} label="Şikâyet et" onPress={() => setReport(true)} /> : undefined} />
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: space.s4, paddingVertical: space.s2 }}>
         {/* Başlama kuralı en üstte ve açık: hızlı salon kendiliğinden, kurulan salon başkanla başlar. */}
         <Card style={{ gap: space.s3, padding: space.s4 }}>
@@ -333,6 +339,7 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
         )}
       </View>
       <DuelInviteSheet visible={invite} onClose={() => setInvite(false)} scope={state.scope} roomId={state.matchId} />
+      <DuelReportSheet visible={report} onClose={() => setReport(false)} matchId={state.matchId} roomName={baskasininAdi ? state.name : null} players={digerleri} />
     </View>
   );
 }
@@ -424,6 +431,7 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
   const router = useRouter();
   const { colors, space } = useTheme();
   const act = useDuelActions();
+  const [report, setReport] = useState(false);
   const room = state.kind === "room";
   const opp = others[0];
   const wrong = me.wrongCount + me.blankCount;
@@ -454,6 +462,9 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
       ) : null}
       {wrong > 0 ? <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={`${incelemeAdi} (${wrong})`} icon={<ScrollText size={18} color={colors.ink} />} onPress={review} /> : null}
       <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={room ? "Salondan çık" : "Düelloya dön"} onPress={onClose} />
+      {/* Şikâyet (§13): sessiz ama her sonuç ekranında erişilebilir. */}
+      {others.length > 0 ? <Button style={{ flexBasis: "100%" }} size="sm" variant="ghost" title="Bir oyuncuyu şikâyet et" icon={<Flag size={16} color={colors.accentInk} />} onPress={() => setReport(true)} /> : null}
+      <DuelReportSheet visible={report} onClose={() => setReport(false)} matchId={state.matchId} roomName={room && state.name && !me.isHost ? state.name : null} players={others.map((p) => ({ userId: p.userId, name: p.name }))} />
     </View>
   );
 

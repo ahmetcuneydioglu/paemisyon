@@ -2,6 +2,8 @@ import {
   BadRequestException,
   ConflictException,
   ForbiddenException,
+  HttpException,
+  HttpStatus,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
@@ -9,6 +11,7 @@ import { Prisma } from '@prisma/client';
 import { randomBytes } from 'node:crypto';
 import { gunBaslangici, haftaBaslangici } from '../../common/gun';
 import { publicName } from '../../common/kisi-adi';
+import { uygunsuzAd } from '../../common/uygunsuz-ad';
 import { PrismaService } from '../../infra/prisma/prisma.service';
 import { NotificationsService } from '../notifications/notifications.service';
 import { SETTING_KEYS, SettingsService } from '../../infra/settings/settings.service';
@@ -599,6 +602,8 @@ export class DuelService {
     const ad = (raw ?? '').replace(/\s+/g, ' ').trim();
     if (ad.length < 3 || ad.length > 24)
       throw new BadRequestException('Salon adı 3–24 karakter olmalı.');
+    if (uygunsuzAd(ad))
+      throw new BadRequestException('Bu salon adı kullanılamıyor. Başka bir ad dene.');
     return ad;
   }
 
@@ -1275,6 +1280,68 @@ export class DuelService {
       name: publicName(r.blocked.displayName),
       avatarUrl: r.blocked.avatarUrl,
     }));
+  }
+
+  /**
+   * Şikâyet (Doc 59 §13). Yalnız maçın oyuncusu şikâyet edebilir (kötüye kullanım kapısı); hedef
+   * salon adıysa salon adlı olmalı, oyuncuysa aynı maçta olmalı. Aynı şikâyet açıkken yinelenmez.
+   * Ad ve salon adı şikâyet anındaki hâliyle saklanır. Günlük tavan: 20 şikâyet.
+   */
+  async report(
+    user: AuthenticatedUser,
+    dto: { matchId: string; userId?: string; reason: string; message?: string },
+  ) {
+    const match = await this.prisma.duelMatch.findUnique({
+      where: { id: dto.matchId },
+      select: {
+        id: true,
+        name: true,
+        hostId: true,
+        participants: { select: { userId: true, user: { select: { displayName: true } } } },
+      },
+    });
+    if (!match || !match.participants.some((p) => p.userId === user.id))
+      throw new NotFoundException('Maç bulunamadı.');
+    const salon = dto.reason === 'room_name';
+    if (salon && !match.name) throw new BadRequestException('Bu salonun adı yok.');
+    const targetId = salon ? match.hostId : (dto.userId ?? null);
+    if (!salon) {
+      if (!targetId) throw new BadRequestException('Şikâyet edilecek oyuncuyu seç.');
+      if (targetId === user.id) throw new BadRequestException('Kendini şikâyet edemezsin.');
+      if (!match.participants.some((p) => p.userId === targetId))
+        throw new BadRequestException('Bu oyuncu maçta değil.');
+    }
+    const acik = await this.prisma.duelReport.findFirst({
+      where: {
+        reporterId: user.id,
+        matchId: match.id,
+        targetUserId: targetId,
+        reason: dto.reason,
+        status: 'open',
+      },
+      select: { id: true },
+    });
+    if (acik) return { id: acik.id, alreadyReported: true };
+    const bugun = await this.prisma.duelReport.count({
+      where: { reporterId: user.id, createdAt: { gte: new Date(Date.now() - 24 * 3600_000) } },
+    });
+    if (bugun >= 20)
+      throw new HttpException('Bugünlük şikâyet sınırına ulaştın.', HttpStatus.TOO_MANY_REQUESTS);
+    const hedef = match.participants.find((p) => p.userId === targetId);
+    const rapor = await this.prisma.duelReport.create({
+      data: {
+        reporterId: user.id,
+        matchId: match.id,
+        targetUserId: targetId,
+        reason: dto.reason,
+        message: dto.message?.trim() || null,
+        roomName: match.name,
+        // Şikâyet edilen, şikâyetçinin ekranda gördüğü adla saklanır.
+        targetName: hedef ? publicName(hedef.user.displayName) : null,
+      },
+      select: { id: true },
+    });
+    return { id: rapor.id, alreadyReported: false };
   }
 
   /** Engelle: bekleyen karşılıklı davetler kapanır, arkadaşlık düşer. */

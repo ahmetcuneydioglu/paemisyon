@@ -19,6 +19,8 @@ import { AdminArticleSummariesController } from './summaries/admin-article-summa
 import { AdminArticleSummariesService } from './summaries/admin-article-summaries.service';
 import { AdminFlashcardsController } from './flashcards/admin-flashcards.controller';
 import { AdminFlashcardsService } from './flashcards/admin-flashcards.service';
+import { AdminDuelController } from './duel/admin-duel.controller';
+import { AdminDuelService } from './duel/admin-duel.service';
 import { PublicModule } from '../public/public.module';
 import { ReportsModule } from '../reports/reports.module';
 import { ExamsModule } from '../exams/exams.module';
@@ -40,6 +42,7 @@ import { AdminExamAdjustmentsService } from './exams/admin-exam-adjustments.serv
     AdminSummariesController, // Doc 53 konu özetleri
     AdminArticleSummariesController, // Doc 54 madde özetleri
     AdminFlashcardsController, // Doc 56 bilgi kartları
+    AdminDuelController, // Doc 59 §13 düello şikâyetleri
   ],
   providers: [
     AuditService,
@@ -56,6 +59,7 @@ import { AdminExamAdjustmentsService } from './exams/admin-exam-adjustments.serv
     AdminSummariesService,
     AdminArticleSummariesService,
     AdminFlashcardsService,
+    AdminDuelService,
   ],
 })
 export class AdminModule {}

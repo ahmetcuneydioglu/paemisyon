@@ -5,6 +5,7 @@ import type { AuthenticatedUser } from '../auth/auth.types';
 import { UserSyncService } from '../auth/user-sync.service';
 import { UpdateProfileDto } from './dto/update-profile.dto';
 import { AppleRevokeService, type AppleRevokeResult } from './apple-revoke.service';
+import { uygunsuzAd } from '../../common/uygunsuz-ad';
 import { DuelEngineService } from '../duel/duel-engine.service';
 
 /**
@@ -98,6 +99,9 @@ export class UsersService {
       });
       if (!module) throw new BadRequestException('Geçersiz hedef sınav.');
     }
+    // Görünen ad sıralamada ve düelloda başkalarına gösterilir (Doc 59 §13).
+    if (dto.displayName !== undefined && uygunsuzAd(dto.displayName))
+      throw new BadRequestException('Bu ad kullanılamıyor. Başka bir ad dene.');
     const oncekiModul = dto.preferredModuleId !== undefined ? await this.moduleOf(userId) : null;
 
     const updated = await this.prisma.user.update({

@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import { useState } from 'react';
 import { Card, ErrorBox, HubBadge, PageHeader, Spinner } from '@/components/ui';
 import { api } from '@/lib/api';
+import { DuelReports } from './duel-reports';
 
 interface ReportItem {
   id: string;
@@ -39,7 +40,7 @@ interface FlashcardReportItem {
   status: 'open' | 'resolved' | 'dismissed';
   createdAt: string;
 }
-type Kind = 'questions' | 'flashcards';
+type Kind = 'questions' | 'flashcards' | 'duel';
 interface Paged<T> {
   items: T[];
   total: number;
@@ -76,12 +77,13 @@ export default function ReportsPage() {
   const qc = useQueryClient();
   const params = useSearchParams();
   // Sekme: sorular (question_reports) · kartlar (flashcard_reports, Doc 56 §3f). ?kind=flashcards ile açılır.
-  const [kind, setKind] = useState<Kind>(params.get('kind') === 'flashcards' ? 'flashcards' : 'questions');
+  const [kind, setKind] = useState<Kind>(params.get('kind') === 'flashcards' ? 'flashcards' : params.get('kind') === 'duel' ? 'duel' : 'questions');
   const [status, setStatus] = useState<'open' | 'resolved' | 'dismissed'>('open');
   const [page, setPage] = useState(1);
 
   const q = useQuery({
     queryKey: ['reports', kind, status, page],
+    enabled: kind !== 'duel', // düello şikâyetleri kendi bileşeninde (ayrı şekil, ayrı işlemler)
     queryFn: async (): Promise<Paged<ReportItem>> => {
       if (kind === 'questions') return api<Paged<ReportItem>>(`/admin/reports?status=${status}&page=${page}`);
       const r = await api<Paged<FlashcardReportItem>>(`/admin/flashcards/reports?status=${status}&page=${page}`);
@@ -119,11 +121,11 @@ export default function ReportsPage() {
     <>
       <PageHeader
         title="Hata Bildirimleri"
-        subtitle={kind === 'questions' ? 'Kullanıcıların bildirdiği soru hataları — düzelt, çöz olarak işaretle' : 'Kullanıcıların bildirdiği bilgi kartı hataları (Doc 56) — kartı düzelt, çöz olarak işaretle'}
+        subtitle={kind === 'duel' ? 'Düelloda şikâyet edilen salon adları ve oyuncular (Doc 59) — adı kaldır ya da kapat' : kind === 'questions' ? 'Kullanıcıların bildirdiği soru hataları — düzelt, çöz olarak işaretle' : 'Kullanıcıların bildirdiği bilgi kartı hataları (Doc 56) — kartı düzelt, çöz olarak işaretle'}
       />
 
       <div className="mb-3 flex gap-1 border-b border-slate-200" role="tablist" aria-label="Bildirim türü">
-        {(['questions', 'flashcards'] as const).map((k) => (
+        {(['questions', 'flashcards', 'duel'] as const).map((k) => (
           <button
             key={k}
             role="tab"
@@ -134,7 +136,7 @@ export default function ReportsPage() {
             }}
             className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${kind === k ? 'border-indigo-600 text-indigo-700' : 'border-transparent text-slate-500 hover:text-slate-700'}`}
           >
-            {k === 'questions' ? 'Sorular' : 'Bilgi kartları'}
+            {k === 'questions' ? 'Sorular' : k === 'flashcards' ? 'Bilgi kartları' : 'Düello'}
           </button>
         ))}
       </div>
@@ -162,7 +164,9 @@ export default function ReportsPage() {
         </div>
       )}
 
-      {q.isPending ? (
+      {kind === 'duel' ? (
+        <DuelReports key={status} status={status} />
+      ) : q.isPending ? (
         <Spinner />
       ) : q.isError ? (
         <ErrorBox error={q.error} onRetry={() => q.refetch()} />

@@ -8,6 +8,8 @@
  * "Ad S." (ad + soyad baş harfi), kişinin kendi satırında ve selamlamada kendi adı.
  */
 
+import { uygunsuzAd } from './uygunsuz-ad';
+
 const RELAY_DOMAIN = 'privaterelay.appleid.com';
 export const ANONIM_AD = 'Aday';
 
@@ -34,7 +36,8 @@ export function nameFromMetadata(metadata: unknown): string | null {
     const raw = m[key];
     if (typeof raw === 'string') {
       const v = raw.trim().replace(/\s+/g, ' ');
-      if (v.length >= 2) return v.slice(0, 128);
+      // Uygunsuz ad metadata'dan da alınmaz (Doc 59 §13): panelin sıfırladığı ad geri gelmesin.
+      if (v.length >= 2 && !uygunsuzAd(v)) return v.slice(0, 128);
     }
   }
   return null;

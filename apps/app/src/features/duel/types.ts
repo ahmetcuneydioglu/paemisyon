@@ -201,3 +201,18 @@ export interface DuelFriends {
   incoming: DuelPlayerRow[];
   outgoing: DuelPlayerRow[];
 }
+
+export type DuelReportReason = "room_name" | "player_name" | "behavior" | "other";
+export interface DuelReportInput {
+  matchId: string;
+  /** Şikâyet edilen oyuncu; salon adı şikâyetinde gönderilmez. */
+  userId?: string;
+  reason: DuelReportReason;
+  message?: string;
+}
+
+export interface DuelBlockedPlayer {
+  userId: string;
+  name: string;
+  avatarUrl: string | null;
+}

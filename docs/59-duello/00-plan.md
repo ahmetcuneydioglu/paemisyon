@@ -266,3 +266,27 @@ Bakılmayan: `limit` durumu ekranda, Android, küçük ekran ve büyük yazı.
 Düello (ve bilgi kartları derin bağlantısı) 2.1.0 ile mağazaya çıkar: `app.config.ts` sürümü 2.1.0. Bildirim hedefleri
 (`duel`, `flashcards`) `minAppVersion` 2.1.0 taşır; bu sürümde bildirime dokunmak doğrudan ilgili ekranı açar. Bayrak
 `duel.enabled` mağaza sürümü yayılmadan açılmaz.
+
+## 13. Uygunsuz ad süzgeci, şikâyet ve engelleme (29 Kas 2026)
+
+Neden: salon adı ve görünen ad kullanıcının yazdığı, başkalarının gördüğü içeriktir. Mağaza kuralı
+(App Store 1.2) bu tür içerik için üç şey ister: süzgeç, şikâyet yolu, engelleme. Engelleme sunucuda
+vardı ama uygulamada hiçbir yerde gösterilmiyordu.
+
+- **Süzgeç** (`apps/api/src/common/uygunsuz-ad.ts`): salon adı (kurma + güncelleme) ve profil adı
+  sunucuda süzülür; Supabase metadata'sından gelen ad da aynı kapıdan geçer. Üç liste (tam sözcük,
+  ön ek, içinde geçen) yanlış alarmı düşük tutar: "Klasik Tim", "Sık Tekrar", "Tamamına Hâkim" geçer;
+  "s.i.k.t.i.r", "0r0spu", "amk salonu" reddedilir. `ı` ile `i` bilerek ayrı tutulur. Süzgeç her şeyi
+  yakalamaz; kaçanı şikâyet yolu kapatır. Yeni sözcük eklemek kod değişikliğidir (liste + test).
+- **Şikâyet** (`duel_reports`, `POST /me/duel/reports`): neden `room_name | player_name | behavior |
+  other`. Yalnız maçın oyuncusu şikâyet edebilir; aynı açık şikâyet yinelenmez; günde en çok 20.
+  Salon adı ve oyuncunun görünen adı şikâyet anındaki hâliyle saklanır. Kimin şikâyet ettiği karşı
+  tarafa gösterilmez. Mobilde giriş: salon lobisinin başlığındaki bayrak ve her sonuç ekranındaki
+  "Bir oyuncuyu şikâyet et". Sıralama ve oyuncu arama listelerinden şikâyet yok (ortak maç şartı).
+- **Engelleme**: şikâyet sayfasında "Bu oyuncuyu engelle" anahtarı; engel Düello › İstatistik ›
+  Gizlilik'te listelenir ve kaldırılır.
+- **Panel** (Hata Bildirimleri › Düello, `/admin/duel/reports`): kuyruk, çözüldü / yok say; admin
+  için "Salon adını kaldır" (salon "Salon" adıyla görünür, `seq` artar) ve "Adı sıfırla" (görünen ad
+  "Aday" olur). İkisi de denetim günlüğüne yazılır ve ilgili açık ad şikâyetlerini kapatır.
+- Migration `20261130000000_duello_sikayet`: yalnız yeni tablo (RLS açık, politika yok); mevcut
+  tablolara ve enum'lara dokunmaz. e2e 214 kontrol.

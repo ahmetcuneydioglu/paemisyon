@@ -243,6 +243,8 @@ model User {
   // Düello (Doc 59)
   duelParticipations  DuelParticipant[]
   duelHosted          DuelMatch[]       @relation("DuelHost")
+  duelReportsMade     DuelReport[]      @relation("DuelReporter")
+  duelReportsReceived DuelReport[]      @relation("DuelReported")
   duelQueue           DuelQueue?
   duelInvitesSent     DuelInvitation[]  @relation("DuelInviteFrom")
   duelInvitesReceived DuelInvitation[]  @relation("DuelInviteTo")
@@ -3073,6 +3075,7 @@ model DuelMatch {
   questions    DuelMatchQuestion[]
   answers      DuelAnswer[]
   invitations  DuelInvitation[]
+  reports      DuelReport[]
 
   @@index([phase, phaseEndsAt])
   @@index([kind, phase, moduleId, isPublic])
@@ -3241,6 +3244,36 @@ model Friendship {
   @@id([userAId, userBId])
   @@index([userBId])
   @@map("friendships")
+}
+
+/// Düello şikâyeti (Doc 59 §13): uygunsuz salon adı, uygunsuz kullanıcı adı ya da kötü davranış.
+/// Panelde kuyruğa düşer (Hata Bildirimleri › Düello). Salon adı ve oyuncu adı şikâyet ANINDAKİ
+/// hâliyle saklanır: maç silinse ya da ad değişse de neyin şikâyet edildiği görünür kalır.
+model DuelReport {
+  id           String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  reporterId   String       @map("reporter_id") @db.Uuid
+  matchId      String?      @map("match_id") @db.Uuid
+  /// Şikâyet edilen oyuncu; salon adı şikâyetinde salonu kuran (başkan).
+  targetUserId String?      @map("target_user_id") @db.Uuid
+  /// 'room_name' | 'player_name' | 'behavior' | 'other'
+  reason       String
+  message      String?
+  roomName     String?      @map("room_name")
+  targetName   String?      @map("target_name")
+  status       ReportStatus @default(open)
+  resolvedBy   String?      @map("resolved_by") @db.Uuid
+  createdAt    DateTime     @default(now()) @map("created_at")
+  resolvedAt   DateTime?    @map("resolved_at")
+
+  reporter User       @relation("DuelReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+  target   User?      @relation("DuelReported", fields: [targetUserId], references: [id], onDelete: SetNull)
+  match    DuelMatch? @relation(fields: [matchId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@index([reporterId, createdAt])
+  @@index([targetUserId])
+  @@index([matchId])
+  @@map("duel_reports")
 }
 
 model UserBlock {

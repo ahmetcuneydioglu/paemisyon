@@ -22,6 +22,7 @@ import { DuelQuestionsService } from '../src/modules/duel/duel-questions.service
 import type { DuelBroadcast } from '../src/modules/duel/duel-realtime.service';
 import { DuelSweeperService } from '../src/modules/duel/duel-sweeper.service';
 import { DuelService } from '../src/modules/duel/duel.service';
+import { AdminDuelService } from '../src/modules/admin/duel/admin-duel.service';
 
 const url = process.env.DATABASE_URL ?? '';
 if (!/@(127\.0\.0\.1|localhost)[:/]/.test(url)) {
@@ -48,6 +49,7 @@ const notifications = {
 };
 const duel = new DuelService(prisma, settings, engine, questions, notifications as never);
 const sweeper = new DuelSweeperService(prisma, engine);
+const adminDuel = new AdminDuelService(prisma, { log: async () => undefined } as never);
 
 let gecen = 0;
 let kalan = 0;
@@ -1234,6 +1236,116 @@ async function main() {
     );
   }
 
+  console.log('\n   Uygunsuz ad süzgeci ve şikâyet (§13)');
+  {
+    const kuran = await kullanici('Şikâyet Kuran');
+    const giren = await kullanici('Şikâyet Giren');
+    const disari = await kullanici('Şikâyet Dışarı');
+    const admin = await kullanici('Panel Admin');
+    for (const ad of ['siktir git', 's.i.k.t.i.r', 'AMK Salonu', '0r0spu']) {
+      const h = await hata(() => duel.createRoom(kuran, { name: ad }));
+      ok(
+        h?.status === 400 && /kullanılamıyor/.test(h.message),
+        `uygunsuz salon adı reddedilir: ${ad}`,
+      );
+    }
+    const lobi = await duel.createRoom(kuran, { name: 'Klasik Tim', isPublic: true });
+    ok(lobi.name === 'Klasik Tim', 'temiz ad ("Klasik Tim") süzgece takılmaz');
+    ok(
+      (await hata(() => duel.updateRoom(kuran, lobi.matchId, { name: 'pezevenkler' })))?.status ===
+        400,
+      'salon adı güncellemede de süzülür',
+    );
+    await duel.joinRoom(giren, lobi.matchId);
+
+    ok(
+      (await hata(() => duel.report(disari, { matchId: lobi.matchId, reason: 'room_name' })))
+        ?.status === 404,
+      'maçta olmayan şikâyet edemez',
+    );
+    ok(
+      (
+        await hata(() =>
+          duel.report(giren, { matchId: lobi.matchId, reason: 'behavior', userId: giren.id }),
+        )
+      )?.status === 400,
+      'kendini şikâyet edemez',
+    );
+    ok(
+      (
+        await hata(() =>
+          duel.report(giren, { matchId: lobi.matchId, reason: 'behavior', userId: disari.id }),
+        )
+      )?.status === 400,
+      'maçta olmayan oyuncu şikâyet edilemez',
+    );
+    ok(
+      (await hata(() => duel.report(giren, { matchId: lobi.matchId, reason: 'player_name' })))
+        ?.status === 400,
+      'oyuncu şikâyetinde hedef zorunlu',
+    );
+    const r1 = await duel.report(giren, { matchId: lobi.matchId, reason: 'room_name' });
+    const r1b = await duel.report(giren, { matchId: lobi.matchId, reason: 'room_name' });
+    ok(!r1.alreadyReported && r1b.alreadyReported && r1b.id === r1.id, 'aynı şikâyet yinelenmez');
+    const r2 = await duel.report(giren, {
+      matchId: lobi.matchId,
+      reason: 'player_name',
+      userId: kuran.id,
+      message: '  ad uygunsuz  ',
+    });
+    const liste = await adminDuel.reportsList('open', 1);
+    const s1 = liste.items.find((x) => x.id === r1.id);
+    const s2 = liste.items.find((x) => x.id === r2.id);
+    ok(
+      s1?.roomName === 'Klasik Tim' && s1.target?.id === kuran.id && s1.match?.phase === 'lobby',
+      'salon adı şikâyeti: ad anlık saklanır, hedef başkan',
+    );
+    ok(
+      s2?.message === 'ad uygunsuz' &&
+        s2.targetName === 'Şikâyet K.' &&
+        s2.target?.openReports === 2,
+      'oyuncu şikâyeti: görünen adla saklanır, hedefin açık şikâyet sayısı gelir',
+    );
+
+    const seq0 = (await prisma.duelMatch.findUniqueOrThrow({ where: { id: lobi.matchId } })).seq;
+    await adminDuel.clearRoomName(admin, r1.id);
+    const sonra = await prisma.duelMatch.findUniqueOrThrow({ where: { id: lobi.matchId } });
+    ok(
+      sonra.name === 'Salon' && sonra.seq === seq0 + 1,
+      'panel salon adını kaldırır, seq artar (lobi yeni adı yoklamada alır)',
+    );
+    ok((await engine.state(lobi.matchId, giren.id)).name === 'Salon', 'oyuncu yeni adı görür');
+    ok(
+      (await prisma.duelReport.findUniqueOrThrow({ where: { id: r1.id } })).status === 'resolved',
+      'salon adı şikâyeti çözüldü olarak kapanır',
+    );
+
+    await adminDuel.resetPlayerName(admin, r2.id);
+    const k = await prisma.user.findUniqueOrThrow({ where: { id: kuran.id } });
+    ok(k.displayName === 'Aday', 'panel kullanıcı adını sıfırlar');
+    ok(
+      (await prisma.duelReport.count({ where: { targetUserId: kuran.id, status: 'open' } })) === 0,
+      'oyuncunun açık ad şikâyeti kalmaz',
+    );
+    const r3 = await duel.report(giren, {
+      matchId: lobi.matchId,
+      reason: 'behavior',
+      userId: kuran.id,
+    });
+    await adminDuel.setReportStatus(admin, r3.id, 'dismissed');
+    ok(
+      (await adminDuel.reportsList('dismissed', 1)).items.some((x) => x.id === r3.id),
+      'yok sayılan şikâyet kendi sekmesine düşer',
+    );
+    await prisma.duelMatch.delete({ where: { id: lobi.matchId } });
+    const kalanRapor = await prisma.duelReport.findUniqueOrThrow({ where: { id: r1.id } });
+    ok(
+      kalanRapor.matchId === null && kalanRapor.roomName === 'Klasik Tim',
+      'maç silinse de şikâyet ve saklanan ad durur',
+    );
+    await engine.leave(lobi.matchId, giren.id).catch(() => undefined);
+  }
+
   console.log('\n   Veritabanı kısıtları');
   {
     const rls = await prisma.$queryRaw<{ relname: string; relrowsecurity: boolean }[]>`
@@ -1241,8 +1353,8 @@ async function main() {
       WHERE relnamespace = 'public'::regnamespace AND relkind = 'r'
         AND (relname LIKE 'duel_%' OR relname IN ('xp_events', 'friendships', 'user_blocks'))`;
     ok(
-      rls.length === 10 && rls.every((r) => r.relrowsecurity),
-      'on yeni tablonun hepsinde RLS açık',
+      rls.length === 11 && rls.every((r) => r.relrowsecurity),
+      'on bir yeni tablonun hepsinde RLS açık',
     );
     const pol = await prisma.$queryRaw<{ n: bigint }[]>`
       SELECT count(*) AS n FROM pg_policies WHERE schemaname = 'public'

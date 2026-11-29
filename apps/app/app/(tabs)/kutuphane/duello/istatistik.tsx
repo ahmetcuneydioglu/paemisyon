@@ -1,9 +1,10 @@
 import { Award, Lock } from "lucide-react-native";
 import { Switch, View } from "react-native";
 import { useRouter } from "expo-router";
-import { AppText, Card, Notice, Screen, ScreenHeader, Skeleton, StatTile } from "@/components/ui";
+import { DuelPlayerRow } from "@/components/domain";
+import { AppText, Button, Card, Notice, Screen, ScreenHeader, Skeleton, StatTile } from "@/components/ui";
 import { points, seconds1 } from "@/features/duel/clock";
-import { useDuelActions, useDuelHub } from "@/features/duel/queries";
+import { useDuelActions, useDuelBlocks, useDuelHub } from "@/features/duel/queries";
 import { useBadges } from "@/features/me/queries";
 import { useTheme } from "@/theme/ThemeProvider";
 
@@ -17,6 +18,7 @@ export default function DuelloIstatistik() {
   const q = useDuelHub();
   const badges = useBadges();
   const act = useDuelActions();
+  const blocks = useDuelBlocks();
   // Düello rozetleri genel katalogdan anahtarla süzülür; kural ve ilerleme sunucuda.
   const rozetler = (badges.data?.items ?? []).filter((b) => b.key.startsWith("duel_") || b.key === "room_champion");
   const bulunabilir = q.data?.settings?.discoverable ?? true;
@@ -122,6 +124,19 @@ export default function DuelloIstatistik() {
               </View>
               <Switch accessibilityLabel="Ada göre bulunabileyim" value={bulunabilir} disabled={act.setDiscoverable.isPending} onValueChange={(v) => act.setDiscoverable.mutate(v)} trackColor={{ true: colors.accent }} />
             </Card>
+            {/* Engellenenler (§13): engel şikâyet sayfasından konur, buradan kaldırılır. */}
+            {blocks.data && blocks.data.length > 0 ? (
+              <View style={{ gap: space.s2 }}>
+                <AppText variant="label" tone="subtle">
+                  Engellediğin oyuncular
+                </AppText>
+                <Card style={{ padding: 0, gap: 0 }}>
+                  {blocks.data.map((b, i) => (
+                    <DuelPlayerRow key={b.userId} divider={i > 0} name={b.name} avatarUrl={b.avatarUrl} note="Seni davet edemez, aynı maça düşmezsiniz" action={<Button title="Engeli kaldır" size="sm" variant="ghost" loading={act.unblock.isPending && act.unblock.variables === b.userId} onPress={() => act.unblock.mutate(b.userId)} />} />
+                  ))}
+                </Card>
+              </View>
+            ) : null}
           </View>
           <AppText variant="bodySm" tone="subtle">
             Sayılar yalnız tamamlanmış maçlardan, sunucu kayıtlarından gelir.

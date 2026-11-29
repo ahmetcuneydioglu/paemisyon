@@ -65,6 +65,14 @@ export class DuelRespondDto {
   @IsBoolean() accept!: boolean;
 }
 
+export const DUEL_REPORT_REASONS = ['room_name', 'player_name', 'behavior', 'other'] as const;
+export class DuelReportDto {
+  @IsUUID() matchId!: string;
+  @IsOptional() @IsUUID() userId?: string;
+  @IsIn(DUEL_REPORT_REASONS) reason!: (typeof DUEL_REPORT_REASONS)[number];
+  @IsOptional() @IsString() @Length(0, 500) message?: string;
+}
+
 export class DuelAnswerDto {
   @IsInt() @Min(0) @Max(29) index!: number;
   @IsUUID() optionId!: string;
@@ -226,6 +234,14 @@ export class DuelController {
   @Throttle({ default: { ttl: 60_000, limit: 40 } })
   players(@CurrentUser() user: AuthenticatedUser, @Query('q') q?: string) {
     return this.duel.players(user, typeof q === 'string' ? q.slice(0, 40) : undefined);
+  }
+
+  /** Şikâyet (Doc 59 §13): uygunsuz salon adı ya da oyuncu; panelde kuyruğa düşer. */
+  @Post('reports')
+  @HttpCode(200)
+  @Throttle({ default: { limit: 10, ttl: 60_000 } })
+  report(@CurrentUser() user: AuthenticatedUser, @Body() dto: DuelReportDto) {
+    return this.duel.report(user, dto);
   }
 
   @Get('blocks')

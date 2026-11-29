@@ -1,6 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { api } from "@/lib/api";
 import type {
+  DuelBlockedPlayer,
+  DuelReportInput,
   DuelFriends,
   DuelHub,
   DuelLeaderboard,
@@ -25,6 +27,7 @@ export const duelKeys = {
   invitations: ["duel", "invitations"] as const,
   leaderboard: (period: string) => ["duel", "leaderboard", period] as const,
   review: (id: string) => ["duel", "review", id] as const,
+  blocks: ["duel", "blocks"] as const,
 };
 
 type MatchResponse = DuelSnapshot & { myOptionId: string | null };
@@ -48,6 +51,11 @@ export function useDuelPlayers(q: string, enabled = true) {
 
 export function useDuelFriends(enabled = true) {
   return useQuery({ queryKey: duelKeys.friends, queryFn: () => api<DuelFriends>("/me/duel/friends"), enabled, staleTime: 5_000, refetchInterval: 30_000 });
+}
+
+/** Engellediğim oyuncular (Gizlilik bölümü); engel buradan kaldırılır. */
+export function useDuelBlocks(enabled = true) {
+  return useQuery({ queryKey: duelKeys.blocks, queryFn: () => api<DuelBlockedPlayer[]>("/me/duel/blocks"), enabled, staleTime: 30_000 });
 }
 
 /**
@@ -143,6 +151,9 @@ export function useDuelActions() {
     setDiscoverable: useMutation({ mutationFn: (discoverable: boolean) => api<{ discoverable: boolean }>("/me/duel/settings", { method: "PATCH", body: { discoverable } }), ...opts }),
     leave: useMutation({ mutationFn: (id: string) => post<{ left: boolean }>(`/me/duel/matches/${id}/leave`), ...opts }),
     block: useMutation({ mutationFn: (userId: string) => post<{ blocked: boolean }>("/me/duel/blocks", { userId }), onSettled: () => void qc.invalidateQueries({ queryKey: duelKeys.all }) }),
+    unblock: useMutation({ mutationFn: (userId: string) => api<{ blocked: boolean }>(`/me/duel/blocks/${userId}`, { method: "DELETE" }), onSettled: () => void qc.invalidateQueries({ queryKey: duelKeys.all }) }),
+    /** Şikâyet (Doc 59 §13): uygunsuz salon adı ya da oyuncu. Yalnız maçın oyuncusu gönderebilir. */
+    report: useMutation({ mutationFn: (v: DuelReportInput) => post<{ id: string; alreadyReported: boolean }>("/me/duel/reports", v) }),
   };
 }
 
