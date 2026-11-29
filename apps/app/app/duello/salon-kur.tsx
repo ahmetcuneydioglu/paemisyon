@@ -30,7 +30,9 @@ export default function SalonKur() {
   const ad = name.replace(/\s+/g, " ").trim();
   const adHata = ad.length > 0 && ad.length < 3 ? "En az 3 karakter." : null;
   const questionCount = count ?? r?.questionCounts[0] ?? 10;
-  const secondsPerQuestion = secs ?? r?.secondsOptions[1] ?? r?.secondsOptions[0] ?? 20;
+  // Varsayılan süre sunucunun 1'e 1 süresidir (listede varsa); yoksa ortadaki seçenek.
+  const varsayilanSure = hub.data?.rules.duel.secondsPerQuestion;
+  const secondsPerQuestion = secs ?? (varsayilanSure != null && r?.secondsOptions.includes(varsayilanSure) ? varsayilanSure : (r?.secondsOptions[1] ?? r?.secondsOptions[0] ?? 30));
   const maxPlayers = max ?? r?.maxPlayers ?? 8;
   const players = r ? Array.from({ length: r.maxPlayers - r.minPlayers + 1 }, (_, i) => r.minPlayers + i) : [];
 

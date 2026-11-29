@@ -278,12 +278,12 @@ describe('kod ve salon yardımcıları', () => {
 });
 
 describe('soru uzunluğu tavanı', () => {
-  it('süreye bağlıdır: 15 sn 350, 20 sn 450, 30 sn 650', () => {
-    expect([15, 20, 30].map(duelMaxQuestionChars)).toEqual([350, 450, 650]);
+  it('süreye bağlıdır: 15 sn 350, 20 ve 30 sn 450', () => {
+    expect([15, 20, 30].map(duelMaxQuestionChars)).toEqual([350, 450, 450]);
   });
   it('tabloda olmayan süre kendinden küçük basamağı alır; alt sınırın altı en dar tavandır', () => {
     expect(duelMaxQuestionChars(25)).toBe(450);
     expect(duelMaxQuestionChars(5)).toBe(350);
-    expect(duelMaxQuestionChars(60)).toBe(650);
+    expect(duelMaxQuestionChars(60)).toBe(450);
   });
 });

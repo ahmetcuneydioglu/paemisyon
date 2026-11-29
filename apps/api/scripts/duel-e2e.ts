@@ -420,7 +420,10 @@ async function main() {
       'maçta olmayan durumu göremez',
     );
 
-    await geriSar(matchId, 20_000 + DUEL_RULES.answerGraceMs + 100);
+    await geriSar(
+      matchId,
+      DUEL_RULES.duel.secondsPerQuestion * 1000 + DUEL_RULES.answerGraceMs + 100,
+    );
     const gec = await hata(() => duel.answer(b, matchId, 0, dogru));
     ok(gec?.status === 409, 'süre bittikten sonra gelen cevap reddedilir');
 

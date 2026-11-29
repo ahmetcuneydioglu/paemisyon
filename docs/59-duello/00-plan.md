@@ -224,3 +224,7 @@ soru. Kart–zemin: zemini koyulaştırmak (#FCF8EF) ikincil metin kontrastını
 öneri yalnız kenarlık `line` #D9D7CF → #CEC9BC (kenarlık/kart 1,44 → 1,65, metin kontrastı değişmez). Kullanıcı 29 Kas 2026'da
 onayladı ve UYGULANDI: `design-tokens.json` → `node build.mjs` (ts + css + dart), kontrast testi 61/61. `tokens.css`
 web'i de besler: paemisyon.com'da çizgi rengi bir sonraki web yayınında değişir (web'de görsel kontrol yapılmadı).
+
+**§9 ek (29 Kas 2026, canlı son tur sonrası):** kullanıcı 20 sn'yi yetersiz buldu → 1'e 1 ve hızlı salon 30 sn
+(`DUEL_RULES.duel` / `room.quick`); kurulan salonda 15/20/30 seçimi duruyor, varsayılan sunucunun süresi. Soru uzunluğu
+tavanı 30 sn'de 650'ye ÇIKARILMADI (450): ek süre düşünmek için. Bir maç en çok ~5,5 dk sürer (önce ~4 dk).

@@ -4,13 +4,14 @@
  * İstemci kural bilmez: bu değerler hub cevabında (`/me/duel`) hazır metin/sayı olarak gider.
  */
 export const DUEL_RULES = {
-  duel: { questionCount: 10, secondsPerQuestion: 20, players: 2 },
+  // Soru başına 30 sn (29 Kas 2026, canlı son tur: 20 sn okumaya yetmiyordu).
+  duel: { questionCount: 10, secondsPerQuestion: 30, players: 2 },
   room: {
     minPlayers: 3,
     maxPlayers: 8,
     questionCounts: [10, 15, 20] as const,
     secondsOptions: [15, 20, 30] as const,
-    quick: { questionCount: 10, secondsPerQuestion: 20, maxPlayers: 8 },
+    quick: { questionCount: 10, secondsPerQuestion: 30, maxPlayers: 8 },
   },
   /** Senkron geri sayım (maç başı). */
   countdownMs: 3_000,
@@ -48,11 +49,12 @@ export const DUEL_RULES = {
   lobbyTtlMs: 15 * 60_000,
   /**
    * Süreli maçta okunabilir soru (kök + beş şıkkın toplam karakteri). Sınır SÜREYE bağlıdır: 15 sn'de
-   * 350, 20 sn'de 450, 30 sn'de 650. Dar konuda kısa soru yetmezse `ceilingChars`'a kadar gevşer
+   * 350, 20 ve 30 sn'de 450 — 30 sn uzun soru için değil DÜŞÜNMEK içindir (varsayılan süre 30'a
+   * çıkarken tavan 650'ye çıkarılmadı). Dar konuda kısa soru yetmezse `ceilingChars`'a kadar gevşer
    * (maç kurulamamaktansa biraz uzun soru). Tek şıkkı `maxOptionChars`'ı aşan soru hiç girmez.
    */
   question: {
-    charsBySeconds: { 15: 350, 20: 450, 30: 650 } as Readonly<Record<number, number>>,
+    charsBySeconds: { 15: 350, 20: 450, 30: 450 } as Readonly<Record<number, number>>,
     ceilingChars: 650,
     maxOptionChars: 120,
   },
