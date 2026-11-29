@@ -2,7 +2,7 @@ import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
-import { Check, Clock, Play, ScrollText, Swords, Trophy, UserPlus, X, Zap } from "lucide-react-native";
+import { Check, Play, ScrollText, Swords, Target, Trophy, UserPlus, X, Zap } from "lucide-react-native";
 import { Alert, BackHandler, ScrollView, Share, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
@@ -29,7 +29,7 @@ import {
   type RevealResult,
   type StandingRow,
 } from "@/components/domain";
-import { AppText, Button, Card, EmptyState, IconButton, Notice, Skeleton } from "@/components/ui";
+import { AppText, Badge, Button, Card, EmptyState, HintScrollView, IconButton, Notice, ProgressBar, ScreenHeader, Skeleton, StatTile } from "@/components/ui";
 import { mmss, points, seconds1, signed } from "@/features/duel/clock";
 import { useDuelActions, useDuelFriends } from "@/features/duel/queries";
 import type { DuelPlayer, DuelState } from "@/features/duel/types";
@@ -161,22 +161,22 @@ export default function MacEkrani() {
 
   return shell(
     <View style={{ flex: 1, gap: space.s3 }}>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s2 }}>
+      {/* Üst alan iki satır: [ayrıl · skor/sayaç] + süre çubuğu. Soru ve şıklara yer kalsın. */}
+      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s1 }}>
         <IconButton icon={X} label="Maçtan ayrıl" variant="ghost" onPress={leave} />
-        <AppText variant="bodySm" tone="soft" numberOfLines={1} style={{ flex: 1 }}>
-          {room ? (state.name ?? "Hızlı salon") : "1'e 1 düello"}
-        </AppText>
-      </View>
+        <View style={{ flex: 1, minWidth: 0 }}>
       {room ? (
         <RoomScoreboard rank={myRank} playerCount={state.players.filter((p) => !p.left).length} score={me.score} seconds={secs} clock={cs} index={state.index} total={state.questionCount} />
       ) : opp ? (
         <DuelScoreboard me={{ name: me.name, avatarUrl: me.avatarUrl, score: me.score }} opponent={{ name: opp.name, avatarUrl: opp.avatarUrl, score: opp.score, status: opp.left ? "left" : state.phase === "reveal" ? "idle" : opp.answered ? "answered" : "thinking" }} seconds={secs} clock={cs} index={state.index} total={state.questionCount} />
       ) : null}
+        </View>
+      </View>
       <DuelTimerBar fraction={clock.fraction} state={cs} />
-      {room && state.phase === "question" ? <AnswerStrip players={state.players} /> : null}
 
-      {/* Soru alanı kayar; sayaç ve durum satırı sabit kalır (küçük ekran + büyük yazı, Figma 50). */}
-      <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: space.s3, paddingVertical: space.s2 }} showsVerticalScrollIndicator>
+      {/* Soru ve şıklar TEK kaydırma alanında; sayaç ve durum satırı sabit. Metin küçültülmez: sığmayınca
+          alan kayar, ekran dışında şık kalırsa ipucu çıkar, yeni soruda/kapanışta başa döner. */}
+      <HintScrollView hint={reveal ? "Devamı aşağıda" : "Aşağıda şık var"} resetKey={`${state.index}-${state.phase}`} contentContainerStyle={{ gap: space.s3, paddingTop: space.s2, paddingBottom: space.s6 }}>
         {room && reveal ? (
           <>
             <View style={{ flexDirection: "row" }}>
@@ -202,10 +202,11 @@ export default function MacEkrani() {
             </View>
           </>
         ) : null}
-      </ScrollView>
+      </HintScrollView>
 
       <View style={{ gap: space.s2 }}>
         <ConnectionNotice connection={connection} onRetry={() => void refetch()} />
+        {room && state.phase === "question" ? <AnswerStrip players={state.players} /> : null}
         {reveal && !room && opp ? (
           <RevealPair
             me={{ gained: myRes?.points ?? 0, result: resultOf(myRes), detail: myRes?.isCorrect ? undefined : `doğru cevap ${correctLabel}` }}
@@ -235,6 +236,7 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
   const now = useNow(1000, !!state.codeExpiresAt);
   const room = state.kind === "room";
   const inside = state.players.filter((p) => !p.left);
+  const olay = useLobbyEvent(inside, me.userId);
   const hata = (e: Error) => Alert.alert("İşlem yapılamadı", e.message);
   const share = () => state.code && void Share.share({ message: `Paemisyon'da ${room ? "salona" : "düelloya"} gel. Kod: ${state.code}` });
   const copy = () => state.code && void Clipboard.setStringAsync(state.code);
@@ -260,7 +262,8 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
     );
 
   const quick = state.name == null;
-  const ready = inside.filter((p) => p.isReady).length;
+  // Hızlı salonda başkan da "hazır" sayılır (düğmesi yok); kurulan salonda başkan başlatan kişidir.
+  const ready = inside.filter((p) => p.isReady || p.isHost).length;
   const min = 3;
   const canStart = me.isHost && !quick && inside.length >= min && inside.every((p) => p.isHost || p.isReady);
   const info = inside.length < min ? `Başlamak için en az ${min} kişi gerekir · şu an ${inside.length}` : quick ? `${ready} / ${inside.length} hazır · herkes hazır olunca kendiliğinden başlar` : me.isHost ? (canStart ? "Herkes hazır." : "Herkes hazır olunca başlatabilirsin. Oyuncuyu çıkarmak için adına basılı tut.") : "Başkan başlatınca herkes için aynı anda 3 saniyelik geri sayım açılır.";
@@ -274,18 +277,33 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
 
   return (
     <View style={{ flex: 1, gap: space.s3 }}>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
-        <IconButton icon={X} label="Salondan ayrıl" onPress={onLeave} />
-        <View style={{ flex: 1, minWidth: 0 }}>
-          <AppText variant="heading" accessibilityRole="header" numberOfLines={1}>
-            {state.name ?? "Hızlı salon"}
-          </AppText>
-          <AppText variant="bodySm" tone="soft" numberOfLines={2}>
-            {state.questionCount} soru · {state.secondsPerQuestion} sn · {state.isPublic ? "Herkese açık" : "Özel"}
-          </AppText>
-        </View>
-      </View>
+      <ScreenHeader layout="inline" close backLabel="Salondan ayrıl" onBack={onLeave} title={state.name ?? "Hızlı salon"} subtitle={`${state.questionCount} soru · ${state.secondsPerQuestion} sn · ${state.isPublic ? "Herkese açık" : "Özel"}`} />
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: space.s4, paddingVertical: space.s2 }}>
+        {/* Başlama kuralı en üstte ve açık: hızlı salon kendiliğinden, kurulan salon başkanla başlar. */}
+        <Card style={{ gap: space.s3, padding: space.s4 }}>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: space.s2, flexWrap: "wrap" }}>
+            <Badge tone={quick ? "accent" : "neutral"}>{quick ? "Otomatik başlar" : "Başkan başlatır"}</Badge>
+            <AppText variant="bodySm" tone="soft" style={{ flex: 1, minWidth: 140 }}>
+              {quick ? `En az ${min} oyuncu hazır olunca geri sayım kendiliğinden başlar.` : me.isHost ? "Herkes hazır olunca oyunu sen başlatırsın." : "Herkes hazır olunca başkan oyunu başlatır."}
+            </AppText>
+          </View>
+          <View style={{ gap: 6 }}>
+            <View style={{ flexDirection: "row", justifyContent: "space-between", gap: space.s2 }}>
+              <AppText variant="subhead" maxFontSizeMultiplier={1.3}>
+                {ready} / {inside.length} hazır
+              </AppText>
+              <AppText variant="bodySm" tone="soft" maxFontSizeMultiplier={1.3}>
+                {inside.length < min ? `${min - inside.length} oyuncu daha gerekli` : `${inside.length} / ${state.maxPlayers} oyuncu`}
+              </AppText>
+            </View>
+            <ProgressBar value={inside.length > 0 ? ready / Math.max(inside.length, min) : 0} height={5} label="Hazır oyuncular" />
+          </View>
+          {olay ? (
+            <AppText variant="bodySm" tone="accent" accessibilityLiveRegion="polite">
+              {olay}
+            </AppText>
+          ) : null}
+        </Card>
         {state.code ? <DuelCodeBox compact code={state.code} onCopy={copy} onShare={share} /> : null}
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: space.s2 }}>
           <AppText variant="heading" accessibilityRole="header" style={{ flex: 1 }}>
@@ -317,6 +335,38 @@ function Lobby({ state, me, onLeave }: { state: DuelState; me: DuelPlayer; onLea
       <DuelInviteSheet visible={invite} onClose={() => setInvite(false)} scope={state.scope} roomId={state.matchId} />
     </View>
   );
+}
+
+/**
+ * Lobi geçişleri görünür olsun: biri katıldığında, ayrıldığında ya da hazır olduğunda birkaç saniye
+ * kalan kısa bir satır döner (ekran okuyucuya da duyurulur). Yalnız gösterim; durum sunucudan.
+ */
+function useLobbyEvent(inside: DuelPlayer[], myId: string): string | null {
+  const prev = useRef<Map<string, { name: string; ready: boolean }> | null>(null);
+  const [olay, setOlay] = useState<string | null>(null);
+  const imza = inside.map((p) => `${p.userId}:${p.isReady ? 1 : 0}`).join("|");
+  useEffect(() => {
+    const simdi = new Map(inside.map((p) => [p.userId, { name: p.name, ready: p.isReady }]));
+    const once = prev.current;
+    prev.current = simdi;
+    if (!once) return;
+    let mesaj: string | null = null;
+    for (const [id, p] of simdi) {
+      if (id === myId) continue;
+      const o = once.get(id);
+      if (!o) mesaj = `${p.name} katıldı`;
+      else if (!o.ready && p.ready) mesaj = `${p.name} hazır`;
+      else if (o.ready && !p.ready) mesaj = `${p.name} hazır değil`;
+    }
+    for (const [id, o] of once) if (!simdi.has(id) && id !== myId) mesaj = `${o.name} ayrıldı`;
+    if (!mesaj) return;
+    setOlay(mesaj);
+    void Haptics.selectionAsync().catch(() => undefined);
+    const t = setTimeout(() => setOlay(null), 4000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [imza, myId]);
+  return olay;
 }
 
 /* ---------------------------------------------------------------- Geri sayım */
@@ -377,6 +427,8 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
   const room = state.kind === "room";
   const opp = others[0];
   const wrong = me.wrongCount + me.blankCount;
+  // Düğme adı kapsama göre: inceleme hem yanlışları hem boş bırakılanları gösterir.
+  const incelemeAdi = me.wrongCount > 0 && me.blankCount > 0 ? "Yanlış ve boşlar" : me.blankCount > 0 ? "Boşlar" : "Yanlışlar";
   // 1'e 1 sonunda rakibi arkadaş ekleme; zaten arkadaş ya da istek bekliyorsa düğme çizilmez.
   const friends = useDuelFriends(!room && !!opp);
   const tanidik = friends.data ? [...friends.data.friends, ...friends.data.incoming, ...friends.data.outgoing].some((f) => f.userId === opp?.userId) : true;
@@ -384,19 +436,23 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
   const win = me.outcome === "win";
   const iconColor = win || (room && (me.placement ?? 9) <= 3) ? colors.accentInk : colors.inkSoft;
   const review = () => router.push({ pathname: "/duello/inceleme/[id]", params: { id: state.matchId } });
+  // Üç AYRI kavram, üç ayrı etiket: maç puanı (bu maçın skoru) · lig puanı değişimi · XP.
   const rewards = [
-    { icon: <Zap size={18} strokeWidth={1.75} color={iconColor} />, value: `+${me.xp ?? 0} XP`, label: "Kazanılan" },
+    { icon: <Target size={18} strokeWidth={1.75} color={iconColor} />, value: points(me.score), label: "Maç puanı" },
     { icon: <Trophy size={18} strokeWidth={1.75} color={iconColor} />, value: signed(me.ratingDelta ?? 0), label: "Lig puanı" },
-    room
-      ? { icon: <Check size={18} strokeWidth={1.75} color={iconColor} />, value: `${me.correctCount} / ${state.questionCount}`, label: `Doğru · ort. ${seconds1(me.avgAnswerMs)}` }
-      : { icon: <Clock size={18} strokeWidth={1.75} color={iconColor} />, value: seconds1(me.avgAnswerMs), label: "Ortalama süre" },
+    { icon: <Zap size={18} strokeWidth={1.75} color={iconColor} />, value: `+${me.xp ?? 0}`, label: "XP" },
   ];
+  const sureNotu = (
+    <AppText variant="bodySm" tone="subtle">
+      Ortalama cevap süresi yalnız cevapladığın sorulardan hesaplanır; boş bırakılanlar sayılmaz.
+    </AppText>
+  );
   const secondary = (
     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: space.s2 }}>
       {arkadasEklenebilir ? (
         <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={act.friendRequest.isSuccess ? "İstek gönderildi" : `${opp!.name} ekle`} icon={<UserPlus size={18} color={colors.ink} />} disabled={act.friendRequest.isSuccess} loading={act.friendRequest.isPending} onPress={() => act.friendRequest.mutate(opp!.userId, { onError: (e) => Alert.alert("İstek gönderilemedi", e.message) })} />
       ) : null}
-      {wrong > 0 ? <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={`Yanlışlarım (${wrong})`} icon={<ScrollText size={18} color={colors.ink} />} onPress={review} /> : null}
+      {wrong > 0 ? <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={`${incelemeAdi} (${wrong})`} icon={<ScrollText size={18} color={colors.ink} />} onPress={review} /> : null}
       <Button style={{ flexGrow: 1, flexBasis: 140 }} size="sm" variant="secondary" title={room ? "Salondan çık" : "Düelloya dön"} onPress={onClose} />
     </View>
   );
@@ -420,6 +476,17 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
             <StandingList rows={sorted.filter((p) => (p.placement ?? 0) > 3).map((p) => ({ userId: p.userId, rank: p.placement!, name: p.name, avatarUrl: p.avatarUrl, isMe: p.userId === me.userId, score: p.score, note: `${p.correctCount} doğru${p.left ? " · ayrıldı" : ""}`, left: p.left }))} />
           ) : null}
           <RewardTiles items={rewards} muted={(me.placement ?? 9) > 3} />
+          <View style={{ gap: space.s2 }}>
+            <View style={{ flexDirection: "row", gap: space.s2 }}>
+              <StatTile label="Doğru" value={me.correctCount} />
+              <StatTile label="Yanlış" value={me.wrongCount} />
+              <StatTile label="Boş" value={me.blankCount} />
+            </View>
+            <View style={{ flexDirection: "row", gap: space.s2 }}>
+              <StatTile label="Ort. cevap süresi" value={me.avgAnswerMs == null ? null : seconds1(me.avgAnswerMs)} />
+            </View>
+            {sureNotu}
+          </View>
         </ScrollView>
         <View style={{ gap: space.s2 }}>
           <Button title="Yeni salona gir" icon={<Play size={20} color={colors.onAccent} />} loading={act.quickRoom.isPending} onPress={() => act.quickRoom.mutate(undefined, { onSuccess: (m) => router.replace({ pathname: "/duello/mac/[id]", params: { id: m.matchId } }), onError: (e) => Alert.alert("Salona girilemedi", e.message) })} />
@@ -480,10 +547,11 @@ function Result({ state, me, others, onClose }: { state: DuelState; me: DuelPlay
               { label: "Doğru", mine: String(me.correctCount), theirs: String(opp.correctCount) },
               { label: "Yanlış", mine: String(me.wrongCount), theirs: String(opp.wrongCount) },
               { label: "Boş", mine: String(me.blankCount), theirs: String(opp.blankCount) },
-              { label: "Ortalama süre", mine: seconds1(me.avgAnswerMs), theirs: seconds1(opp.avgAnswerMs) },
+              { label: "Ort. cevap süresi", mine: seconds1(me.avgAnswerMs), theirs: seconds1(opp.avgAnswerMs) },
             ]}
           />
         ) : null}
+        {opp ? sureNotu : null}
       </ScrollView>
       <View style={{ gap: space.s2 }}>
         {opp && !opp.left ? <Button title="Rövanş iste" icon={<Swords size={20} color={colors.onAccent} />} loading={act.invite.isPending} onPress={rematch} /> : <Button title="Yeni rakip bul" icon={<Zap size={20} color={colors.onAccent} />} onPress={onClose} />}

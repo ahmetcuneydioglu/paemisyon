@@ -3,7 +3,7 @@ import { Prisma } from '@prisma/client';
 import { randomInt } from 'node:crypto';
 import { IPTAL_EDILMEMIS } from '../../common/iptal-soru';
 import { PrismaService } from '../../infra/prisma/prisma.service';
-import { DUEL_RULES } from './duel.config';
+import { DUEL_RULES, duelMaxQuestionChars } from './duel.config';
 
 export type DuelScopeKind = 'mixed' | 'course' | 'topic';
 export interface DuelScope {
@@ -19,7 +19,7 @@ export interface PickedQuestion {
 /**
  * Düello soru seti (Doc 59 §soru bankası). YENİ SORU ÜRETİLMEZ: yalnız bankadaki yayında,
  * iptal edilmemiş, premium olmayan, tam beş şıklı ve tek doğru cevaplı sorular girer.
- * Süreli yarışma olduğu için uzun kök/şık elenir (`maxQuestionChars`).
+ * Süreli yarışma olduğu için uzun kök/şık elenir; tavan soru başına süreye bağlıdır (`DUEL_RULES.question`).
  */
 @Injectable()
 export class DuelQuestionsService {
@@ -73,8 +73,14 @@ export class DuelQuestionsService {
   /**
    * `count` soruyu rastgele seçer. Havuz yetmezse açık bir hata döner (maç kurulmaz).
    * Aynı konudan yığılmayı önlemek için karışık kapsamda konu başına tavan uygulanır.
+   * Uzunluk: önce süreye uygun kısa sorular (`seconds`); yetmezse genel tavana kadar gevşer.
    */
-  async pick(moduleId: string, scope: DuelScope, count: number): Promise<PickedQuestion[]> {
+  async pick(
+    moduleId: string,
+    scope: DuelScope,
+    count: number,
+    seconds: number = DUEL_RULES.duel.secondsPerQuestion,
+  ): Promise<PickedQuestion[]> {
     const pool = await this.prisma.question.findMany({
       where: this.where(moduleId, scope),
       select: { currentVersionId: true, topicId: true },
@@ -88,32 +94,44 @@ export class DuelQuestionsService {
     const konuTavani = scope.kind === 'mixed' ? Math.max(2, Math.ceil(count / 5)) : count;
     const konuSayaci = new Map<string, number>();
     const secilen: PickedQuestion[] = [];
+    const alinan = new Set<string>();
     const PARTI = count * 4;
 
-    for (let bas = 0; bas < pool.length && secilen.length < count; bas += PARTI) {
-      const parti = pool.slice(bas, bas + PARTI);
-      const surumler = await this.prisma.questionVersion.findMany({
-        where: { id: { in: parti.map((p) => p.currentVersionId!) } },
-        select: {
-          id: true,
-          stem: true,
-          options: { select: { id: true, text: true, isCorrect: true } },
-        },
-      });
-      const byId = new Map(surumler.map((s) => [s.id, s]));
-      for (const p of parti) {
-        if (secilen.length >= count) break;
-        const v = byId.get(p.currentVersionId!);
-        if (!v) continue;
-        const dogrular = v.options.filter((o) => o.isCorrect);
-        if (v.options.length !== 5 || dogrular.length !== 1) continue;
-        const uzunluk = v.stem.length + v.options.reduce((n, o) => n + o.text.length, 0);
-        if (uzunluk > DUEL_RULES.maxQuestionChars) continue;
-        const n = konuSayaci.get(p.topicId) ?? 0;
-        if (n >= konuTavani) continue;
-        konuSayaci.set(p.topicId, n + 1);
-        secilen.push({ questionVersionId: v.id, correctOptionId: dogrular[0].id });
+    const tur = async (tavan: number) => {
+      for (let bas = 0; bas < pool.length && secilen.length < count; bas += PARTI) {
+        const parti = pool.slice(bas, bas + PARTI).filter((p) => !alinan.has(p.currentVersionId!));
+        if (parti.length === 0) continue;
+        const surumler = await this.prisma.questionVersion.findMany({
+          where: { id: { in: parti.map((p) => p.currentVersionId!) } },
+          select: {
+            id: true,
+            stem: true,
+            options: { select: { id: true, text: true, isCorrect: true } },
+          },
+        });
+        const byId = new Map(surumler.map((s) => [s.id, s]));
+        for (const p of parti) {
+          if (secilen.length >= count) break;
+          const v = byId.get(p.currentVersionId!);
+          if (!v) continue;
+          const dogrular = v.options.filter((o) => o.isCorrect);
+          if (v.options.length !== 5 || dogrular.length !== 1) continue;
+          if (v.options.some((o) => o.text.length > DUEL_RULES.question.maxOptionChars)) continue;
+          const uzunluk = v.stem.length + v.options.reduce((n, o) => n + o.text.length, 0);
+          if (uzunluk > tavan) continue;
+          const n = konuSayaci.get(p.topicId) ?? 0;
+          if (n >= konuTavani) continue;
+          konuSayaci.set(p.topicId, n + 1);
+          alinan.add(v.id);
+          secilen.push({ questionVersionId: v.id, correctOptionId: dogrular[0].id });
+        }
       }
+    };
+
+    const sureTavani = duelMaxQuestionChars(seconds);
+    await tur(sureTavani);
+    if (secilen.length < count && sureTavani < DUEL_RULES.question.ceilingChars) {
+      await tur(DUEL_RULES.question.ceilingChars);
     }
 
     if (secilen.length < count) {

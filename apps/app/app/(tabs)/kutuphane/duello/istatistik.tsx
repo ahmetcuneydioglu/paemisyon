@@ -1,6 +1,7 @@
 import { Award, Lock } from "lucide-react-native";
 import { Switch, View } from "react-native";
-import { AppText, Card, Notice, Screen, Skeleton, StatTile } from "@/components/ui";
+import { useRouter } from "expo-router";
+import { AppText, Card, Notice, Screen, ScreenHeader, Skeleton, StatTile } from "@/components/ui";
 import { points, seconds1 } from "@/features/duel/clock";
 import { useDuelActions, useDuelHub } from "@/features/duel/queries";
 import { useBadges } from "@/features/me/queries";
@@ -12,6 +13,7 @@ import { useTheme } from "@/theme/ThemeProvider";
  */
 export default function DuelloIstatistik() {
   const { colors, radius, space } = useTheme();
+  const router = useRouter();
   const q = useDuelHub();
   const badges = useBadges();
   const act = useDuelActions();
@@ -35,7 +37,8 @@ export default function DuelloIstatistik() {
     </View>
   );
   return (
-    <Screen inset="none">
+    <Screen>
+      <ScreenHeader title="Düello İstatistikleri" onBack={() => router.back()} />
       {q.isPending ? (
         <>
           <Skeleton height={110} radiusKey="card" />

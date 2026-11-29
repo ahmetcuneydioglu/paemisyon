@@ -1,10 +1,9 @@
 import { useRouter } from "expo-router";
-import { ChevronLeft } from "lucide-react-native";
 import { useState } from "react";
 import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { DuelAvatar } from "@/components/domain";
-import { AppText, IconButton, Notice, Screen, SelectMenu, Skeleton } from "@/components/ui";
+import { AppText, Notice, Screen, ScreenHeader, SelectMenu, Skeleton } from "@/components/ui";
 import { points } from "@/features/duel/clock";
 import { useDuelLeaderboard } from "@/features/duel/queries";
 import type { DuelLeaderboardRow } from "@/features/duel/types";
@@ -29,23 +28,13 @@ export default function DuelloSiralama() {
   const [period, setPeriod] = useState<Period>("week");
   const q = useDuelLeaderboard(period);
   const d = q.data;
+  const listedeyim = !!d?.top.some((r) => r.isMe);
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
       <Screen>
-        <View style={{ gap: space.s3 }}>
-          <IconButton icon={ChevronLeft} label="Geri" onPress={() => router.back()} />
-          {/* Başlık solda, dönem seçimi sağda: değişince sorgu anahtarı değişir, liste kendiliğinden yenilenir. */}
-          <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: space.s3, flexWrap: "wrap" }}>
-            <AppText variant="title" accessibilityRole="header" style={{ flexShrink: 1 }}>
-              Düello Sıralaması
-            </AppText>
-            <SelectMenu label="Dönem" value={period} onChange={setPeriod} options={DONEMLER} />
-          </View>
-        </View>
-        <AppText variant="bodySm" tone="soft">
-          {period === "all" ? "1'e 1 ve salon maçları tek lig puanında toplanır." : "Bu dönemde kazanılan net lig puanı; 1'e 1 ve salon birlikte."}
-        </AppText>
+        {/* Başlık solda, dönem seçimi sağda: değişince sorgu anahtarı değişir, liste kendiliğinden yenilenir. */}
+        <ScreenHeader title="Düello Sıralaması" subtitle={period === "all" ? "Lig puanı: 1'e 1 ve salon maçlarının toplamı; herkes 1.000'den başlar." : `Dönem puanı: ${period === "week" ? "bu hafta" : "bu ay"} maçlardan kazanılan net lig puanı.`} onBack={() => router.back()} right={<SelectMenu label="Dönem" value={period} onChange={setPeriod} options={DONEMLER} />} />
         {q.isPending ? (
           <View style={{ gap: space.s2 }}>
             {Array.from({ length: 5 }, (_, i) => (
@@ -68,9 +57,10 @@ export default function DuelloSiralama() {
       </Screen>
       {d ? (
         <View style={{ paddingHorizontal: space.screenGutter, paddingTop: space.s3, paddingBottom: Math.max(insets.bottom, space.s3), gap: space.s2, borderTopWidth: 1, borderTopColor: colors.line, backgroundColor: colors.bg }}>
-          {/* Kendi sıram her zaman altta sabit: listede nerede olursam olayım tek bakışta görünür. */}
-          {d.me ? <Row r={d.me} label={d.pointsLabel} pinned /> : null}
+          {/* Kendi satırım listede (ilk 50) varsa orada vurgulu durur; altta YALNIZ listede yokken sabitlenir. */}
+          {d.me && !listedeyim ? <Row r={d.me} label={d.pointsLabel} pinned /> : null}
           <AppText variant="bodySm" tone="soft" style={{ textAlign: "center" }}>
+            {d.me && listedeyim ? `${d.me.rank}. sıradasın · ` : ""}
             {d.nextLine.replace(/\.$/, "")}
             {d.total > 0 ? ` · ${d.total} oyuncu` : ""}
           </AppText>

@@ -891,7 +891,10 @@ async function main() {
         hafta.top.every((r, i) => i === 0 || hafta.top[i - 1].points >= r.points),
       'haftalık: dönem içi net lig puanına göre sıralı',
     );
-    ok(hafta.pointsLabel === 'net puan' && tum.pointsLabel === 'lig puanı', 'sütun adı sunucudan');
+    ok(
+      hafta.pointsLabel === 'dönem puanı' && tum.pointsLabel === 'lig puanı',
+      'sütun adı sunucudan',
+    );
     const yalnizSalon = await prisma.duelStats.findFirst({ where: { duels: 0, rooms: { gt: 0 } } });
     const yalnizDuello = await prisma.duelStats.findFirst({
       where: { rooms: 0, duels: { gt: 0 } },

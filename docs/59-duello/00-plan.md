@@ -190,3 +190,37 @@ Tasarım korunur; kurallar sadeleşir. Dal `claude/duello-sadelestirme`, migrati
 Doğrulama (yerel `paemisyon_duel_test`): e2e 194/194, birim 35/35, yük 120 oyuncu hatasız (p95 yoklama 11 ms);
 gerçek HTTP ile `PATCH /me` sınav değişiminde kuyruk kaydı silindi; simülatörde merkez, sıralama, istatistik ve
 salon kurma ekranları görüldü. Sınanmayan: koyu tema ve AX3 yeniden turu, canlı veri üzerinde migration.
+
+## 9. UI/UX iyileştirmeleri (29 Kas 2026, kullanıcı isteği)
+
+Dal `claude/duello-ux`. Görsel kimlik aynı; değişen yalnız düzen, etiket ve iki ortak bileşen.
+
+- **Merkez:** lig kartı tek satırlık özet şeridine indi (lig puanı + günlük hak, dokununca İstatistik); konu ve ana
+  düğme hemen altında. Üç istatistik İstatistik ekranında.
+- **Süreli maç:** üst alan iki satır (ayrıl · skor/sayaç + süre çubuğu); soru ve şıklar `HintScrollView` içinde —
+  yeni soruda başa döner, ekran dışında şık kalırsa alanın ALTINDA "Aşağıda şık var" ipucu (içeriğe binmez,
+  içerik sığıyorsa hiç çıkmaz). Metin küçültülmez. Salonda "kim cevapladı" şeridi alta taşındı.
+- **Soru uzunluğu (sunucu):** tavan süreye bağlı — 15 sn 350, 20 sn 450, 30 sn 650 karakter (kök + şıklar);
+  dar konuda yetmezse 650'ye gevşer; tek şıkkı 120 karakteri aşan soru girmez (`DUEL_RULES.question`).
+- **Arama boş durumu:** "Tekrar ara"nın yanında doğrudan "Arkadaşını çağır" ve "Kodla oyna"; sınav adı + konu yazılı.
+- **Lobi:** en üstte "Otomatik başlar" / "Başkan başlatır" rozeti ve açıklaması, hazır sayacı + çubuk, katıldı /
+  hazır / ayrıldı geçiş satırı (ekran okuyucuya duyurulur).
+- **Sonuç:** kutular "Maç puanı · Lig puanı · XP"; salonda da Doğru / Yanlış / Boş ayrı; "Ort. cevap süresi" ve
+  "boşlar sayılmaz" notu; inceleme düğmesi kapsama göre "Yanlışlar / Boşlar / Yanlış ve boşlar (N)".
+- **Sıralama:** kendi satırım listedeyse altta ikinci kez sabitlenmez; açıklama ve sütun adı "dönem puanı" / "lig puanı".
+- **Ortak bileşenler:** `ScreenHeader` (geri/kapat + başlık + sağ alan; stacked/inline) merkez, sıralama, istatistik,
+  salon kur, lobi ve incelemede; `HintScrollView`; `SelectMenu` (önceki tur).
+- **Sekmeler:** seçili sekmeye yeniden dokunmak o sekmenin köküne döner (Çalış, Denemeler, Mevzuat, Ben); başka
+  sekmeden gelirken durum korunur. Önce gözlendi: dönmüyordu.
+
+Doğrulama: e2e 194/194, birim 32/32; iOS simülatör (açık tema; koyu + en büyük yazıda merkez, 1'e 1 soru ve sonuç),
+Android emülatör (merkez, 1'e 1 soru, geri tuşu onayı, arka plan/ön plan, API kapatılarak bağlantı kopması ve geri
+geliş). AÇIK: kart–zemin ayrımı (belirteç değişikliği, galeri örneğiyle onaya sunulacak), küçük ekran (SE) turu,
+davet ve kodla katılımın bu turda yeniden denenmesi, canlıda iki test hesabıyla son tur, gerçek Android cihaz.
+
+**§9 ek doğrulama (29 Kas 2026, ikinci tur):** iOS'ta davet (gelen kart → kabul → maç), kodla katılım (kod üret → ikinci
+hesap katılır → maç), arka plan/ön plan ve API kapatılarak bağlantı kopması/geri geliş; iPhone SE'de merkez ve uzun
+soru. Kart–zemin: zemini koyulaştırmak (#FCF8EF) ikincil metin kontrastını 4,5'in altına düşürüyor (4,46) — REDDEDİLDİ;
+öneri yalnız kenarlık `line` #D9D7CF → #CEC9BC (kenarlık/kart 1,44 → 1,65, metin kontrastı değişmez). Kullanıcı 29 Kas 2026'da
+onayladı ve UYGULANDI: `design-tokens.json` → `node build.mjs` (ts + css + dart), kontrast testi 61/61. `tokens.css`
+web'i de besler: paemisyon.com'da çizgi rengi bir sonraki web yayınında değişir (web'de görsel kontrol yapılmadı).

@@ -16,7 +16,7 @@ export default function KutuphaneLayout() {
       <Stack.Screen name="tekrar" options={{ title: "Tekrar" }} />
       <Stack.Screen name="duello/index" options={{ headerShown: false }} />
       <Stack.Screen name="duello/siralama" options={{ headerShown: false }} />
-      <Stack.Screen name="duello/istatistik" options={{ title: "Düello istatistikleri" }} />
+      <Stack.Screen name="duello/istatistik" options={{ headerShown: false }} />
     </Stack>
   );
 }

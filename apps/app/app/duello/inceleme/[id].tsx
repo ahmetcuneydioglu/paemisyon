@@ -1,16 +1,16 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
-import { ChevronRight, ScrollText, X } from "lucide-react-native";
+import { ChevronRight, ScrollText } from "lucide-react-native";
 import { Pressable, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { QuestionOption, QuestionStem, type OptionState } from "@/components/domain";
-import { AppText, Button, Card, EmptyState, IconButton, Notice, Skeleton } from "@/components/ui";
+import { AppText, Button, Card, EmptyState, Notice, ScreenHeader, Skeleton } from "@/components/ui";
 import { seconds1 } from "@/features/duel/clock";
 import { useDuelReview } from "@/features/duel/queries";
 import { useTheme } from "@/theme/ThemeProvider";
 
 /**
- * Yanlışlarım (Doc 59 · Figma 30): biten maçta yanlış ya da boş bıraktığım sorular. Açıklama ve
+ * Yanlış ve boşlar (Doc 59 · Figma 30): biten maçta yanlış ya da boş bıraktığım sorular. Açıklama ve
  * madde bağı soru bankasındaki kayıttır; düello için ayrıca içerik yazılmaz. Kaynak etiketi yok.
  */
 export default function DuelloInceleme() {
@@ -29,17 +29,19 @@ export default function DuelloInceleme() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg, paddingTop: insets.top + space.s2, paddingBottom: insets.bottom + space.s4, paddingHorizontal: space.screenGutter, gap: space.s3 }}>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
-        <IconButton icon={X} label="Kapat" onPress={() => router.back()} />
-        <AppText variant="heading" accessibilityRole="header" style={{ flex: 1 }}>
-          Yanlışlarım
-        </AppText>
-        {items.length > 0 ? (
-          <AppText variant="subhead" tone="soft" maxFontSizeMultiplier={1.3} style={{ fontVariant: ["tabular-nums"] }}>
-            {i + 1} / {items.length}
-          </AppText>
-        ) : null}
-      </View>
+      <ScreenHeader
+        layout="inline"
+        close
+        onBack={() => router.back()}
+        title="Yanlış ve boşlar"
+        right={
+          items.length > 0 ? (
+            <AppText variant="subhead" tone="soft" maxFontSizeMultiplier={1.3} style={{ fontVariant: ["tabular-nums"] }}>
+              {i + 1} / {items.length}
+            </AppText>
+          ) : null
+        }
+      />
       {q.isPending ? (
         <View style={{ gap: space.s3 }}>
           <Skeleton height={90} radiusKey="card" />
@@ -51,7 +53,7 @@ export default function DuelloInceleme() {
           {q.error.message}
         </Notice>
       ) : !it ? (
-        <EmptyState icon={ScrollText} title="Yanlışın yok" body="Bu maçta bütün soruları doğru cevapladın." action={<Button title="Geri dön" variant="secondary" onPress={() => router.back()} />} />
+        <EmptyState icon={ScrollText} title="Yanlışın ve boşun yok" body="Bu maçta bütün soruları doğru cevapladın." action={<Button title="Geri dön" variant="secondary" onPress={() => router.back()} />} />
       ) : (
         <>
           <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: space.s4, paddingVertical: space.s2 }}>

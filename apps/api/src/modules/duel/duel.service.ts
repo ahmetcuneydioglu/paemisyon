@@ -644,7 +644,12 @@ export class DuelService {
     const opt = this.roomOptions(dto);
     const scope = this.parseScope(dto.scopeKind, dto.scopeId);
     await this.questions.scopeLabel(moduleId, scope);
-    const sorular = await this.questions.pick(moduleId, scope, opt.questionCount);
+    const sorular = await this.questions.pick(
+      moduleId,
+      scope,
+      opt.questionCount,
+      opt.secondsPerQuestion,
+    );
     const matchId = await this.createLobby(
       user.id,
       now,
@@ -685,7 +690,12 @@ export class DuelService {
     const opt = this.roomOptions(dto);
     const scope = this.parseScope(dto.scopeKind, dto.scopeId);
     await this.questions.scopeLabel(moduleId, scope);
-    const sorular = await this.questions.pick(moduleId, scope, opt.questionCount);
+    const sorular = await this.questions.pick(
+      moduleId,
+      scope,
+      opt.questionCount,
+      opt.secondsPerQuestion,
+    );
     await this.engine.reconfigure(matchId, user.id, {
       name: dto.name == null ? undefined : this.roomName(dto.name),
       isPublic: dto.isPublic,
@@ -787,7 +797,12 @@ export class DuelService {
     if (mevcut) return mevcut;
     const q = DUEL_RULES.room.quick;
     const scope: DuelScope = { kind: 'mixed', id: null };
-    const sorular = await this.questions.pick(moduleId, scope, q.questionCount);
+    const sorular = await this.questions.pick(
+      moduleId,
+      scope,
+      q.questionCount,
+      q.secondsPerQuestion,
+    );
 
     for (let tur = 0; tur < 3; tur++) {
       const adaylar = (await this.openRoomRows(moduleId, true)).sort(
@@ -1355,7 +1370,7 @@ export class DuelService {
     return {
       period,
       /** Sütun adı sunucudan: tüm zamanlarda lig puanı, dönemde net kazanç. */
-      pointsLabel: period === 'all' ? 'lig puanı' : 'net puan',
+      pointsLabel: period === 'all' ? 'lig puanı' : 'dönem puanı',
       total: hepsi.length,
       top: hepsi.slice(0, 50),
       me: benim,

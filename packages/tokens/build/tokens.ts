@@ -43,7 +43,7 @@ export const palette = {
     ink: '#1B293B',
     inkSoft: '#596371',
     inkSubtle: '#6B7482',
-    line: '#D9D7CF',
+    line: '#CEC9BC',
     accent: '#E8B46C',
     accentSoft: '#F6E9D2',
     accentInk: '#8B5E23',

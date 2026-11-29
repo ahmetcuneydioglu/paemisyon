@@ -45,7 +45,7 @@ class NobetLight {
   static const Color ink = Color(0xFF1B293B);
   static const Color inkSoft = Color(0xFF596371);
   static const Color inkSubtle = Color(0xFF6B7482);
-  static const Color line = Color(0xFFD9D7CF);
+  static const Color line = Color(0xFFCEC9BC);
   static const Color accent = Color(0xFFE8B46C);
   static const Color accentSoft = Color(0xFFF6E9D2);
   static const Color accentInk = Color(0xFF8B5E23);

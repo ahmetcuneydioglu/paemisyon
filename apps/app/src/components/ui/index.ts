@@ -18,6 +18,8 @@ export * from "./big-number";
 
 export * from "./choice-tabs";
 export * from "./select-menu";
+export * from "./screen-header";
+export * from "./hint-scroll";
 export * from "./brand-mark";
 export * from "./scale-to-fit";
 export * from "./provider-marks";

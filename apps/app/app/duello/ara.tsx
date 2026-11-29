@@ -1,15 +1,17 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
-import { useEffect, useRef } from "react";
-import { Clock, Swords, X } from "lucide-react-native";
+import { useEffect, useRef, useState } from "react";
+import { Clock, Link2, Swords, UserPlus, X } from "lucide-react-native";
 import { View } from "react-native";
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { AppText, Button, IconButton } from "@/components/ui";
+import { DuelCodeSheet, DuelInviteSheet } from "@/components/domain";
+import { AppText, Button, IconButton, useSheetAction } from "@/components/ui";
 import { mmss } from "@/features/duel/clock";
 import { useDuelActions, useDuelQueue } from "@/features/duel/queries";
 import { useDuelInbox } from "@/features/duel/use-duel-match";
 import { useMyId } from "@/features/duel/use-my-id";
 import type { DuelScope, DuelScopeKind } from "@/features/duel/types";
+import { useStudyHub } from "@/features/rooms/queries";
 import { useNow } from "@/lib/use-now";
 import { useTheme } from "@/theme/ThemeProvider";
 
@@ -29,6 +31,12 @@ export default function RakipAra() {
   const now = useNow(1000);
   const gone = useRef(false);
   const st = q.data;
+  const cagir = useSheetAction();
+  const kod = useSheetAction();
+  const [kodHata, setKodHata] = useState<string | null>(null);
+  // Kapsam: sınav sunucudaki profilden (istemci seçtirmez), konu merkezde seçilen.
+  const sinav = useStudyHub().data?.module?.name ?? null;
+  const kapsam = `${sinav ? `${sinav} · ` : ""}${p.label ?? "Karışık"}`;
 
   const go = (matchId: string) => {
     if (gone.current) return;
@@ -65,7 +73,7 @@ export default function RakipAra() {
             {bitti ? "Şu an kimse yok" : "Rakip aranıyor"}
           </AppText>
           <AppText variant="bodySm" tone="soft" style={{ textAlign: "center" }}>
-            {bitti ? `${p.label ?? "Karışık"} seçiminde rakip çıkmadı.` : `${p.label ?? "Karışık"} · aynı sınava hazırlanan adaylar`}
+            {bitti ? `${kapsam} seçiminde şu an rakip çıkmadı.` : `${kapsam} · aynı sınava hazırlanan adaylar`}
           </AppText>
         </View>
         {!bitti ? (
@@ -83,12 +91,37 @@ export default function RakipAra() {
         ) : null}
       </View>
       <View style={{ gap: space.s3 }}>
-        <AppText variant="bodySm" tone="soft" style={{ textAlign: "center" }}>
-          {bitti ? "Arkadaşını çağırabilir ya da kodla oynayabilirsin." : "45 saniyede kimse çıkmazsa haber veririz; kuyruktan istediğin an çıkabilirsin."}
-        </AppText>
-        {bitti ? <Button title="Tekrar ara" loading={act.enqueue.isPending} onPress={tekrar} /> : null}
-        <Button title={bitti ? "Düelloya dön" : "Vazgeç"} variant="secondary" onPress={() => router.back()} />
+        {bitti ? (
+          <>
+            <Button title="Tekrar ara" loading={act.enqueue.isPending} onPress={tekrar} />
+            {/* Boş durumda çıkış yolları doğrudan burada: merkeze dönmeden davet ya da kod. */}
+            <View style={{ flexDirection: "row", flexWrap: "wrap", gap: space.s2 }}>
+              <Button style={{ flexGrow: 1, flexBasis: 150 }} size="sm" variant="secondary" title="Arkadaşını çağır" icon={<UserPlus size={18} color={colors.ink} />} onPress={cagir.open} />
+              <Button style={{ flexGrow: 1, flexBasis: 150 }} size="sm" variant="secondary" title="Kodla oyna" icon={<Link2 size={18} color={colors.ink} />} onPress={() => { setKodHata(null); kod.open(); }} />
+            </View>
+            <Button title="Düelloya dön" variant="ghost" onPress={() => router.back()} />
+          </>
+        ) : (
+          <>
+            <AppText variant="bodySm" tone="soft" style={{ textAlign: "center" }}>
+              45 saniyede kimse çıkmazsa haber veririz; kuyruktan istediğin an çıkabilirsin.
+            </AppText>
+            <Button title="Vazgeç" variant="secondary" onPress={() => router.back()} />
+          </>
+        )}
       </View>
+      <DuelInviteSheet visible={cagir.visible} onClose={cagir.close} scope={scope} />
+      <DuelCodeSheet
+        mode="duel"
+        visible={kod.visible}
+        onClose={kod.close}
+        onDismissed={kod.onDismissed}
+        onCreate={() => act.createCode.mutate(scope, { onSuccess: (m) => kod.closeThen(() => go(m.matchId)), onError: (e) => setKodHata(e.message) })}
+        onJoin={(code) => { setKodHata(null); act.joinCode.mutate(code, { onSuccess: (m) => kod.closeThen(() => go(m.matchId)), onError: (e) => setKodHata(e.message) }); }}
+        creating={act.createCode.isPending}
+        joining={act.joinCode.isPending}
+        error={kodHata}
+      />
     </View>
   );
 }

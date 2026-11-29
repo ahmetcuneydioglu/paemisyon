@@ -1,9 +1,9 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { BookOpen, ChevronRight, Crown, X } from "lucide-react-native";
+import { BookOpen, ChevronRight, Crown } from "lucide-react-native";
 import { Pressable, View } from "react-native";
 import { DuelScopeSheet, MIXED_SCOPE, type PickedScope } from "@/components/domain";
-import { AppText, Button, ChoiceTabs, IconButton, Notice, Screen, TextField } from "@/components/ui";
+import { AppText, Button, ChoiceTabs, Notice, Screen, ScreenHeader, TextField } from "@/components/ui";
 import { useDuelActions, useDuelHub } from "@/features/duel/queries";
 import { useStudyHub } from "@/features/rooms/queries";
 import { useTheme } from "@/theme/ThemeProvider";
@@ -45,12 +45,7 @@ export default function SalonKur() {
   return (
     <>
       <Screen refresh={false}>
-        <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
-          <IconButton icon={X} label="Kapat" onPress={() => router.back()} />
-          <AppText variant="title" accessibilityRole="header" style={{ flex: 1 }}>
-            Salon kur
-          </AppText>
-        </View>
+        <ScreenHeader layout="inline" close onBack={() => router.back()} title="Salon kur" subtitle="Kurduğun salonu sen başlatırsın; hızlı salon kendiliğinden başlar." />
         <TextField label="Salon adı" placeholder="Örn. Gece Nöbeti" value={name} onChangeText={setName} maxLength={24} error={adHata} hint={`${ad.length} / 24`} />
         <Field label="Kimler girebilir">
           <ChoiceTabs variant="segmented" label="Kimler girebilir" value={isPublic ? "acik" : "ozel"} onChange={(v) => setPublic(v === "acik")} options={[{ value: "acik", label: "Herkese açık" }, { value: "ozel", label: "Özel (kodla)" }]} />

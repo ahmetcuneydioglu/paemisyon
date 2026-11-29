@@ -46,9 +46,28 @@ export const DUEL_RULES = {
   code: { ttlMs: 10 * 60_000, length: 6 },
   /** Bu kadar süre başlamayan lobi süpürücü tarafından kapatılır. */
   lobbyTtlMs: 15 * 60_000,
-  /** 20 saniyede okunabilir soru: kök + şıkların toplam karakter tavanı. */
-  maxQuestionChars: 650,
+  /**
+   * Süreli maçta okunabilir soru (kök + beş şıkkın toplam karakteri). Sınır SÜREYE bağlıdır: 15 sn'de
+   * 350, 20 sn'de 450, 30 sn'de 650. Dar konuda kısa soru yetmezse `ceilingChars`'a kadar gevşer
+   * (maç kurulamamaktansa biraz uzun soru). Tek şıkkı `maxOptionChars`'ı aşan soru hiç girmez.
+   */
+  question: {
+    charsBySeconds: { 15: 350, 20: 450, 30: 650 } as Readonly<Record<number, number>>,
+    ceilingChars: 650,
+    maxOptionChars: 120,
+  },
 } as const;
+
+/** Soru başına süreye göre karakter tavanı; tabloda olmayan süre, kendinden küçük en yakın basamağı alır. */
+export function duelMaxQuestionChars(seconds: number): number {
+  const t = DUEL_RULES.question.charsBySeconds;
+  const basamak = Object.keys(t)
+    .map(Number)
+    .sort((a, b) => a - b);
+  let secilen = basamak[0];
+  for (const b of basamak) if (b <= seconds) secilen = b;
+  return Math.min(t[secilen], DUEL_RULES.question.ceilingChars);
+}
 
 export const DUEL_FREE_DAILY_LIMIT_DEFAULT = 5;
 export const DUEL_ENABLED_DEFAULT = false;

@@ -1,9 +1,9 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import { BookOpen, ChartNoAxesColumn, ChevronLeft, ChevronRight, Crown, Link2, Play, Search, Swords, Trophy, Zap } from "lucide-react-native";
+import { BookOpen, ChartNoAxesColumn, ChevronRight, Crown, Link2, Play, Search, Swords, Trophy, Zap } from "lucide-react-native";
 import { Alert, Pressable, View } from "react-native";
 import { DuelAvatar, DuelCodeSheet, DuelInviteSheet, DuelPlayerRow, DuelScopeSheet, MIXED_SCOPE, type PickedScope } from "@/components/domain";
-import { AppText, Button, Card, ChoiceTabs, EmptyState, IconButton, Notice, ProgressBar, Screen, SectionHeader, Skeleton, useSheetAction } from "@/components/ui";
+import { AppText, Button, Card, ChoiceTabs, EmptyState, Notice, ProgressBar, Screen, ScreenHeader, SectionHeader, Skeleton, useSheetAction } from "@/components/ui";
 import { mmss, points } from "@/features/duel/clock";
 import { useDuelActions, useDuelHub, useDuelPlayers, useOpenRooms } from "@/features/duel/queries";
 import { useDuelInbox } from "@/features/duel/use-duel-match";
@@ -17,7 +17,7 @@ type Mode = "duel" | "room";
 const ICERIK_EN = 600;
 
 /**
- * Düello merkezi (Doc 59 · Figma 01 "Merkez · 1'e 1", 20 "Merkez · Salon", 12 "maça geri dön").
+ * Düello merkezi (Doc 59 §9: kompakt özet şeridi — lig puanı + günlük hak; konu ve ana düğme üstte · Figma 01 "Merkez · 1'e 1", 20 "Merkez · Salon", 12 "maça geri dön").
  * Hak, istatistik, davetler ve kurallar `/me/duel`'den; istemci kural bilmez. Bu ekran açıkken
  * merkez çağrısı yarım dakikada bir yinelenir ve "çevrimiçiyim" sinyali olur.
  */
@@ -90,28 +90,24 @@ export default function DuelloMerkez() {
   const kodUret = () => act.createCode.mutate(scope, { onSuccess: (m) => kod.closeThen(() => openMatch(m.matchId)), onError: (e) => setKodHata(e.message) });
   const hizliSalon = () => act.quickRoom.mutate(undefined, { onSuccess: (m) => openMatch(m.matchId), onError: hata("Salona girilemedi") });
 
+  const hakMetni = d.daily.limit > 0 ? `Bugün ${Math.min(d.daily.used, d.daily.limit)} / ${d.daily.limit} maç` : "Sınırsız maç";
   // Eski sunucu `league` göndermez: aynı toplam istatistikten kurulur.
   const lig = d.league ?? { rating: d.stats.rating, played: d.stats.duels + d.stats.rooms, wins: d.stats.wins + d.stats.roomWins, winRate: null };
   return (
     <>
       <Screen style={{ alignItems: "center" }}>
         <View style={{ width: "100%", maxWidth: ICERIK_EN, gap: space.s5 }}>
-          <View style={{ flexDirection: "row", alignItems: "center", gap: space.s2 }}>
-            <IconButton icon={ChevronLeft} label="Geri" onPress={() => router.back()} />
-            <View style={{ flex: 1 }} />
-            <HeadPill icon={ChartNoAxesColumn} label="İstatistik" onPress={() => router.push("/(tabs)/kutuphane/duello/istatistik")} />
-            <HeadPill icon={Trophy} label="Sıralama" accent onPress={() => router.push("/(tabs)/kutuphane/duello/siralama")} />
-          </View>
-          <View style={{ gap: 6 }}>
-            <AppText variant="title" accessibilityRole="header">
-              Düello
-            </AppText>
-            <AppText variant="bodySm" tone="soft">
-              {mode === "duel"
-                ? `${d.rules.duel.questionCount} soru, ${d.rules.duel.secondsPerQuestion}'şer saniye. İkinize de aynı sorular.`
-                : `${d.rules.room.minPlayers}–${d.rules.room.maxPlayers} kişi, aynı sorular, aynı anda. Sonunda kürsü.`}
-            </AppText>
-          </View>
+          <ScreenHeader
+            title="Düello"
+            subtitle={mode === "duel" ? `${d.rules.duel.questionCount} soru, ${d.rules.duel.secondsPerQuestion}'şer saniye. İkinize de aynı sorular.` : `${d.rules.room.minPlayers}–${d.rules.room.maxPlayers} kişi, aynı sorular, aynı anda. Sonunda kürsü.`}
+            onBack={() => router.back()}
+            trailing={
+              <>
+                <HeadPill icon={ChartNoAxesColumn} label="İstatistik" onPress={() => router.push("/(tabs)/kutuphane/duello/istatistik")} />
+                <HeadPill icon={Trophy} label="Sıralama" accent onPress={() => router.push("/(tabs)/kutuphane/duello/siralama")} />
+              </>
+            }
+          />
 
           <ChoiceTabs
             variant="segmented"
@@ -134,49 +130,30 @@ export default function DuelloMerkez() {
             </Card>
           ) : null}
 
-          {/* Ortak lig kartı: iki sekmede aynı (1'e 1 + salon tek lig puanına işler). */}
-          <Card style={{ gap: space.s4, padding: space.s4 }}>
-            <View accessible accessibilityLabel={`Lig puanı ${points(lig.rating)}`}>
-              <AppText variant="bodySm" tone="soft">
-                Lig puanı
-              </AppText>
-              <AppText variant="display" maxFontSizeMultiplier={1.15} style={{ fontSize: 40, lineHeight: 46 }}>
-                {points(lig.rating)}
-              </AppText>
-            </View>
-            {/* Kutu yerine ince ayraçlı üç sütun: "Kazanma oranı" büyük yazıda da sığar, kart ferah kalır. */}
-            <View style={{ flexDirection: "row", borderTopWidth: 1, borderTopColor: colors.line, paddingTop: space.s3 }}>
-              {[
-                [String(lig.played), "Toplam maç"],
-                [String(lig.wins), "Galibiyet"],
-                [lig.winRate == null ? "—" : `%${lig.winRate}`, "Kazanma oranı"],
-              ].map(([v, l], i) => (
-                <View key={l} accessible accessibilityLabel={`${l}: ${v}`} style={{ flex: [1, 0.9, 1.25][i], minWidth: 0, paddingLeft: i ? space.s3 : 0, borderLeftWidth: i ? 1 : 0, borderLeftColor: colors.line }}>
-                  <AppText variant="stat" numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} maxFontSizeMultiplier={1.3}>
-                    {v}
-                  </AppText>
-                  <AppText variant="bodySm" tone="soft" numberOfLines={2} maxFontSizeMultiplier={1.3}>
-                    {l}
-                  </AppText>
-                </View>
-              ))}
-            </View>
-            {d.daily.limit > 0 ? (
-              <View style={{ gap: space.s2 }}>
-                <View style={{ flexDirection: "row", justifyContent: "space-between", gap: space.s2, flexWrap: "wrap" }}>
-                  <AppText variant="bodySm">
-                    Bugün {Math.min(d.daily.used, d.daily.limit)} / {d.daily.limit} maç
-                  </AppText>
-                  <Pressable accessibilityRole="link" hitSlop={10} onPress={() => router.push("/paywall")}>
-                    <AppText variant="bodySm" tone="accent">
-                      Premium ile sınırsız
-                    </AppText>
-                  </Pressable>
-                </View>
-                <ProgressBar value={d.daily.used / d.daily.limit} height={4} label="Bugünkü maç hakkı" />
+          {/* Kompakt özet: lig puanı + günlük hak tek satırda; ayrıntı İstatistik ekranında. Konu ve ana düğme hemen altında. */}
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={`Lig puanı ${points(lig.rating)}. ${hakMetni}. İstatistikleri aç`}
+            onPress={() => router.push("/(tabs)/kutuphane/duello/istatistik")}
+            style={({ pressed }) => ({ borderRadius: radius.card, borderWidth: 1, borderColor: colors.line, backgroundColor: pressed ? colors.surfaceAlt : colors.surface, paddingHorizontal: space.s4, paddingVertical: space.s3, gap: space.s2 })}
+          >
+            <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
+              <View style={{ flexDirection: "row", alignItems: "baseline", gap: space.s2, flexShrink: 1 }}>
+                <AppText variant="title" maxFontSizeMultiplier={1.2}>
+                  {points(lig.rating)}
+                </AppText>
+                <AppText variant="bodySm" tone="soft" maxFontSizeMultiplier={1.3}>
+                  lig puanı
+                </AppText>
               </View>
-            ) : null}
-          </Card>
+              <View style={{ flex: 1 }} />
+              <AppText variant="bodySm" tone={hakBitti ? "danger" : "soft"} maxFontSizeMultiplier={1.3} style={{ textAlign: "right", flexShrink: 1 }}>
+                {hakMetni}
+              </AppText>
+              <ChevronRight size={18} strokeWidth={1.75} color={colors.inkSoft} />
+            </View>
+            {d.daily.limit > 0 ? <ProgressBar value={d.daily.used / d.daily.limit} height={4} label="Bugünkü maç hakkı" /> : null}
+          </Pressable>
 
           {hakBitti ? (
             <Notice tone="warning" title="Bugünkü ücretsiz maç hakkın doldu">
