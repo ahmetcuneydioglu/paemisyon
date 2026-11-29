@@ -3,7 +3,7 @@ import { BookOpen, ClipboardList, Home, Scale, User } from "lucide-react-native"
 import type { ComponentType } from "react";
 import { StyleSheet, type ColorValue } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { ReviewPromptHost } from "@/components/domain";
+import { DuelInviteHost, ReviewPromptHost } from "@/components/domain";
 import { useTheme } from "@/theme/ThemeProvider";
 import { fontFamily, size } from "@/theme/tokens";
 
@@ -44,6 +44,8 @@ export default function TabsLayout() {
       </Tabs>
       {/* Doc 57: bekleyen mağaza değerlendirme istemi, odak ekranı kapanınca burada açılır. */}
       <ReviewPromptHost />
+      {/* Doc 59 §10: gelen düello/salon daveti hangi sekmede olunursa olunsun üstte çıkar. */}
+      <DuelInviteHost />
     </>
   );
 }

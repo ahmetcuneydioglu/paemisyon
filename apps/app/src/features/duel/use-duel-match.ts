@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { AppState } from "react-native";
 import { ApiError, NetworkError, api } from "@/lib/api";
 import { supabase } from "@/lib/supabase";
@@ -141,28 +141,77 @@ export function useDuelClock(state: Pick<DuelState, "phase" | "phaseStartedAt" |
 export type DuelInboxEvent = { event: "matched"; matchId: string } | { event: "invite" | "invite_declined" | "invite_cancelled" | "invite_accepted" | "kicked" };
 
 /**
- * Kişisel kanal: eşleşme bulundu, davet geldi/yanıtlandı. Yalnız haber verir; içerik merkezden
- * (GET /me/duel) okunur. Kanal açılamazsa merkez zaten yarım dakikada bir yenilenir.
+ * Kişisel kanal TEK aboneliktir: uygulama geneli davet şeridi (sekme düzeninde) ile düello ekranları
+ * aynı anda dinler; her biri ayrı kanal açsaydı biri kapanırken ötekinin aboneliği de düşerdi.
+ * İlk dinleyici kanalı açar, son dinleyici ayrılınca kanal kapanır.
  */
-export function useDuelInbox(userId: string | null | undefined, onEvent?: (e: DuelInboxEvent) => void) {
+type InboxListener = (e: DuelInboxEvent) => void;
+const inbox: { userId: string | null; channel: ReturnType<typeof supabase.channel> | null; listeners: Set<InboxListener>; up: boolean; upListeners: Set<() => void> } = {
+  userId: null,
+  channel: null,
+  listeners: new Set(),
+  up: false,
+  upListeners: new Set(),
+};
+const INBOX_EVENTS = ["matched", "invite", "invite_declined", "invite_cancelled", "invite_accepted", "kicked"] as const;
+function setInboxUp(up: boolean) {
+  if (inbox.up === up) return;
+  inbox.up = up;
+  for (const l of inbox.upListeners) l();
+}
+const inboxUp = () => inbox.up;
+function subscribeInboxUp(l: () => void) {
+  inbox.upListeners.add(l);
+  return () => void inbox.upListeners.delete(l);
+}
+function closeInbox() {
+  if (inbox.channel) void supabase.removeChannel(inbox.channel);
+  inbox.channel = null;
+  inbox.userId = null;
+  setInboxUp(false);
+}
+function openInbox(userId: string) {
+  if (inbox.channel && inbox.userId === userId) return;
+  closeInbox();
+  void supabase.realtime.setAuth();
+  const channel = supabase.channel(`duel-user:${userId}`, { config: { private: true } });
+  for (const event of INBOX_EVENTS) {
+    channel.on("broadcast", { event }, ({ payload }) => {
+      const e: DuelInboxEvent = event === "matched" ? { event, matchId: String((payload as { matchId?: string })?.matchId ?? "") } : { event };
+      for (const l of [...inbox.listeners]) l(e);
+    });
+  }
+  channel.subscribe((status) => setInboxUp(status === "SUBSCRIBED"));
+  inbox.channel = channel;
+  inbox.userId = userId;
+}
+
+/**
+ * Kişisel kanal: eşleşme bulundu, davet geldi/yanıtlandı. Yalnız haber verir; içerik sunucudan
+ * (GET /me/duel, /me/duel/invitations) okunur. Dönen değer kanalın AÇIK olup olmadığıdır: kapalıysa
+ * çağıran seyrek yoklamaya düşer.
+ */
+export function useDuelInbox(userId: string | null | undefined, onEvent?: (e: DuelInboxEvent) => void): boolean {
   const qc = useQueryClient();
   const handler = useRef(onEvent);
+  const up = useSyncExternalStore(subscribeInboxUp, inboxUp, inboxUp);
   useEffect(() => {
     handler.current = onEvent;
   }, [onEvent]);
   useEffect(() => {
     if (!userId) return;
-    void supabase.realtime.setAuth();
-    const channel = supabase.channel(`duel-user:${userId}`, { config: { private: true } });
-    for (const event of ["matched", "invite", "invite_declined", "invite_cancelled", "invite_accepted", "kicked"] as const) {
-      channel.on("broadcast", { event }, ({ payload }) => {
-        void qc.invalidateQueries({ queryKey: duelKeys.hub });
-        void qc.invalidateQueries({ queryKey: duelKeys.queue });
-        if (event === "matched") handler.current?.({ event, matchId: String((payload as { matchId?: string })?.matchId ?? "") });
-        else handler.current?.({ event });
-      });
-    }
-    channel.subscribe();
-    return () => void supabase.removeChannel(channel);
+    const listener: InboxListener = (e) => {
+      void qc.invalidateQueries({ queryKey: duelKeys.hub });
+      void qc.invalidateQueries({ queryKey: duelKeys.queue });
+      void qc.invalidateQueries({ queryKey: duelKeys.invitations });
+      handler.current?.(e);
+    };
+    inbox.listeners.add(listener);
+    openInbox(userId);
+    return () => {
+      inbox.listeners.delete(listener);
+      if (inbox.listeners.size === 0) closeInbox();
+    };
   }, [userId, qc]);
+  return up;
 }

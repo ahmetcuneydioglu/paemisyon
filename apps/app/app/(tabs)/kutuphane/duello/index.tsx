@@ -2,9 +2,9 @@ import { useRouter } from "expo-router";
 import { useState } from "react";
 import { BookOpen, ChartNoAxesColumn, ChevronRight, Crown, Link2, Play, Search, Swords, Trophy, Zap } from "lucide-react-native";
 import { Alert, Pressable, View } from "react-native";
-import { DuelAvatar, DuelCodeSheet, DuelInviteSheet, DuelPlayerRow, DuelScopeSheet, MIXED_SCOPE, type PickedScope } from "@/components/domain";
+import { DuelCodeSheet, DuelInviteCard, DuelInviteSheet, DuelPlayerRow, DuelScopeSheet, MIXED_SCOPE, type PickedScope } from "@/components/domain";
 import { AppText, Button, Card, ChoiceTabs, EmptyState, Notice, ProgressBar, Screen, ScreenHeader, SectionHeader, Skeleton, useSheetAction } from "@/components/ui";
-import { mmss, points } from "@/features/duel/clock";
+import { points } from "@/features/duel/clock";
 import { useDuelActions, useDuelHub, useDuelPlayers, useOpenRooms } from "@/features/duel/queries";
 import { useDuelInbox } from "@/features/duel/use-duel-match";
 import { useMyId } from "@/features/duel/use-my-id";
@@ -208,26 +208,7 @@ export default function DuelloMerkez() {
           {gelen.map((dv) => {
             const kalan = Date.parse(dv.expiresAt) - now;
             if (kalan <= 0) return null;
-            return (
-              <Card key={dv.id} tone="accent" style={{ borderWidth: 1, borderColor: colors.accent, padding: space.s4 }}>
-                <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
-                  <DuelAvatar name={dv.name} avatarUrl={dv.avatarUrl} size={44} ring="accent" />
-                  <View style={{ flex: 1, minWidth: 0 }}>
-                    <AppText variant="subhead">{dv.roomId ? `${dv.name} seni salona çağırıyor` : `${dv.name} seni çağırıyor`}</AppText>
-                    <AppText variant="bodySm" tone="soft">
-                      {dv.roomId ? "Salon daveti" : "1'e 1 düello"}
-                    </AppText>
-                  </View>
-                  <AppText variant="subhead" tone="accent" maxFontSizeMultiplier={1.3} style={{ fontVariant: ["tabular-nums"] }}>
-                    {mmss(kalan)}
-                  </AppText>
-                </View>
-                <View style={{ flexDirection: "row", gap: space.s3 }}>
-                  <Button style={{ flex: 1 }} size="sm" variant="secondary" title="Reddet" onPress={() => act.respond.mutate({ id: dv.id, accept: false })} />
-                  <Button style={{ flex: 1 }} size="sm" title="Kabul et" loading={act.respond.isPending} onPress={() => act.respond.mutate({ id: dv.id, accept: true }, { onSuccess: (r) => r.matchId && openMatch(r.matchId), onError: hata("Davet kabul edilemedi") })} />
-                </View>
-              </Card>
-            );
+            return <DuelInviteCard key={dv.id} name={dv.name} avatarUrl={dv.avatarUrl} room={!!dv.roomId} remainingMs={kalan} accepting={act.respond.isPending} onDecline={() => act.respond.mutate({ id: dv.id, accept: false })} onAccept={() => act.respond.mutate({ id: dv.id, accept: true }, { onSuccess: (r) => r.matchId && openMatch(r.matchId), onError: hata("Davet kabul edilemedi") })} />;
           })}
 
           {mode === "duel" ? (

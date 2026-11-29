@@ -22,6 +22,7 @@ export const duelKeys = {
   players: (q: string) => ["duel", "players", q] as const,
   rooms: ["duel", "rooms"] as const,
   friends: ["duel", "friends"] as const,
+  invitations: ["duel", "invitations"] as const,
   leaderboard: (period: string) => ["duel", "leaderboard", period] as const,
   review: (id: string) => ["duel", "review", id] as const,
 };
@@ -47,6 +48,15 @@ export function useDuelPlayers(q: string, enabled = true) {
 
 export function useDuelFriends(enabled = true) {
   return useQuery({ queryKey: duelKeys.friends, queryFn: () => api<DuelFriends>("/me/duel/friends"), enabled, staleTime: 5_000, refetchInterval: 30_000 });
+}
+
+/**
+ * Bekleyen davetler — uygulama geneli davet şeridi için. Merkez çağrısından (GET /me/duel) AYRI:
+ * bu uç "çevrimiçiyim" sinyali vermez, yani şerit açık diye kişi düello listesinde çevrimiçi görünmez.
+ * `poll`: kişisel kanal kapalıyken seyrek yoklama (kanal açıkken haber anında gelir).
+ */
+export function useDuelInvitations(enabled: boolean, poll: boolean) {
+  return useQuery({ queryKey: duelKeys.invitations, queryFn: () => api<DuelHub["invitations"]>("/me/duel/invitations"), enabled, staleTime: 5_000, refetchInterval: poll ? 60_000 : false });
 }
 
 export function useOpenRooms(enabled = true) {
@@ -81,7 +91,10 @@ export function useDuelQueue(active: boolean) {
 /** Düello mutasyonları tek yerde; her biri merkezi tazeler (hak, aktif maç, davetler). */
 export function useDuelActions() {
   const qc = useQueryClient();
-  const refresh = () => void qc.invalidateQueries({ queryKey: duelKeys.hub });
+  const refresh = () => {
+    void qc.invalidateQueries({ queryKey: duelKeys.hub });
+    void qc.invalidateQueries({ queryKey: duelKeys.invitations });
+  };
   const post = <T,>(path: string, body?: unknown) => api<T>(path, { method: "POST", body: body ?? {} });
   const opts = { onSettled: refresh };
   /** Arkadaşlık değişince merkez (istek sayısı), arkadaş listesi ve oyuncu aramaları tazelenir. */

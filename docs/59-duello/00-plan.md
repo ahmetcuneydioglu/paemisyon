@@ -228,3 +228,19 @@ web'i de besler: paemisyon.com'da çizgi rengi bir sonraki web yayınında deği
 **§9 ek (29 Kas 2026, canlı son tur sonrası):** kullanıcı 20 sn'yi yetersiz buldu → 1'e 1 ve hızlı salon 30 sn
 (`DUEL_RULES.duel` / `room.quick`); kurulan salonda 15/20/30 seçimi duruyor, varsayılan sunucunun süresi. Soru uzunluğu
 tavanı 30 sn'de 650'ye ÇIKARILMADI (450): ek süre düşünmek için. Bir maç en çok ~5,5 dk sürer (önce ~4 dk).
+
+## 10. Uygulama geneli davet şeridi (29 Kas 2026)
+
+Boşluk: gelen davet yalnız Düello merkezi açıkken görünüyordu; başka sekmedeki kullanıcı (son 90 sn'de merkezdeydiyse
+"çevrimiçi" sayıldığı için push da gitmeden) 60 sn'lik daveti kaçırıyordu.
+
+- `DuelInviteHost` sekme kabuğunda (`(tabs)/_layout`): hangi sekmede olunursa olunsun gelen davet üstte `DuelInviteCard`
+  olarak çıkar; "Kabul et" maçı açar. Merkezde çıkmaz (orada liste kartı var); odak ekranları (seans, deneme, maç) kök
+  yığında olduğu için orada da çıkmaz. Bayrak kapalıysa kanal açılmaz, istek atılmaz.
+- Haber kişisel Realtime kanalından; kanal kapalıysa dakikada bir `GET /me/duel/invitations` (bu uç "çevrimiçiyim"
+  sinyali VERMEZ), uygulama öne gelince hemen. Kişisel kanal tek paylaşılan abonelik oldu (`useDuelInbox` sayaçlı).
+- Push: çevrimdışı kişiye gider (`duel` kategorisi). Hedefin `minAppVersion`'ı 2.1.0: 2.0.0 sürümünde bildirim YİNE
+  gelir, ama dokununca Düello yerine Bildirimler kutusu açılır. Gerçek cihazda henüz sınanmadı.
+
+Doğrulama: yerel API ile iOS simülatörde Bugün sekmesindeyken davet → şerit → kabul → geri sayım. Realtime yolu yerelde
+sınanamaz (sahte auth); şerit yoklama/öne gelme yoluyla çıktı.

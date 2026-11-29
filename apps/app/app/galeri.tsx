@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import { ArrowLeft, Bell, BookOpen, Flame, Inbox, Play, RotateCcw, Search, Shuffle, Star, Trophy, Zap } from "lucide-react-native";
 import { useState } from "react";
 import { View } from "react-native";
-import { CountdownHeader, CourseTile, FeedbackPanel, FlashCard, FlashcardEntry, FlashcardKindBadge, FlashcardResultPanel, FlashcardStateBar, LegislationRow, NotificationRow, QuestionMedia, QuestionMetaRow, QuestionOption, QuestionStem, RatingBar, ResultPanel, SessionProgress, SessionTitleBlock, TaskHero, ToolRow, UndoStrip, type OptionState, ShareQuestionCard, CourseCard, ResumeStrip, TestCard, CoveragePanel, UpsellStrip, ExamContextLine, ForYouList, LeaderboardTeaser, NextStepCard, ReviewPromptSheet, RouteList, WeekSummaryLine, LeaderboardList, LeaderboardMyRank, LeaderboardPodium, RankAvatar, RankLabel, RankSystemSheet, AnswerStrip, CompareTable, ConnectionNotice, DuelCodeBox, DuelPlayerRow, DuelPodium, DuelScoreboard, DuelStatusLine, DuelTimerBar, LobbySeat, RevealPair, RewardTiles, RoomScoreboard, StandingList } from "@/components/domain";
+import { CountdownHeader, CourseTile, FeedbackPanel, FlashCard, FlashcardEntry, FlashcardKindBadge, FlashcardResultPanel, FlashcardStateBar, LegislationRow, NotificationRow, QuestionMedia, QuestionMetaRow, QuestionOption, QuestionStem, RatingBar, ResultPanel, SessionProgress, SessionTitleBlock, TaskHero, ToolRow, UndoStrip, type OptionState, ShareQuestionCard, CourseCard, ResumeStrip, TestCard, CoveragePanel, UpsellStrip, ExamContextLine, ForYouList, LeaderboardTeaser, NextStepCard, ReviewPromptSheet, RouteList, WeekSummaryLine, LeaderboardList, LeaderboardMyRank, LeaderboardPodium, RankAvatar, RankLabel, RankSystemSheet, AnswerStrip, CompareTable, ConnectionNotice, DuelCodeBox, DuelInviteCard, DuelPlayerRow, DuelPodium, DuelScoreboard, DuelStatusLine, DuelTimerBar, LobbySeat, RevealPair, RewardTiles, RoomScoreboard, StandingList } from "@/components/domain";
 import type { Flashcard } from "@/features/flashcards/queries";
 import type { LeaderboardRow, RankCatalogItem } from "@/features/progress/queries";
 import type { InboxItem } from "@/features/notifications/queries";
@@ -307,6 +307,8 @@ export default function GaleriScreen() {
           <DuelTimerBar fraction={0.2} state="urgent" />
           <RevealPair me={{ gained: 0, result: "wrong", detail: "doğru cevap B" }} opponent={{ name: "Mustafa A.", gained: 132, result: "correct", detail: "7,2 sn" }} />
           <RevealPair me={{ gained: 128, result: "correct", detail: "8,6 sn" }} opponent={{ name: "Mustafa A.", gained: 0, result: "blank" }} />
+          <DuelInviteCard name="Zeynep A." room={false} remainingMs={53_000} onAccept={() => {}} onDecline={() => {}} />
+          <DuelInviteCard elevated name="Mustafa A." room remainingMs={95_000} onAccept={() => {}} onDecline={() => {}} />
           <DuelStatusLine check text="Cevabın kilitlendi · Mustafa düşünüyor" />
           <DuelStatusLine tone="danger" text="Süre bitince soru boş sayılır" />
           <ConnectionNotice connection="offline" onRetry={() => {}} />

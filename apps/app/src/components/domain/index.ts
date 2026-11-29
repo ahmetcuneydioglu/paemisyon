@@ -40,3 +40,4 @@ export * from "./review-prompt-host";
 export * from "./auth-scaffold";
 export * from "./duel";
 export * from "./duel-sheets";
+export * from "./duel-invite-host";

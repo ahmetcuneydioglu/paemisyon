@@ -3,7 +3,7 @@ import { Image, Pressable, View, type StyleProp, type ViewStyle } from "react-na
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withTiming } from "react-native-reanimated";
 import { ArrowDown, ArrowUp, Check, Copy, Crown, Share2, WifiOff } from "lucide-react-native";
 import { AppText, Button, ProgressBar } from "@/components/ui";
-import { points, seconds1, signed } from "@/features/duel/clock";
+import { mmss, points, seconds1, signed } from "@/features/duel/clock";
 import type { DuelConnection } from "@/features/duel/use-duel-match";
 import { COMPACT_TEXT_SCALE } from "@/theme/text-scale";
 import { useTheme } from "@/theme/ThemeProvider";
@@ -510,3 +510,42 @@ export function DuelStatusLine({ text, tone = "soft", check = false }: { text: s
 }
 
 export const duelFormat = { points, signed, seconds1 };
+
+/**
+ * Gelen davet kartı: kim çağırıyor, ne için (1'e 1 / salon), kalan süre ve iki düğme. Düello
+ * merkezinde listede, uygulama geneli şeritte (`DuelInviteHost`) tek başına kullanılır.
+ * `elevated`: içeriğin üstünde yüzen şerit için gölge.
+ */
+export function DuelInviteCard({ name, avatarUrl, room, remainingMs, onAccept, onDecline, accepting = false, elevated = false }: { name: string; avatarUrl?: string | null; room: boolean; remainingMs: number; onAccept: () => void; onDecline: () => void; accepting?: boolean; elevated?: boolean }) {
+  const { colors, radius, space } = useTheme();
+  const baslik = room ? `${name} seni salona çağırıyor` : `${name} seni düelloya çağırıyor`;
+  return (
+    <View
+      accessibilityRole="alert"
+      accessibilityLabel={`${baslik}. ${Math.max(0, Math.ceil(remainingMs / 1000))} saniye geçerli`}
+      style={[
+        { gap: space.s3, padding: space.s4, borderRadius: radius.card, borderWidth: 1, borderColor: colors.accent, backgroundColor: colors.accentSoft },
+        elevated ? { shadowColor: "#000", shadowOpacity: 0.18, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 8 } : null,
+      ]}
+    >
+      <View style={{ flexDirection: "row", alignItems: "center", gap: space.s3 }}>
+        <DuelAvatar name={name} avatarUrl={avatarUrl} size={44} ring="accent" />
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <AppText variant="subhead" numberOfLines={2}>
+            {baslik}
+          </AppText>
+          <AppText variant="bodySm" tone="soft">
+            {room ? "Salon daveti" : "1'e 1 düello"}
+          </AppText>
+        </View>
+        <AppText variant="subhead" tone="accent" maxFontSizeMultiplier={NUM_SCALE} style={{ fontVariant: ["tabular-nums"] }}>
+          {mmss(remainingMs)}
+        </AppText>
+      </View>
+      <View style={{ flexDirection: "row", gap: space.s3 }}>
+        <Button style={{ flex: 1 }} size="sm" variant="secondary" title="Reddet" onPress={onDecline} />
+        <Button style={{ flex: 1 }} size="sm" title="Kabul et" loading={accepting} onPress={onAccept} />
+      </View>
+    </View>
+  );
+}
