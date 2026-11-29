@@ -31,6 +31,7 @@ import { AdminUsersService } from './users/admin-users.service';
 import { AdminLawArticlesService } from './law-articles/admin-law-articles.service';
 import { AuditService } from './audit.service';
 import { SETTING_KEYS, SettingsService } from '../../infra/settings/settings.service';
+import { DUEL_ENABLED_DEFAULT, DUEL_FREE_DAILY_LIMIT_DEFAULT } from '../duel/duel.config';
 import { ReviewPromptService } from '../review-prompt/review-prompt.service';
 import { ReportsService } from '../reports/reports.service';
 import { UpsertQuestionDto } from './dto/upsert-question.dto';
@@ -107,6 +108,12 @@ export class AdminController {
         SETTING_KEYS.reviewPromptKillSwitch,
         false,
       ),
+      // Doc 59: düello herkese açık mı; ücretsiz adayın günlük maç hakkı (0 = sınırsız).
+      duelEnabled: await this.settings.getBool(SETTING_KEYS.duelEnabled, DUEL_ENABLED_DEFAULT),
+      duelFreeDailyLimit: await this.settings.getInt(
+        SETTING_KEYS.duelFreeDailyLimit,
+        DUEL_FREE_DAILY_LIMIT_DEFAULT,
+      ),
     };
   }
 
@@ -122,6 +129,10 @@ export class AdminController {
   ///                             admin ve beta görür, odalarda kart satırı çizilmez.
   ///   flashcardsFreeDailyLimit — ücretsiz adayın günlük kart hakkı (Doc 56 §3h);
   ///                             0 = sınırsız, Premium hep sınırsız.
+  ///   duelEnabled             — düello herkese (Doc 59); kapalıyken yalnız admin ve beta
+  ///                             görür. Düelloyu içeren mağaza sürümü (2.1.0) yayılmadan AÇMA.
+  ///   duelFreeDailyLimit      — ücretsiz adayın günlük maç hakkı (1'e 1 + salon);
+  ///                             0 = sınırsız, Premium hep sınırsız.
   @Patch('settings')
   @Roles('admin')
   async updateSettings(
@@ -134,8 +145,19 @@ export class AdminController {
       flashcardsEnabled?: boolean;
       flashcardsFreeDailyLimit?: number;
       reviewPromptKillSwitch?: boolean;
+      duelEnabled?: boolean;
+      duelFreeDailyLimit?: number;
     },
   ) {
+    if (body.duelFreeDailyLimit !== undefined) {
+      const n = body.duelFreeDailyLimit;
+      if (!Number.isInteger(n) || n < 0 || n > 1000)
+        throw new BadRequestException('duelFreeDailyLimit 0–1000 arası tam sayı olmalı.');
+      await this.settings.set(SETTING_KEYS.duelFreeDailyLimit, String(n));
+      await this.audit.log(actor, 'settings.update', 'setting', SETTING_KEYS.duelFreeDailyLimit, {
+        value: n,
+      });
+    }
     if (body.flashcardsFreeDailyLimit !== undefined) {
       const n = body.flashcardsFreeDailyLimit;
       if (!Number.isInteger(n) || n < 0 || n > 1000)
@@ -148,6 +170,7 @@ export class AdminController {
       [SETTING_KEYS.mobilAnasayfaV2, body.mobilAnasayfaV2],
       [SETTING_KEYS.flashcardsEnabled, body.flashcardsEnabled],
       [SETTING_KEYS.reviewPromptKillSwitch, body.reviewPromptKillSwitch],
+      [SETTING_KEYS.duelEnabled, body.duelEnabled],
     ];
     for (const [key, value] of degisenler) {
       if (typeof value !== 'boolean') continue;

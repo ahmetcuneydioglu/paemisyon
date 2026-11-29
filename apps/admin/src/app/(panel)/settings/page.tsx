@@ -14,9 +14,13 @@ type Settings = {
   /** Ücretsiz adayın günlük kart hakkı (Doc 56 §3h); 0 = sınırsız, Premium hep sınırsız. */
   flashcardsFreeDailyLimit: number;
   reviewPromptKillSwitch: boolean;
+  /** Düello herkese açık mı (Doc 59); kapalıyken yalnız admin ve beta görür. */
+  duelEnabled: boolean;
+  /** Ücretsiz adayın günlük maç hakkı (1'e 1 + salon); 0 = sınırsız, Premium hep sınırsız. */
+  duelFreeDailyLimit: number;
 };
 
-type BoolKey = 'showQuestionSource' | 'coachCikmisSinavKarti' | 'mobilAnasayfaV2' | 'flashcardsEnabled' | 'reviewPromptKillSwitch';
+type BoolKey = 'showQuestionSource' | 'coachCikmisSinavKarti' | 'mobilAnasayfaV2' | 'flashcardsEnabled' | 'reviewPromptKillSwitch' | 'duelEnabled';
 const SETTINGS: { key: BoolKey; label: string; help: string }[] = [
   {
     key: 'reviewPromptKillSwitch',
@@ -39,6 +43,14 @@ const SETTINGS: { key: BoolKey; label: string; help: string }[] = [
     help:
       'Kapalıyken bilgi kartlarını yalnız admin ve beta hesapları görür; ders/konu odalarında kart ' +
       'satırı çizilmez (Doc 56). Yayında kart yoksa açmanın anlamı yok: önce panelden kart yayınlayın.',
+  },
+  {
+    key: 'duelEnabled',
+    label: 'Düello herkese açık',
+    help:
+      'Kapalıyken düelloyu yalnız admin ve beta hesapları görür (Doc 59). Düelloyu içeren mağaza sürümü ' +
+      '(2.1.0) yayılmadan açmayın: eski sürümdekiler düelloyu göremez, davet de alamaz. Açınca Çalış\'taki ' +
+      'kısayol ve Bugün\'deki Düello kartı ~1 dk içinde herkese görünür.',
   },
   {
     key: 'coachCikmisSinavKarti',
@@ -103,7 +115,26 @@ export default function SettingsPage() {
       )}
       {settings.data && (
         <Card className="mt-4">
-          <GunlukKartHakki value={settings.data.flashcardsFreeDailyLimit} busy={update.isPending} onSave={(n) => update.mutate({ flashcardsFreeDailyLimit: n })} />
+          <GunlukHak
+            title="Ücretsiz günlük kart hakkı"
+            unit="kart / gün"
+            help="Ücretsiz aday günde en çok bu kadar farklı bilgi kartı puanlayabilir; hak dolunca oynatıcı Premium teklifi gösterir (Doc 56 §3h). Premium sınırsız. 0 yazarsanız herkes sınırsız olur. Değişiklik yaklaşık bir dakikada yansır."
+            value={settings.data.flashcardsFreeDailyLimit}
+            busy={update.isPending}
+            onSave={(n) => update.mutate({ flashcardsFreeDailyLimit: n })}
+          />
+        </Card>
+      )}
+      {settings.data && (
+        <Card className="mt-4">
+          <GunlukHak
+            title="Ücretsiz günlük düello hakkı"
+            unit="maç / gün"
+            help="Ücretsiz aday günde en çok bu kadar maça girebilir (1'e 1 ve salon birlikte sayılır); hak dolunca Premium teklifi görür (Doc 59). Premium sınırsız. 0 yazarsanız herkes sınırsız olur. Varsayılan 5. Değişiklik yaklaşık bir dakikada yansır."
+            value={settings.data.duelFreeDailyLimit}
+            busy={update.isPending}
+            onSave={(n) => update.mutate({ duelFreeDailyLimit: n })}
+          />
         </Card>
       )}
       {update.error && <div className="mt-4"><ErrorBox error={update.error} /></div>}
@@ -132,19 +163,16 @@ export default function SettingsPage() {
   );
 }
 
-/** Ücretsiz günlük kart hakkı (Doc 56 §3h): sayı alanı + Kaydet; 0 = sınırsız. Premium bu sınırı görmez. */
-function GunlukKartHakki({ value, busy, onSave }: { value: number; busy: boolean; onSave: (n: number) => void }) {
+/** Günlük ücretsiz hak alanı (kart, düello…): sayı + Kaydet; 0 = sınırsız. Premium bu sınırı görmez. */
+function GunlukHak({ title, help, unit, value, busy, onSave }: { title: string; help: string; unit: string; value: number; busy: boolean; onSave: (n: number) => void }) {
   const [taslak, setTaslak] = useState(String(value));
   const n = Number(taslak);
-  const gecerli = Number.isInteger(n) && n >= 0 && n <= 1000;
+  const gecerli = taslak.trim() !== '' && Number.isInteger(n) && n >= 0 && n <= 1000;
   return (
     <div className="flex flex-wrap items-start justify-between gap-4">
       <div>
-        <div className="text-sm font-medium">Ücretsiz günlük kart hakkı</div>
-        <p className="mt-0.5 max-w-xl text-xs text-slate-500">
-          Ücretsiz aday günde en çok bu kadar farklı bilgi kartı puanlayabilir; hak dolunca oynatıcı Premium teklifi gösterir (Doc 56 §3h).
-          Premium sınırsız. 0 yazarsanız herkes sınırsız olur. Değişiklik yaklaşık bir dakikada yansır.
-        </p>
+        <div className="text-sm font-medium">{title}</div>
+        <p className="mt-0.5 max-w-xl text-xs text-slate-500">{help}</p>
       </div>
       <form
         className="flex items-center gap-2"
@@ -159,10 +187,10 @@ function GunlukKartHakki({ value, busy, onSave }: { value: number; busy: boolean
           max={1000}
           value={taslak}
           onChange={(e) => setTaslak(e.target.value)}
-          aria-label="Ücretsiz günlük kart hakkı"
+          aria-label={title}
           className="w-24 rounded-lg border border-slate-300 px-3 py-1.5 text-sm"
         />
-        <span className="text-xs text-slate-500">kart / gün</span>
+        <span className="text-xs text-slate-500">{unit}</span>
         <button type="submit" disabled={busy || !gecerli || n === value} className="rounded-lg bg-indigo-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-indigo-700 disabled:opacity-50">
           Kaydet
         </button>
