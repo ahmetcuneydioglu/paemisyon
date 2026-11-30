@@ -5,6 +5,7 @@ import type { PrismaService } from '../../infra/prisma/prisma.service';
 import { SETTING_KEYS, type SettingsService } from '../../infra/settings/settings.service';
 import type { AuthenticatedUser } from '../auth/auth.types';
 import {
+  DUEL_BOT_COUNTS_DAILY_DEFAULT,
   DUEL_ENABLED_DEFAULT,
   DUEL_FREE_DAILY_LIMIT_DEFAULT,
   DUEL_RULES,
@@ -41,6 +42,10 @@ export async function duelTeaser(
   const limit = user.isPremium
     ? 0
     : await settings.getInt(SETTING_KEYS.duelFreeDailyLimit, DUEL_FREE_DAILY_LIMIT_DEFAULT);
+  const botSayilir = await settings.getBool(
+    SETTING_KEYS.duelBotCountsDaily,
+    DUEL_BOT_COUNTS_DAILY_DEFAULT,
+  );
   const esik = new Date(now.getTime() - DUEL_RULES.onlineMs);
   const rows = await prisma.$queryRaw<
     {
@@ -58,9 +63,14 @@ export async function duelTeaser(
     SELECT me.preferred_module_id AS module_id,
            s.rating, (s.duels + s.rooms) AS played,
            (SELECT count(*)::int FROM duel_participants p JOIN duel_matches m ON m.id = p.match_id
-             WHERE p.user_id = me.id AND m.started_at >= ${gunBaslangici(now)}) AS used,
+             WHERE p.user_id = me.id AND m.started_at >= ${gunBaslangici(now)}
+               AND (${botSayilir} OR NOT EXISTS (
+                 SELECT 1 FROM duel_participants o JOIN duel_bots b ON b.user_id = o.user_id
+                 WHERE o.match_id = m.id))) AS used,
            (SELECT count(*)::int FROM users o
-             WHERE o.preferred_module_id = me.preferred_module_id AND o.id <> me.id
+             WHERE (o.preferred_module_id = me.preferred_module_id
+                    OR EXISTS (SELECT 1 FROM duel_bots b WHERE b.user_id = o.id AND b.enabled))
+               AND o.id <> me.id
                AND o.deleted_at IS NULL AND o.status = 'active' AND o.duel_discoverable
                AND o.duel_seen_at >= ${esik}
                AND NOT EXISTS (SELECT 1 FROM user_blocks b

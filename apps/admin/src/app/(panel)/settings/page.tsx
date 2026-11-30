@@ -18,9 +18,13 @@ type Settings = {
   duelEnabled: boolean;
   /** Ücretsiz adayın günlük maç hakkı (1'e 1 + salon); 0 = sınırsız, Premium hep sınırsız. */
   duelFreeDailyLimit: number;
+  /** Rakip bulunamayınca ev sahibi oyuncu devreye girsin mi (Doc 59 §14). */
+  duelBotsEnabled: boolean;
+  /** Bot maçı ücretsiz adayın günlük hakkından düşsün mü. */
+  duelBotCountsDaily: boolean;
 };
 
-type BoolKey = 'showQuestionSource' | 'coachCikmisSinavKarti' | 'mobilAnasayfaV2' | 'flashcardsEnabled' | 'reviewPromptKillSwitch' | 'duelEnabled';
+type BoolKey = 'showQuestionSource' | 'coachCikmisSinavKarti' | 'mobilAnasayfaV2' | 'flashcardsEnabled' | 'reviewPromptKillSwitch' | 'duelEnabled' | 'duelBotsEnabled' | 'duelBotCountsDaily';
 const SETTINGS: { key: BoolKey; label: string; help: string }[] = [
   {
     key: 'reviewPromptKillSwitch',
@@ -51,6 +55,21 @@ const SETTINGS: { key: BoolKey; label: string; help: string }[] = [
       'Kapalıyken düelloyu yalnız admin ve beta hesapları görür (Doc 59). Düelloyu içeren mağaza sürümü ' +
       '(2.1.0) yayılmadan açmayın: eski sürümdekiler düelloyu göremez, davet de alamaz. Açınca Çalış\'taki ' +
       'kısayol ve Bugün\'deki Düello kartı ~1 dk içinde herkese görünür.',
+  },
+  {
+    key: 'duelBotsEnabled',
+    label: 'Düello: ev sahibi oyuncular (bot)',
+    help:
+      'Açıkken hızlı eşleşmede 10 saniye içinde gerçek rakip çıkmazsa boştaki bir ev sahibi oyuncu rakip olur ' +
+      '(Doc 59 §14). İnsan her zaman önceliklidir. Botlar 07.00–01.00 arasında çevrimiçi görünür, daveti kabul ' +
+      'eder; sıralamada ve rozetlerde yer almaz. Kapatınca ~1 dk içinde çevrimdışı olurlar; süren maç biter.',
+  },
+  {
+    key: 'duelBotCountsDaily',
+    label: 'Düello: bot maçı günlük haktan düşsün',
+    help:
+      'Kapalıyken (varsayılan) ev sahibi oyuncuyla oynanan maç ücretsiz adayın günlük hakkını azaltmaz. ' +
+      'Açınca bot maçı da insan maçı gibi sayılır.',
   },
   {
     key: 'coachCikmisSinavKarti',

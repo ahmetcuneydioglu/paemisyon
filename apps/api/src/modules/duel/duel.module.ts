@@ -1,6 +1,8 @@
 import { Module } from '@nestjs/common';
 import { CoachModule } from '../coach/coach.module';
 import { NotificationsModule } from '../notifications/notifications.module';
+import { DuelBotRunnerService } from './duel-bot-runner.service';
+import { DuelBotService } from './duel-bot.service';
 import { DuelController } from './duel.controller';
 import { DuelEngineService } from './duel-engine.service';
 import { DuelQuestionsService } from './duel-questions.service';
@@ -18,6 +20,8 @@ import { DuelService } from './duel.service';
     DuelQuestionsService,
     DuelRealtimeService,
     DuelSweeperService,
+    DuelBotService,
+    DuelBotRunnerService,
   ],
   exports: [DuelEngineService],
 })

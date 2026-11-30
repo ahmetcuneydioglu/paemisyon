@@ -158,8 +158,19 @@ export class DuelEngineService {
     // Rozetler commit'ten SONRA: istatistik yazılmış olmalı. Hata maçı bozmaz; verme idempotent
     // olduğundan kaçan rozet bir sonraki maçta (ya da tur bitişinde) telafi edilir.
     if (justFinished && snapshot) {
+      // Ev sahibi oyuncuya rozet verilmez (Doc 59 §14).
+      const botlar = new Set(
+        (
+          await this.prisma.duelBot.findMany({
+            where: { userId: { in: snapshot.players.map((p) => p.userId) } },
+            select: { userId: true },
+          })
+        ).map((b) => b.userId),
+      );
       await Promise.all(
-        snapshot.players.map((p) => this.badges.checkAndAward(p.userId).catch(() => [])),
+        snapshot.players
+          .filter((p) => !botlar.has(p.userId))
+          .map((p) => this.badges.checkAndAward(p.userId).catch(() => [])),
       );
     }
     return result;
@@ -320,6 +331,16 @@ export class DuelEngineService {
       ).map((r) => [r.userId, r._count._all]),
     );
     const satir = new Map(oyuncular.map((p) => [p.userId, p]));
+    // Ev sahibi oyuncu (Doc 59 §14): XP olayı SIFIR yazılır — rütbeye ve genel liderliğe girmez.
+    // Olay yine yazılır: "ödül bir kez" kapısı (tekil anahtar) herkes için aynı kalır.
+    const botlar = new Set(
+      (
+        await tx.duelBot.findMany({
+          where: { userId: { in: oyuncular.map((p) => p.userId) } },
+          select: { userId: true },
+        })
+      ).map((b) => b.userId),
+    );
     const kaynak = match.kind === 'duel' ? 'duel' : 'room';
 
     for (const me of sirali) {
@@ -346,7 +367,14 @@ export class DuelEngineService {
       }
 
       const yazilan = await tx.xpEvent.createMany({
-        data: [{ userId: me.userId, source: kaynak, sourceId: match.id, amount: xp }],
+        data: [
+          {
+            userId: me.userId,
+            source: kaynak,
+            sourceId: match.id,
+            amount: botlar.has(me.userId) ? 0 : xp,
+          },
+        ],
         skipDuplicates: true,
       });
       await tx.duelParticipant.update({

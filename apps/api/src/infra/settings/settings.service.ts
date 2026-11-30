@@ -47,6 +47,10 @@ export const SETTING_KEYS = {
   /// Ücretsiz adayın günde başlatabileceği/katılabileceği en çok maç; varsayılan 5.
   /// 0 = sınırsız. Premium her zaman sınırsız.
   duelFreeDailyLimit: 'duel.free_daily_limit',
+  /// Ev sahibi oyuncular (Doc 59 §14): rakip bulunamayınca bot devreye girsin mi? Varsayılan KAPALI.
+  duelBotsEnabled: 'duel.bots_enabled',
+  /// Bot maçı ücretsiz adayın günlük hakkından düşsün mü? Varsayılan: düşmez.
+  duelBotCountsDaily: 'duel.bot_counts_daily',
 } as const;
 
 /**

@@ -290,3 +290,35 @@ vardı ama uygulamada hiçbir yerde gösterilmiyordu.
   "Aday" olur). İkisi de denetim günlüğüne yazılır ve ilgili açık ad şikâyetlerini kapatır.
 - Migration `20261130000000_duello_sikayet`: yalnız yeni tablo (RLS açık, politika yok); mevcut
   tablolara ve enum'lara dokunmaz. e2e 214 kontrol.
+
+## 14. Ev sahibi oyuncular (30 Kas 2026, kullanıcı kararı)
+
+Neden: yayının ilk günlerinde arayan aday çoğu zaman rakip bulamaz ("45 saniyede kimse çıkmadı").
+İlk deneyen kişinin karşısına biri çıksın diye sunucuda yaşayan oyuncular eklendi. Mobil sürüm
+gerektirmez: istemci botu sıradan bir rakip olarak görür.
+
+- **Kimlik**: `duel_bots` satırı olan `users` kaydı (Supabase Auth kaydı yok, giriş yapamaz, sınava
+  bağlı değil). Gerçek ad taşır; e-posta kişi kaydı `suppressed` açılır. Ekleme/açma-kapama:
+  `scripts/duel-bot-ekle.ts`.
+- **İnsan öncelikli eşleşme**: kuyrukta 10 sn bekleyen adaya boştaki bir bot rakip olur
+  (`DuelBotService.tryMatch`, kuyruk kilidi altında). Bot aynı anda tek maç oynar; hepsi meşgulse
+  arama olağan akışında sürer. Aynı adaya en uzun süredir oynamadığı bot çıkar.
+- **Oyun**: bot motorun gözünde sıradan oyuncudur (`engine.create` / `engine.answer`). Cevap süresi
+  6–22 sn, aday cevapladıysa en geç 1,5–5 sn sonra; doğruluk `skill` yüzdesi, rakibin lig puanına
+  göre %40–85 arasında kayar. Kararlar (maç, soru, bot) özetinden türer: saklanan plan yok
+  (`duel-bot.logic.ts`).
+- **Görünürlük**: 07.00–01.00 (TR) arasında çevrimiçi listesinde ve "N aday çevrimiçi" sayısında
+  yer alır; 1'e 1 daveti 3–7 sn içinde kabul eder (maç gönderenin sınavında kurulur), maçtayken ve
+  salon davetinde reddeder. Arkadaşlık isteğine cevap vermez. Salona girmez.
+- **Ayrıştığı yerler**: XP olayı 0 yazılır (rütbe ve genel liderlik dışı), rozet verilmez, düello
+  sıralamasında ve "Haftanın Lideri"nde görünmez. Lig puanı iki taraf için de olağan işler.
+- **Günlük hak**: bot maçı ücretsiz adayın hakkından düşmez (`duel.bot_counts_daily` kapalı).
+  Sonucu: gerçek rakip yokken ücretsiz aday bota karşı sınırsız oynar; "sınırsız düello" premium
+  değeri azalırsa bu anahtar açılır.
+- **Zamanlayıcı** (`DuelBotRunnerService`, yalnız canlı sunucu): bot maçtayken 2 sn'de bir, boşta
+  10 sn'de bir tek hafif sorgu.
+- **Ayarlar** (panel › Ayarlar): `duel.bots_enabled` (varsayılan kapalı), `duel.bot_counts_daily`.
+- Migration `20261201000000_duello_bot`: yalnız yeni tablo (RLS açık, politika yok). e2e 242 kontrol,
+  saf mantık 7 birim testi; simülatörde bota karşı maç ve rövanş daveti oynandı.
+- Bilinen sınır: davet kabulünde maç, kişisel Realtime kanalı kapalıysa merkez yoklamasıyla (en çok
+  30 sn) açılır; bu insan rakipte de böyledir.

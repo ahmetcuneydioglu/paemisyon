@@ -31,7 +31,12 @@ import { AdminUsersService } from './users/admin-users.service';
 import { AdminLawArticlesService } from './law-articles/admin-law-articles.service';
 import { AuditService } from './audit.service';
 import { SETTING_KEYS, SettingsService } from '../../infra/settings/settings.service';
-import { DUEL_ENABLED_DEFAULT, DUEL_FREE_DAILY_LIMIT_DEFAULT } from '../duel/duel.config';
+import {
+  DUEL_BOT_COUNTS_DAILY_DEFAULT,
+  DUEL_BOTS_ENABLED_DEFAULT,
+  DUEL_ENABLED_DEFAULT,
+  DUEL_FREE_DAILY_LIMIT_DEFAULT,
+} from '../duel/duel.config';
 import { ReviewPromptService } from '../review-prompt/review-prompt.service';
 import { ReportsService } from '../reports/reports.service';
 import { UpsertQuestionDto } from './dto/upsert-question.dto';
@@ -114,6 +119,15 @@ export class AdminController {
         SETTING_KEYS.duelFreeDailyLimit,
         DUEL_FREE_DAILY_LIMIT_DEFAULT,
       ),
+      // Doc 59 §14: ev sahibi oyuncular (rakip bulunamayınca bot) ve bot maçının günlük hakka etkisi.
+      duelBotsEnabled: await this.settings.getBool(
+        SETTING_KEYS.duelBotsEnabled,
+        DUEL_BOTS_ENABLED_DEFAULT,
+      ),
+      duelBotCountsDaily: await this.settings.getBool(
+        SETTING_KEYS.duelBotCountsDaily,
+        DUEL_BOT_COUNTS_DAILY_DEFAULT,
+      ),
     };
   }
 
@@ -133,6 +147,8 @@ export class AdminController {
   ///                             görür. Düelloyu içeren mağaza sürümü (2.1.0) yayılmadan AÇMA.
   ///   duelFreeDailyLimit      — ücretsiz adayın günlük maç hakkı (1'e 1 + salon);
   ///                             0 = sınırsız, Premium hep sınırsız.
+  ///   duelBotsEnabled         — rakip bulunamayınca ev sahibi oyuncu devreye girsin (Doc 59 §14).
+  ///   duelBotCountsDaily      — bot maçı ücretsiz adayın günlük hakkından düşsün.
   @Patch('settings')
   @Roles('admin')
   async updateSettings(
@@ -147,6 +163,8 @@ export class AdminController {
       reviewPromptKillSwitch?: boolean;
       duelEnabled?: boolean;
       duelFreeDailyLimit?: number;
+      duelBotsEnabled?: boolean;
+      duelBotCountsDaily?: boolean;
     },
   ) {
     if (body.duelFreeDailyLimit !== undefined) {
@@ -171,6 +189,8 @@ export class AdminController {
       [SETTING_KEYS.flashcardsEnabled, body.flashcardsEnabled],
       [SETTING_KEYS.reviewPromptKillSwitch, body.reviewPromptKillSwitch],
       [SETTING_KEYS.duelEnabled, body.duelEnabled],
+      [SETTING_KEYS.duelBotsEnabled, body.duelBotsEnabled],
+      [SETTING_KEYS.duelBotCountsDaily, body.duelBotCountsDaily],
     ];
     for (const [key, value] of degisenler) {
       if (typeof value !== 'boolean') continue;

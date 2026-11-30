@@ -17,11 +17,13 @@ import { NotificationsService } from '../notifications/notifications.service';
 import { SETTING_KEYS, SettingsService } from '../../infra/settings/settings.service';
 import type { AuthenticatedUser } from '../auth/auth.types';
 import {
+  DUEL_BOT_COUNTS_DAILY_DEFAULT,
   DUEL_ENABLED_DEFAULT,
   DUEL_FREE_DAILY_LIMIT_DEFAULT,
   DUEL_RULES,
   duelAcik,
 } from './duel.config';
+import { DuelBotService } from './duel-bot.service';
 import { DuelEngineService } from './duel-engine.service';
 import { DuelQuestionsService, type DuelScope } from './duel-questions.service';
 import { codeFromBytes, normalizeCode } from './duel.logic';
@@ -44,6 +46,7 @@ export class DuelService {
     private readonly engine: DuelEngineService,
     private readonly questions: DuelQuestionsService,
     private readonly notifications: NotificationsService,
+    private readonly bots: DuelBotService,
   ) {}
 
   // ── Yetki ────────────────────────────────────────────────────────────────
@@ -68,8 +71,20 @@ export class DuelService {
     const limit = user.isPremium
       ? 0
       : await this.settings.getInt(SETTING_KEYS.duelFreeDailyLimit, DUEL_FREE_DAILY_LIMIT_DEFAULT);
+    // Ev sahibi oyuncuyla oynanan maç haktan düşmez (ayar kapalıyken): aday bot olduğunu bilmediği
+    // rakibe sınırlı hakkını harcamaz.
+    const botSayilir = await this.settings.getBool(
+      SETTING_KEYS.duelBotCountsDaily,
+      DUEL_BOT_COUNTS_DAILY_DEFAULT,
+    );
     const used = await this.prisma.duelParticipant.count({
-      where: { userId: user.id, match: { startedAt: { gte: gunBaslangici(now) } } },
+      where: {
+        userId: user.id,
+        match: {
+          startedAt: { gte: gunBaslangici(now) },
+          ...(botSayilir ? {} : { participants: { none: { user: { duelBot: { isNot: null } } } } }),
+        },
+      },
     });
     // limit 0 = sınırsız (premium ya da panelden kapatılmış sınır)
     return { limit, used, remaining: limit === 0 ? null : Math.max(0, limit - used) };
@@ -308,6 +323,10 @@ export class DuelService {
       where: { userId: user.id },
       data: { expiresAt: new Date(now.getTime() + DUEL_RULES.queue.heartbeatMs * 2) },
     });
+    // İnsan rakip çıkmadı: bekleme eşiği dolduysa ev sahibi oyuncu devreye girer (Doc 59 §14).
+    // Bot yolu bozulursa arama olağan akışında sürer; aday bunu görmez.
+    const botMac = await this.bots.tryMatch(q, now).catch(() => null);
+    if (botMac) return { status: 'matched' as const, matchId: botMac };
     return {
       status: 'searching' as const,
       since: q.enqueuedAt.toISOString(),
@@ -435,11 +454,14 @@ export class DuelService {
 
     const hedef = await this.prisma.user.findFirst({
       where: { id: toUserId, deletedAt: null, status: 'active' },
-      select: { preferredModuleId: true, duelSeenAt: true },
+      select: { preferredModuleId: true, duelSeenAt: true, duelBot: { select: { enabled: true } } },
     });
     // Engel, başka sınav, düellosu olmayan sürüm ve olmayan kullanıcı aynı cevabı alır.
     const ulasilamaz = new ForbiddenException('Bu kişiye şu an davet gönderilemiyor.');
-    if (!hedef || hedef.preferredModuleId !== moduleId || !hedef.duelSeenAt) throw ulasilamaz;
+    // Ev sahibi oyuncu sınava bağlı değildir: her sınavın adayı davet edebilir.
+    const bot = hedef?.duelBot?.enabled === true;
+    if (!hedef || (!bot && hedef.preferredModuleId !== moduleId) || !hedef.duelSeenAt)
+      throw ulasilamaz;
     const cevrimici = hedef.duelSeenAt >= this.onlineSince(now);
     if (await this.engine.blocked(this.prisma, user.id, toUserId)) throw ulasilamaz;
 
@@ -470,8 +492,12 @@ export class DuelService {
       if (tekilIhlal(err)) throw new ConflictException('Bu kişiye bekleyen bir davetin var.');
       throw err;
     }
-    await this.engine.notifyUsers([toUserId], 'invite', { invitationId: davet.id });
-    if (!cevrimici) await this.invitePush(user.id, toUserId, davet.id, false);
+    if (bot) {
+      this.bots.noteInvite(now); // cevabı zamanlayıcı verir; bildirim gönderilmez
+    } else {
+      await this.engine.notifyUsers([toUserId], 'invite', { invitationId: davet.id });
+      if (!cevrimici) await this.invitePush(user.id, toUserId, davet.id, false);
+    }
     return { id: davet.id, expiresAt: davet.expiresAt.toISOString() };
   }
 
@@ -508,6 +534,42 @@ export class DuelService {
         'Bu davet artık geçerli değil: düello yalnız aynı sınava hazırlanan adaylar arasında oynanır.',
       );
     }
+    return this.acceptDuel(on, user.id, moduleId, now);
+  }
+
+  /**
+   * Ev sahibi oyuncunun davet cevabı (Doc 59 §14); zamanlayıcı çağırır. Bot sınava bağlı
+   * olmadığından maç daveti GÖNDERENİN sınavında kurulur; hak ve bayrak denetimi bota uygulanmaz.
+   */
+  async respondAsBot(botId: string, invitationId: string, accept: boolean) {
+    const now = new Date();
+    const on = await this.prisma.duelInvitation.findUnique({ where: { id: invitationId } });
+    if (!on || on.toUserId !== botId) throw new NotFoundException('Davet bulunamadı.');
+    const gonderen = accept
+      ? await this.prisma.user.findFirst({
+          where: { id: on.fromUserId, deletedAt: null, status: 'active' },
+          select: { preferredModuleId: true },
+        })
+      : null;
+    if (!accept || on.matchId || !gonderen?.preferredModuleId) {
+      await this.prisma.duelInvitation.updateMany({
+        where: { id: invitationId, status: 'pending' },
+        data: { status: 'declined', respondedAt: now },
+      });
+      await this.engine.notifyUsers([on.fromUserId], 'invite_declined', { invitationId });
+      return { status: 'declined' as const };
+    }
+    await this.prisma.user.update({ where: { id: botId }, data: { duelSeenAt: now } });
+    return this.acceptDuel(on, botId, gonderen.preferredModuleId, now);
+  }
+
+  /** 1'e 1 davetin kabulü: maç iki oyuncuyla geri sayımda kurulur. Yetki ÇAĞIRANDA denetlenir. */
+  private async acceptDuel(
+    on: { id: string; fromUserId: string; scopeKind: string; scopeId: string | null },
+    accepterId: string,
+    moduleId: string,
+    now: Date,
+  ) {
     const scope = this.parseScope(on.scopeKind, on.scopeId);
     const sorular = await this.questions.pick(moduleId, scope, DUEL_RULES.duel.questionCount);
 
@@ -517,12 +579,12 @@ export class DuelService {
         // Satır kilidi: aynı davete iki "kabul" isteği sıraya girer, ikincisi pending bulamaz.
         const kilitli = await tx.$queryRaw<{ status: string; expires_at: Date }[]>`
           SELECT status::text, expires_at FROM duel_invitations
-          WHERE id = ${invitationId}::uuid FOR UPDATE`;
+          WHERE id = ${on.id}::uuid FOR UPDATE`;
         if (kilitli[0]?.status !== 'pending')
           throw new ConflictException('Bu davet artık geçerli değil.');
         if (kilitli[0].expires_at <= now) {
           await tx.duelInvitation.update({
-            where: { id: invitationId },
+            where: { id: on.id },
             data: { status: 'expired' },
           });
           return '';
@@ -536,13 +598,13 @@ export class DuelService {
             questions: sorular,
             secondsPerQuestion: DUEL_RULES.duel.secondsPerQuestion,
             maxPlayers: DUEL_RULES.duel.players,
-            playerIds: [on.fromUserId, user.id],
+            playerIds: [on.fromUserId, accepterId],
             startNow: true,
           },
           now,
         );
         await tx.duelInvitation.update({
-          where: { id: invitationId },
+          where: { id: on.id },
           data: { status: 'accepted', respondedAt: now, matchId: match.id },
         });
         return match.id;
@@ -556,7 +618,10 @@ export class DuelService {
       throw err;
     }
     if (!matchId) throw new ConflictException('Davetin süresi doldu.');
-    await this.engine.notifyUsers([on.fromUserId, user.id], 'matched', { matchId, invitationId });
+    await this.engine.notifyUsers([on.fromUserId, accepterId], 'matched', {
+      matchId,
+      invitationId: on.id,
+    });
     return { status: 'accepted' as const, matchId };
   }
 
@@ -1000,11 +1065,14 @@ export class DuelService {
       id: { not: user.id },
       deletedAt: null,
       status: 'active',
-      preferredModuleId: moduleId,
       // Düello ekranını hiç açmamış kullanıcı (eski sürüm) listelenmez: daveti göremez.
       duelSeenAt: { not: null },
-      // "Bulunabileyim" kapalıysa yalnız arkadaşları görür.
-      OR: [{ duelDiscoverable: true }, { id: { in: arkadaslar } }],
+      AND: [
+        // Aynı sınavın adayları; ev sahibi oyuncu sınava bağlı değildir (Doc 59 §14).
+        { OR: [{ preferredModuleId: moduleId }, { duelBot: { enabled: true } }] },
+        // "Bulunabileyim" kapalıysa yalnız arkadaşları görür.
+        { OR: [{ duelDiscoverable: true }, { id: { in: arkadaslar } }] },
+      ],
       blocksGiven: { none: { blockedId: user.id } },
       blocksReceived: { none: { blockerId: user.id } },
     };
@@ -1398,6 +1466,7 @@ export class DuelService {
                (s.wins + s.room_wins) AS wins, (s.duels + s.rooms) AS played
         FROM duel_stats s JOIN users u ON u.id = s.user_id AND u.deleted_at IS NULL
         WHERE s.duels + s.rooms > 0
+          AND NOT EXISTS (SELECT 1 FROM duel_bots b WHERE b.user_id = s.user_id)
         ORDER BY s.rating DESC, wins DESC, played ASC, s.user_id LIMIT 500`);
     } else {
       const from =
@@ -1414,6 +1483,7 @@ export class DuelService {
              AND m.phase = 'finished' AND m.finished_at >= ${from}
         JOIN users u ON u.id = p.user_id AND u.deleted_at IS NULL
         WHERE p.kicked_at IS NULL
+          AND NOT EXISTS (SELECT 1 FROM duel_bots b WHERE b.user_id = p.user_id)
         GROUP BY p.user_id, u.display_name, u.avatar_url
         ORDER BY points DESC, wins DESC, played ASC, p.user_id LIMIT 500`);
     }

@@ -53,6 +53,22 @@ export const DUEL_RULES = {
    * çıkarken tavan 650'ye çıkarılmadı). Dar konuda kısa soru yetmezse `ceilingChars`'a kadar gevşer
    * (maç kurulamamaktansa biraz uzun soru). Tek şıkkı `maxOptionChars`'ı aşan soru hiç girmez.
    */
+  /**
+   * Ev sahibi oyuncu (Doc 59 §14). İNSAN ÖNCELİKLİDİR: arayan önce gerçek rakip bekler; `afterMs`
+   * içinde kimse çıkmazsa boştaki bir bot rakip olur. `awake`: botların çevrimiçi olduğu saatler (TR,
+   * [from, to) — gece yarısını aşar). Cevap süresi ve doğruluk `duel-bot.logic.ts`'te bu sayılardan türer.
+   */
+  bot: {
+    afterMs: 10_000,
+    awake: { fromHour: 7, toHour: 1 },
+    /** Soruya cevap süresi aralığı; rakip cevapladıysa en geç `afterOpponentMs` aralığı kadar sonra. */
+    answerMs: { min: 6_000, max: 22_000 },
+    afterOpponentMs: { min: 1_500, max: 5_000 },
+    /** Doğruluk yüzdesi: taban `duel_bots.skill`; rakibin lig puanı başlangıcın her 20 üstü için +1. */
+    skill: { min: 40, max: 85, ratingPerPoint: 20 },
+    /** Davete cevap gecikmesi. */
+    inviteReplyMs: { min: 3_000, max: 7_000 },
+  },
   question: {
     charsBySeconds: { 15: 350, 20: 450, 30: 450 } as Readonly<Record<number, number>>,
     ceilingChars: 650,
@@ -73,6 +89,10 @@ export function duelMaxQuestionChars(seconds: number): number {
 
 export const DUEL_FREE_DAILY_LIMIT_DEFAULT = 5;
 export const DUEL_ENABLED_DEFAULT = false;
+/** Ev sahibi oyuncular kapalı başlar; panelden açılır (Ayarlar › Düello). */
+export const DUEL_BOTS_ENABLED_DEFAULT = false;
+/** Bot maçı ücretsiz adayın günlük hakkından düşer mi? Varsayılan: düşmez. */
+export const DUEL_BOT_COUNTS_DAILY_DEFAULT = false;
 
 /** Bayrak kapalıyken yalnız admin ve beta rolleri görür (bilgi kartlarıyla aynı kalıp). */
 export function duelAcik(anahtar: boolean, roles: readonly string[]): boolean {

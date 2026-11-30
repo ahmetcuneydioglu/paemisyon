@@ -200,6 +200,7 @@ model User {
 
   authIdentities       AuthIdentity[]
   roles                UserRole[]
+  duelBot              DuelBot?
   entitlement          Entitlement?
   subscriptions        Subscription[]
   dailyUsage           DailyUsage[]
@@ -3274,6 +3275,22 @@ model DuelReport {
   @@index([targetUserId])
   @@index([matchId])
   @@map("duel_reports")
+}
+
+/// Ev sahibi oyuncu (Doc 59 §14): rakip bulunamayınca devreye giren SUNUCU oyuncusu. Satırı olan
+/// kullanıcı bottur; maçta sıradan bir oyuncu gibi yer alır (motor ayrım yapmaz), ama sıralamada,
+/// "Haftanın Lideri"nde ve rozetlerde görünmez, XP yazmaz. Sınava bağlı değildir: her sınavın
+/// adayına rakip olur.
+model DuelBot {
+  userId    String   @id @map("user_id") @db.Uuid
+  enabled   Boolean  @default(true)
+  /// Eşit güçte rakibe karşı doğru cevap yüzdesi; rakibin lig puanına göre kayar (duel-bot.logic).
+  skill     Int      @default(60)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("duel_bots")
 }
 
 model UserBlock {

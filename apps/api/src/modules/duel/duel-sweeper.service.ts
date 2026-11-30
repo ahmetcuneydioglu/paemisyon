@@ -63,6 +63,7 @@ export class DuelSweeperService {
            AND m.finished_at >= ${baslangic} AND m.finished_at < ${bitis}
       JOIN users u ON u.id = p.user_id AND u.deleted_at IS NULL
       WHERE p.kicked_at IS NULL
+        AND NOT EXISTS (SELECT 1 FROM duel_bots b WHERE b.user_id = p.user_id)
       GROUP BY p.user_id
       HAVING COUNT(*) >= 3 AND COALESCE(SUM(p.rating_delta), 0) > 0
       ORDER BY COALESCE(SUM(p.rating_delta), 0) DESC,

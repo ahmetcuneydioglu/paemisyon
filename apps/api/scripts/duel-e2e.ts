@@ -17,6 +17,9 @@ import type { AuthenticatedUser } from '../src/modules/auth/auth.types';
 import { BadgeService } from '../src/modules/coach/badge.service';
 import { rankScore } from '../src/modules/coach/rank.logic';
 import { DUEL_RULES } from '../src/modules/duel/duel.config';
+import { DuelBotRunnerService } from '../src/modules/duel/duel-bot-runner.service';
+import { DuelBotService } from '../src/modules/duel/duel-bot.service';
+import { duelTeaser } from '../src/modules/duel/duel-teaser';
 import { DuelEngineService } from '../src/modules/duel/duel-engine.service';
 import { DuelQuestionsService } from '../src/modules/duel/duel-questions.service';
 import type { DuelBroadcast } from '../src/modules/duel/duel-realtime.service';
@@ -47,7 +50,10 @@ const bildirimler: {
 const notifications = {
   enqueue: async (i: (typeof bildirimler)[number]) => void bildirimler.push(i),
 };
-const duel = new DuelService(prisma, settings, engine, questions, notifications as never);
+process.env.DUEL_BOT_ALWAYS_AWAKE = '1'; // saat penceresi saf mantık testinde sınanır
+const bots = new DuelBotService(prisma, settings, engine, questions);
+const duel = new DuelService(prisma, settings, engine, questions, notifications as never, bots);
+const botRunner = new DuelBotRunnerService(bots, duel);
 const sweeper = new DuelSweeperService(prisma, engine);
 const adminDuel = new AdminDuelService(prisma, { log: async () => undefined } as never);
 
@@ -1346,6 +1352,179 @@ async function main() {
     await engine.leave(lobi.matchId, giren.id).catch(() => undefined);
   }
 
+  console.log('\n   Ev sahibi oyuncu (§14)');
+  {
+    const botEkle = async (ad: string, skill = 60) => {
+      const u = await prisma.user.create({
+        data: { email: `${randomUUID()}@bot.local`, displayName: ad },
+      });
+      await prisma.duelBot.create({ data: { userId: u.id, skill } });
+      return u.id;
+    };
+    const kuyruguEskit = (userId: string, ms: number) =>
+      prisma.$executeRaw`
+        UPDATE duel_queue SET enqueued_at = enqueued_at - make_interval(secs => ${ms / 1000})
+        WHERE user_id = ${userId}::uuid`;
+    // Yeniden koşturmada önceki turun artıkları sonucu etkilemesin.
+    await settings.set(SETTING_KEYS.duelBotsEnabled, 'false');
+    await prisma.duelBot.updateMany({ data: { enabled: false } });
+    await prisma.duelQueue.deleteMany({});
+    const botId = await botEkle('Zeynep Yıldız');
+    const a = await kullanici('Deniz Aksoy');
+
+    // Anahtar kapalı: bot hiç devreye girmez, çevrimiçi de görünmez.
+    await duel.enqueue(a);
+    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs + 1_000);
+    ok((await duel.queueStatus(a)).status === 'searching', 'anahtar kapalıyken bot eşleşmez');
+    await botRunner.run(new Date(), true);
+    ok(
+      (await prisma.user.findUniqueOrThrow({ where: { id: botId } })).duelSeenAt === null,
+      'anahtar kapalıyken bot çevrimiçi görünmez',
+    );
+    await duel.cancelQueue(a);
+
+    await settings.set(SETTING_KEYS.duelBotsEnabled, 'true');
+    await botRunner.run(new Date(), true);
+    const oteki = await kullanici('Öteki Sınav', digerModuleId);
+    const liste = await duel.players(oteki);
+    ok(
+      liste.items.some((p) => p.userId === botId && p.online && p.name === 'Zeynep Y.'),
+      'bot her sınavın adayına çevrimiçi görünür (ad kısaltılmış)',
+    );
+    ok(
+      ((await duelTeaser(prisma, settings, oteki))?.onlineCount ?? 0) >= 1,
+      'Bugün kartındaki çevrimiçi sayısına girer',
+    );
+
+    // İnsan önceliklidir: eşik dolmadan bot gelmez.
+    await duel.enqueue(a);
+    ok((await duel.queueStatus(a)).status === 'searching', 'ilk saniyelerde insan beklenir');
+    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs + 1_000);
+    const es = await duel.queueStatus(a);
+    ok(es.status === 'matched', 'eşik dolunca bot rakip olur');
+    const matchId = es.status === 'matched' ? es.matchId : '';
+    const oyuncular = await prisma.duelParticipant.findMany({ where: { matchId } });
+    ok(
+      oyuncular.length === 2 && oyuncular.some((p) => p.userId === botId),
+      'maç bot ve adayla kuruldu',
+    );
+    ok((await prisma.duelQueue.count({ where: { userId: a.id } })) === 0, 'kuyruk kaydı kapandı');
+
+    // Tek bot meşgulken ikinci aday olağan aramada kalır.
+    const b = await kullanici('Emre Şahin');
+    await duel.enqueue(b);
+    await kuyruguEskit(b.id, DUEL_RULES.bot.afterMs + 1_000);
+    ok((await duel.queueStatus(b)).status === 'searching', 'meşgul bot ikinci maça girmez');
+    await duel.cancelQueue(b);
+
+    // Maç: bot her soruya kendi vaktinde cevap verir; aday cevaplayınca en geç tepki süresinde.
+    await geriSar(matchId, DUEL_RULES.countdownMs + 50);
+    let botCevap = 0;
+    for (let i = 0; i < DUEL_RULES.duel.questionCount; i++) {
+      await engine.state(matchId, a.id);
+      if (i === 0) {
+        const erken = await botRunner.run(new Date(), false);
+        ok(erken.answers === 0, 'bot soruyu açılır açılmaz cevaplamaz');
+      }
+      await duel.answer(a, matchId, i, (await dogruSik(matchId, i)).dogru);
+      // Saat ileri: maçın damgalarıyla birlikte adayın cevap anı da geriye çekilir.
+      await geriSar(matchId, DUEL_RULES.bot.afterOpponentMs.max + 100);
+      await prisma.$executeRaw`
+        UPDATE duel_answers SET answered_at = answered_at - make_interval(secs => ${(DUEL_RULES.bot.afterOpponentMs.max + 100) / 1000})
+        WHERE match_id = ${matchId}::uuid AND index = ${i}`;
+      botCevap += (await botRunner.run(new Date(), false)).answers;
+      await geriSar(matchId, DUEL_RULES.revealMs + 50);
+    }
+    const son = await engine.state(matchId, a.id);
+    ok(botCevap === DUEL_RULES.duel.questionCount, 'bot on sorunun onunu da cevapladı');
+    ok(son.phase === 'finished', 'maç bitti');
+    const botSatir = await prisma.duelParticipant.findUniqueOrThrow({
+      where: { matchId_userId: { matchId, userId: botId } },
+    });
+    ok(
+      botSatir.correctCount + botSatir.wrongCount === DUEL_RULES.duel.questionCount &&
+        botSatir.correctCount < DUEL_RULES.duel.questionCount,
+      'bot bir kısmını doğru, bir kısmını yanlış yaptı',
+    );
+    const xp = await prisma.xpEvent.findMany({ where: { sourceId: matchId } });
+    ok(
+      xp.find((e) => e.userId === botId)?.amount === 0 &&
+        (xp.find((e) => e.userId === a.id)?.amount ?? 0) > 0,
+      'bota XP yazılmaz, aday XP alır',
+    );
+    const botStat = await prisma.duelStats.findUniqueOrThrow({ where: { userId: botId } });
+    const aStat = await prisma.duelStats.findUniqueOrThrow({ where: { userId: a.id } });
+    ok(
+      botStat.duels === 1 && aStat.duels === 1 && aStat.rating !== DUEL_RULES.rating.start,
+      'lig puanı ve istatistik iki taraf için de işlendi',
+    );
+    ok((await prisma.userBadge.count({ where: { userId: botId } })) === 0, 'bota rozet verilmez');
+    for (const donem of ['all', 'week', 'month'] as const) {
+      const lb = await duel.leaderboard(a, donem);
+      ok(
+        !lb.top.some((r) => r.userId === botId) && lb.me?.userId === a.id,
+        `sıralamada (${donem}) bot yok, aday var`,
+      );
+    }
+    ok(
+      (await sweeper.awardWeeklyLeaders(new Date(Date.now() + 8 * 86_400_000))) >= 0,
+      'haftalık lider sorgusu çalışır',
+    );
+    ok(
+      (await prisma.userBadge.count({ where: { userId: botId, badgeKey: 'duel_weekly' } })) === 0,
+      'bot haftanın lideri olmaz',
+    );
+
+    // Günlük hak: bot maçı varsayılan olarak düşmez; ayar açılınca düşer.
+    await settings.set(SETTING_KEYS.duelFreeDailyLimit, '5');
+    ok((await duel.hub(a)).daily.remaining === 5, 'bot maçı günlük haktan düşmez');
+    await settings.set(SETTING_KEYS.duelBotCountsDaily, 'true');
+    ok((await duel.hub(a)).daily.remaining === 4, 'ayar açıkken bot maçı haktan düşer');
+    await settings.set(SETTING_KEYS.duelBotCountsDaily, 'false');
+    await settings.set(SETTING_KEYS.duelFreeDailyLimit, '0');
+
+    // Davet: bot birkaç saniye sonra kabul eder; maç daveti gönderenin sınavında kurulur.
+    const davetci = await kullanici('Davet Eden');
+    const d = await duel.invite(davetci, botId);
+    ok((await botRunner.run(new Date(), false)).invites === 0, 'davete anında cevap vermez');
+    await prisma.$executeRaw`
+      UPDATE duel_invitations SET created_at = created_at - interval '8 seconds' WHERE id = ${d.id}::uuid`;
+    await botRunner.run(new Date(), false);
+    const davet = await prisma.duelInvitation.findUniqueOrThrow({ where: { id: d.id } });
+    const davetMac = davet.matchId
+      ? await prisma.duelMatch.findUnique({ where: { id: davet.matchId } })
+      : null;
+    ok(
+      davet.status === 'accepted' && davetMac?.moduleId === moduleId,
+      'bot daveti kabul eder; maç gönderenin sınavında',
+    );
+    ok(!bildirimler.some((x) => x.userId === botId), 'bota bildirim kuyruklanmaz');
+    // Bot maçtayken gelen davet reddedilir.
+    const d2 = await duel.invite(a, botId);
+    await prisma.$executeRaw`
+      UPDATE duel_invitations SET created_at = created_at - interval '8 seconds' WHERE id = ${d2.id}::uuid`;
+    await botRunner.run(new Date(), false);
+    ok(
+      (await prisma.duelInvitation.findUniqueOrThrow({ where: { id: d2.id } })).status ===
+        'declined',
+      'maçtaki bot daveti reddeder',
+    );
+    await engine.leave(davetMac!.id, davetci.id);
+
+    // İki aday aynı anda ararken bot araya girmez: insanlar birbirini bulur.
+    const [h1, h2] = await Promise.all([kullanici('İnsan Bir'), kullanici('İnsan İki')]);
+    await duel.enqueue(h1);
+    const r2 = await duel.enqueue(h2);
+    const m2 = r2.status === 'matched' ? r2.matchId : '';
+    ok(
+      !!m2 && (await prisma.duelParticipant.count({ where: { matchId: m2, userId: botId } })) === 0,
+      'iki insan varken bot maça girmez',
+    );
+    await engine.leave(m2, h1.id);
+    await settings.set(SETTING_KEYS.duelBotsEnabled, 'false');
+    await prisma.duelBot.updateMany({ data: { enabled: false } });
+  }
+
   console.log('\n   Veritabanı kısıtları');
   {
     const rls = await prisma.$queryRaw<{ relname: string; relrowsecurity: boolean }[]>`
@@ -1353,8 +1532,8 @@ async function main() {
       WHERE relnamespace = 'public'::regnamespace AND relkind = 'r'
         AND (relname LIKE 'duel_%' OR relname IN ('xp_events', 'friendships', 'user_blocks'))`;
     ok(
-      rls.length === 11 && rls.every((r) => r.relrowsecurity),
-      'on bir yeni tablonun hepsinde RLS açık',
+      rls.length === 12 && rls.every((r) => r.relrowsecurity),
+      'on iki yeni tablonun hepsinde RLS açık',
     );
     const pol = await prisma.$queryRaw<{ n: bigint }[]>`
       SELECT count(*) AS n FROM pg_policies WHERE schemaname = 'public'
