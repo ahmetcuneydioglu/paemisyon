@@ -21,3 +21,6 @@ export * from "./popover";
 export * from "./question";
 export * from "./data-table";
 export * from "./switch";
+export * from "./select-menu";
+export * from "./countdown-ring";
+export * from "./timer-bar";

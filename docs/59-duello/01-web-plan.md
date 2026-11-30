@@ -1,6 +1,53 @@
 # Doc 59 / 01 — Düello web planı (paemisyon.com)
 
-Durum: **PLAN, onay bekliyor** (30 Kas 2026). Kod yazılmadı.
+Durum: **W0 onaylandı, W1–W5 yazıldı** (1 Ara 2026); W6 (yayın) sırada. Commit ve deploy yok.
+W5'te yapılanlar: S1 (bildirim tercih metni platformsuz), S2 (sunucu `deep-links` düello web hedefi
+`/duello` + web `bildirimRotasi("duello")`), ⌘K girişleri (yalnız düello açıksa), ekran okuyucu
+duyuruları (kapanış sonucu, son beş saniye, sonuç başlığı), rövanş reddi görünür + "Yeniden iste",
+dar ekranda skor şeridi ve tablo düzeltmeleri, maç bileşeni `key={id}`.
+Kabul listesi (§9) durumu — yerelde: 3 kısmen (sayaç saatten; arka plan sekmesi elle denenmedi),
+4 ✔ (maçtan çıkıp "Maça dön" ile aynı maça dönüldü), 5 kısmen (klavyeyle tam maç ✔; ekran
+okuyucuyla dinlenmedi), 6 kod yolu var (404 → boş durum), denenmedi, 8 ✔ (360 px merkez, maç,
+sonuç: yatay kayma yok; maçta 44 px altı hedef yok), 9 ✔ (`tokens:check` 61/61, web 313 dosya).
+1, 2 ve 7 canlı tura (W6) kaldı: web ↔ mobil maç, Realtime kapalıyken maç (yerelde zaten yalnız
+yoklamayla oynandı), şikâyetin panelde görünmesi. Sunucu e2e (`duel-e2e.ts`) ve yük sınaması
+(`duel-yuk.ts`) W6 hazırlığında koşuldu (1 Ara 2026): e2e 244/244; yük 60 maç / 240 oyuncu, havuz 4,
+yoklama p95 9 ms, cevap p95 21 ms, hata yok. Web üretim derlemesi (`next build --webpack`) geçti.
+Deploy sırası: web, API ile birlikte ya da önce (düello bildirim hedefi `/duello`).
+W4'te yazılanlar: `duel-social` (oyuncu çağırma + arkadaşlık, şikâyet + engelleme),
+`duel-leaderboard` + `/duello/siralama`, `duel-stats` + `/duello/istatistik` (rozetler, gizlilik,
+engellenenler), `duel-invite-host` (kabuk davet şeridi), `bugun/duel-teaser-card` (Bugün kartı);
+merkezde Sıralama/İstatistik/Arkadaşını çağır, bekleme odasında "Davet et", sonuçlarda şikâyet,
+sidebar alt başlıkları. Yerelde doğrulanan: sıralama, istatistik, çağırma penceresi listeleri,
+davet şeridi (yoklamayla düştü) ve Bugün kartı (davet durumu), şikâyet gönderimi (yerel DB'de
+kayıt oluştu). DOĞRULANMAYAN: ada göre arama, arkadaşlık kabul/ret, şeritten kabul → maça geçiş,
+engelleme/engeli kaldırma, salona davet, şikâyetin admin panelinde görünmesi.
+W3'te yazılanlar: `duel-room-kit` (salon skor şeridi, cevap şeridi, sıralama listesi, kürsü,
+koltuk), `duel-room-form` + `/duello/salon-kur`, merkezde Salon sekmesi (hızlı salon, salon kur,
+kodla katıl, açık salonlar), maç ekranında salon yüzleri (bekleme odası, anlık sıralama, kürsü);
+`SegmentedControl`'e `fill`. Yerelde doğrulanan: web'den salon kur → iki yardımcı oyuncu girdi ve
+hazır oldu → başkan başlattı → on soru → kürsü. DOĞRULANMAYAN: hızlı salon, kodla katılma,
+başkan olmayan oyuncunun "Hazırım" düğmesi, oyuncu çıkarma, dar ekranda salon. Salona davet ve
+şikâyet W4'te.
+W2'de yazılanlar: `duel-kit`, `duel-dialogs` (konu, kod), `duel-hub` (merkez + arama durumu),
+`duel-match` (kod bekleme, geri sayım, soru, kapanış, sonuç), `duel-review`, `use-duel-available`;
+rotalar `/duello`, `/duello/mac/[id]`, `/duello/inceleme/[id]`; sidebar'da Düello bölgesi.
+Yerelde doğrulanan: web ↔ bot tam maç (klavyeyle cevap, kapanış, sonuç), inceleme, kod üret ve
+ayrıl, 375 px'te yatay kayma yok. DOĞRULANMAYAN: rövanş, maç ortasında yenileme, web ↔ simülatör
+aynı maçta, açık tema, Realtime. Arkadaş çağırma penceresi, sıralama ve istatistik W4'te.
+Kullanıcı kararı (1 Ara 2026): Düello sidebar'da Kütüphane'nin altında DEĞİL, kendi bölgesidir
+(Denemeler'den sonra; alt başlıklar Merkez · Sıralama · İstatistik). Mobil web alt çubuğu beş
+bölgede kalır (`desktopOnly`); dar ekranda giriş Bugün kartı ve ⌘K'dir.
+W1'de yazılanlar: `lib/duel.ts` (+ test), `lib/use-now.ts`, `components/duel/` (`duel-provider`,
+`duel-queries`, `use-duel-match`, `use-duel-inbox`, `use-my-id`, `duel-gallery`), kit:
+`SelectMenu`, `CountdownRing`, `TimerBar`; `/tasarim`'da örnekler ve canlı bağlantı göstergesi.
+AÇIK: Realtime'ın web oturumuyla bağlandığı yerelde görülemedi (yerel düzenekte Realtime yok;
+gösterge "yoklama"ya düşüyor). Gerçek Supabase'e karşı ilk canlı turda bakılacak.
+W0 çerçeveleri: Figma PaemisyonNew, sayfa "Düello", "WEB" satırı (y=10400). Masaüstü 1440: W01 Merkez
+(`298:1735`), W02 Maç · soru açık (`299:1735`), W03 Maç · kapanış (`299:1846`), W04 Bekleme odası
+(`300:1735`), W05 Sonuç (`300:1844`), W06 Sıralama (`300:1936`). Mobil web 390: W07 Merkez
+(`302:1735`), W08 Maç (`302:1913`). Hepsi dosyanın tema değişkenleri ve metin stilleriyle; içerik
+bölümleri mobil çerçevelerden klonlandı.
 Mobil taraf: `00-plan.md`. Düello iOS 2.1.0 (10) ve Android 2.1.0 (12) ile mağazalara gönderildi;
 bayrak (`duel.enabled`) kapalı, yalnız admin ve beta görüyor.
 
@@ -46,7 +93,7 @@ Mobilde düello Çalış sekmesinin altında; web'de Çalış'ın karşılığı
 | `/duello/inceleme/[id]` | L3 Odak (`wide`) | Yanlış ve boşların incelemesi |
 
 Giriş noktaları:
-- Sidebar: Kütüphane'nin alt öğesi olarak "Düello" (yalnız düello açıksa çizilir).
+- Sidebar: kendi bölgesi olarak "Düello" (Denemeler'den sonra; yalnız düello açıksa çizilir).
 - Bugün: `DuelTeaserCard` (rakip bul · davet · hak doldu), mobildekiyle aynı sunucu alanı.
 - Davet şeridi: kabukta (`app-shell`) sabit; maç ekranında gizli.
 - Komut paleti (⌘K): "Düello", "Rakip bul", "Salon kur".

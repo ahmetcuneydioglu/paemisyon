@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
+import { useDuelAvailable } from "@/components/duel/use-duel-available";
 import { apiClient } from "@/lib/api-client";
 import { config } from "@/lib/config";
 
@@ -13,6 +14,8 @@ interface Item {
   label: string;
   hint?: string;
   href: string;
+  /** Yalnız bu özellik hesaba açıksa listelenir (karar sunucuda). */
+  requires?: "duel";
 }
 
 const STATIC_ITEMS: Item[] = [
@@ -22,6 +25,18 @@ const STATIC_ITEMS: Item[] = [
     href: "/seans",
   },
   { group: "Eylemler", label: "Günün sorusunu çöz", href: "/gunun-sorusu" },
+  {
+    group: "Eylemler",
+    label: "Düello — rakip bul",
+    href: "/duello",
+    requires: "duel",
+  },
+  {
+    group: "Eylemler",
+    label: "Düello — salon kur",
+    href: "/duello/salon-kur",
+    requires: "duel",
+  },
   { group: "Sayfalar", label: "Bugün", href: "/bugun" },
   { group: "Sayfalar", label: "Kütüphane", href: "/kutuphane" },
   { group: "Sayfalar", label: "Mevzuat — Madde Atlası", href: "/kanunlar" },
@@ -41,6 +56,24 @@ const STATIC_ITEMS: Item[] = [
     group: "Sayfalar",
     label: "Liderlik Tablosu — sıralama",
     href: "/liderlik",
+  },
+  {
+    group: "Sayfalar",
+    label: "Düello",
+    href: "/duello",
+    requires: "duel",
+  },
+  {
+    group: "Sayfalar",
+    label: "Düello sıralaması",
+    href: "/duello/siralama",
+    requires: "duel",
+  },
+  {
+    group: "Sayfalar",
+    label: "Düello istatistikleri",
+    href: "/duello/istatistik",
+    requires: "duel",
   },
   { group: "Sayfalar", label: "Premium", href: "/premium" },
   { group: "Sayfalar", label: "Profil", href: "/profil" },
@@ -64,6 +97,7 @@ function norm(s: string): string {
  */
 export function CommandPalette() {
   const router = useRouter();
+  const duel = useDuelAvailable();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [cursor, setCursor] = useState(0);
@@ -198,7 +232,10 @@ export function CommandPalette() {
 
   const results = useMemo(() => {
     const remote = remoteState.q === query.trim() ? remoteState.items : [];
-    const all = [...STATIC_ITEMS, ...(dynamic ?? [])];
+    const all = [
+      ...STATIC_ITEMS.filter((it) => it.requires !== "duel" || duel),
+      ...(dynamic ?? []),
+    ];
     const q = norm(query).trim();
     if (!q) return all.slice(0, 9);
     const tokens = q.split(/\s+/);
@@ -208,7 +245,7 @@ export function CommandPalette() {
     });
     // Sunucu isabetleri zaten eşleşmiş (tam-metin dahil) — filtreden muaf.
     return [...remote, ...local].slice(0, 9);
-  }, [query, dynamic, remoteState]);
+  }, [query, dynamic, remoteState, duel]);
 
   const go = useCallback(
     (item: Item | undefined) => {

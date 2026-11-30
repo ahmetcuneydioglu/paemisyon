@@ -12,12 +12,15 @@ export function SegmentedControl<T extends string | number>({
   value,
   onChange,
   label,
+  fill = false,
   className = "",
 }: {
   options: { value: T; label: string }[];
   value: T;
   onChange: (value: T) => void;
   label: string;
+  /** Kapsayıcının genişliğini doldur; parçalar eşit pay alır (form satırları, mod sekmeleri). */
+  fill?: boolean;
   /** @deprecated v2 — tek vurgu kuralıyla anlamsız; yok sayılır. */
   accent?: "brand" | "atlas";
   className?: string;
@@ -38,7 +41,8 @@ export function SegmentedControl<T extends string | number>({
       aria-label={label}
       onKeyDown={onKeyDown}
       className={cn(
-        "inline-flex gap-0.5 rounded-control border border-line bg-surface p-0.5",
+        "gap-0.5 rounded-control border border-line bg-surface p-0.5",
+        fill ? "flex w-full" : "inline-flex",
         className,
       )}
     >
@@ -54,6 +58,7 @@ export function SegmentedControl<T extends string | number>({
             onClick={() => onChange(o.value)}
             className={cn(
               "tk-interactive h-10 min-w-11 cursor-pointer rounded-[8px] px-3 type-subhead",
+              fill && "flex-1",
               secili
                 ? "bg-accent text-on-accent"
                 : "text-ink hover:bg-surface-alt",

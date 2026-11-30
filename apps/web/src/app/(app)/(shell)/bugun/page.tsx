@@ -22,6 +22,7 @@ import { NextStepCard } from "@/components/bugun/next-step-card";
 import { RouteList } from "@/components/bugun/route-list";
 import { ForYouList } from "@/components/bugun/for-you-list";
 import { WeekSummaryLine } from "@/components/bugun/week-summary-line";
+import { DuelTeaserCard } from "@/components/bugun/duel-teaser-card";
 import { LeaderboardTeaser } from "@/components/bugun/leaderboard-teaser";
 
 export const metadata: Metadata = { title: "Bugün", robots: { index: false } };
@@ -260,6 +261,9 @@ export default async function BugunPage() {
 
           {/* 4) Senin için (≤4). */}
           <ForYouList rows={seninIcin} />
+
+          {/* Düello kartı (Doc 59 §10): yalnız sunucu alanı gönderirse (düello bu hesaba açıksa). */}
+          {brief.duel ? <DuelTeaserCard data={brief.duel} /> : null}
 
           {/* 5) Bugünün tahtası — Senin için'in altında; genişte sağ sütunda (2 Kas 2026). */}
           {tahta ? (

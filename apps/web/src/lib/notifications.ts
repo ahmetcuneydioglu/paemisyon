@@ -3,8 +3,18 @@
  * Web yalnız API tüketir; kural sunucuda.
  */
 export type NotificationCategory =
-  | "daily_question" | "study_reminder" | "streak" | "exam" | "exam_countdown" | "new_content"
-  | "achievement" | "statistics" | "leaderboard" | "question_report" | "marketing" | "system"
+  | "daily_question"
+  | "study_reminder"
+  | "streak"
+  | "exam"
+  | "exam_countdown"
+  | "new_content"
+  | "achievement"
+  | "statistics"
+  | "leaderboard"
+  | "question_report"
+  | "marketing"
+  | "system"
   /** Düello daveti (Doc 59): yalnız mobil push; web kutusuna düşmez. */
   | "duel";
 
@@ -42,7 +52,10 @@ export type NotificationSettings = {
     preferencesUrl: string;
   } | null;
   devices: { platform: string; lastSeenAt: string }[];
-  policy: Record<NotificationCategory, { label: string; optional: boolean; channels: string[] }>;
+  policy: Record<
+    NotificationCategory,
+    { label: string; optional: boolean; channels: string[] }
+  >;
 };
 
 export const CATEGORY_HINT: Record<NotificationCategory, string> = {
@@ -55,13 +68,19 @@ export const CATEGORY_HINT: Record<NotificationCategory, string> = {
   achievement: "Yalnız uygulama içinde",
   statistics: "Pazartesi 09.00 · e-posta ve kutu",
   leaderboard: "Akşam 20.30, günde bir",
-  duel: "Mobil uygulamada; biri seni düelloya çağırınca",
+  duel: "Biri seni düelloya ya da salona çağırınca",
   question_report: "Bildirdiğin soru sonuçlanınca",
   marketing: "Yalnız e-posta; ayrı rıza",
   system: "Hesap, bakım, güvenlik · kapatılamaz",
 };
 
-export const REMINDER_PRESETS = ["07:00", "12:00", "19:00", "21:00", "23:00"] as const;
+export const REMINDER_PRESETS = [
+  "07:00",
+  "12:00",
+  "19:00",
+  "21:00",
+  "23:00",
+] as const;
 
 /** Göreli zaman: "şimdi", "12 dk", "3 sa", "Dün", "Pzt", "20 Eki". */
 export function relativeTime(iso: string, now = new Date()): string {
@@ -73,8 +92,12 @@ export function relativeTime(iso: string, now = new Date()): string {
   if (diffH < 24 && sameDay(t, now)) return `${diffH} sa`;
   if (sameDay(t, new Date(now.getTime() - 86_400_000))) return "Dün";
   const diffD = Math.round((now.getTime() - t.getTime()) / 86_400_000);
-  if (diffD < 7) return new Intl.DateTimeFormat("tr-TR", { weekday: "short" }).format(t);
-  return new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "short" }).format(t);
+  if (diffD < 7)
+    return new Intl.DateTimeFormat("tr-TR", { weekday: "short" }).format(t);
+  return new Intl.DateTimeFormat("tr-TR", {
+    day: "numeric",
+    month: "short",
+  }).format(t);
 }
 
 function sameDay(a: Date, b: Date): boolean {
@@ -105,6 +128,7 @@ export function groupInbox(items: InboxItem[], now = new Date()): InboxGroup[] {
 
 /** Web yolu güvenli mi? Yalnız uygulama içi göreli yol. */
 export function safeWebPath(p: string | null | undefined): string {
-  if (!p || !p.startsWith("/") || p.startsWith("//") || p.includes("\\")) return "/bugun";
+  if (!p || !p.startsWith("/") || p.startsWith("//") || p.includes("\\"))
+    return "/bugun";
   return p;
 }

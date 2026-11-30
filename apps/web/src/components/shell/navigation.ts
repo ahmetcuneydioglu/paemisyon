@@ -4,6 +4,7 @@ export type NavigationIconName =
   | "mevzuat"
   | "exam"
   | "archive"
+  | "duel"
   | "leaderboard"
   | "performance"
   | "profile";
@@ -21,6 +22,8 @@ export interface NavItem {
   children?: NavChild[];
   /** Mobil web alt barında gizle (5-bölge ilkesi korunur; masaüstünde görünür). */
   desktopOnly?: boolean;
+  /** Yalnız bu özellik kullanıcıya açıksa çizilir (karar sunucuda; kabuk yalnız sorar). */
+  requires?: "duel";
 }
 
 /**
@@ -84,6 +87,21 @@ export const APP_NAV_ITEMS: NavItem[] = [
     icon: "archive",
     also: [],
     desktopOnly: true,
+  },
+  // Düello (Doc 59/01, kullanıcı kararı 1 Ara 2026): Kütüphane'nin altında değil, kendi bölgesi.
+  // Yalnız düello hesaba açıksa çizilir; mobil alt bar beş bölgede kalır (giriş Bugün kartı ve ⌘K).
+  {
+    href: "/duello",
+    label: "Düello",
+    icon: "duel",
+    also: [],
+    children: [
+      { href: "/duello", label: "Merkez" },
+      { href: "/duello/siralama", label: "Sıralama" },
+      { href: "/duello/istatistik", label: "İstatistik" },
+    ],
+    desktopOnly: true,
+    requires: "duel",
   },
   {
     href: "/performans",

@@ -77,8 +77,9 @@ export const DEEP_LINKS: Record<DeepLinkTarget, Entry> = {
     minAppVersion: '2.0.0',
     minAppVersionOf: (v) => v,
   },
-  // Düello ekranları 2.1.0 ile mağazaya çıkar; eski uygulama kutuya düşer. Web'de düello yok.
-  duel: { route: () => 'duello', webPath: () => '/bugun', minAppVersion: '2.1.0' },
+  // Düello ekranları 2.1.0 ile mağazaya çıkar; eski uygulama kutuya düşer. Web'de merkez /duello
+  // (Doc 59/01 S2): davet kartı orada durur; düello hesaba kapalıysa sayfa boş durum gösterir.
+  duel: { route: () => 'duello', webPath: () => '/duello', minAppVersion: '2.1.0' },
   daily_question: {
     route: () => 'daily-quiz',
     webPath: () => '/seans?mode=daily&source=notif',

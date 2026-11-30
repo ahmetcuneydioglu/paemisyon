@@ -37,6 +37,7 @@ import { NextStepCard } from "@/components/bugun/next-step-card";
 import { RouteList } from "@/components/bugun/route-list";
 import { WeekSummaryLine } from "@/components/bugun/week-summary-line";
 import { LeaderboardTeaser } from "@/components/bugun/leaderboard-teaser";
+import { DuelGallery } from "@/components/duel/duel-gallery";
 import {
   FeedbackPanel,
   QuestionMetaRow,
@@ -705,6 +706,13 @@ export function Galeri() {
           primary={<Button className="w-full md:w-auto">Bugün çalış</Button>}
           secondary={<Button variant="ghost">Odak değiştir</Button>}
         />
+      </Bolum>
+
+      <Bolum
+        title="Düello · SelectMenu · CountdownRing · TimerBar"
+        note="Sayaçlar saymaz, saatten hesaplanan değeri çizer (Doc 59/01 §4)."
+      >
+        <DuelGallery />
       </Bolum>
     </div>
   );

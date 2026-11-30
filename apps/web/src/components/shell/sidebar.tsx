@@ -6,6 +6,7 @@ import { signOut } from "@/app/(auth)/actions";
 import { BrandGlyph, BrandMark } from "@/components/brand-mark";
 import { KeyHint } from "@/components/ui/key-hint";
 import { LinkPendingIndicator } from "@/components/ui/link-pending-indicator";
+import { useDuelAvailable } from "@/components/duel/use-duel-available";
 import { cn } from "@/lib/cn";
 import { CMDK_EVENT } from "./command-palette";
 import { NavigationIcon } from "./navigation-icon";
@@ -18,6 +19,8 @@ import { APP_NAV_ITEMS, isNavItemActive } from "./navigation";
  */
 export function Sidebar() {
   const pathname = usePathname();
+  const duel = useDuelAvailable();
+  const items = APP_NAV_ITEMS.filter((it) => it.requires !== "duel" || duel);
   const item =
     "tk-interactive relative flex min-h-11 items-center justify-center rounded-control px-1 text-[14px] font-semibold xl:min-h-0 xl:justify-start xl:gap-3 xl:px-3 xl:py-2.5";
 
@@ -53,7 +56,7 @@ export function Sidebar() {
         className="flex flex-col gap-0.5 px-2 xl:px-3"
         aria-label="Ana bölgeler"
       >
-        {APP_NAV_ITEMS.map((it) => {
+        {items.map((it) => {
           const active = isNavItemActive(it, pathname);
           return (
             <div key={it.href}>

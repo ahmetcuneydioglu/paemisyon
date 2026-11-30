@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { DuelInviteHost } from "@/components/duel/duel-invite-host";
 import { CommandPalette } from "./command-palette";
 import { MobileAppHeader, MobileBottomNavigation } from "./mobile-navigation";
 import { Sidebar } from "./sidebar";
@@ -17,6 +18,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </main>
       </div>
       <MobileBottomNavigation />
+      <DuelInviteHost />
       <CommandPalette />
     </div>
   );

@@ -1,5 +1,6 @@
 import {
   Archive,
+  Swords,
   BarChart3,
   BookOpen,
   CircleHelp,
@@ -24,6 +25,7 @@ const icons = {
   mevzuat: Scale,
   exam: ClipboardCheck,
   archive: Archive,
+  duel: Swords,
   leaderboard: Trophy,
   performance: BarChart3,
   profile: UserRound,

@@ -450,7 +450,19 @@ export interface BadgeCatalog {
 // ── Koç (girişli ana sayfa) — /me/coach yanıtının web'de kullanılan kısmı ──
 export type WeekDayState = "done" | "missed" | "today" | "future";
 
+/** Bugün'deki Düello kartı (Doc 59 §10): cümleler ve durum sunucudan; alan yoksa düello kapalıdır. */
+export interface DuelTeaser {
+  rating: number;
+  played: number;
+  subtitle: string;
+  state: "find" | "invite" | "limit";
+  line: string;
+  onlineCount: number;
+  invitation: { id: string; name: string; expiresAt: string; room: boolean } | null;
+}
+
 export interface CoachBrief {
+  duel?: DuelTeaser | null;
   greeting: { displayName: string | null; isPremium: boolean };
   daysToExam: number | null;
   /** Hedef sınav (Doc 48): ad, YYYY-MM-DD tarih, kalan TR takvim günü; tarih yoksa null'lar. */
