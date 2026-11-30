@@ -150,6 +150,9 @@ async function tohum() {
   }
   await settings.set(SETTING_KEYS.duelEnabled, 'true');
   await settings.set(SETTING_KEYS.duelFreeDailyLimit, '0');
+  // Önceki koşulardan ya da elle eklenmiş botlar öteki bölümlerin sayımlarını bozmasın.
+  await settings.set(SETTING_KEYS.duelBotsEnabled, 'false');
+  await prisma.duelBot.updateMany({ data: { enabled: false } });
 }
 
 async function kullanici(
@@ -1374,7 +1377,7 @@ async function main() {
 
     // Anahtar kapalı: bot hiç devreye girmez, çevrimiçi de görünmez.
     await duel.enqueue(a);
-    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs + 1_000);
+    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs.max + 1_000);
     ok((await duel.queueStatus(a)).status === 'searching', 'anahtar kapalıyken bot eşleşmez');
     await botRunner.run(new Date(), true);
     ok(
@@ -1399,7 +1402,7 @@ async function main() {
     // İnsan önceliklidir: eşik dolmadan bot gelmez.
     await duel.enqueue(a);
     ok((await duel.queueStatus(a)).status === 'searching', 'ilk saniyelerde insan beklenir');
-    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs + 1_000);
+    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs.max + 1_000);
     const es = await duel.queueStatus(a);
     ok(es.status === 'matched', 'eşik dolunca bot rakip olur');
     const matchId = es.status === 'matched' ? es.matchId : '';
@@ -1413,7 +1416,7 @@ async function main() {
     // Tek bot meşgulken ikinci aday olağan aramada kalır.
     const b = await kullanici('Emre Şahin');
     await duel.enqueue(b);
-    await kuyruguEskit(b.id, DUEL_RULES.bot.afterMs + 1_000);
+    await kuyruguEskit(b.id, DUEL_RULES.bot.afterMs.max + 1_000);
     ok((await duel.queueStatus(b)).status === 'searching', 'meşgul bot ikinci maça girmez');
     await duel.cancelQueue(b);
 
@@ -1475,11 +1478,26 @@ async function main() {
       'bot haftanın lideri olmaz',
     );
 
+    // Aynı aday aynı botla art arda oynamaz: tek uygun bot oysa arama sürer; başka bot varsa o çıkar.
+    await duel.enqueue(a);
+    await kuyruguEskit(a.id, DUEL_RULES.bot.afterMs.max + 1_000);
+    ok((await duel.queueStatus(a)).status === 'searching', 'az önce oynadığı bot yeniden çıkmaz');
+    const bot2 = await botEkle('Emre Yılmaz');
+    const es2 = await duel.queueStatus(a);
+    const mac2 = es2.status === 'matched' ? es2.matchId : '';
+    ok(
+      !!mac2 &&
+        (await prisma.duelParticipant.count({ where: { matchId: mac2, userId: bot2 } })) === 1,
+      'başka bot varsa o rakip olur',
+    );
+    await engine.leave(mac2, a.id);
+    await prisma.duelBot.update({ where: { userId: bot2 }, data: { enabled: false } });
+
     // Günlük hak: bot maçı varsayılan olarak düşmez; ayar açılınca düşer.
     await settings.set(SETTING_KEYS.duelFreeDailyLimit, '5');
     ok((await duel.hub(a)).daily.remaining === 5, 'bot maçı günlük haktan düşmez');
     await settings.set(SETTING_KEYS.duelBotCountsDaily, 'true');
-    ok((await duel.hub(a)).daily.remaining === 4, 'ayar açıkken bot maçı haktan düşer');
+    ok((await duel.hub(a)).daily.remaining === 3, 'ayar açıkken iki bot maçı haktan düşer');
     await settings.set(SETTING_KEYS.duelBotCountsDaily, 'false');
     await settings.set(SETTING_KEYS.duelFreeDailyLimit, '0');
 

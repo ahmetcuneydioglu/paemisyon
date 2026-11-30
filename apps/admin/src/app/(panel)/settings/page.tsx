@@ -60,7 +60,7 @@ const SETTINGS: { key: BoolKey; label: string; help: string }[] = [
     key: 'duelBotsEnabled',
     label: 'Düello: ev sahibi oyuncular (bot)',
     help:
-      'Açıkken hızlı eşleşmede 10 saniye içinde gerçek rakip çıkmazsa boştaki bir ev sahibi oyuncu rakip olur ' +
+      'Açıkken hızlı eşleşmede 8–20 saniye içinde gerçek rakip çıkmazsa boştaki bir ev sahibi oyuncu rakip olur ' +
       '(Doc 59 §14). İnsan her zaman önceliklidir. Botlar 07.00–01.00 arasında çevrimiçi görünür, daveti kabul ' +
       'eder; sıralamada ve rozetlerde yer almaz. Kapatınca ~1 dk içinde çevrimdışı olurlar; süren maç biter.',
   },

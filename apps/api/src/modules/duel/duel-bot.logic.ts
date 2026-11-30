@@ -85,6 +85,22 @@ export function botPick(
   return yanlis[Math.floor(hash01(`yanlis:${p.matchId}:${p.index}:${p.botId}`) * yanlis.length)];
 }
 
+/** Bu aramada bot kaç ms sonra devreye girer? Arama (aday + başlangıç anı) başına sabittir. */
+export function botWaitMs(userId: string, enqueuedAt: Date): number {
+  const a = DUEL_RULES.bot.afterMs;
+  return arada(a.min, a.max, hash01(`bekle:${userId}:${enqueuedAt.getTime()}`));
+}
+
+/**
+ * Davet kabul edilir mi? `recentMatches`: davet edenle `repeatWindowMs` içinde oynanan maç sayısı.
+ * İlk davet kabul; rövanş `rematchPct` olasılıkla; art arda ikinci rövanş hep ret.
+ */
+export function botAcceptsInvite(invitationId: string, recentMatches: number): boolean {
+  if (recentMatches <= 0) return true;
+  if (recentMatches >= 2) return false;
+  return hash01(`rovans:${invitationId}`) * 100 < DUEL_RULES.bot.rematchPct;
+}
+
 /** Davete kaç ms sonra cevap verilir? */
 export function botInviteReplyMs(invitationId: string): number {
   const r = DUEL_RULES.bot.inviteReplyMs;

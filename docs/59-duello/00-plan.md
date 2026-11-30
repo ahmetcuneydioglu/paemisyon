@@ -300,15 +300,19 @@ gerektirmez: istemci botu sıradan bir rakip olarak görür.
 - **Kimlik**: `duel_bots` satırı olan `users` kaydı (Supabase Auth kaydı yok, giriş yapamaz, sınava
   bağlı değil). Gerçek ad taşır; e-posta kişi kaydı `suppressed` açılır. Ekleme/açma-kapama:
   `scripts/duel-bot-ekle.ts`.
-- **İnsan öncelikli eşleşme**: kuyrukta 10 sn bekleyen adaya boştaki bir bot rakip olur
-  (`DuelBotService.tryMatch`, kuyruk kilidi altında). Bot aynı anda tek maç oynar; hepsi meşgulse
-  arama olağan akışında sürer. Aynı adaya en uzun süredir oynamadığı bot çıkar.
+- **İnsan öncelikli eşleşme**: kuyrukta bekleyen adaya boştaki bir bot rakip olur
+  (`DuelBotService.tryMatch`, kuyruk kilidi altında). Bekleme her aramada farklıdır (8–20 sn):
+  hep aynı saniyede gelen rakip düzen belli eder. Bot aynı anda tek maç oynar; uygun bot yoksa
+  arama olağan akışında sürer.
+- **Tekrar yasağı** (kullanıcı isteği, 30 Kas): aynı aday aynı botla art arda oynamaz ve son 30 dk
+  içinde oynadığı bot ona yeniden çıkmaz (kesin kural, eşleşme sorgusunda). Rövanş daveti: pencere
+  içinde bir maç varsa %50 kabul, iki ve üstü maç varsa ret. Sekiz bot (dört kadın, dört erkek adı).
 - **Oyun**: bot motorun gözünde sıradan oyuncudur (`engine.create` / `engine.answer`). Cevap süresi
   6–22 sn, aday cevapladıysa en geç 1,5–5 sn sonra; doğruluk `skill` yüzdesi, rakibin lig puanına
   göre %40–85 arasında kayar. Kararlar (maç, soru, bot) özetinden türer: saklanan plan yok
   (`duel-bot.logic.ts`).
 - **Görünürlük**: 07.00–01.00 (TR) arasında çevrimiçi listesinde ve "N aday çevrimiçi" sayısında
-  yer alır; 1'e 1 daveti 3–7 sn içinde kabul eder (maç gönderenin sınavında kurulur), maçtayken ve
+  yer alır; 1'e 1 daveti 3–7 sn içinde cevaplar (kabulde maç gönderenin sınavında kurulur), maçtayken ve
   salon davetinde reddeder. Arkadaşlık isteğine cevap vermez. Salona girmez.
 - **Ayrıştığı yerler**: XP olayı 0 yazılır (rütbe ve genel liderlik dışı), rozet verilmez, düello
   sıralamasında ve "Haftanın Lideri"nde görünmez. Lig puanı iki taraf için de olağan işler.
@@ -318,7 +322,7 @@ gerektirmez: istemci botu sıradan bir rakip olarak görür.
 - **Zamanlayıcı** (`DuelBotRunnerService`, yalnız canlı sunucu): bot maçtayken 2 sn'de bir, boşta
   10 sn'de bir tek hafif sorgu.
 - **Ayarlar** (panel › Ayarlar): `duel.bots_enabled` (varsayılan kapalı), `duel.bot_counts_daily`.
-- Migration `20261201000000_duello_bot`: yalnız yeni tablo (RLS açık, politika yok). e2e 242 kontrol,
-  saf mantık 7 birim testi; simülatörde bota karşı maç ve rövanş daveti oynandı.
+- Migration `20261201000000_duello_bot`: yalnız yeni tablo (RLS açık, politika yok). e2e 244 kontrol,
+  saf mantık 9 birim testi; simülatörde bota karşı maç ve rövanş daveti oynandı.
 - Bilinen sınır: davet kabulünde maç, kişisel Realtime kanalı kapalıysa merkez yoklamasıyla (en çok
   30 sn) açılır; bu insan rakipte de böyledir.

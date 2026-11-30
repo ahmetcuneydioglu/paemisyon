@@ -55,11 +55,19 @@ export const DUEL_RULES = {
    */
   /**
    * Ev sahibi oyuncu (Doc 59 §14). İNSAN ÖNCELİKLİDİR: arayan önce gerçek rakip bekler; `afterMs`
-   * içinde kimse çıkmazsa boştaki bir bot rakip olur. `awake`: botların çevrimiçi olduğu saatler (TR,
+   * aralığından o aramaya düşen süre içinde kimse çıkmazsa boştaki bir bot rakip olur (süre her
+   * aramada farklıdır: hep aynı saniyede gelen rakip düzen belli eder). `awake`: botların çevrimiçi olduğu saatler (TR,
    * [from, to) — gece yarısını aşar). Cevap süresi ve doğruluk `duel-bot.logic.ts`'te bu sayılardan türer.
    */
   bot: {
-    afterMs: 10_000,
+    afterMs: { min: 8_000, max: 20_000 },
+    /**
+     * Aynı aday aynı botla ART ARDA oynamaz ve bu süre içinde oynadığı bot ona yeniden çıkmaz
+     * (eşleşmede kesin kural). Rövanş davetinde: bu süre içinde bir maç varsa `rematchPct`
+     * olasılıkla kabul, iki ve üstü maç varsa ret.
+     */
+    repeatWindowMs: 30 * 60_000,
+    rematchPct: 50,
     awake: { fromHour: 7, toHour: 1 },
     /** Soruya cevap süresi aralığı; rakip cevapladıysa en geç `afterOpponentMs` aralığı kadar sonra. */
     answerMs: { min: 6_000, max: 22_000 },

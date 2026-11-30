@@ -1,11 +1,13 @@
 import { DUEL_RULES } from './duel.config';
 import {
   botAnswerDelayMs,
+  botAcceptsInvite,
   botAwake,
   botDue,
   botInviteReplyMs,
   botPick,
   botSkill,
+  botWaitMs,
   hash01,
 } from './duel-bot.logic';
 
@@ -74,6 +76,31 @@ describe('ev sahibi oyuncu mantığı', () => {
     expect(dogru / n).toBeLessThan(0.64);
     expect(botPick({ matchId: 'm', index: 0, botId: 'b' }, 100, 'c', siklar)).toBe('c');
     expect(botPick({ matchId: 'm', index: 0, botId: 'b' }, 0, 'c', siklar)).not.toBe('c');
+  });
+
+  it('bekleme süresi 8–20 saniye, aramadan aramaya değişir, aynı aramada sabit', () => {
+    const t = new Date(Date.UTC(2026, 11, 1, 10));
+    const degerler = new Set<number>();
+    for (let i = 0; i < 200; i++) {
+      const d = botWaitMs(`u${i}`, t);
+      expect(d).toBeGreaterThanOrEqual(8_000);
+      expect(d).toBeLessThanOrEqual(20_000);
+      degerler.add(Math.round(d / 1000));
+    }
+    expect(degerler.size).toBeGreaterThan(8);
+    expect(botWaitMs('u', t)).toBe(botWaitMs('u', t));
+    expect(botWaitMs('u', t)).not.toBe(botWaitMs('u', new Date(t.getTime() + 1)));
+  });
+
+  it('rövanş: ilk davet kabul, rövanşın yarısı kabul, art arda ikincisi ret', () => {
+    let kabul = 0;
+    for (let i = 0; i < 2000; i++) {
+      expect(botAcceptsInvite(`d${i}`, 0)).toBe(true);
+      expect(botAcceptsInvite(`d${i}`, 2)).toBe(false);
+      if (botAcceptsInvite(`d${i}`, 1)) kabul++;
+    }
+    expect(kabul / 2000).toBeGreaterThan(0.45);
+    expect(kabul / 2000).toBeLessThan(0.55);
   });
 
   it('davet cevabı 3–7 saniye', () => {

@@ -3,7 +3,15 @@ import { Prisma, type DuelQueue } from '@prisma/client';
 import { PrismaService } from '../../infra/prisma/prisma.service';
 import { SETTING_KEYS, SettingsService } from '../../infra/settings/settings.service';
 import { DUEL_BOTS_ENABLED_DEFAULT, DUEL_RULES } from './duel.config';
-import { botAwake, botDue, botInviteReplyMs, botPick, botSkill } from './duel-bot.logic';
+import {
+  botAcceptsInvite,
+  botAwake,
+  botDue,
+  botInviteReplyMs,
+  botPick,
+  botSkill,
+  botWaitMs,
+} from './duel-bot.logic';
 import { DuelEngineService } from './duel-engine.service';
 import { DuelQuestionsService, type DuelScope } from './duel-questions.service';
 
@@ -60,12 +68,14 @@ export class DuelBotService {
   }
 
   /**
-   * Kuyrukta `afterMs`'tir bekleyen adaya boştaki bir botu rakip yapar; maç kimliğini döner.
+   * Bekleme süresi dolan adaya boştaki bir botu rakip yapar; maç kimliğini döner. Adayın SON
+   * maçındaki bot ve son `repeatWindowMs` içinde oynadığı botlar ona çıkmaz (kesin kural): uygun
+   * bot yoksa arama olağan akışında sürer.
    * İnsan eşleşmesiyle aynı kuyruk kilidi altında çalışır: aday bu arada bir insanla eşleştiyse
    * (kuyruk kaydı gitmiştir) hiçbir şey yapmaz. Son kapı yine "kullanıcı başına tek aktif maç" indeksi.
    */
   async tryMatch(q: DuelQueue, now: Date): Promise<string | null> {
-    if (now.getTime() - q.enqueuedAt.getTime() < DUEL_RULES.bot.afterMs) return null;
+    if (now.getTime() - q.enqueuedAt.getTime() < botWaitMs(q.userId, q.enqueuedAt)) return null;
     if (!(await this.available(now))) return null;
 
     // Boştaki botlar; bu adayla en uzun süredir oynamamış olan önce (hep aynı rakip çıkmasın).
@@ -79,6 +89,17 @@ export class DuelBotService {
           SELECT 1 FROM user_blocks k
           WHERE (k.blocker_id = b.user_id AND k.blocked_id = ${q.userId}::uuid)
              OR (k.blocker_id = ${q.userId}::uuid AND k.blocked_id = b.user_id))
+        -- art arda değil: adayın son maçında bu bot yok
+        AND NOT EXISTS (
+          SELECT 1 FROM duel_participants x
+          WHERE x.user_id = b.user_id AND x.match_id = (
+            SELECT l.match_id FROM duel_participants l
+            WHERE l.user_id = ${q.userId}::uuid ORDER BY l.joined_at DESC LIMIT 1))
+        -- yakın zamanda değil: pencere içinde bu adayla oynamamış
+        AND NOT EXISTS (
+          SELECT 1 FROM duel_participants x
+          JOIN duel_participants y ON y.match_id = x.match_id AND y.user_id = ${q.userId}::uuid
+          WHERE x.user_id = b.user_id AND x.joined_at > ${new Date(now.getTime() - DUEL_RULES.bot.repeatWindowMs)})
       ORDER BY (
         SELECT max(mine.joined_at) FROM duel_participants mine
         JOIN duel_participants theirs ON theirs.match_id = mine.match_id AND theirs.user_id = ${q.userId}::uuid
@@ -206,14 +227,26 @@ export class DuelBotService {
 
   /**
    * Botlara gelmiş, cevap vakti dolmuş davetler ve kararları. 1'e 1 davet, bot boşta ve uyanıksa
-   * kabul edilir; salon daveti ve meşgul/uykudaki bota gelen davet reddedilir.
+   * kabul edilir; salon daveti ve meşgul/uykudaki bota gelen davet reddedilir. Rövanş (pencere
+   * içinde aynı adayla maç) her zaman kabul edilmez: bkz. `botAcceptsInvite`.
    */
   async dueInvites(now: Date): Promise<BotInviteDecision[]> {
     const rows = await this.prisma.$queryRaw<
-      { id: string; bot_id: string; created_at: Date; room: boolean; busy: boolean }[]
+      {
+        id: string;
+        bot_id: string;
+        created_at: Date;
+        room: boolean;
+        busy: boolean;
+        recent: number;
+      }[]
     >(Prisma.sql`
       SELECT i.id, i.to_user_id AS bot_id, i.created_at, (i.match_id IS NOT NULL) AS room,
-             EXISTS (SELECT 1 FROM duel_participants p WHERE p.user_id = b.user_id AND p.active) AS busy
+             EXISTS (SELECT 1 FROM duel_participants p WHERE p.user_id = b.user_id AND p.active) AS busy,
+             (SELECT count(*)::int FROM duel_participants x
+               JOIN duel_participants y ON y.match_id = x.match_id AND y.user_id = i.from_user_id
+               WHERE x.user_id = b.user_id
+                 AND x.joined_at > ${new Date(now.getTime() - DUEL_RULES.bot.repeatWindowMs)}) AS recent
       FROM duel_invitations i
       JOIN duel_bots b ON b.user_id = i.to_user_id
       WHERE i.status = 'pending' AND i.expires_at > ${now}`);
@@ -222,7 +255,11 @@ export class DuelBotService {
     const acik = await this.available(now);
     return rows
       .filter((r) => now.getTime() - r.created_at.getTime() >= botInviteReplyMs(r.id))
-      .map((r) => ({ invitationId: r.id, botId: r.bot_id, accept: acik && !r.room && !r.busy }));
+      .map((r) => ({
+        invitationId: r.id,
+        botId: r.bot_id,
+        accept: acik && !r.room && !r.busy && botAcceptsInvite(r.id, Number(r.recent)),
+      }));
   }
 
   /** Bot maça girdi (davet kabulü): sık tura geç. */
