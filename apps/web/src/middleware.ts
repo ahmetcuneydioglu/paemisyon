@@ -39,6 +39,7 @@ export async function middleware(request: NextRequest) {
     "/calisma", // kanun/SEO sayfalarının girişli app-kabuğu sürümleri (rewrite hedefi)
     "/cikmis-sinav", // çıkmış sınav çalışma modu (Doc 36) — public vitrin /paem-cikmis-sorular
     "/kartlar", // bilgi kartı oynatıcısı (Doc 56) — L3 odak
+    "/duello", // düello merkezi, salon, maç ve inceleme (Doc 59/01) — girişsiz girişe yönlendir
     "/kutuphane",
     "/performans",
     "/profil",
