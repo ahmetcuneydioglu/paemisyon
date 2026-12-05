@@ -17,6 +17,7 @@ import {
   parseBookletQuestionCode,
   parseBookletQuestionNumberLine,
   detectMathQuestionRows,
+  extractMatrixAnswerKey,
 } from './import-parser';
 
 const HEADER = 'soru;A;B;C;D;E;dogru;aciklama;zorluk';
@@ -280,6 +281,39 @@ describe('kurum soru kodlu e-sınav işaretleri', () => {
     ).toBe(false);
     // Cevap anahtarı sayfası da soru sayfası değildir.
     expect(looksLikeQuestionPage('1 - E\n2 - D\n3 - C\n4 - C\n5 - B')).toBe(false);
+  });
+});
+
+describe('extractMatrixAnswerKey', () => {
+  it('tablo biçimli anahtarı (numara satırı + harf satırı) çözer', () => {
+    const lines = [
+      '64. 1982 Anayasası’nda insan haklarının korunmasında',
+      'A) Bireysel başvuru',
+      '1 2 3 4 5 6',
+      'A A D D A C',
+      '7 8 9 10 11 12',
+      'C E E B E D',
+    ];
+    const { entries, consumed } = extractMatrixAnswerKey(lines);
+    expect(entries).toHaveLength(12);
+    expect(entries[0]).toEqual({ id: '1', answer: 'A' });
+    expect(entries[11]).toEqual({ id: '12', answer: 'D' });
+    expect([...consumed].sort((a, b) => a - b)).toEqual([2, 3, 4, 5]);
+  });
+
+  it('sayı/harf adedi uyuşmayan ya da artmayan dizileri anahtar saymaz', () => {
+    // Harf sayısı eksik.
+    expect(extractMatrixAnswerKey(['1 2 3 4 5 6', 'A B C D E']).entries).toHaveLength(0);
+    // Numaralar artan değil (soru metnindeki sayı dizisi).
+    expect(extractMatrixAnswerKey(['12 8 3 44 5 61', 'A B C D E A']).entries).toHaveLength(0);
+    // Kısa diziler (5'ten az) tetiklemez.
+    expect(extractMatrixAnswerKey(['1 2 3', 'A B C']).entries).toHaveLength(0);
+  });
+
+  it('araya boş satır girse de numara-harf çiftini eşler', () => {
+    const { entries } = extractMatrixAnswerKey(['1 2 3 4 5', '', 'A B C D E']);
+    expect(entries).toHaveLength(5);
+    expect(entries[4]).toEqual({ id: '5', answer: 'E' });
   });
 });
 

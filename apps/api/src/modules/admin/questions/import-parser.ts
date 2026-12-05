@@ -593,6 +593,49 @@ export function parseBookletAnswerKeyEntries(
   }));
 }
 
+/** Yalnız soru numaralarından oluşan tablo satırı: "1 2 3 … 32". */
+const KEY_MATRIX_NUMBER_ROW_RE = /^\d{1,3}(?:\s+\d{1,3}){4,}$/u;
+/** Yalnız cevap harflerinden oluşan tablo satırı: "A A D … E". */
+const KEY_MATRIX_LETTER_ROW_RE = /^[A-E](?:\s+[A-E]){4,}$/u;
+
+/**
+ * Tablo (matris) biçimli cevap anahtarı: derleme PDF'lerinde anahtar, bir
+ * satır ardışık soru numarası + hemen altında bir satır cevap harfi olarak
+ * basılabilir ("1 2 … 32" / "A A … E"). Numaralar kesin artan ve harf sayısı
+ * numara sayısına eşit olmalı — soru metnindeki sayı dizileri (tablo/istatistik)
+ * bu iki koşulu birlikte sağlayamayacağı için yanlış pozitif üretmez.
+ * Dönüş: bulunan kayıtlar + anahtara harcanan satır indeksleri (soru metnine
+ * sızmasınlar diye çağıran taraf bu satırları atlar).
+ */
+export function extractMatrixAnswerKey(lines: string[]): {
+  entries: { id: string; answer: string }[];
+  consumed: Set<number>;
+} {
+  const entries: { id: string; answer: string }[] = [];
+  const consumed = new Set<number>();
+  for (let i = 0; i < lines.length; i++) {
+    const numberLine = lines[i].trim();
+    if (!KEY_MATRIX_NUMBER_ROW_RE.test(numberLine)) continue;
+    let j = i + 1;
+    while (j < lines.length && !lines[j].trim()) j++;
+    if (j >= lines.length) continue;
+    const letterLine = lines[j].trim();
+    if (!KEY_MATRIX_LETTER_ROW_RE.test(letterLine)) continue;
+    const numbers = numberLine.split(/\s+/u);
+    const letters = letterLine.split(/\s+/u);
+    if (numbers.length !== letters.length) continue;
+    const ascending = numbers.every(
+      (value, index) => index === 0 || Number(value) > Number(numbers[index - 1]),
+    );
+    if (!ascending) continue;
+    numbers.forEach((id, index) => entries.push({ id, answer: letters[index] }));
+    consumed.add(i);
+    consumed.add(j);
+    i = j;
+  }
+  return { entries, consumed };
+}
+
 /**
  * Başlıksız cevap anahtarı sayfası: "CEVAP ANAHTARI" başlığı olmayan ama
  * satırlarının çoğu anahtar kaydı olan sayfa (kullanıcı tarafından derlenmiş
@@ -779,13 +822,22 @@ export async function parseBookletPdf(buffer: Buffer): Promise<ParseReport> {
     const questionPage = looksLikeQuestionPage(text);
     // Anahtarı BAŞA koyan derlemelerde soru sayfası gelince anahtar modu biter.
     if (inKey && questionPage && !pageHasKey) inKey = false;
+    const pageLines = text.split('\n');
+    // Tablo biçimli anahtar ("1 2 … 32" / "A A … E") sayfanın herhangi bir
+    // yerinde olabilir: derlemelerde son soru sayfasının altına da, tek başına
+    // ayrı bir sayfaya da basılır — bu yüzden sayfa eleme kararından ÖNCE aranır.
+    const matrixKey = extractMatrixAnswerKey(pageLines);
+    for (const entry of matrixKey.entries) answerKey.set(entry.id, entry.answer);
+
     // İşlenecek sayfalar: resmî kitapçık sayfası, anahtar sayfası ya da elle
     // derlenmiş soru sayfası. Kapak/yönerge sayfaları atlanır.
     if (!inKey && !pageHasKey && !text.includes(ODSGM_HEADER) && !questionPage) {
       continue;
     }
 
-    for (const raw of text.split('\n')) {
+    for (let lineIndex = 0; lineIndex < pageLines.length; lineIndex++) {
+      if (matrixKey.consumed.has(lineIndex)) continue;
+      const raw = pageLines[lineIndex];
       let line = raw.trim();
       if (!line) continue;
       if (line.includes(KEY_TITLE)) {
