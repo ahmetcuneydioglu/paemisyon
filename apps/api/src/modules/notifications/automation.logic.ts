@@ -162,7 +162,8 @@ export function automationVars(
     rakip: (p.rival as string | undefined) ?? null,
     gerekli_dogru: fmt(p.need),
     rozet: (p.badgeName as string | undefined) ?? (p.name as string | undefined) ?? null,
-    sonuc: (p.message as string | undefined) ?? null,
+    // Soru bildirimi `message`, kart bildirimi `sonuc` anahtarıyla yayar (Doc 56 §3f).
+    sonuc: (p.message as string | undefined) ?? (p.sonuc as string | undefined) ?? null,
     zayif_konu: (p.topicName as string | undefined) ?? null,
     kart_sayisi: fmt(p.kart_sayisi),
     gelisen_konu: (p.topicName as string | undefined) ?? null,
