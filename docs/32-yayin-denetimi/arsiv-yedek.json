@@ -604,5 +604,93 @@
     }
    }
   }
+ },
+ {
+  "sinif": "eskime",
+  "gerekce": "2577 md 11 (soru 6d2f3b86, 'süreyi durduran idari başvuru — hangisi yanlıştır'): E şıkkı ve açıklama zımni ret süresini 60 gün sayıyor; md 11/2 bugün 'Otuz gün içinde bir cevap verilmezse istek reddedilmiş sayılır' diyor. Soruda iki yanlış ifade var (işaretli C ve eskimiş E); kullanıcıların %48'i E'yi seçiyor. Şık değişmeden kurtarılamaz. Hiçbir denemede kullanılmamış. Dayanak: docs/62-banka-kusur-taramasi/04-denetim-sonucu.md.",
+  "arsivlenen": {
+   "id": "c217a9ef-9cae-48c4-af27-d02b72362d69",
+   "questionId": "6d2f3b86-4c56-44e6-adee-80b7393f8cf8",
+   "stem": "2577 sayılı İdari Yargılama Usul Kanunu'na göre süreyi durduran idari başvuru ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "explanation": "İdari işlemin gerekçesini öğrenmek veya düzeltilmesini istemek için yapılan başvuru dava açma süresini durdurmaz.\nSüreyi Durduran İdari Başvuru\nİYUK'a göre, dava açma süresi içinde idareye (kamu kurumuna) yapılan idari başvurular dava açma süresini durdurur. Durmuş olan süre, idareden gelen cevap tarihini izleyen günü takip eden günden itibaren işlemeye devam eder. Yani, geriye kalan süre idarenin cevabından sonra kullanılabilir. Bu idari başvuruların içeriği, söz konusu işlemin kaldırılması, geri alınması, düzeltilmesi veya değiştirilmesidir.\nÖrneğin memura verilen uyarma cezası tebliğ edilmiştir. Bunu izleyen günden itibaren 60 günlük dava açma süresi başlar. Memur, 20'nci gün kurumuna başvurarak söz konusu cezanın geri alınmasını ister. Bu tarihten itibaren dava açma süresi durur. Kurumdan 10 gün sonra RED cevabı gelir. Memurun dava açma süresinden geriye 40 gün kalmıştır ve RED cevabını izleyen günden itibaren 40 gün içinde disiplin cezası işleminin iptal edilmesi için dava açabilir.\nAyrıca, idari başvuru yapıldığından kurumdan idareden (kamu kurumundan) 60 gün içinde bir cevap gelmezse zımni red olur ve bunu izleyen günden itibaren dava açma süresi işlemeye devam eder. Örneğin yukarıdaki örneğimizdeki memura kurum tarafından 60 gün içinde cevap verilmeseydi 60'ıncı gün zımni red olacaktı ve bunu izleyen günden itibaren 40 gün içinde dava açabilecekti.",
+   "sourceLabel": null,
+   "options": [
+    {
+     "label": "A",
+     "text": "Dava açma süresi içinde idareye yapılan başvurular dava açma süresini durdurur",
+     "isCorrect": false
+    },
+    {
+     "label": "B",
+     "text": "İdari işlemin kaldırılması veya geri alınması için yapılan başvurunun süreyi durduracak niteliktedir",
+     "isCorrect": false
+    },
+    {
+     "label": "C",
+     "text": "Söz konusu idari işlemin gerekçesini öğrenmek veya düzeltilmesini istemek için yapılan başvuru da dava açma süresini durdurur",
+     "isCorrect": true
+    },
+    {
+     "label": "D",
+     "text": "İdareye yapılan başvuruya süresi içinde red cevabı gelirse bu cevaptan itibaren duran süre kaldığı yerden işlemeye devam eder",
+     "isCorrect": false
+    },
+    {
+     "label": "E",
+     "text": "İdareye yapılan başvurudan itibaren 60 gün içinde hiçbir cevap gelmezse bu durumda 60 günün dolmasından itibaren duran süre kaldığı yerden işlemeye devam eder",
+     "isCorrect": false
+    }
+   ],
+   "question": {
+    "articleNo": null,
+    "topic": {
+     "name": "İdare Hukuku"
+    }
+   }
+  }
+ },
+ {
+  "sinif": "bozuk",
+  "gerekce": "TCK md 102 (soru fe940727, 'nitelikli cinsel saldırı — hangisi yanlıştır'): iki yanlış ifade var. İşaretli C'nin yanında D ('Kulak veya burun boşluğuna organ sokulması da suçu oluşturabilir') de yanlış: md 102/2 gerekçesi ve uygulama nitelikli hâli vajinal, anal veya oral yolla sınırlar. Açıklama azınlık görüşünü veriyor. Dayanak madde metni değil gerekçe/uygulama (denetçi güveni %60); kullanıcı onayıyla çekildi. Hiçbir denemede kullanılmamış. Dayanak: docs/62-banka-kusur-taramasi/04-denetim-sonucu.md.",
+  "arsivlenen": {
+   "id": "4c870619-319f-4fa8-89fd-03d40d565cdb",
+   "questionId": "fe940727-aa95-4e40-a0a5-20f1843147a9",
+   "stem": "Nitelikli cinsel saldırı suçuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+   "explanation": "TCK md. 102/2, vücuda organ veya sair bir cisim sokulmasını arar; sokulan organın mutlaka cinsel bölgeye yönelmesi gerekmez. Fiilin cinsel amaçlı olması ve vücuda sokma biçiminde gerçekleşmesi yeterlidir.",
+   "sourceLabel": null,
+   "options": [
+    {
+     "label": "A",
+     "text": "Mağdurun on sekiz yaşından büyük olması gerekir",
+     "isCorrect": false
+    },
+    {
+     "label": "B",
+     "text": "Vücuda organ dışında bir cisim sokularak da işlenebilir",
+     "isCorrect": false
+    },
+    {
+     "label": "C",
+     "text": "Suçun oluşabilmesi için organın cinsel bölgelere sokulması gerekir",
+     "isCorrect": true
+    },
+    {
+     "label": "D",
+     "text": "Kulak veya burun boşluğuna organ sokulması da suçu oluşturabilir",
+     "isCorrect": false
+    },
+    {
+     "label": "E",
+     "text": "Eşe karşı da işlenebilir",
+     "isCorrect": false
+    }
+   ],
+   "question": {
+    "articleNo": "102",
+    "topic": {
+     "name": "Türk Ceza Kanunu"
+    }
+   }
+  }
  }
 ]

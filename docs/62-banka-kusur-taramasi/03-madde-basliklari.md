@@ -1,0 +1,1667 @@
+# Madde başlıkları: banka ↔ resmî metin (2026-12-08)
+
+Kaynak: mevzuat.gov.tr konsolide metni. Aday listesidir; kaynak başlığı otomatik çıkarıldığı için yazmadan önce elle bakılır.
+İlk maddelerin başlığı bu yöntemle çıkarılamaz ve listede yoktur.
+
+**Bozuk görünen: 41** (kaynağı bulunan 31) · **bankada boş, kaynakta var: 1437** · **ikisi de dolu ama farklı: 85**
+
+| Mevzuat | Madde | Kaynakta başlıklı | Bozuk | Boş (kaynakta var) | Farklı |
+|---|---|---|---|---|---|
+| 5199 Sayılı Hayvanları Koruma Kanunu | 40 | 32 | 0 | 0 | 0 |
+| 5302 İl Özel İdaresi Kanunu | 78 | 72 | 0 | 0 | 0 |
+| 5393 Belediye Kanunu | 101 | 88 | 0 | 2 | 0 |
+| 2576 Bölge İdare Mahkemeleri Kanunu | 48 | 26 | 1 | 26 | 0 |
+| 2577 İdari Yargılama Usulü Kanunu (İYUK) | 82 | 68 | 0 | 66 | 0 |
+| 5901 Sayılı Türk Vatandaşlığı Kanunu | 52 | 51 | 0 | 0 | 0 |
+| 4982 Sayılı Bilgi Edinme Hakkı Kanunu | 33 | 32 | 0 | 0 | 0 |
+| 5726 Sayılı Tanık Koruma Kanunu | 28 | 27 | 3 | 0 | 0 |
+| DMK | 336 | 281 | 0 | 263 | 0 |
+| 4483 Sayılı Memurların Yargılanması Hakkında Kanun | 25 | 19 | 0 | 0 | 0 |
+| 2911 | 45 | 42 | 0 | 0 | 0 |
+| 6284 | 26 | 25 | 0 | 0 | 0 |
+| 5442 | 77 | 15 | 0 | 0 | 0 |
+| Çocuk Koruma Kanunu Uygulama Yönetmeliği | 42 | 41 | 0 | 41 | 0 |
+| 5682 Sayılı Pasaport Kanunu | 48 | 29 | 0 | 28 | 0 |
+| 298 Sayılı Seçimlerin Temel Hükümleri Kanunu | 234 | 200 | 0 | 169 | 0 |
+| 6698 Sayılı Kişisel Verilerin Korunması Kanunu | 36 | 33 | 0 | 0 | 0 |
+| 7245 Sayılı Çarşı ve Mahalle Bekçileri Kanunu | 19 | 18 | 0 | 0 | 0 |
+| 7068 | 41 | 40 | 0 | 1 | 0 |
+| KTK | 187 | 145 | 0 | 145 | 0 |
+| 3628 Sayılı Mal Bildiriminde Bulunulması Kanunu | 28 | 24 | 0 | 1 | 0 |
+| 6222 Sayılı Sporda Şiddetin Önlenmesine Dair Kanun | 29 | 28 | 0 | 0 | 0 |
+| Anayasa | 199 | 174 | 3 | 4 | 61 |
+| 5253 Sayılı Dernekler Kanunu | 47 | 44 | 0 | 2 | 0 |
+| Emniyet Performans Değerlendirme Yönetmeliği | 35 | 34 | 0 | 0 | 0 |
+| 1481 Sayılı Asayişe Müessir Bazı Fiillerin Önlenmesi Hakkında Kanun | 8 | 0 | 0 | 0 | 0 |
+| 3071 Sayılı Dilekçe Kanunu | 12 | 10 | 0 | 10 | 0 |
+| 5607 Sayılı Kaçakçılıkla Mücadele Kanunu | 43 | 27 | 1 | 2 | 0 |
+| 7201 Sayılı Tebligat Kanunu | 71 | 68 | 0 | 68 | 0 |
+| SPK | 150 | 125 | 0 | 125 | 0 |
+| 2839 s. K. | 65 | 48 | 0 | 47 | 0 |
+| 6271 s. K. | 26 | 24 | 0 | 0 | 0 |
+| 6216 s. K. | 81 | 78 | 2 | 1 | 0 |
+| YSK Teşkilat K. | 15 | 14 | 1 | 0 | 0 |
+| Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | 34 | 33 | 0 | 0 | 1 |
+| TBMM İçtüzüğü | 186 | 183 | 1 | 150 | 0 |
+| 2920 Sayılı Türk Sivil Havacılık Kanunu | 154 | 148 | 0 | 0 | 0 |
+| 6136 | 41 | 1 | 0 | 1 | 0 |
+| Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik | 31 | 29 | 0 | 29 | 0 |
+| 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | 26 | 18 | 0 | 18 | 0 |
+| Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik | 32 | 30 | 0 | 14 | 0 |
+| ETK | 167 | 19 | 0 | 1 | 0 |
+| Adli Kolluk Yönetmeliği | 15 | 14 | 0 | 0 | 0 |
+| Emniyet Atama ve Yer Değiştirme Yönetmeliği | 68 | 55 | 1 | 0 | 17 |
+| Adli ve Önleme Aramaları Yönetmeliği | 36 | 35 | 1 | 0 | 2 |
+| 4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun | 15 | 9 | 0 | 0 | 0 |
+| 4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu | 50 | 6 | 0 | 6 | 0 |
+| 7258 Sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun | 13 | 0 | 0 | 0 | 0 |
+| 1774 Sayılı Kimlik Bildirme Kanunu | 28 | 0 | 0 | 0 | 0 |
+| 2575 Danıştay Kanunu | 138 | 104 | 2 | 1 | 0 |
+| 3713 Sayılı Terörle Mücadele Kanunu | 52 | 27 | 1 | 0 | 0 |
+| 5395 Sayılı Çocuk Koruma Kanunu | 63 | 60 | 0 | 0 | 0 |
+| TCK | 349 | 347 | 4 | 8 | 0 |
+| PVSK | 42 | 6 | 0 | 6 | 0 |
+| CGTİHK | 139 | 126 | 11 | 1 | 1 |
+| CMK | 349 | 340 | 6 | 6 | 1 |
+| Sayıştay K. | 90 | 82 | 3 | 1 | 2 |
+| 6706 s. K. | 38 | 37 | 0 | 1 | 0 |
+| AdSK | 23 | 19 | 0 | 0 | 0 |
+| 5326 | 53 | 48 | 0 | 1 | 0 |
+| 3376 s. K. | 15 | 0 | 0 | 0 | 0 |
+| 5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu | 115 | 87 | 0 | 87 | 0 |
+| Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik | 22 | 21 | 0 | 21 | 0 |
+| 5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun | 64 | 53 | 0 | 53 | 0 |
+| İHİK | 10 | 9 | 0 | 0 | 0 |
+| KDK | 38 | 37 | 0 | 0 | 0 |
+| TİHEK | 31 | 30 | 0 | 0 | 0 |
+| YTK | 33 | 30 | 0 | 30 | 0 |
+| ÖGH | 32 | 28 | 0 | 1 | 0 |
+| ÖGH Yön. | 57 | 51 | 0 | 0 | 0 |
+
+## Atlananlar
+
+- 6458 Sayılı Yabancılar ve Uluslararası Koruma Kanunu: kaynak mevzuat.gov.tr değil
+- AİHS: kaynak mevzuat.gov.tr değil
+- 6284: kaynaktan 0/48 madde çözüldü — ATLANDI
+- İHEB: kaynak mevzuat.gov.tr değil
+- ESKHUS: kaynak mevzuat.gov.tr değil
+- AK Statüsü: kaynak mevzuat.gov.tr değil
+- BM İşkenceye Karşı Sözleşme: kaynak mevzuat.gov.tr değil
+- MSHUS: kaynak mevzuat.gov.tr değil
+- BM Şartı: kaynak mevzuat.gov.tr değil
+- Rütbe Terfi Yön.: kaynaktan 0/46 madde çözüldü — ATLANDI
+
+## A. Bozuk görünen başlık, kaynak karşılığı bulundu (31)
+
+- **5726 Sayılı Tanık Koruma Kanunu md 9** — banka: «usuller» → kaynak: «Haklarında koruma tedbiri kararı alınan tanıkların dinlenmelerinde uygulanacak usuller»
+- **5726 Sayılı Tanık Koruma Kanunu md 10** — banka: «uygulanacak usuller» → kaynak: «Koruma kararının alınmasında Cumhuriyet başsavcılıkları ile mahkemelerce uygulanacak usuller»
+- **5726 Sayılı Tanık Koruma Kanunu md 22** — banka: «yardımcı olanlar ve yakınlarının korunması» → kaynak: «Tanık koruma biriminde görev yapanlar, diğer görevliler, suçun aydınlatılmasında yardımcı olanlar ve yakınlarının korunması»
+- **Anayasa md 120** — banka: «olağanüstü hal ilanı» → kaynak: «2. Şiddet olaylarının yaygınlaşması ve kamu düzeninin ciddi şekilde bozulması sebepleriyle olağanüstü hal ilanı»
+- **Anayasa md 133** — banka: «ajansları» → kaynak: «F. Radyo ve Televizyon Üst Kurulu, radyo ve televizyon kuruluşları ve kamuyla ilişkili haber ajansları»
+- **Anayasa md 159** — banka: «Hakimler ve Savcılar (…)102 Kurulu» → kaynak: «III. Hakimler ve Savcılar (…) Kurulu»
+- **5607 Sayılı Kaçakçılıkla Mücadele Kanunu md 3** — banka: «sübvansiyon veya parasal iadelerden yararlanmak amacıyla ihracat gerçekleşmediği hâlde» → kaynak: «Kaçakçılık suçları»
+- **6216 s. K. md 12** — banka: «seçimi» → kaynak: «Başkan, başkanvekilleri ile Uyuşmazlık Mahkemesi Başkanı ve Başkanvekilinin seçimi»
+- **6216 s. K. md 54** — banka: «talebi» → kaynak: «Dokunulmazlığın kaldırılması veya milletvekilliğinin düşmesi durumlarında iptal talebi»
+- **YSK Teşkilat K. md 12** — banka: «hükümler ile atıflar» → kaynak: «Değişiklik yapılan ve yürürlükten kaldırılan hükümler ile atıflar»
+- **TBMM İçtüzüğü md 107** — banka: «önergeleri» → kaynak: «Cumhurbaşkanı yardımcıları ve bakanlar hakkında verilen Meclis soruşturması önergeleri»
+- **Adli ve Önleme Aramaları Yönetmeliği md 24** — banka: «yapılacak işlemler» → kaynak: «Önleme aramalarında elde edilen bilgi ve bulgular ile yakalanan şüpheliler hakkında yapılacak işlemler»
+- **2575 Danıştay Kanunu md 10** — banka: «seçimleri ve görev süreleri» → kaynak: «Danıştay Başkanı, Başsavcısı, Başkanvekilleri ve Daire Başkanlarının nitelikleri, seçimleri ve görev süreleri»
+- **2575 Danıştay Kanunu md 48** — banka: «(…)38 kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinin görüşülmesi» → kaynak: «(…) kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinin görüşülmesi»
+- **3713 Sayılı Terörle Mücadele Kanunu md 13** — banka: «çevirme ve erteleme yasağı» → kaynak: «Hükmün açıklanmasının geri bırakılması kararı verilmemesi, seçenek yaptırımlara çevirme ve erteleme yasağı»
+- **TCK md 174** — banka: «alan “üç yıldan” ibaresi “dört yıldan” şeklinde, “maddelerin imalinde, işlenmesinde veya» → kaynak: «Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi»
+- **TCK md 191** — banka: «bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak» → kaynak: «Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak»
+- **TCK md 239** — banka: «açıklanması» → kaynak: «Ticarî sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması»
+- **TCK md 301** — banka: «aşağılama» → kaynak: «Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama»
+- **CGTİHK md 51** — banka: «disiplin cezasını” şeklinde değiştirilmiştir.» → kaynak: «Ödüllendirme»
+- **CGTİHK md 117** — banka: «uygulanacak diğer kanunlardaki hükümler» → kaynak: «Hapis cezalarının ve tedbirlerin infazında göz önünde bulundurulacak ve uygulanacak diğer kanunlardaki hükümler»
+- **CGTİHK md 121** — banka: «bakanlıklar tarafından” şeklinde değiştirilmiştir.» → kaynak: «Yönetmelikler»
+- **CMK md 128/A** — banka: «askıya alınması ve elkoyma» → kaynak: «Bilişim suçlarının işlenmesi suretiyle elde edilen menfaatin bulunduğu hesabın askıya alınması ve elkoyma»
+- **CMK md 134** — banka: «ve elkoyma» → kaynak: «Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama, kopyalama ve elkoyma»
+- **CMK md 151** — banka: «yasaklanma» → kaynak: «Müdafi görevini yerine getirmediğinde yapılacak işlem ve müdafilik görevinden yasaklanma»
+- **CMK md 270** — banka: «yapılması» → kaynak: «İtirazın Cumhuriyet savcısına ve karşı tarafa tebliği ile inceleme ve araştırma yapılması»
+- **CMK md 296** — banka: «mahkemece reddi» → kaynak: «Temyiz isteminin kabule değer sayılmamasından dolayı hükmü veren mahkemece reddi»
+- **CMK md 319** — banka: «yapılacak işlem» → kaynak: «Yenileme isteminin kabule değer görülmemesi nedenleri ve kabulü hâlinde yapılacak işlem»
+- **Sayıştay K. md 67** — banka: «hakkında disiplin kovuşturması» → kaynak: «Sayıştay Başkanı, daire başkanları ve üyeler dışındaki meslek mensupları hakkında disiplin kovuşturması»
+- **Sayıştay K. md 69** — banka: «hakkında ceza kovuşturması» → kaynak: «Sayıştay Başkanı, daire başkanları ve üyeler dışındaki meslek mensupları hakkında ceza kovuşturması»
+- **Sayıştay K. md 71** — banka: «görevden uzaklaştırılması» → kaynak: «Sayıştay Başkanı, daire başkanları ve üyeler dışındaki meslek mensuplarının görevden uzaklaştırılması»
+
+## B. Bozuk görünen başlık, kaynak karşılığı çıkarılamadı (10)
+
+- **2576 Bölge İdare Mahkemeleri Kanunu md Geçici 21** — banka: «sosyal haklarının Danıştay bütçesinden ödenmesine devam olunur.”» → kaynak: (çıkarılamadı)
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md Geçici 6** — banka: «halinde kadro durumu dikkate alınarak birinci bölge illere ataması yapılır.(1)» → kaynak: (çıkarılamadı)
+- **CGTİHK md Ek 1** — banka: «ve 6 ncı maddeleri yürürlükten kaldırılmıştır.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 3** — banka: «hakkında, ağırlaştırılmış müebbet ağır hapis cezası, hayatı boyunca devam eder.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 4** — banka: «maddeler uyarınca işlem yapılmak üzere ilgili mahkemeye gönderilir.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 5** — banka: «süre infaz edilmesine ilişkin şart 31/12/2020 tarihine kadar uygulanmaz.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 6** — banka: «kararı geri alınmaz.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 7** — banka: «dolduruncaya kadar ceza infaz kurumunda geçirdiği bir gün, iki gün olarak dikkate alınır.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 9** — banka: «üzerine kaldırılır. 55 inci madde hükümleri saklıdır.» → kaynak: (çıkarılamadı)
+- **CGTİHK md Geçici 10** — banka: «Bu fıkra hükmü 31/7/2023 tarihine kadar uygulanır.» → kaynak: (çıkarılamadı)
+
+## C. İkisi de dolu ama farklı (85)
+
+- **Anayasa md 2** — banka: «Cumhuriyetin nitelikleri» → kaynak: «II. Cumhuriyetin nitelikleri»
+- **Anayasa md 3** — banka: «Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti» → kaynak: «III. Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti»
+- **Anayasa md 4** — banka: «Değiştirilemeyecek hükümler» → kaynak: «IV. Değiştirilemeyecek hükümler»
+- **Anayasa md 5** — banka: «Devletin temel amaç ve görevleri» → kaynak: «V. Devletin temel amaç ve görevleri»
+- **Anayasa md 6** — banka: «Egemenlik» → kaynak: «VI. Egemenlik»
+- **Anayasa md 7** — banka: «Yasama yetkisi» → kaynak: «VII. Yasama yetkisi»
+- **Anayasa md 8** — banka: «Yürütme yetkisi ve görevi» → kaynak: «VIII. Yürütme yetkisi ve görevi»
+- **Anayasa md 9** — banka: «Yargı yetkisi» → kaynak: «IX. Yargı yetkisi»
+- **Anayasa md 10** — banka: «Kanun önünde eşitlik» → kaynak: «X. Kanun önünde eşitlik»
+- **Anayasa md 11** — banka: «Anayasanın bağlayıcılığı ve üstünlüğü» → kaynak: «XI. Anayasanın bağlayıcılığı ve üstünlüğü»
+- **Anayasa md 12** — banka: «Temel hak ve hürriyetlerin niteliği» → kaynak: «I. Temel hak ve hürriyetlerin niteliği»
+- **Anayasa md 13** — banka: «Temel hak ve hürriyetlerin sınırlanması» → kaynak: «II. Temel hak ve hürriyetlerin sınırlanması»
+- **Anayasa md 14** — banka: «Temel hak ve hürriyetlerin kötüye kullanılamaması» → kaynak: «III. Temel hak ve hürriyetlerin kötüye kullanılamaması»
+- **Anayasa md 15** — banka: «Temel hak ve hürriyetlerin kullanılmasının durdurulması» → kaynak: «IV. Temel hak ve hürriyetlerin kullanılmasının durdurulması»
+- **Anayasa md 16** — banka: «Yabancıların durumu» → kaynak: «V. Yabancıların durumu»
+- **Anayasa md 17** — banka: «Kişinin dokunulmazlığı, maddi ve manevi varlığı» → kaynak: «I. Kişinin dokunulmazlığı, maddi ve manevi varlığı»
+- **Anayasa md 18** — banka: «Zorla çalıştırma yasağı» → kaynak: «II. Zorla çalıştırma yasağı»
+- **Anayasa md 19** — banka: «Kişi hürriyeti ve güvenliği» → kaynak: «III. Kişi hürriyeti ve güvenliği»
+- **Anayasa md 22** — banka: «Haberleşme hürriyeti» → kaynak: «C. Haberleşme hürriyeti»
+- **Anayasa md 23** — banka: «Yerleşme ve seyahat hürriyeti» → kaynak: «V. Yerleşme ve seyahat hürriyeti»
+- **Anayasa md 24** — banka: «Din ve vicdan hürriyeti» → kaynak: «VI. Din ve vicdan hürriyeti»
+- **Anayasa md 25** — banka: «Düşünce ve kanaat hürriyeti» → kaynak: «VII. Düşünce ve kanaat hürriyeti»
+- **Anayasa md 26** — banka: «Düşünceyi açıklama ve yayma hürriyeti» → kaynak: «VIII. Düşünceyi açıklama ve yayma hürriyeti»
+- **Anayasa md 27** — banka: «Bilim ve sanat hürriyeti» → kaynak: «IX. Bilim ve sanat hürriyeti»
+- **Anayasa md 30** — banka: «Basın araçlarının korunması» → kaynak: «C. Basın araçlarının korunması»
+- **Anayasa md 35** — banka: «Mülkiyet hakkı» → kaynak: «XII. Mülkiyet hakkı»
+- **Anayasa md 38** — banka: «Suç ve cezalara ilişkin esaslar» → kaynak: «C. Suç ve cezalara ilişkin esaslar»
+- **Anayasa md 39** — banka: «İspat hakkı» → kaynak: «XIV. İspat hakkı»
+- **Anayasa md 40** — banka: «Temel hak ve hürriyetlerin korunması» → kaynak: «XV. Temel hak ve hürriyetlerin korunması»
+- **Anayasa md 41** — banka: «Ailenin korunması ve çocuk hakları» → kaynak: «I. Ailenin korunması ve çocuk hakları»
+- **Anayasa md 42** — banka: «Eğitim ve öğrenim hakkı ve ödevi» → kaynak: «II. Eğitim ve öğrenim hakkı ve ödevi»
+- **Anayasa md 45** — banka: «Tarım, hayvancılık ve bu üretim dallarında çalışanların korunması» → kaynak: «C. Tarım, hayvancılık ve bu üretim dallarında çalışanların korunması»
+- **Anayasa md 48** — banka: «Çalışma ve sözleşme hürriyeti» → kaynak: «IV. Çalışma ve sözleşme hürriyeti»
+- **Anayasa md 51** — banka: «Sendika kurma hakkı» → kaynak: «C. Sendika kurma hakkı»
+- **Anayasa md 55** — banka: «Ücrette adalet sağlanması» → kaynak: «VII. Ücrette adalet sağlanması»
+- **Anayasa md 62** — banka: «Yabancı ülkelerde çalışan Türk vatandaşları» → kaynak: «C. Yabancı ülkelerde çalışan Türk vatandaşları»
+- **Anayasa md 63** — banka: «Tarih, kültür ve tabiat varlıklarının korunması» → kaynak: «XI. Tarih, kültür ve tabiat varlıklarının korunması»
+- **Anayasa md 64** — banka: «Sanatın ve sanatçının korunması» → kaynak: «XII. Sanatın ve sanatçının korunması»
+- **Anayasa md 65** — banka: «Devletin iktisadi ve sosyal ödevlerinin sınırları» → kaynak: «XIII. Devletin iktisadi ve sosyal ödevlerinin sınırları»
+- **Anayasa md 66** — banka: «Türk vatandaşlığı» → kaynak: «I. Türk vatandaşlığı»
+- **Anayasa md 67** — banka: «Seçme, seçilme ve siyasi faaliyette bulunma hakları» → kaynak: «II. Seçme, seçilme ve siyasi faaliyette bulunma hakları»
+- **Anayasa md 72** — banka: «Vatan hizmeti» → kaynak: «V. Vatan hizmeti»
+- **Anayasa md 73** — banka: «Vergi ödevi» → kaynak: «VI. Vergi ödevi»
+- **Anayasa md 74** — banka: «Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı» → kaynak: «VII. Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı»
+- **Anayasa md 77** — banka: «Türkiye Büyük Millet Meclisi ve Cumhurbaşkanının seçim dönemi» → kaynak: «C. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanının seçim dönemi»
+- **Anayasa md 89** — banka: «Kanunların Cumhurbaşkanınca yayımlanması» → kaynak: «C. Kanunların Cumhurbaşkanınca yayımlanması»
+- **Anayasa md 95** — banka: «İçtüzük siyasi parti grupları ve kolluk işleri» → kaynak: «C. İçtüzük siyasi parti grupları ve kolluk işleri»
+- **Anayasa md 100** — banka: «Meclis soruşturması» → kaynak: «C. Meclis soruşturması»
+- **Anayasa md 103** — banka: «Andiçmesi» → kaynak: «C. Andiçmesi»
+- **Anayasa md 111** — banka: «Görev sırasında güvenoyu» → kaynak: «C. Görev sırasında güvenoyu»
+- **Anayasa md 140** — banka: «Hakimlik ve savcılık mesleği» → kaynak: «C. Hakimlik ve savcılık mesleği»
+- **Anayasa md 155** — banka: «Danıştay» → kaynak: «C. Danıştay»
+- **Anayasa md 160** — banka: «Sayıştay» → kaynak: «IV. Sayıştay»
+- **Anayasa md 163** — banka: «Bütçelerde değişiklik yapılabilme esasları» → kaynak: «C. Bütçelerde değişiklik yapılabilme esasları»
+- **Anayasa md 166** — banka: «Planlama; Ekonomik ve Sosyal Konsey» → kaynak: «I. Planlama; Ekonomik ve Sosyal Konsey»
+- **Anayasa md 167** — banka: «Piyasaların denetimi ve dış ticaretin düzenlenmesi» → kaynak: «II. Piyasaların denetimi ve dış ticaretin düzenlenmesi»
+- **Anayasa md 168** — banka: «Tabii servetlerin ve kaynakların aranması ve işletilmesi» → kaynak: «III. Tabii servetlerin ve kaynakların aranması ve işletilmesi»
+- **Anayasa md 171** — banka: «Kooperatifçiliğin geliştirilmesi» → kaynak: «V. Kooperatifçiliğin geliştirilmesi»
+- **Anayasa md 174** — banka: «İnkılap kanunlarının korunması» → kaynak: «I. İnkılap kanunlarının korunması»
+- **Anayasa md 176** — banka: «Başlangıç ve kenar başlıklar» → kaynak: «II. Başlangıç ve kenar başlıklar»
+- **Anayasa md 177** — banka: «Anayasanın yürürlüğe girmesi» → kaynak: «III. Anayasanın yürürlüğe girmesi»
+- **Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği md 22** — banka: «Müdafiîn soruşturma evrakını incelemesi» → kaynak: «Müdafiîn soruşturma evrakını incelemesi1»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 6** — banka: «Standart Kadronun Aşılmaması (2)» → kaynak: «Standart Kadronun Aşılmaması»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 7** — banka: «Personelin Atanamayacağı Yerler (3)» → kaynak: «Personelin Atanamayacağı Yerler»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 10** — banka: «Görev Unvanlarına Atamalar (1)» → kaynak: «Görev Unvanlarına Atamalar»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 13** — banka: «İlk Atama (1)» → kaynak: «İlk Atama»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 17** — banka: «Atama Tercih Formlarının Gönderilmesi(2)» → kaynak: «Atama Tercih Formlarının Gönderilmesi»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 18** — banka: «Mazeret Atamaları(3)» → kaynak: «Mazeret Atamaları»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 21** — banka: «Bölgeler(3)» → kaynak: «Bölgeler»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 23** — banka: «Bölgeler ve Hizmet Süreleri(1)» → kaynak: «Bölgeler ve Hizmet Süreleri»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 28** — banka: «Hizmet Sürelerinin Hesaplanması(1)» → kaynak: «Hizmet Sürelerinin Hesaplanması»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 29** — banka: «Hizmet İhtiyacı Sebebiyle Erteleme(4)» → kaynak: «Hizmet İhtiyacı Sebebiyle Erteleme»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 31** — banka: «Bir Yıl İçinde Atama Nedeniyle Erteleme(1)» → kaynak: «Bir Yıl İçinde Atama Nedeniyle Erteleme»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 36** — banka: «Performans Değerlendirme Puanı Yetersiz Olanların Yer Değiştirmeleri (1)» → kaynak: «Performans Değerlendirme Puanı Yetersiz Olanların Yer Değiştirmeleri»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 41** — banka: «Değiştirmeleri» → kaynak: «Genel Müdür Yardımcıları, Daire Başkanları ve İl Emniyet Müdürlerinin Atama Yer Değiştirmeleri»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 42** — banka: «Bölgelerdeki Hizmet Süresinden Sayılacak Süreler(1)» → kaynak: «Bölgelerdeki Hizmet Süresinden Sayılacak Süreler»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 43** — banka: «Bölgelerdeki Hizmet Süresinden Sayılmayacak Süreler(2)» → kaynak: «Bölgelerdeki Hizmet Süresinden Sayılmayacak Süreler»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md 46** — banka: «Geçerli Olmayan Belgelere Dayalı İşlemler(1)» → kaynak: «Geçerli Olmayan Belgelere Dayalı İşlemler»
+- **Emniyet Atama ve Yer Değiştirme Yönetmeliği md Ek 1** — banka: «İlk Derece Amirlik Eğitimini Başarı İle Bitirenlerin Atanmaları(2)» → kaynak: «İlk Derece Amirlik Eğitimini Başarı İle Bitirenlerin Atanmaları»
+- **Adli ve Önleme Aramaları Yönetmeliği md 8** — banka: «Karar alınmadan yapılacak arama» → kaynak: «Karar alınmadan yapılacak arama1»
+- **Adli ve Önleme Aramaları Yönetmeliği md 30** — banka: «Konut, işyeri ve eklentilerinde aramanın yapılması» → kaynak: «Konut, işyeri ve eklentilerinde aramanın yapılması1»
+- **CGTİHK md 48** — banka: «“beş gün” şeklinde değiştirilmiştir.» → kaynak: «Disiplin cezasını gerektiren eylemlerin tekrarı, disiplin cezalarının infazı ve kaldırılması»
+- **CMK md 231** — banka: «Hükmün açıklanması ve hükmün açıklanmasının geri bırakılması76» → kaynak: «Hükmün açıklanması ve hükmün açıklanmasının geri bırakılması»
+- **Sayıştay K. md 4** — banka: «Denetim alanı1» → kaynak: «Denetim alanı»
+- **Sayıştay K. md 41** — banka: «Genel uygunluk bildirimi11» → kaynak: «Genel uygunluk bildirimi»
+
+## D. Bankada boş, kaynakta başlık var (1437)
+
+- **5393 Belediye Kanunu md 85** — banka: (boş) → kaynak: «Değiştirilen, Eklenen ve Yürürlükten Kaldırılan Hükümler»
+- **5393 Belediye Kanunu md Geçici 6** — banka: (boş) → kaynak: «Gecici»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 2** — banka: (boş) → kaynak: «Kuruluş»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3** — banka: (boş) → kaynak: «Bölge İdare Mahkemelerinin oluşumu»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/A** — banka: (boş) → kaynak: «Bölge idare mahkemelerinin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/B** — banka: (boş) → kaynak: «Bölge idare mahkemesi başkanı, daire başkanları ve üyelerinin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/C** — banka: (boş) → kaynak: «Bölge idare mahkemesi başkanlar kurulu»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/D** — banka: (boş) → kaynak: «Dairelerin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/E** — banka: (boş) → kaynak: «Bölge idare mahkemesi başkanı, daire başkanları ve üyelerin nitelikleri ve atanmaları»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/F** — banka: (boş) → kaynak: «Toplantı ve karar»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/G** — banka: (boş) → kaynak: «Bölge idare mahkemesi adalet komisyonu»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/H** — banka: (boş) → kaynak: «Müdürlükler»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 3/I** — banka: (boş) → kaynak: «Soruşturma ve kovuşturma usulü»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 4** — banka: (boş) → kaynak: «İdare ve Vergi Mahkemelerinin oluşumu»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 5** — banka: (boş) → kaynak: «İdare Mahkemelerinin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 6** — banka: (boş) → kaynak: «Vergi Mahkemelerinin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 7** — banka: (boş) → kaynak: «Tek hakimle çözümlenecek davalar»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 8** — banka: (boş) → kaynak: «Bölge İdare Mahkemelerinin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 9** — banka: (boş) → kaynak: «Bölge İdare Mahkemesi Başkanlarının görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 10** — banka: (boş) → kaynak: «Mahkeme Başkanlarının görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 11** — banka: (boş) → kaynak: «Üyelerin görevleri»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 12** — banka: (boş) → kaynak: «Müdürlükler ve mahkeme memurları»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 13** — banka: (boş) → kaynak: «Değiştirilen deyimler»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 14** — banka: (boş) → kaynak: «Yönetmelik»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 15** — banka: (boş) → kaynak: «Kaldırılan görevler, yetkiler ve hükümler»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 16** — banka: (boş) → kaynak: «Yürürlük»
+- **2576 Bölge İdare Mahkemeleri Kanunu md 17** — banka: (boş) → kaynak: «Yürütme»
+- **2576 Bölge İdare Mahkemeleri Kanunu md Ek 1** — banka: (boş) → kaynak: «Parasal sınırların artırılması»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 2** — banka: (boş) → kaynak: «İdari dava türleri ve idari yargı yetkisinin sınırı»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 3** — banka: (boş) → kaynak: «İdari davaların açılması»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 4** — banka: (boş) → kaynak: «Dilekçelerin verileceği yerler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 5** — banka: (boş) → kaynak: «Aynı dilekçe ile dava açılabilecek haller»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 6** — banka: (boş) → kaynak: «Dilekçe üzerine uygulanacak işlem»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 7** — banka: (boş) → kaynak: «Dava açma süresi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 9** — banka: (boş) → kaynak: «Görevli olmayan yerlere başvurma»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 10** — banka: (boş) → kaynak: «İdari makamların sükutu»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 11** — banka: (boş) → kaynak: «Üst makamlara başvurma»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 12** — banka: (boş) → kaynak: «İptal ve tam yargı davaları»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 13** — banka: (boş) → kaynak: «Doğrudan doğruya tam yargı davası açılması»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 14** — banka: (boş) → kaynak: «Dilekçeler üzerine ilk inceleme»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 15** — banka: (boş) → kaynak: «İlk inceleme üzerine verilecek karar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 16** — banka: (boş) → kaynak: «Tebligat ve cevap verme»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 17** — banka: (boş) → kaynak: «Duruşma»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 18** — banka: (boş) → kaynak: «Duruşmalara ilişkin esaslar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 19** — banka: (boş) → kaynak: «Duruşmalı işlerde karar verilmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 20** — banka: (boş) → kaynak: «Dosyaların incelenmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 20/A** — banka: (boş) → kaynak: «İvedi yargılama usulü»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 20/B** — banka: (boş) → kaynak: «Merkezî ve ortak sınavlara ilişkin yargılama usulü»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 20/C** — banka: (boş) → kaynak: «Askerî hizmete ilişkin idari işlem ve eylemlerden doğan uyuşmazlıklara dair hükümler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 21** — banka: (boş) → kaynak: «Sonradan ibraz olunan belgeler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 22** — banka: (boş) → kaynak: «Davaların karara bağlanması»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 23** — banka: (boş) → kaynak: «Tutanaklar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 24** — banka: (boş) → kaynak: «Kararlarda bulunacak hususlar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 25** — banka: (boş) → kaynak: «Kararların saklanması ve tebliği»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 26** — banka: (boş) → kaynak: «Tarafların kişilik veya niteliğinde değişiklik»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 28** — banka: (boş) → kaynak: «Kararların sonuçları»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 29** — banka: (boş) → kaynak: «Açıklama»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 30** — banka: (boş) → kaynak: «Yanlışlıkların düzeltilmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 31** — banka: (boş) → kaynak: «Hukuk Usulü Muhakemeleri Kanunu ile Vergi Usul Kanununun uygulanacağı haller»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 32** — banka: (boş) → kaynak: «İdari davalarda genel yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 33** — banka: (boş) → kaynak: «Kamu görevlileri ile ilgili davalarda yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 34** — banka: (boş) → kaynak: «Taşınmaz mallara ilişkin davalarda yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 35** — banka: (boş) → kaynak: «Taşınır mallara ilişkin davalarda yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 36** — banka: (boş) → kaynak: «Tam yargı davalarında yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 37** — banka: (boş) → kaynak: «Vergi uyuşmazlıklarında yetki»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 38** — banka: (boş) → kaynak: «Bağlantılı davalar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 39** — banka: (boş) → kaynak: «Bağlantının Danıştayca incelenmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 40** — banka: (boş) → kaynak: «Bağlantının Bölge İdare Mahkemesince incelenmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 41** — banka: (boş) → kaynak: «Bağlantının mahkemelerce kabul edilmemesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 42** — banka: (boş) → kaynak: «Bağlantılı davalarla ilgili diğer esaslar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 43** — banka: (boş) → kaynak: «Görevsizlik ve yetkisizlik hallerinde yapılacak işlem»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 44** — banka: (boş) → kaynak: «Merci tayini»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 45** — banka: (boş) → kaynak: «İstinaf»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 46** — banka: (boş) → kaynak: «Temyiz»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 47** — banka: (boş) → kaynak: «Temyiz edilemeyecek kararlar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 48** — banka: (boş) → kaynak: «Temyiz dilekçesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 49** — banka: (boş) → kaynak: «Temyiz incelemesi üzerine verilecek kararlar»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 50** — banka: (boş) → kaynak: «Temyizen verilen karar üzerine yapılacak işlem»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 51** — banka: (boş) → kaynak: «Kanun yararına temyiz»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 52** — banka: (boş) → kaynak: «Temyiz veya istinaf istemlerinde yürütmenin durdurulması»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 53** — banka: (boş) → kaynak: «Yargılamanın yenilenmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 54** — banka: (boş) → kaynak: «Kararın düzeltilmesi»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 55** — banka: (boş) → kaynak: «Yargılamanın yenilenmesi usulü»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 56** — banka: (boş) → kaynak: «Danıştayda çekinme ve ret»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 57** — banka: (boş) → kaynak: «Mahkemelerde çekinme ve ret»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 58** — banka: (boş) → kaynak: «İdari davalarda delillerin tespiti»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 59** — banka: (boş) → kaynak: «Yol giderleri, tazminat ve gündelikler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 60** — banka: (boş) → kaynak: «Tebliğ işleri ve ücretler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 61** — banka: (boş) → kaynak: «Çalışmaya ara verme»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 62** — banka: (boş) → kaynak: «Nöbetçi mahkemenin görevleri»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 63** — banka: (boş) → kaynak: «Kaldırılan hükümler»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 64** — banka: (boş) → kaynak: «Yürürlük»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md 65** — banka: (boş) → kaynak: «Yürütme»
+- **2577 İdari Yargılama Usulü Kanunu (İYUK) md Ek 1** — banka: (boş) → kaynak: «Parasal sınırların artırılması»
+- **DMK md 2** — banka: (boş) → kaynak: «Amaç»
+- **DMK md 3** — banka: (boş) → kaynak: «Temel ilkeler»
+- **DMK md 4** — banka: (boş) → kaynak: «İstihdam şekilleri»
+- **DMK md 5** — banka: (boş) → kaynak: «Dört istihdam şekli dışında personel çalıştırılamıyacağı»
+- **DMK md 6** — banka: (boş) → kaynak: «Sadakat»
+- **DMK md 7** — banka: (boş) → kaynak: «Tarafsızlık ve devlete bağlılık»
+- **DMK md 8** — banka: (boş) → kaynak: «Davranış ve işbirliği»
+- **DMK md 9** — banka: (boş) → kaynak: «Yurt dışında davranış»
+- **DMK md 10** — banka: (boş) → kaynak: «Amir durumda olan devlet memurlarının görev ve sorumlulukları»
+- **DMK md 11** — banka: (boş) → kaynak: «Devlet memurlarının görev ve sorumlulukları»
+- **DMK md 12** — banka: (boş) → kaynak: «Kişisel sorumluluk ve zarar»
+- **DMK md 13** — banka: (boş) → kaynak: «Kişilerin uğradıkları zararlar»
+- **DMK md 14** — banka: (boş) → kaynak: «Mal bildirimi»
+- **DMK md 15** — banka: (boş) → kaynak: «Basına bilgi veya demeç verme»
+- **DMK md 16** — banka: (boş) → kaynak: «Resmi belge, araç ve gereçlerin yetki verilen mahaller dışına çıkarılmaması ve iadesi»
+- **DMK md 17** — banka: (boş) → kaynak: «Uygulamayı isteme hakkı»
+- **DMK md 18** — banka: (boş) → kaynak: «Güvenlik»
+- **DMK md 19** — banka: (boş) → kaynak: «Emeklilik»
+- **DMK md 20** — banka: (boş) → kaynak: «Çekilme»
+- **DMK md 21** — banka: (boş) → kaynak: «Müracaat, şikayet ve dava açma»
+- **DMK md 22** — banka: (boş) → kaynak: «Sendika kurma»
+- **DMK md 24** — banka: (boş) → kaynak: «Kovuşturma ve yargılama»
+- **DMK md 25** — banka: (boş) → kaynak: «İsnat ve iftiralara karşı koruma»
+- **DMK md 26** — banka: (boş) → kaynak: «Toplu eylem ve hareketlerde bulunma yasağı»
+- **DMK md 27** — banka: (boş) → kaynak: «Grev yasağı»
+- **DMK md 28** — banka: (boş) → kaynak: «Ticaret ve diğer kazanç getirici faaliyetlerde bulunma yasağı»
+- **DMK md 29** — banka: (boş) → kaynak: «Hediye alma, menfaat sağlama yasağı»
+- **DMK md 30** — banka: (boş) → kaynak: «Denetimindeki teşebbüsten menfaat sağlama yasağı»
+- **DMK md 31** — banka: (boş) → kaynak: «Gizli bilgileri açıklama yasağı»
+- **DMK md 32** — banka: (boş) → kaynak: «Sınıf»
+- **DMK md 33** — banka: (boş) → kaynak: «Kadroların tespiti»
+- **DMK md 34** — banka: (boş) → kaynak: «Kadroların hazırlanması»
+- **DMK md 35** — banka: (boş) → kaynak: «Kadro cetvelleri»
+- **DMK md 36** — banka: (boş) → kaynak: «Tesis edilen sınıflar»
+- **DMK md 37** — banka: (boş) → kaynak: «Yükselinebilecek derecenin üstünde bir dereceye yükselme»
+- **DMK md 38** — banka: (boş) → kaynak: «Kademe»
+- **DMK md 39** — banka: (boş) → kaynak: «Sınıf dışında kadro ihdas edilemiyeceği»
+- **DMK md 40** — banka: (boş) → kaynak: «Memuriyete girişte yaş»
+- **DMK md 41** — banka: (boş) → kaynak: «Sınıflandırmada öğrenim unsuru»
+- **DMK md 42** — banka: (boş) → kaynak: «Yetişme ve deneme süresi»
+- **DMK md 43** — banka: (boş) → kaynak: «Göstergeler»
+- **DMK md 44** — banka: (boş) → kaynak: «Çalışma yaş hadleri»
+- **DMK md 45** — banka: (boş) → kaynak: «Memurun başka sınıfta ve derecesinin altında bir görevde çalıştırılmıyacağı»
+- **DMK md 46** — banka: (boş) → kaynak: «Atama yapılacak boş kadroların bildirilmesi»
+- **DMK md 47** — banka: (boş) → kaynak: «Duyurma»
+- **DMK md 48** — banka: (boş) → kaynak: «Genel ve özel şartlar»
+- **DMK md 49** — banka: (boş) → kaynak: «Sınavlara katılma»
+- **DMK md 50** — banka: (boş) → kaynak: «Sınav şartı»
+- **DMK md 51** — banka: (boş) → kaynak: «Sınav sonuçları»
+- **DMK md 52** — banka: (boş) → kaynak: «Kurumların memur ihtiyaçlarını karşılama şekli»
+- **DMK md 53** — banka: (boş) → kaynak: «Engelli personel çalıştırma yükümlülüğü»
+- **DMK md 54** — banka: (boş) → kaynak: «Adaylığa kabul edilme»
+- **DMK md 55** — banka: (boş) → kaynak: «Adayların yetiştirilmesi»
+- **DMK md 56** — banka: (boş) → kaynak: «Adaylık devresi içinde göreve son verme»
+- **DMK md 57** — banka: (boş) → kaynak: «Adaylık süresi sonunda başarısızlık»
+- **DMK md 58** — banka: (boş) → kaynak: «Asli memurluğa atanma»
+- **DMK md 59** — banka: (boş) → kaynak: «İstisnai memurluklar»
+- **DMK md 60** — banka: (boş) → kaynak: «İstisnai memurluklara atanmada aranacak şartlar»
+- **DMK md 61** — banka: (boş) → kaynak: «İstisnai memurluklara atananlara bu Kanunun uygulanacak hükümleri»
+- **DMK md 62** — banka: (boş) → kaynak: «Atamalarda görev yerine hareket ve işe başlama süresi»
+- **DMK md 63** — banka: (boş) → kaynak: «İşe başlamama halinde yapılacak işlem»
+- **DMK md 64** — banka: (boş) → kaynak: «Kademe ve kademe ilerlemesi»
+- **DMK md 65** — banka: (boş) → kaynak: «Kademe ilerlemelerinin toplu onayla yapılması»
+- **DMK md 66** — banka: (boş) → kaynak: «Derece yükselmelerinde ve kademe ilerlemelerinde onay merci»
+- **DMK md 67** — banka: (boş) → kaynak: «Kadrosuzluk sebebiyle derece yükselmesi yapamayanların aylıkları»
+- **DMK md 68** — banka: (boş) → kaynak: «Derece yükselmesinin usul ve şartları»
+- **DMK md 69** — banka: (boş) → kaynak: «İdari görevlere atanma»
+- **DMK md 70** — banka: (boş) → kaynak: «İstisnai memurluklarda derece yükselmeleri ve kademe ilerlemeleri»
+- **DMK md 71** — banka: (boş) → kaynak: «Bir sınıftan başka bir sınıfa geçme»
+- **DMK md 72** — banka: (boş) → kaynak: «Yer değiştirme suretiyle atanma»
+- **DMK md 73** — banka: (boş) → kaynak: «Karşılıklı olarak yer değiştirme»
+- **DMK md 74** — banka: (boş) → kaynak: «Memurların bir kurumdan diğerine nakilleri»
+- **DMK md 75** — banka: (boş) → kaynak: «Memurların diğer kurumlardan bu Kanuna tabi kurumlara geçmeleri»
+- **DMK md 76** — banka: (boş) → kaynak: «Memurların kurumlarınca görevlerinin ve yerlerinin değiştirilmesi»
+- **DMK md 77** — banka: (boş) → kaynak: «Yabancı bir memleket veya uluslararası kuruluşta hizmet alma»
+- **DMK md 78** — banka: (boş) → kaynak: «Bilgilerini artırmak üzere dış memleketlere gönderilme»
+- **DMK md 79** — banka: (boş) → kaynak: «Bilgilerini artırmak için yabancı memlekete gönderilenlerin hak ve yükümlülükleri»
+- **DMK md 81** — banka: (boş) → kaynak: «Silah altına alınma»
+- **DMK md 82** — banka: (boş) → kaynak: «Terhis edilenlerin görevlerine dönmeleri»
+- **DMK md 84** — banka: (boş) → kaynak: «Muvazzaf askerliğini yaptıktan sonra Devlet memurluğuna girenlerin kademe intibakları»
+- **DMK md 85** — banka: (boş) → kaynak: «Seferde veya talim ve manevra için hazarda silah altına alınanların askerlik sürelerinin kademe ve derece intibakları»
+- **DMK md 86** — banka: (boş) → kaynak: «Vekalet görevi ve aylık verilmesinin şartları»
+- **DMK md 87** — banka: (boş) → kaynak: «İkinci görev yasağı»
+- **DMK md 88** — banka: (boş) → kaynak: «İkinci görev verilecek memurlar ve görevler»
+- **DMK md 89** — banka: (boş) → kaynak: «Ders görevi»
+- **DMK md 90** — banka: (boş) → kaynak: «Birleşemiyecek görevler»
+- **DMK md 91** — banka: (boş) → kaynak: «Kadroları kaldırılan devlet memurları»
+- **DMK md 92** — banka: (boş) → kaynak: «Memurluktan çekilenlerin yeniden atanmaları»
+- **DMK md 93** — banka: (boş) → kaynak: «Emeklilerin yeniden hizmete alınması»
+- **DMK md 94** — banka: (boş) → kaynak: «Çekilme»
+- **DMK md 95** — banka: (boş) → kaynak: «Çekilmede devir ve teslim süresi»
+- **DMK md 96** — banka: (boş) → kaynak: «Olağanüstü yönetim hallerinde çekilme usulü»
+- **DMK md 97** — banka: (boş) → kaynak: «Çekilen ve çekilmiş sayılanların yeniden atanmaları»
+- **DMK md 98** — banka: (boş) → kaynak: «Memurluğun sona ermesi»
+- **DMK md 99** — banka: (boş) → kaynak: «Çalışma saatleri»
+- **DMK md 100** — banka: (boş) → kaynak: «Günlük çalışma saatlerinin tesbiti»
+- **DMK md 101** — banka: (boş) → kaynak: «Günün 24 saatinde devamlılık gösteren hizmetlerde çalışma saat ve usulünün tesbiti»
+- **DMK md 102** — banka: (boş) → kaynak: «Yıllık izin»
+- **DMK md 103** — banka: (boş) → kaynak: «Yıllık izinlerin kullanılışı»
+- **DMK md 104** — banka: (boş) → kaynak: «Mazeret izni»
+- **DMK md 105** — banka: (boş) → kaynak: «Hastalık ve refakat izni»
+- **DMK md 106** — banka: (boş) → kaynak: «İyileşme halinde göreve dönüş»
+- **DMK md 107** — banka: (boş) → kaynak: «Raporları verecek hekim ve sağlık kurulları hakkında Yönetmelik»
+- **DMK md 108** — banka: (boş) → kaynak: «Aylıksız izin»
+- **DMK md 109** — banka: (boş) → kaynak: «Memur bilgi sistemi, özlük dosyası»
+- **DMK md 110** — banka: (boş) → kaynak: «Sicil dosyası»
+- **DMK md 111** — banka: (boş) → kaynak: «Özlük ve sicil dosyasının önemi»
+- **DMK md 112** — banka: (boş) → kaynak: «Sicil amirleri»
+- **DMK md 113** — banka: (boş) → kaynak: «Sicil raporlarında belirtilecek hususlar»
+- **DMK md 115** — banka: (boş) → kaynak: «Sicil raporlarının doldurulması»
+- **DMK md 116** — banka: (boş) → kaynak: «Değerlendirme kurulları»
+- **DMK md 117** — banka: (boş) → kaynak: «Memurların uyarılmaları»
+- **DMK md 118** — banka: (boş) → kaynak: «İtiraz hakkı»
+- **DMK md 119** — banka: (boş) → kaynak: «Olumlu ve olumsuz sicil»
+- **DMK md 120** — banka: (boş) → kaynak: «Olumsuz sicil»
+- **DMK md 121** — banka: (boş) → kaynak: «Sicil yönetmeliği»
+- **DMK md 122** — banka: (boş) → kaynak: «Başarı, üstün başarı değerlendirmesi ve ödül»
+- **DMK md 123** — banka: (boş) → kaynak: «Ödül»
+- **DMK md 124** — banka: (boş) → kaynak: «Disiplin amiri ve disiplin cezaları»
+- **DMK md 125** — banka: (boş) → kaynak: «Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller»
+- **DMK md 126** — banka: (boş) → kaynak: «Disiplin cezası vermeye yetkili amir ve kurullar»
+- **DMK md 127** — banka: (boş) → kaynak: «Zamanaşımı»
+- **DMK md 128** — banka: (boş) → kaynak: «Karar süresi»
+- **DMK md 129** — banka: (boş) → kaynak: «Yüksek disiplin kurullarının karar usulü, memurun hakkı»
+- **DMK md 130** — banka: (boş) → kaynak: «Savunma hakkı»
+- **DMK md 131** — banka: (boş) → kaynak: «Cezai kovuşturma ile disiplin kovuşturmasının bir arada yürütülmesi»
+- **DMK md 132** — banka: (boş) → kaynak: «Uygulama»
+- **DMK md 133** — banka: (boş) → kaynak: «Disiplin cezalarının bir süre sonra özlük dosyasından silinmesi»
+- **DMK md 134** — banka: (boş) → kaynak: «Disiplin kurulları ve disiplin amirleri»
+- **DMK md 135** — banka: (boş) → kaynak: «İtiraz»
+- **DMK md 136** — banka: (boş) → kaynak: «İtiraz süresi ve yapılacak işlem»
+- **DMK md 137** — banka: (boş) → kaynak: «Görevden uzaklaştırma»
+- **DMK md 138** — banka: (boş) → kaynak: «Yetkililer»
+- **DMK md 139** — banka: (boş) → kaynak: «Görevden uzaklaştıran amirin sorumluluğu»
+- **DMK md 140** — banka: (boş) → kaynak: «Ceza kovuşturması sırasında görevden uzaklaştırma»
+- **DMK md 141** — banka: (boş) → kaynak: «Görevden uzaklaştırılan veya görevinden uzak kalan memurların hak ve yükümlülüğü»
+- **DMK md 142** — banka: (boş) → kaynak: «Tedbirin kaldırılması»
+- **DMK md 143** — banka: (boş) → kaynak: «Memurun göreve tekrar başlatılması zorunlu olan haller»
+- **DMK md 144** — banka: (boş) → kaynak: «Görevden uzaklaştırma tedbirinin kaldırılmasında amirin takdiri»
+- **DMK md 145** — banka: (boş) → kaynak: «Süre»
+- **DMK md 146** — banka: (boş) → kaynak: «Kapsam»
+- **DMK md 147** — banka: (boş) → kaynak: «Deyimler»
+- **DMK md 148** — banka: (boş) → kaynak: «Gösterge tabloları»
+- **DMK md 149** — banka: (boş) → kaynak: «Kademe aylığı»
+- **DMK md 150** — banka: (boş) → kaynak: «Derece aylığı»
+- **DMK md 151** — banka: (boş) → kaynak: «Derecelerin ilk ve en yüksek kademe aylıkları»
+- **DMK md 153** — banka: (boş) → kaynak: «Her sınıfın son aylık derecesi ve en çok aylık miktarı»
+- **DMK md 154** — banka: (boş) → kaynak: «Katsayı»
+- **DMK md 155** — banka: (boş) → kaynak: «Memurlara ödenecek aylık tutarları»
+- **DMK md 156** — banka: (boş) → kaynak: «Yurt dışında aylıklar»
+- **DMK md 157** — banka: (boş) → kaynak: «Dış memleketler aylık katsayısı»
+- **DMK md 158** — banka: (boş) → kaynak: «Adayların aylıkları»
+- **DMK md 159** — banka: (boş) → kaynak: «Asaleti onaylanan memurların kademe ilerlemeleri»
+- **DMK md 160** — banka: (boş) → kaynak: «Kademe ilerlemesinde verilecek aylık»
+- **DMK md 161** — banka: (boş) → kaynak: «Derece değişikliğinde verilecek aylık»
+- **DMK md 162** — banka: (boş) → kaynak: «Başka sınıfa geçen memurun alacağı aylık»
+- **DMK md 163** — banka: (boş) → kaynak: «İstisnai memurluklardan ayrılanların durumu»
+- **DMK md 164** — banka: (boş) → kaynak: «Aylığın ödeme zamanı ve Esasları»
+- **DMK md 165** — banka: (boş) → kaynak: «Açıktan atanmada aylığa hak kazanma»
+- **DMK md 166** — banka: (boş) → kaynak: «Kademe ilerlemesinde aylığa hak kazanma»
+- **DMK md 167** — banka: (boş) → kaynak: «Derece değişikliğinde aylığa hak kazanma»
+- **DMK md 168** — banka: (boş) → kaynak: «Başka bir sınıfa geçmede aylığa hak kazanma»
+- **DMK md 169** — banka: (boş) → kaynak: «Görev yeri değiştirilen memurların aylıkları»
+- **DMK md 170** — banka: (boş) → kaynak: «İzin veya geçici görevde iken görev yeri değiştirilen memurların aylıkları»
+- **DMK md 171** — banka: (boş) → kaynak: «Sayman ve sayman mutemetlerinin devir süreleri ve aylıkları»
+- **DMK md 172** — banka: (boş) → kaynak: «Görev yeri değiştirilenlerden eski görevlerine devamları tebliğ edilenlerin aylıkları»
+- **DMK md 173** — banka: (boş) → kaynak: «Vekalet aylığına hak kazanma»
+- **DMK md 174** — banka: (boş) → kaynak: «Vekalet görevinin fiilen yapılması şartı»
+- **DMK md 175** — banka: (boş) → kaynak: «Vekalet, ikinci görev aylık ve ücretleri ile diğer ödemeler»
+- **DMK md 176** — banka: (boş) → kaynak: «Ders ve konferans ücretleri»
+- **DMK md 177** — banka: (boş) → kaynak: «Yolluk giderleri ve gündelikleri»
+- **DMK md 178** — banka: (boş) → kaynak: «Fazla çalışma ücreti»
+- **DMK md 179** — banka: (boş) → kaynak: «Temsil giderleri ve yönetmeliği»
+- **DMK md 180** — banka: (boş) → kaynak: «Sürekli görevle yurt dışında bulunan memurların aylıkları»
+- **DMK md 181** — banka: (boş) → kaynak: «Yurt dışındaki memurlardan geçici görevle merkeze çağrılanların aylıkları»
+- **DMK md 182** — banka: (boş) → kaynak: «Yurt dışında görevli memurlardan farklı katsayılı memlekete atananların aylıkları»
+- **DMK md 183** — banka: (boş) → kaynak: «Hazarda eğitim ve manevra için silah altına alınanların aylıklarının ödenmesi»
+- **DMK md 184** — banka: (boş) → kaynak: «Seferde muvazzaflık hizmeti dışında silah altına alınan memurların aylıklarının ödenmesi»
+- **DMK md 185** — banka: (boş) → kaynak: «Sefer haline geçişte silah altında bulunan memurların aylıkları»
+- **DMK md 186** — banka: (boş) → kaynak: «Silah altına alınmazdan önce kadrolarından açıkta bulunanların aylıkları»
+- **DMK md 187** — banka: (boş) → kaynak: «Emeklilik hakları»
+- **DMK md 188** — banka: (boş) → kaynak: «Hastalık ve analık sigortası»
+- **DMK md 189** — banka: (boş) → kaynak: «Yeniden işe alıştırma»
+- **DMK md 190** — banka: (boş) → kaynak: «Ek sosyal sigorta ve Yardımlaşma»
+- **DMK md 191** — banka: (boş) → kaynak: «Memurların sosyal tesis ihtiyaçları»
+- **DMK md 192** — banka: (boş) → kaynak: «Devlet memurları için konut kredisi»
+- **DMK md 193** — banka: (boş) → kaynak: «Devlet memurları için konut»
+- **DMK md 194** — banka: (boş) → kaynak: «Bazı devlet memurları için konut tahsisi»
+- **DMK md 195** — banka: (boş) → kaynak: «Mahrumiyet yeri ödeneği»
+- **DMK md 196** — banka: (boş) → kaynak: «Ödeme usulü ve mahrumiyet yeri derecesi»
+- **DMK md 197** — banka: (boş) → kaynak: «Miktarı»
+- **DMK md 198** — banka: (boş) → kaynak: «Mahrumiyet yeri ödeneğinin ödenme usulü»
+- **DMK md 199** — banka: (boş) → kaynak: «Öğrenim bursları ve yurtları»
+- **DMK md 200** — banka: (boş) → kaynak: «Sınıfta kalan çocuklar için burs verilemiyeceği»
+- **DMK md 201** — banka: (boş) → kaynak: «Mahrumiyet yerinden başka yere atanan, ölen, emekliye ayrılanların burs haklarının devamı»
+- **DMK md 202** — banka: (boş) → kaynak: «Aile yardımı ödeneği»
+- **DMK md 203** — banka: (boş) → kaynak: «Aile yardımı ödeneğinin ödeme usulü»
+- **DMK md 204** — banka: (boş) → kaynak: «Aile yardımı ödeneğine hak kazanma»
+- **DMK md 205** — banka: (boş) → kaynak: «Aile yardımı ödeneği hakkını kaybetme»
+- **DMK md 206** — banka: (boş) → kaynak: «Çocuk için aile yardımı ödeneği verilmiyecek haller»
+- **DMK md 207** — banka: (boş) → kaynak: «Doğum yardımı ödeneği»
+- **DMK md 208** — banka: (boş) → kaynak: «Ölüm yardımı ödeneği»
+- **DMK md 209** — banka: (boş) → kaynak: «Tedavi yardımı»
+- **DMK md 210** — banka: (boş) → kaynak: «Cenaze giderleri»
+- **DMK md 211** — banka: (boş) → kaynak: «Giyecek yardımı»
+- **DMK md 212** — banka: (boş) → kaynak: «Yiyecek yardımı»
+- **DMK md 213** — banka: (boş) → kaynak: «Yakacak yardımı»
+- **DMK md 214** — banka: (boş) → kaynak: «Kurumların memurlarını hizmet içinde yetiştirme esasları»
+- **DMK md 215** — banka: (boş) → kaynak: «Eğitim birimleri»
+- **DMK md 216** — banka: (boş) → kaynak: «Eğitim merkezleri»
+- **DMK md 217** — banka: (boş) → kaynak: «Devlet memurları eğitimi genel planı»
+- **DMK md 218** — banka: (boş) → kaynak: «Yurt dışında yetiştirme»
+- **DMK md 219** — banka: (boş) → kaynak: «Rapor verme»
+- **DMK md 220** — banka: (boş) → kaynak: «Koordinasyon ve denetleme»
+- **DMK md 221** — banka: (boş) → kaynak: «Devlet memurluğuna eleman yetiştirilmesi»
+- **DMK md 222** — banka: (boş) → kaynak: «Seçme usulü»
+- **DMK md 223** — banka: (boş) → kaynak: «Öğrenci okutma şartlarını düzenliyen yönetmelikler»
+- **DMK md 224** — banka: (boş) → kaynak: «Mecburi hizmet»
+- **DMK md 225** — banka: (boş) → kaynak: «Mecburi hizmetle ilgili yükümlülükler»
+- **DMK md 226** — banka: (boş) → kaynak: «Danışma kurulları»
+- **DMK md 227** — banka: (boş) → kaynak: «Yüksek danışma kurulu»
+- **DMK md 228** — banka: (boş) → kaynak: «Kamu personeli yüksek kurulu karar verme usulü»
+- **DMK md 229** — banka: (boş) → kaynak: «Devlet memurlurı yüksek kurulu»
+- **DMK md 230** — banka: (boş) → kaynak: «Diğer personel için kurulacak kurullar»
+- **DMK md 231** — banka: (boş) → kaynak: «Kamu personeli bilgi sistemi»
+- **DMK md 232** — banka: (boş) → kaynak: «Türk silahlı kuvvetlerinde çalışan memurlara uygulanmıyacak maddeler»
+- **DMK md 233** — banka: (boş) → kaynak: «Türk Silahlı Kuvvetlerinde çalışan memurlara uygulanmaya devam olunacak hükümler»
+- **DMK md 234** — banka: (boş) → kaynak: «İktisadi ve Ticari İlimler Akademileri öğrenim üyeleri ve yardımcılarına uygulanmıyacak maddeler»
+- **DMK md 235** — banka: (boş) → kaynak: «Dışişleri Bakanlığınca derhal gerekli görülecek kadrolar»
+- **DMK md 236** — banka: (boş) → kaynak: «22 Ocak 1962 tarihli ve 1 sayılı kanunun değiştirilmesi»
+- **DMK md 237** — banka: (boş) → kaynak: «Yürürlükten kaldırılan hükümler»
+- **DMK md 238** — banka: (boş) → kaynak: «Kanunun yürürlüğe girmesi»
+- **DMK md Ek 1** — banka: (boş) → kaynak: «EK MADDELER»
+- **DMK md Ek 8** — banka: (boş) → kaynak: «Kurumlar arası geçici süreli görevlendirme»
+- **DMK md Ek 9** — banka: (boş) → kaynak: «Geçici süreli görevlendirme şartları»
+- **DMK md Ek 19** — banka: (boş) → kaynak: «Kıyafet mecburiyeti»
+- **DMK md Ek 20** — banka: (boş) → kaynak: «İkamet mecburiyeti»
+- **DMK md Ek 21** — banka: (boş) → kaynak: «Bazı görevlere atamalar»
+- **DMK md Ek 36** — banka: (boş) → kaynak: «Bakanlıklararası Ortak Kültür Komisyonu tarafından yurt dışında görevlendirme»
+- **DMK md Geçici 1** — banka: (boş) → kaynak: «Sınıf hakkındaki tekliflerin iki ay zarfında bildirilmesi»
+- **DMK md Geçici 2** — banka: (boş) → kaynak: «Düzenlenecek kadroların Başbakanlık Devlet Personel Başkanlığı ile Maliye Bakanlığına bildirilmesi»
+- **DMK md Geçici 3** — banka: (boş) → kaynak: «İntibak işlemlerinin başlangıç tarihi»
+- **DMK md Geçici 4** — banka: (boş) → kaynak: «Sınıflara girecek personelin intibakını yapacak merci»
+- **DMK md Geçici 5** — banka: (boş) → kaynak: «Memurların intibakında mali esaslar»
+- **DMK md Geçici 6** — banka: (boş) → kaynak: «Daimi hizmetlilerin intibakında mali esaslar»
+- **DMK md Geçici 7** — banka: (boş) → kaynak: «Geçici hizmetlilerin intibakında mali esaslar»
+- **DMK md Geçici 8** — banka: (boş) → kaynak: «Kadroya bağlı yevmiyeli personel ile işçilerin intibakında mali esaslar»
+- **DMK md Geçici 9** — banka: (boş) → kaynak: «Belirli sınıflara döneceklerin kıdem hakkı»
+- **DMK md Geçici 10** — banka: (boş) → kaynak: «Belirli sınıflara dönecekler»
+- **DMK md Geçici 11** — banka: (boş) → kaynak: «Öğretmenlik mesleğine döneceklere tanınan kıdem hakkı»
+- **DMK md Geçici 12** — banka: (boş) → kaynak: «Memuriyet dışında sağlık hizmetleri ve teknik hizmetlerde çalışmış olanların geçmiş hizmetlerinin değerlendirilmesi»
+- **DMK md Geçici 13** — banka: (boş) → kaynak: «Sağlık hizmetlerinin sosyalleştirilmesinde çalıştırılan personele uygulanacak mali hükümler»
+- **DMK md Geçici 14** — banka: (boş) → kaynak: «İntibak işlerinde uyulacak esas ve ölçüler»
+- **DMK md Geçici 15** — banka: (boş) → kaynak: «Eski hükümlerin kimlere uygulanacağı»
+- **DMK md Geçici 16** — banka: (boş) → kaynak: «Ödeneklerle ilgili eski hükümlerin uygulanma süresi»
+- **DMK md Geçici 17** — banka: (boş) → kaynak: «Kademelerde ve kademe içinde intibak»
+- **DMK md Geçici 18** — banka: (boş) → kaynak: «334 sayılı kanundan faydalananların emekli ikramiyesi»
+- **DMK md Geçici 19** — banka: (boş) → kaynak: «İntibak hükümlerinin şekil ve şartlarının yönetmelikte belirtilmesi»
+- **DMK md Geçici 20** — banka: (boş) → kaynak: «Bu Kanunda öngörülen tüzük ve yönetmelikler yürürlüğe konuluncaya kadar eskilerinin hükümlerinin uygulanmasına devam olunacağı»
+- **DMK md Geçici 21** — banka: (boş) → kaynak: «Ödemelerin başlangıç tarihi»
+- **DMK md Geçici 22** — banka: (boş) → kaynak: «İntibak ve uygulama komisyonu»
+- **DMK md Geçici 32** — banka: (boş) → kaynak: «Ek»
+- **DMK md Geçici 36** — banka: (boş) → kaynak: «Geçiş hükümleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 2** — banka: (boş) → kaynak: «Kapsam»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 3** — banka: (boş) → kaynak: «Dayanak»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 4** — banka: (boş) → kaynak: «Tanımlar»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 5** — banka: (boş) → kaynak: «Soruşturma»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 6** — banka: (boş) → kaynak: «Çocuğun gözaltında tutulması»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 7** — banka: (boş) → kaynak: «İştirak hâlinde işlenen suçlar»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 8** — banka: (boş) → kaynak: «Çocuğun nakli»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 9** — banka: (boş) → kaynak: «Adlî kontrol»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 10** — banka: (boş) → kaynak: «Adlî kontrol tedbirlerine uymama»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 11** — banka: (boş) → kaynak: «Tutuklama yasağı»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 12** — banka: (boş) → kaynak: «Adlî kontrol tedbirlerinin yerine getirilmesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 13** — banka: (boş) → kaynak: «Kovuşturma»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 14** — banka: (boş) → kaynak: «Cumhuriyet savcılığı çocuk bürosu»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 15** — banka: (boş) → kaynak: «Cumhuriyet savcılığı çocuk bürosunun görevleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 16** — banka: (boş) → kaynak: «Kolluğun çocuk birimi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 17** — banka: (boş) → kaynak: «Sosyal çalışma görevlilerinin atanmaları ve çalışma esasları»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 18** — banka: (boş) → kaynak: «Sosyal çalışma görevlisinin çalışma ilkeleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 19** — banka: (boş) → kaynak: «Sosyal çalışma görevlilerinin görevleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 20** — banka: (boş) → kaynak: «Sosyal inceleme talebi, yaptırılması ve değerlendirilmesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 21** — banka: (boş) → kaynak: «Sosyal inceleme raporları»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 22** — banka: (boş) → kaynak: «Sosyal inceleme raporları hakkında bilgi edinme»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 23** — banka: (boş) → kaynak: «Denetim altına alma kararı»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 24** — banka: (boş) → kaynak: «Denetim görevlisinin görevlendirilmesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 25** — banka: (boş) → kaynak: «Denetim görevlisinin görevleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 26** — banka: (boş) → kaynak: «Kamu davasının açılmasının ertelenmesi hâlinde yapılacak işlemler»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 27** — banka: (boş) → kaynak: «Hükmün açıklanmasının geri bırakılması hâlinde yapılacak işlemler»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 28** — banka: (boş) → kaynak: «Denetim plânı»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 29** — banka: (boş) → kaynak: «Denetim raporu»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 30** — banka: (boş) → kaynak: «Değerlendirme raporu»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 31** — banka: (boş) → kaynak: «Denetime ara verilmesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 32** — banka: (boş) → kaynak: «Denetimin sona ermesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 33** — banka: (boş) → kaynak: «Bildirim»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 34** — banka: (boş) → kaynak: «Yetki alanı ve çocuğun yerleşim yerinin değişmesi»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 35** — banka: (boş) → kaynak: «Denetim plânı ile denetim ve değerlendirme raporları hakkında bilgi edinme»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 36** — banka: (boş) → kaynak: «Hâkim ve savcıların hizmet öncesi ve meslek içi eğitimleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 37** — banka: (boş) → kaynak: «Diğer görevlilerin hizmet öncesi ve meslek içi eğitimleri»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 38** — banka: (boş) → kaynak: «Tutulacak kartonlar»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 39** — banka: (boş) → kaynak: «Raporlar»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 40** — banka: (boş) → kaynak: «Elektronik ortamda kayıt»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 41** — banka: (boş) → kaynak: «Yürürlük»
+- **Çocuk Koruma Kanunu Uygulama Yönetmeliği md 42** — banka: (boş) → kaynak: «Yürütme»
+- **5682 Sayılı Pasaport Kanunu md 2** — banka: (boş) → kaynak: «Pasaport veya pasaport yerine geçerli vesika zorunluğu»
+- **5682 Sayılı Pasaport Kanunu md 3** — banka: (boş) → kaynak: «Pasaport veya vesikasız gelen Türk vatandaşları»
+- **5682 Sayılı Pasaport Kanunu md 4** — banka: (boş) → kaynak: «Pasaportsuz veya vesikasız gelen yabancılar»
+- **5682 Sayılı Pasaport Kanunu md 5** — banka: (boş) → kaynak: «Giriş vizesi mecburiyeti»
+- **5682 Sayılı Pasaport Kanunu md 6** — banka: (boş) → kaynak: «Vize muafiyeti»
+- **5682 Sayılı Pasaport Kanunu md 7** — banka: (boş) → kaynak: «Çıkış vizesi»
+- **5682 Sayılı Pasaport Kanunu md 8** — banka: (boş) → kaynak: «Türkiye'ye girmeleri memnu kimseler»
+- **5682 Sayılı Pasaport Kanunu md 9** — banka: (boş) → kaynak: «Mukabelei bilmisil»
+- **5682 Sayılı Pasaport Kanunu md 10** — banka: (boş) → kaynak: «İstisnai pasaport ve vize kolaylıkları»
+- **5682 Sayılı Pasaport Kanunu md 11** — banka: (boş) → kaynak: «Harbde ve fevkalade hallerde istisnai tedbirler»
+- **5682 Sayılı Pasaport Kanunu md 12** — banka: (boş) → kaynak: «Pasaportların ve vesikaların nevileri, harçları ve bunları vermeye yetkili makamlar»
+- **5682 Sayılı Pasaport Kanunu md 13** — banka: (boş) → kaynak: «Diplomatik pasaportlar»
+- **5682 Sayılı Pasaport Kanunu md 15** — banka: (boş) → kaynak: «Umuma mahsus pasaportlar»
+- **5682 Sayılı Pasaport Kanunu md 16** — banka: (boş) → kaynak: «Umuma mahsus müşterek pasaportlar»
+- **5682 Sayılı Pasaport Kanunu md 17** — banka: (boş) → kaynak: «Umuma mahsus pasaportların alınması için şartlar»
+- **5682 Sayılı Pasaport Kanunu md 18** — banka: (boş) → kaynak: «"Yabancılara mahsus" damgalı pasaportlar»
+- **5682 Sayılı Pasaport Kanunu md 19** — banka: (boş) → kaynak: «Pasavanlar ve benzeri belgeler»
+- **5682 Sayılı Pasaport Kanunu md 20** — banka: (boş) → kaynak: «Türkiye dışına taşıma yapan ulaşım araçlarının memur ve mürettebatına verilen vesikalar»
+- **5682 Sayılı Pasaport Kanunu md 21** — banka: (boş) → kaynak: «Pasaport yerine geçerli vesikaların veriliş şartları»
+- **5682 Sayılı Pasaport Kanunu md 22** — banka: (boş) → kaynak: «Pasaport veya vesika verilmesi yasak olan haller»
+- **5682 Sayılı Pasaport Kanunu md 23** — banka: (boş) → kaynak: «Türk vatandaşlarının seyahatlerinin sınırlandırılması veya yasaklanması»
+- **5682 Sayılı Pasaport Kanunu md 24** — banka: (boş) → kaynak: «Vize itasına yetkili makamlar, vizelerin nev'i ve harçları»
+- **5682 Sayılı Pasaport Kanunu md 25** — banka: (boş) → kaynak: «Giriş vizesinin mahiyeti»
+- **5682 Sayılı Pasaport Kanunu md 26** — banka: (boş) → kaynak: «Tabiiyetsizler»
+- **5682 Sayılı Pasaport Kanunu md 28** — banka: (boş) → kaynak: «Tek bir giriş vizesi»
+- **5682 Sayılı Pasaport Kanunu md 29** — banka: (boş) → kaynak: «Transit vizesi»
+- **5682 Sayılı Pasaport Kanunu md 32** — banka: (boş) → kaynak: «Çıkış vizesi»
+- **5682 Sayılı Pasaport Kanunu md 33** — banka: (boş) → kaynak: «Cezai hükümler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 2** — banka: (boş) → kaynak: «Seçim esasları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 3** — banka: (boş) → kaynak: «Seçim çevresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 4** — banka: (boş) → kaynak: «Seçim bölgesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 5** — banka: (boş) → kaynak: «Sandık bölgesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 6** — banka: (boş) → kaynak: «Seçmen»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 7** — banka: (boş) → kaynak: «Oy kullanamıyacak olanlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 8** — banka: (boş) → kaynak: «Seçmen olamıyanlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 9** — banka: (boş) → kaynak: «Seçim işlerinin yürütülmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 10** — banka: (boş) → kaynak: «Seçim kurulları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 11** — banka: (boş) → kaynak: «Yüksek seçim kurulu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 12** — banka: (boş) → kaynak: «Üye seçimi zamanı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 13** — banka: (boş) → kaynak: «Karar verme»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 14** — banka: (boş) → kaynak: «Görev ve yetkileri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 15** — banka: (boş) → kaynak: «İl seçim kurulu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 16** — banka: (boş) → kaynak: «Görev ve yetkileri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 17** — banka: (boş) → kaynak: «Siyasi parti temsilcileri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 18** — banka: (boş) → kaynak: «İlçe seçim kurulu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 19** — banka: (boş) → kaynak: «İlçe seçim kurulu üyelikleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 20** — banka: (boş) → kaynak: «Görev ve yetkileri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 21** — banka: (boş) → kaynak: «Sandık kurulu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 23** — banka: (boş) → kaynak: «Sandık kurulu üyelikleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 24** — banka: (boş) → kaynak: «Sandık kurullarının kurulması ve görev süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 25** — banka: (boş) → kaynak: «Adaylar ve müşahitleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 26** — banka: (boş) → kaynak: «Kurullarda görev alamayacak olanlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 27** — banka: (boş) → kaynak: «And içme»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 28** — banka: (boş) → kaynak: «Tanımlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 29** — banka: (boş) → kaynak: «Seçmen Kütüğü Genel Müdürlüğü çalışma amaç ve ilkeleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 30** — banka: (boş) → kaynak: «Seçmen Kütüğü Genel Müdürlüğü ile Seçmen Kütük Bürolarının kuruluşu ve yönetimi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 31** — banka: (boş) → kaynak: «Devamlı veya geçici personel ve görevlendirme yetkisi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 32** — banka: (boş) → kaynak: «Yüksek seçim kurulunun kararlarının bağlayıcılığı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 33** — banka: (boş) → kaynak: «Seçmen kütüğü düzenlenmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 34** — banka: (boş) → kaynak: «Kütüğe yazılma esasları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 36** — banka: (boş) → kaynak: «Genel yazım ve denetleme»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 37** — banka: (boş) → kaynak: «Yazımda esas bilgi kaynakları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 38** — banka: (boş) → kaynak: «Muhtarlık krokisi ve binalar cetveli»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 39** — banka: (boş) → kaynak: «Muhtarlık bölgesi askı listesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 40** — banka: (boş) → kaynak: «Askı zamanı ve süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 41** — banka: (boş) → kaynak: «Mükerrer yazım»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 42** — banka: (boş) → kaynak: «Sandık bölgesi askı listesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 43** — banka: (boş) → kaynak: «Sandık seçmen listesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 44** — banka: (boş) → kaynak: «Seçmen bilgi kağıdı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 45** — banka: (boş) → kaynak: «Seçmen kütüğü il ve ilçe listesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 46** — banka: (boş) → kaynak: «Çalışmaların görüşülmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 47** — banka: (boş) → kaynak: «Seçmen kütüğünün saklanması ve ilgililere verilmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 48** — banka: (boş) → kaynak: «Seçmen kartlarının dağıtılması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 49** — banka: (boş) → kaynak: «Propaganda serbestliği ve süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 50** — banka: (boş) → kaynak: «Açık yerlerde propaganda»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 51** — banka: (boş) → kaynak: «Kapalı yerlerde propaganda»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 52** — banka: (boş) → kaynak: «Radyo ve televizyonla propaganda»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 53** — banka: (boş) → kaynak: «Müracaat»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 54** — banka: (boş) → kaynak: «Yayın zamanının tesbiti»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 55** — banka: (boş) → kaynak: «Radyo ve televizyon konuşmalarının tesbiti»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 55/A** — banka: (boş) → kaynak: «Özel radyo ve televizyonlarla yayın»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 56** — banka: (boş) → kaynak: «Hoparlörle propaganda»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 58** — banka: (boş) → kaynak: «Propaganda yayınlarına ilişkin yasaklar ve propagandada kullanılacak dil»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 59** — banka: (boş) → kaynak: «Muafiyet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 60** — banka: (boş) → kaynak: «İlan ve reklam yerleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 62** — banka: (boş) → kaynak: «Matbua dağıtımı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 63** — banka: (boş) → kaynak: «Seçim süresince yapılamıyacak işler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 64** — banka: (boş) → kaynak: «Törenlere ait yasaklar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 65** — banka: (boş) → kaynak: «Bakanlara ilişkin yasaklar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 66** — banka: (boş) → kaynak: «Memurların gezilere katılma yasağı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 67** — banka: (boş) → kaynak: «Araçların sağlanması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 68** — banka: (boş) → kaynak: «Oy verme araçları ve teslimi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 69** — banka: (boş) → kaynak: «Tutanak defteri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 70** — banka: (boş) → kaynak: «Andiçme»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 72** — banka: (boş) → kaynak: «Müşahitler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 73** — banka: (boş) → kaynak: «Kurulda çoğunluğun sağlanması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 74** — banka: (boş) → kaynak: «Sandığın konulacağı yer»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 75** — banka: (boş) → kaynak: «Kapalı oy verme yeri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 76** — banka: (boş) → kaynak: «Oy verme yerinin nitelikleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 77** — banka: (boş) → kaynak: «Sandığın, birleşik oy pusulalarının ve zarfların kurulca mühürlenmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 79** — banka: (boş) → kaynak: «İçki ve silah taşıma yasağı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 80** — banka: (boş) → kaynak: «Yayın yasağı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 85** — banka: (boş) → kaynak: «Sandık çevresi dışındaki inzıbat tedbirleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 87** — banka: (boş) → kaynak: «Kimliğin tespiti»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 88** — banka: (boş) → kaynak: «Oy verme düzeni»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 89** — banka: (boş) → kaynak: «Oy verme süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 90** — banka: (boş) → kaynak: «Oy vermede sıra»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 91** — banka: (boş) → kaynak: «Oy vermeden önceki işler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 93** — banka: (boş) → kaynak: «Birleşik oy pusulasının atılması ve işaretleme»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 95** — banka: (boş) → kaynak: «Sayım tedbirleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 96** — banka: (boş) → kaynak: «Oy verenler sayısının kontrolu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 97** — banka: (boş) → kaynak: «Kullanılmayan birleşik oy pusulaları ve zarflar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 98** — banka: (boş) → kaynak: «Sandığın açılması ve zarfların sayımı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 99** — banka: (boş) → kaynak: «Oyların sayımı ve dökümü»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 103** — banka: (boş) → kaynak: «Muteber olmayan zarf ve birleşik oy pusulaları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 104** — banka: (boş) → kaynak: «Hesaba katılan ve katılmayan oy pusulaları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 106** — banka: (boş) → kaynak: «Tutanağın asılması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 107** — banka: (boş) → kaynak: «Sayıma ilişkin evrak ve belgelerin teslimi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 109** — banka: (boş) → kaynak: «İl seçim tutanakları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 110** — banka: (boş) → kaynak: «Kimlerin itiraz edebileceği»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 111** — banka: (boş) → kaynak: «İtiraz mercileri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 112** — banka: (boş) → kaynak: «İtirazın şekli»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 113** — banka: (boş) → kaynak: «İtiraz üzerine verilecek karar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 114** — banka: (boş) → kaynak: «Kararların bildirilmesi ve tebliği»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 115** — banka: (boş) → kaynak: «Resim ve harç»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 116** — banka: (boş) → kaynak: «Tarifi ve mercii»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 117** — banka: (boş) → kaynak: «Şikayetin incelenmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 118** — banka: (boş) → kaynak: «İtiraz ve şikayetin işlemleri durduramaması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 119** — banka: (boş) → kaynak: «Sandık kurullarına ait itiraz ve şikayet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 120** — banka: (boş) → kaynak: «İlçe seçim kurullarına ait itiraz ve şikayet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 121** — banka: (boş) → kaynak: «İl seçim kurullarına ait itiraz ve şikayet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 122** — banka: (boş) → kaynak: «Muhtarlık bölgesi askı listelerine itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 123** — banka: (boş) → kaynak: «Sandık bölgesi askı listelerine itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 124** — banka: (boş) → kaynak: «Listelere itirazların yöntemi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 125** — banka: (boş) → kaynak: «Adaylığa itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 126** — banka: (boş) → kaynak: «İtirazın incelenmesi süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 127** — banka: (boş) → kaynak: «Sandık kurullarının veya başkanlarının şikayet üzerine verecekleri kararlara itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 128** — banka: (boş) → kaynak: «Sandık kurulu kararlarına ve tutanağa itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 129** — banka: (boş) → kaynak: «İlçe seçim kurullarının veya başkanlarının şikayet üzerine verecekleri kararlarla sair kararlarına ve ilçe birleştirme tutanaklarına itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 130** — banka: (boş) → kaynak: «İl seçim kurulu ve başkanlarının şikayet üzerine verecekleri kararlarla, sair kararlarına ve tutanaklara itiraz ve olağanüstü itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 131** — banka: (boş) → kaynak: «Yüksek Seçim Kurulunun işlem ve tedbirlerine karşı şikayet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 132** — banka: (boş) → kaynak: «Tetkik ve tahkik usulü»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 133** — banka: (boş) → kaynak: «Kurullara karşı suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 134** — banka: (boş) → kaynak: «Kurulların tedbirlerine riayetsizlik»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 135** — banka: (boş) → kaynak: «Kurul üyelerinin kurul kararlarına riayetsizliği»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 136** — banka: (boş) → kaynak: «Kurul üyelerinin göreve gelmemesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 137** — banka: (boş) → kaynak: «Araç ve gereçlerin vaktinde gönderilmemesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 138** — banka: (boş) → kaynak: «Görevi kötüye kullanma»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 139** — banka: (boş) → kaynak: «Memur olanların cezaları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 140** — banka: (boş) → kaynak: «Seçmen kütüğü hazırlıklarına ilişkin suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 141** — banka: (boş) → kaynak: «Seçmen kütüğünün düzenlenmesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 142** — banka: (boş) → kaynak: «Kütük düzenlemekle görevli olanların suçları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 143** — banka: (boş) → kaynak: «Seçme yeterliği olmayanların seçmen kütüğüne kaydı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 144** — banka: (boş) → kaynak: «Seçmen kütüğüne birden fazla kayıt»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 145** — banka: (boş) → kaynak: «Seçmen kütüğüne kaydolunmamaya teşvik»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 146** — banka: (boş) → kaynak: «Seçmen listeleri üzerinde işlenen suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 147** — banka: (boş) → kaynak: «Seçmen listesine ilişkin suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 148** — banka: (boş) → kaynak: «Seçmen kütüğü, seçmen listeleri ve diğer belgeler üzerinde işlenen suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 149** — banka: (boş) → kaynak: «Propaganda toplantılarına karşı suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 150** — banka: (boş) → kaynak: «Toplantı heyetlerine karşı suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 151** — banka: (boş) → kaynak: «Yasak propaganda»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 152** — banka: (boş) → kaynak: «Haksız oy temini»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 153** — banka: (boş) → kaynak: «Oy kullanmaya engel olmak»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 154** — banka: (boş) → kaynak: «Adaylık hükümlerine aykırı hareketler ve propaganda yapamayacak olanlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 155** — banka: (boş) → kaynak: «Bakanların yasaklara uymamaları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 156** — banka: (boş) → kaynak: «Sair propaganda suçları»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 157** — banka: (boş) → kaynak: «Matbua ve ilanların tahribi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 158** — banka: (boş) → kaynak: «Sandık düzeni ve oy verme ile ilişkin suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 159** — banka: (boş) → kaynak: «Sandık başında müdahale ve ihtara riayetsizlik»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 160** — banka: (boş) → kaynak: «Seçmen olmayanların oy vermesi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 161** — banka: (boş) → kaynak: «Oy sandığı üzerinde suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 163** — banka: (boş) → kaynak: «Kurul başkan ve üyelerinin seçim işlerini bozması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 164** — banka: (boş) → kaynak: «Oy Verme Sonucuna Tesir Edecek Haller»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 165** — banka: (boş) → kaynak: «İtirazları ve şikayetleri kabul etmemek»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 166** — banka: (boş) → kaynak: «Kötü niyetle itiraz»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 167** — banka: (boş) → kaynak: «Kötü niyetle şikayet»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 168** — banka: (boş) → kaynak: «Çeşitli hükümler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 169** — banka: (boş) → kaynak: «Resmi makamların bildirilerine karşı işlenen suçlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 170** — banka: (boş) → kaynak: «İçki yasağına aykırı hareketler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 171** — banka: (boş) → kaynak: «Silah taşıyanlar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 174** — banka: (boş) → kaynak: «Genel hükümlerin uygulanması»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 175** — banka: (boş) → kaynak: «İdarî para cezasına karar verme yetkisi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 176** — banka: (boş) → kaynak: «Seçim zamanında cevap hakkı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 177** — banka: (boş) → kaynak: «Kurulda görevli yargıcın bakamıyacağı davalar»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 178** — banka: (boş) → kaynak: «Tutanakların delil kıymeti»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 179** — banka: (boş) → kaynak: «Seçim suçu»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 180** — banka: (boş) → kaynak: «Dava süresi»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 181** — banka: (boş) → kaynak: «Seçim giderleri»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 182** — banka: (boş) → kaynak: «Ödenecek ücretler»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 183** — banka: (boş) → kaynak: «Satın alma ve avans»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 184** — banka: (boş) → kaynak: «Seçim eşyasının muhafazası»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 185** — banka: (boş) → kaynak: «Muaflık»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 186** — banka: (boş) → kaynak: «Siyasi partilerin kağıt ihtiyacı»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 187** — banka: (boş) → kaynak: «Ek»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 188** — banka: (boş) → kaynak: «Yürürlük»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md 189** — banka: (boş) → kaynak: «Yürütmekle görevli makam»
+- **298 Sayılı Seçimlerin Temel Hükümleri Kanunu md Ek 1** — banka: (boş) → kaynak: «Yüksek Seçim Kurulunca Yapılacak İşlemler»
+- **7068 md 36** — banka: (boş) → kaynak: «Değiştirilen hükümler»
+- **KTK md 2** — banka: (boş) → kaynak: «Kapsam»
+- **KTK md 3** — banka: (boş) → kaynak: «Tanımlar»
+- **KTK md 4** — banka: (boş) → kaynak: «Görevli kurullar ve kuruluşlar»
+- **KTK md 5** — banka: (boş) → kaynak: «İçişleri Bakanlığının görev ve yetkileri»
+- **KTK md 5/A** — banka: (boş) → kaynak: «Jandarma Genel Komutanlığı trafik kuruluşları»
+- **KTK md 6** — banka: (boş) → kaynak: «Trafik zabıtasının görev ve yetki sınırı ile genel zabıtanın trafik hizmetlerini yürütmeye ilişkin yetkisi»
+- **KTK md 7** — banka: (boş) → kaynak: «Karayolları Genel Müdürlüğünün görev ve yetkileri»
+- **KTK md 8** — banka: (boş) → kaynak: «Millî Eğitim Bakanlığı, Sağlık Bakanlığı ve Ulaştırma, Denizcilik ve Haberleşme Bakanlığının görev ve yetkileri»
+- **KTK md 9** — banka: (boş) → kaynak: «Tarım Orman ve Köyişleri Bakanlığının görev ve yetkileri»
+- **KTK md 10** — banka: (boş) → kaynak: «Belediye trafik birimleri, görev ve yetkileri»
+- **KTK md 12** — banka: (boş) → kaynak: «İl ve ilçe trafik komisyonları»
+- **KTK md 13** — banka: (boş) → kaynak: «Karayolu trafik güvenliği»
+- **KTK md 14** — banka: (boş) → kaynak: «Karayolu yapısı ve trafik işaretlerinin korunması»
+- **KTK md 15** — banka: (boş) → kaynak: «Trafik işaretleri»
+- **KTK md 16** — banka: (boş) → kaynak: «Karayolu dışında, kenarında veya üzerindeki diğer levhalar, ışıklar ve işaretlemeler»
+- **KTK md 17** — banka: (boş) → kaynak: «Belediye sınırları dışında karayolu kenarındaki yapı ve tesisler»
+- **KTK md 18** — banka: (boş) → kaynak: «Belediye sınırları içinde bulunan karayolu kenarındaki yapı ve tesisler»
+- **KTK md 19** — banka: (boş) → kaynak: «Tescil belgesi alma zorunluluğu»
+- **KTK md 20** — banka: (boş) → kaynak: «Araçların satış, devir ve tescili ile bu işlemlerle ilgili yetki ve sorumluluk»
+- **KTK md 21** — banka: (boş) → kaynak: «Tescil belgesi ve tescil plakası alma zorunluluğu ile hurdaya ayrılan ve trafikten çekilen araçlar»
+- **KTK md 22** — banka: (boş) → kaynak: «Belge ve plaka vermeye yetkili kuruluşlar»
+- **KTK md 23** — banka: (boş) → kaynak: «Belge ve plakaların araçlar üzerinde bulundurulması zorunluluğu»
+- **KTK md 24** — banka: (boş) → kaynak: «Araç muayene raporu»
+- **KTK md 25** — banka: (boş) → kaynak: «Geçici trafik belgeleri ile geçici tescil plakaları»
+- **KTK md 26** — banka: (boş) → kaynak: «Araçlara ait trafik ayırım işaretleri ve diğer işaretler»
+- **KTK md 27** — banka: (boş) → kaynak: «Tanınma işaretleri»
+- **KTK md 28** — banka: (boş) → kaynak: «Devlet malı araçların ayırım işaretleri ve tescil plakaları»
+- **KTK md 29** — banka: (boş) → kaynak: «Araçların karayoluna uygunluğu ve teknik esaslar»
+- **KTK md 30** — banka: (boş) → kaynak: «Araçların teknik şartlara uygunluğu»
+- **KTK md 31** — banka: (boş) → kaynak: «Araçlarda bulundurulması zorunlu gereçler»
+- **KTK md 32** — banka: (boş) → kaynak: «Araç üzerindeki teknik değişiklikler ve bildirim zorunluluğu»
+- **KTK md 33** — banka: (boş) → kaynak: «Taşınması özel izne bağlı yükler ile trafiğe çıkışları özel izne bağlı araçlar»
+- **KTK md 34** — banka: (boş) → kaynak: «Araçların muayenesi»
+- **KTK md 35** — banka: (boş) → kaynak: «Muayeneye yetkili kuruluşlar»
+- **KTK md 36** — banka: (boş) → kaynak: «Sürücü belgesi alma zorunluluğu»
+- **KTK md 37** — banka: (boş) → kaynak: «Sürücü belgesi alması zorunlu olmayanlarda aranacak şartlar»
+- **KTK md 38** — banka: (boş) → kaynak: «Sürücü belgesi sınıfları»
+- **KTK md 39** — banka: (boş) → kaynak: «Sürücü belgelerine ait esaslar»
+- **KTK md 40** — banka: (boş) → kaynak: «Dış ülkelerden alınmış olan sürücü belgeleri»
+- **KTK md 41** — banka: (boş) → kaynak: «Sürücü adaylarında aranacak şartlar»
+- **KTK md 42** — banka: (boş) → kaynak: «Sürücü adaylarının sınavları ile sürücü belgelerinin verilmesi esasları»
+- **KTK md 43** — banka: (boş) → kaynak: «Askeri araç sürücülerinin sınavları»
+- **KTK md 44** — banka: (boş) → kaynak: «Adres değişikliklerinin bildirilmesi ve sürücü belgelerinin taşınması zorunluluğu»
+- **KTK md 45** — banka: (boş) → kaynak: «Sürücülerin sağlık şartlarında sonradan meydana gelen değişiklikler»
+- **KTK md 46** — banka: (boş) → kaynak: «Karayollarında trafiğin akışı»
+- **KTK md 47** — banka: (boş) → kaynak: «Trafik işaret ve kurallarına uyma zorunluluğu»
+- **KTK md 48** — banka: (boş) → kaynak: «Alkol, uyuşturucu veya uyarıcı maddelerin etkisi altında araç sürme yasağı»
+- **KTK md 49** — banka: (boş) → kaynak: «Taşıt kullanma sürelerine uyma zorunluluğu»
+- **KTK md 50** — banka: (boş) → kaynak: «Hız sınırları»
+- **KTK md 51** — banka: (boş) → kaynak: «Hız sınırlarına uyma zorunluluğu»
+- **KTK md 52** — banka: (boş) → kaynak: «Hızın gerekli şartlara uygunluğunu sağlamak»
+- **KTK md 53** — banka: (boş) → kaynak: «Dönüş kuralları»
+- **KTK md 54** — banka: (boş) → kaynak: «Geçme kural ve yasakları»
+- **KTK md 55** — banka: (boş) → kaynak: «Geçilen araçlara ait kurallar»
+- **KTK md 56** — banka: (boş) → kaynak: «Şerit izleme, gelen trafikle karşılaşma, araçlar arasındaki mesafe, yavaş sürme ve geçiş kolaylığı sağlama»
+- **KTK md 57** — banka: (boş) → kaynak: «Kavşaklarda geçiş hakkı»
+- **KTK md 58** — banka: (boş) → kaynak: «İndirme ve bindirme kuralları»
+- **KTK md 59** — banka: (boş) → kaynak: «Duraklama ve park etme»
+- **KTK md 60** — banka: (boş) → kaynak: «Duraklamanın yasak olduğu yerler»
+- **KTK md 61** — banka: (boş) → kaynak: «Park etmenin yasak olduğu yerler ve haller»
+- **KTK md 62** — banka: (boş) → kaynak: «Karayolu üzerinde park etme izni verilmeyen araçlar»
+- **KTK md 63** — banka: (boş) → kaynak: «Araçların ışıklandırılması»
+- **KTK md 64** — banka: (boş) → kaynak: «Işıkların kullanılması»
+- **KTK md 65** — banka: (boş) → kaynak: «Yüklü ve yüksüz araçlar»
+- **KTK md 65/A** — banka: (boş) → kaynak: «Kış lastiği ve kar zinciri zorunluluğu»
+- **KTK md 66** — banka: (boş) → kaynak: «Bisiklet, elektrikli skuter, motorlu bisiklet ve motosiklet sürücüleri ile ilgili kurallar»
+- **KTK md 67** — banka: (boş) → kaynak: «Araç manevralarını düzenleyen kurallar»
+- **KTK md 68** — banka: (boş) → kaynak: «Yayaların uyacakları kurallar»
+- **KTK md 69** — banka: (boş) → kaynak: «Hayvanla çekilen, elle sürülen araçları sürenler ile hayvan sürücülerine ait kurallar»
+- **KTK md 70** — banka: (boş) → kaynak: «Yarış ve koşulara ait kurallar»
+- **KTK md 71** — banka: (boş) → kaynak: «Geçiş üstünlüğüne sahip araçlar ve sürme kuralları»
+- **KTK md 72** — banka: (boş) → kaynak: «Ses, müzik, görüntü ve haberleşme cihazlarının kullanılması»
+- **KTK md 73** — banka: (boş) → kaynak: «Tedbirsiz ve saygısız araç sürme»
+- **KTK md 74** — banka: (boş) → kaynak: «Yayalara ilk geçiş hakkı verilmesi»
+- **KTK md 75** — banka: (boş) → kaynak: «Okul taşıtları»
+- **KTK md 76** — banka: (boş) → kaynak: «Demiryolu geçitleri»
+- **KTK md 77** — banka: (boş) → kaynak: «Çocuk, hasta ve engelli taşıtları, gözleri görmeyen yayalar, yürüyüş kolları»
+- **KTK md 78** — banka: (boş) → kaynak: «Sürücülerin ve yolcuların koruyucu sistemleri kullanma zorunluluğu»
+- **KTK md 79** — banka: (boş) → kaynak: «Park ücretinin alınması, araçların çektirilmesi ve kaldırılması ile muhafazası»
+- **KTK md 80** — banka: (boş) → kaynak: «Diğer kurallar»
+- **KTK md 81** — banka: (boş) → kaynak: «Trafik kazalarına karışanlar ile ilgili kurallar»
+- **KTK md 82** — banka: (boş) → kaynak: «Trafik kazalarında yükümlülük»
+- **KTK md 83** — banka: (boş) → kaynak: «Trafik kazalarına el koyma ve bilirkişilik»
+- **KTK md 84** — banka: (boş) → kaynak: «Trafik kazalarında sürücü kusurlarının tespiti ve asli kusur sayılan haller»
+- **KTK md 85** — banka: (boş) → kaynak: «İşleten ve araç işleticisinin bağlı olduğu teşebbüs sahibinin hukuki sorumluluğu»
+- **KTK md 86** — banka: (boş) → kaynak: «İşletenin veya araç işleticisinin bağlı olduğu teşebbüs sahibinin, sorumluluktan kurtulması veya sorumluluğun azaltılması»
+- **KTK md 87** — banka: (boş) → kaynak: «Genel hükümlerin uygulanması»
+- **KTK md 88** — banka: (boş) → kaynak: «Zarar verenlerin birden fazla olması»
+- **KTK md 89** — banka: (boş) → kaynak: «İşletenler veya araç işleticisinin bağlı olduğu teşebbüs sahipleri arasında zararın tazmini»
+- **KTK md 90** — banka: (boş) → kaynak: «Maddi ve manevi tazminat»
+- **KTK md 91** — banka: (boş) → kaynak: «Mali sorumluluk sigortası yaptırma zorunluluğu»
+- **KTK md 92** — banka: (boş) → kaynak: «Zorunlu mali sorumluluk sigortası dışında kalan hususlar»
+- **KTK md 93** — banka: (boş) → kaynak: «En az sigorta tutarları»
+- **KTK md 94** — banka: (boş) → kaynak: «Sigorta sözleşmesinin verilmesi ve işletenin değişmesi halinde yapılacak işlemler»
+- **KTK md 95** — banka: (boş) → kaynak: «Tazminatın azaltılması veya kaldırılması sonucunu doğuran haller»
+- **KTK md 96** — banka: (boş) → kaynak: «Zarar görenlerin çokluğu»
+- **KTK md 97** — banka: (boş) → kaynak: «Doğrudan doğruya talep ve dava hakkı»
+- **KTK md 98** — banka: (boş) → kaynak: «Sağlık hizmet bedellerinin ödenmesi»
+- **KTK md 99** — banka: (boş) → kaynak: «Tazminat ve giderlerin ödenmesi»
+- **KTK md 100** — banka: (boş) → kaynak: «İhtiyari mali sorumluluk sigortasına uygulanacak hükümler»
+- **KTK md 101** — banka: (boş) → kaynak: «Sigorta sözleşmesi yapmaya yetkili sigorta şirketleri ve sigorta yapma zorunluluğu»
+- **KTK md 102** — banka: (boş) → kaynak: «Motorlu araç römorkları»
+- **KTK md 103** — banka: (boş) → kaynak: «Motorsuz taşıtlar ve motorlu bisiklet»
+- **KTK md 104** — banka: (boş) → kaynak: «Motorlu araçlarla ilgili mesleki faaliyette bulunanlar»
+- **KTK md 105** — banka: (boş) → kaynak: «Yarışlar»
+- **KTK md 106** — banka: (boş) → kaynak: «Devlete ve Kamu Kuruluşlarına Ait Araçlar»
+- **KTK md 107** — banka: (boş) → kaynak: «Çalınan veya gasbedilen araçlarda sorumluluk»
+- **KTK md 108** — banka: (boş) → kaynak: «Karayolu Trafik Garanti Sigortası Hesabı»
+- **KTK md 109** — banka: (boş) → kaynak: «Zamanaşımı»
+- **KTK md 110** — banka: (boş) → kaynak: «Görevli ve Yetkili Mahkeme»
+- **KTK md 111** — banka: (boş) → kaynak: «Sorumluluğa ilişkin anlaşmalar»
+- **KTK md 112** — banka: (boş) → kaynak: «Sürücü belgelerinin geri alınmasında ve iptalinde yetki»
+- **KTK md 113** — banka: (boş) → kaynak: «Duruşmasız olarak bakılacak davalar»
+- **KTK md 114** — banka: (boş) → kaynak: «Suç ve ceza tutanakları»
+- **KTK md 115** — banka: (boş) → kaynak: «Para cezalarının ödenme süresi»
+- **KTK md 116** — banka: (boş) → kaynak: «Tescil plakasına göre tutanak düzenlenmesi»
+- **KTK md 117** — banka: (boş) → kaynak: «Ceza yerine getirilmeden işlem yapılmaması»
+- **KTK md 118** — banka: (boş) → kaynak: «Ceza puanı uygulaması, puanlama ve trafik kazası nedeniyle sürücü belgelerinin geri alınması»
+- **KTK md 119** — banka: (boş) → kaynak: «İşlenen suçlar nedeniyle sürücü belgelerinin geri alınması ve yerine getirilmesi»
+- **KTK md 120** — banka: (boş) → kaynak: «Zamanaşımı»
+- **KTK md 121** — banka: (boş) → kaynak: «Yönetmelikte yer alacak diğer esaslar»
+- **KTK md 122** — banka: (boş) → kaynak: «Trafik eğitimi ve denetimi»
+- **KTK md 123** — banka: (boş) → kaynak: «Sürücü kursları»
+- **KTK md 124** — banka: (boş) → kaynak: «Çocuk trafik eğitim parkları»
+- **KTK md 125** — banka: (boş) → kaynak: «Okul, radyo ve televizyonlarda trafik eğitimi»
+- **KTK md 126** — banka: (boş) → kaynak: «Olağanüstü hallerde ve savaşta karayolunda trafiğin düzenlenmesi ve denetimi»
+- **KTK md 128** — banka: (boş) → kaynak: «Terkedilen, hasara uğrayan veya uzun süre park edilen araçlar»
+- **KTK md 129** — banka: (boş) → kaynak: «Trafik hizmetleri geliştirme fonu»
+- **KTK md 130** — banka: (boş) → kaynak: «İlgili bakanlık ve kuruluşlarla işbirliğini sağlama»
+- **KTK md 131** — banka: (boş) → kaynak: «Kağıtların ve plakaların basım ve dağıtımı ile ilgili gelirden pay ayrılması»
+- **KTK md 132** — banka: (boş) → kaynak: «Bilgi işlem merkezinin faaliyeti»
+- **KTK md 133** — banka: (boş) → kaynak: «Araçların trafiğe çıkarılmalarında kısıtlama ve yasaklamalar»
+- **KTK md 134** — banka: (boş) → kaynak: «Okul geçidi görevlisi»
+- **KTK md 135** — banka: (boş) → kaynak: «Yönetmelikler»
+- **KTK md 136** — banka: (boş) → kaynak: «Yürürlükten kaldırılan hükümler»
+- **KTK md 137** — banka: (boş) → kaynak: «Yürürlüğe girme»
+- **KTK md 138** — banka: (boş) → kaynak: «Yürütme»
+- **KTK md Ek 1** — banka: (boş) → kaynak: «Ticari taşıt kullanma belgesi»
+- **KTK md Ek 2** — banka: (boş) → kaynak: «Araçların tescil edildikleri amacın dışında kullanılması»
+- **KTK md Ek 3** — banka: (boş) → kaynak: «Trafik suçlarına ilişkin cezalar»
+- **KTK md Ek 4** — banka: (boş) → kaynak: «Trafik kazalarına karışan otobüs işleticisi teşebbüslerin adlarının teşhiri»
+- **KTK md Ek 6** — banka: (boş) → kaynak: «Fahri trafik müfettişliği»
+- **KTK md Ek 8** — banka: (boş) → kaynak: «Sigortalılar bilgi merkezi»
+- **KTK md Ek 17** — banka: (boş) → kaynak: «Aday sürücülük»
+- **KTK md Ek 18** — banka: (boş) → kaynak: «Noterliklere devir»
+- **3628 Sayılı Mal Bildiriminde Bulunulması Kanunu md 10** — banka: (boş) → kaynak: «Ceza Hükümleri»
+- **Anayasa md 31** — banka: (boş) → kaynak: «D. Kamu tüzel kişilerinin elindeki basın dışı kitle haberleşme araçlarından yararlanma hakkı»
+- **Anayasa md 61** — banka: (boş) → kaynak: «B. Sosyal güvenlik bakımından özel olarak korunması gerekenler»
+- **Anayasa md 75** — banka: (boş) → kaynak: «A. Kuruluşu»
+- **Anayasa md 175** — banka: (boş) → kaynak: «I. Anayasanın değiştirilmesi, seçimlere ve halkoylamasına katılma»
+- **5253 Sayılı Dernekler Kanunu md 12** — banka: (boş) → kaynak: «Sandık kurma»
+- **5253 Sayılı Dernekler Kanunu md 29** — banka: (boş) → kaynak: «Bazı ad ve işaretleri kullanma yasağı»
+- **3071 Sayılı Dilekçe Kanunu md 2** — banka: (boş) → kaynak: «Kapsam»
+- **3071 Sayılı Dilekçe Kanunu md 3** — banka: (boş) → kaynak: «Dilekçe hakkı»
+- **3071 Sayılı Dilekçe Kanunu md 4** — banka: (boş) → kaynak: «Dilekçede bulunması zorunlu şartlar»
+- **3071 Sayılı Dilekçe Kanunu md 5** — banka: (boş) → kaynak: «Gönderilen makamda hata»
+- **3071 Sayılı Dilekçe Kanunu md 6** — banka: (boş) → kaynak: «İncelenemeyecek dilekçeler»
+- **3071 Sayılı Dilekçe Kanunu md 7** — banka: (boş) → kaynak: «Dilekçenin incelenmesi ve sonucunun bildirilmesi»
+- **3071 Sayılı Dilekçe Kanunu md 8** — banka: (boş) → kaynak: «Türkiye Büyük Millet Meclisine yapılan başvuruların incelenmesi»
+- **3071 Sayılı Dilekçe Kanunu md 9** — banka: (boş) → kaynak: «Kaldırılan hüküm»
+- **3071 Sayılı Dilekçe Kanunu md 10** — banka: (boş) → kaynak: «Yürürlük»
+- **3071 Sayılı Dilekçe Kanunu md 11** — banka: (boş) → kaynak: «Yürütme»
+- **5607 Sayılı Kaçakçılıkla Mücadele Kanunu md 15** — banka: (boş) → kaynak: «Kaim değer»
+- **5607 Sayılı Kaçakçılıkla Mücadele Kanunu md 23** — banka: (boş) → kaynak: «İkramiyeler»
+- **7201 Sayılı Tebligat Kanunu md 2** — banka: (boş) → kaynak: «Tebligatın memur vasıtasiyle yapılması»
+- **7201 Sayılı Tebligat Kanunu md 3** — banka: (boş) → kaynak: «Ücret tarifesi»
+- **7201 Sayılı Tebligat Kanunu md 4** — banka: (boş) → kaynak: «Memur vasıtasiyle tebliğlerde zaruri masraflar»
+- **7201 Sayılı Tebligat Kanunu md 5** — banka: (boş) → kaynak: «Ücret ve masrafın peşin ödenmesi»
+- **7201 Sayılı Tebligat Kanunu md 6** — banka: (boş) → kaynak: «Tebliğ evrakının zıyaı halinde masraflar»
+- **7201 Sayılı Tebligat Kanunu md 7** — banka: (boş) → kaynak: «Uçak, telgraf ve diğer vasıtalarla tebligat ve ücretleri»
+- **7201 Sayılı Tebligat Kanunu md 8** — banka: (boş) → kaynak: «Tebliğ evrakının nüshaları ve makbuz verilmesi»
+- **7201 Sayılı Tebligat Kanunu md 9** — banka: (boş) → kaynak: «Davetiyenin ihtiva edeceği kayıtlar»
+- **7201 Sayılı Tebligat Kanunu md 10** — banka: (boş) → kaynak: «Bilinen adreste tebligat»
+- **7201 Sayılı Tebligat Kanunu md 11** — banka: (boş) → kaynak: «Vekile ve kanuni mümesile tebligat»
+- **7201 Sayılı Tebligat Kanunu md 12** — banka: (boş) → kaynak: «Hükmi şahıslara ve ticarethanelere tebligat»
+- **7201 Sayılı Tebligat Kanunu md 13** — banka: (boş) → kaynak: «Hükmi şahısların memur ve müstahdemlerine tebligat»
+- **7201 Sayılı Tebligat Kanunu md 14** — banka: (boş) → kaynak: «Askeri şahıslara tebligat»
+- **7201 Sayılı Tebligat Kanunu md 15** — banka: (boş) → kaynak: «Sefer hali»
+- **7201 Sayılı Tebligat Kanunu md 16** — banka: (boş) → kaynak: «Aynı konutta oturan kişilere veya hizmetçiye tebligat»
+- **7201 Sayılı Tebligat Kanunu md 17** — banka: (boş) → kaynak: «Belli bir yerde veya evde meslek ve sanat icrası»
+- **7201 Sayılı Tebligat Kanunu md 18** — banka: (boş) → kaynak: «Otel, hastane, fabrika ve mektep gibi yerlerde tebligat»
+- **7201 Sayılı Tebligat Kanunu md 19** — banka: (boş) → kaynak: «Mevkuf ve mahkümlara tebligat»
+- **7201 Sayılı Tebligat Kanunu md 20** — banka: (boş) → kaynak: «Muhatabın muvakkaten başka yere gitmesi»
+- **7201 Sayılı Tebligat Kanunu md 21** — banka: (boş) → kaynak: «Tebliğ imkansızlığı ve tebellüğden imtina»
+- **7201 Sayılı Tebligat Kanunu md 22** — banka: (boş) → kaynak: «Yaş ve ehliyet şartı»
+- **7201 Sayılı Tebligat Kanunu md 23** — banka: (boş) → kaynak: «Tebliğ mazbatası»
+- **7201 Sayılı Tebligat Kanunu md 24** — banka: (boş) → kaynak: «İmza edemiyecek durumda olmak»
+- **7201 Sayılı Tebligat Kanunu md 25** — banka: (boş) → kaynak: «Yabancı memlekette tebligat usulü»
+- **7201 Sayılı Tebligat Kanunu md 26** — banka: (boş) → kaynak: «Türkiye'deki elçilik veya konsolosluklardan tevdi olunan tebligat evrakı»
+- **7201 Sayılı Tebligat Kanunu md 26/A** — banka: (boş) → kaynak: «Kuzey Kıbrıs Türk Cumhuriyeti’nde konuşlu askeri birlik, karargâh ve kurumlardan Türkiye Cumhuriyeti’nde bulunan kişi veya kurumlara yapılacak tebligat usulü»
+- **7201 Sayılı Tebligat Kanunu md 27** — banka: (boş) → kaynak: «Yabancı memlekette Türk memurlarına ve askeri şahıslarına tebligat»
+- **7201 Sayılı Tebligat Kanunu md 28** — banka: (boş) → kaynak: «İlanen tebligat»
+- **7201 Sayılı Tebligat Kanunu md 29** — banka: (boş) → kaynak: «İlan şekli»
+- **7201 Sayılı Tebligat Kanunu md 30** — banka: (boş) → kaynak: «İlanın ihtiva edeceği kayıtlar»
+- **7201 Sayılı Tebligat Kanunu md 31** — banka: (boş) → kaynak: «İlanen tebligatta tebliğ tarihi»
+- **7201 Sayılı Tebligat Kanunu md 32** — banka: (boş) → kaynak: «Usulüne aykırı tebliğin hükmü»
+- **7201 Sayılı Tebligat Kanunu md 33** — banka: (boş) → kaynak: «Resmi ve adli tatil günlerinde tebligat»
+- **7201 Sayılı Tebligat Kanunu md 34** — banka: (boş) → kaynak: «Şümulü»
+- **7201 Sayılı Tebligat Kanunu md 35** — banka: (boş) → kaynak: «Adres değiştirmenin bildirilmesi mecburiyeti»
+- **7201 Sayılı Tebligat Kanunu md 36** — banka: (boş) → kaynak: «Celse esnasında veya kalemde tebligat»
+- **7201 Sayılı Tebligat Kanunu md 37** — banka: (boş) → kaynak: «Avukat katiplerine ve stajyerlerine tebligat»
+- **7201 Sayılı Tebligat Kanunu md 38** — banka: (boş) → kaynak: «Vekillerin yekdiğerine tebligat yapması»
+- **7201 Sayılı Tebligat Kanunu md 39** — banka: (boş) → kaynak: «Tebellüğ edecek şahsın hasım olması»
+- **7201 Sayılı Tebligat Kanunu md 40** — banka: (boş) → kaynak: «Tebligata ait kararların müstaceliyeti»
+- **7201 Sayılı Tebligat Kanunu md 41** — banka: (boş) → kaynak: «Memur vasıtasiyle tebligat»
+- **7201 Sayılı Tebligat Kanunu md 42** — banka: (boş) → kaynak: «Müstacel hallerde tebligat»
+- **7201 Sayılı Tebligat Kanunu md 43** — banka: (boş) → kaynak: «Cumhuriyet Başsavcılığına tebligat»
+- **7201 Sayılı Tebligat Kanunu md 44** — banka: (boş) → kaynak: «Askeri kazada tebligat»
+- **7201 Sayılı Tebligat Kanunu md 45** — banka: (boş) → kaynak: «Şümulü»
+- **7201 Sayılı Tebligat Kanunu md 46** — banka: (boş) → kaynak: «PTT Teşkilatı olmaması»
+- **7201 Sayılı Tebligat Kanunu md 47** — banka: (boş) → kaynak: «Müteaddit şahsın mümessiline tebligat»
+- **7201 Sayılı Tebligat Kanunu md 48** — banka: (boş) → kaynak: «Gümrük ve inhisar işlerinde tebligat»
+- **7201 Sayılı Tebligat Kanunu md 49** — banka: (boş) → kaynak: «Tapu idarelerince yapılacak tebligat»
+- **7201 Sayılı Tebligat Kanunu md 50** — banka: (boş) → kaynak: «Divanı Muhasebat tarafından yapılacak tebligat»
+- **7201 Sayılı Tebligat Kanunu md 51** — banka: (boş) → kaynak: «Diğer mali tebligat»
+- **7201 Sayılı Tebligat Kanunu md 52** — banka: (boş) → kaynak: «Kanunu tatbik ile mükellef olanların işliyecekleri suçlar»
+- **7201 Sayılı Tebligat Kanunu md 53** — banka: (boş) → kaynak: «Yanlış adres bildirmek»
+- **7201 Sayılı Tebligat Kanunu md 54** — banka: (boş) → kaynak: «Tebliğ evrakının muhatabına verilmemesi ve tebligatı kabulden kaçınma»
+- **7201 Sayılı Tebligat Kanunu md 55** — banka: (boş) → kaynak: «Yalan beyan»
+- **7201 Sayılı Tebligat Kanunu md 56** — banka: (boş) → kaynak: «Tebliğ evrakının taliki ile ilgili suçlar»
+- **7201 Sayılı Tebligat Kanunu md 57** — banka: (boş) → kaynak: «Tebliğ memurları aleyhine işlenen suçlar»
+- **7201 Sayılı Tebligat Kanunu md 58** — banka: (boş) → kaynak: «Tebliğin vaktinde yapılmaması»
+- **7201 Sayılı Tebligat Kanunu md 59** — banka: (boş) → kaynak: «Tebliğ mazbatalı kapalı zarf»
+- **7201 Sayılı Tebligat Kanunu md 60** — banka: (boş) → kaynak: «Yönetmelik»
+- **7201 Sayılı Tebligat Kanunu md 61** — banka: (boş) → kaynak: «Diğer kanunlardaki atıflar»
+- **7201 Sayılı Tebligat Kanunu md 62** — banka: (boş) → kaynak: «Kaldırılan hükümler»
+- **7201 Sayılı Tebligat Kanunu md 63** — banka: (boş) → kaynak: «Kanunun mer'iyete girmesi»
+- **7201 Sayılı Tebligat Kanunu md 64** — banka: (boş) → kaynak: «Kanunu icra edecek makam»
+- **7201 Sayılı Tebligat Kanunu md Ek 1** — banka: (boş) → kaynak: «Bağımsız bölüm sahiplerine tebligat»
+- **7201 Sayılı Tebligat Kanunu md Ek 2** — banka: (boş) → kaynak: «Elektronik tebligat adresinin oluşturulması»
+- **7201 Sayılı Tebligat Kanunu md Geçici 1** — banka: (boş) → kaynak: «Teknik altyapının kurulması, tüzük hükümlerinin uygulanması»
+- **7201 Sayılı Tebligat Kanunu md Geçici 2** — banka: (boş) → kaynak: «Elektronik tebligat adreslerinin verilmesi»
+- **SPK md 2** — banka: (boş) → kaynak: «Kapsam»
+- **SPK md 3** — banka: (boş) → kaynak: «Tanım»
+- **SPK md 4** — banka: (boş) → kaynak: «Siyasi partilerin vazgeçilmezliği ve niteliği»
+- **SPK md 5** — banka: (boş) → kaynak: «Siyasi parti kurma hakkı»
+- **SPK md 6** — banka: (boş) → kaynak: «Üye olma ve üyelikten çekilme hakkı»
+- **SPK md 7** — banka: (boş) → kaynak: «Siyasi partilerin teşkilatı»
+- **SPK md 8** — banka: (boş) → kaynak: «Partilerin kurulması»
+- **SPK md 9** — banka: (boş) → kaynak: «Cumhuriyet Başsavcılığının partilerin kuruluşunu denetlemesi»
+- **SPK md 10** — banka: (boş) → kaynak: «Siyasi parti sicili»
+- **SPK md 11** — banka: (boş) → kaynak: «Siyasi partilere üye olma»
+- **SPK md 12** — banka: (boş) → kaynak: «Üyeliğe kabul şartları»
+- **SPK md 13** — banka: (boş) → kaynak: «Partilerin genel merkez teşkilatı»
+- **SPK md 14** — banka: (boş) → kaynak: «Büyük kongre»
+- **SPK md 15** — banka: (boş) → kaynak: «Genel başkan»
+- **SPK md 16** — banka: (boş) → kaynak: «Merkez karar, yönetim ve icra organları»
+- **SPK md 17** — banka: (boş) → kaynak: «Merkez disiplin kurulu»
+- **SPK md 18** — banka: (boş) → kaynak: «Küçük kongre»
+- **SPK md 19** — banka: (boş) → kaynak: «İl teşkilatı»
+- **SPK md 20** — banka: (boş) → kaynak: «İlçe teşkilatı»
+- **SPK md 21** — banka: (boş) → kaynak: «Seçimlerin yapılması»
+- **SPK md 22** — banka: (boş) → kaynak: «Grup kurma»
+- **SPK md 23** — banka: (boş) → kaynak: «Grup iç yönetmeliği»
+- **SPK md 24** — banka: (boş) → kaynak: «Grup genel kurulu»
+- **SPK md 25** — banka: (boş) → kaynak: «Grup yönetim ve disiplin kurulları»
+- **SPK md 26** — banka: (boş) → kaynak: «Grup başkanı»
+- **SPK md 27** — banka: (boş) → kaynak: «Grupta gizli oylama»
+- **SPK md 28** — banka: (boş) → kaynak: «Grup ve hükümet ilişkileri»
+- **SPK md 29** — banka: (boş) → kaynak: «Kongrelerle ilgili genel hükümler»
+- **SPK md 30** — banka: (boş) → kaynak: «İbra için oya katılamayacak olanlar»
+- **SPK md 31** — banka: (boş) → kaynak: «Teşkilatın merkezleri»
+- **SPK md 32** — banka: (boş) → kaynak: «Bağdaşmayan görevler»
+- **SPK md 33** — banka: (boş) → kaynak: «Organlarda görev alanların ilgili makamlara bildirilmesi»
+- **SPK md 34** — banka: (boş) → kaynak: «Kamu yararına dernek sayılmama»
+- **SPK md 35** — banka: (boş) → kaynak: «Anamuhalefet partisi ve genel başkanı»
+- **SPK md 36** — banka: (boş) → kaynak: «Siyasi partilerin seçimlere katılması»
+- **SPK md 37** — banka: (boş) → kaynak: «Parti adaylarının tespiti»
+- **SPK md 38** — banka: (boş) → kaynak: «Kontenjan adaylığı»
+- **SPK md 39** — banka: (boş) → kaynak: «Adayların tespitinde uygulanacak hükümler»
+- **SPK md 40** — banka: (boş) → kaynak: «Siyasi partilerde aday adaylığı ve merkez adaylığı»
+- **SPK md 41** — banka: (boş) → kaynak: «Kurulların oluşumu»
+- **SPK md 42** — banka: (boş) → kaynak: «Parti seçmen listesi»
+- **SPK md 43** — banka: (boş) → kaynak: «Önseçimde propaganda ile ilgili hükümler»
+- **SPK md 44** — banka: (boş) → kaynak: «Kuruldaki parti üyesinin görevini yerine getirmemesi»
+- **SPK md 45** — banka: (boş) → kaynak: «Müşahitler»
+- **SPK md 46** — banka: (boş) → kaynak: «Oy pusulası»
+- **SPK md 47** — banka: (boş) → kaynak: «Kimliğin tespiti»
+- **SPK md 48** — banka: (boş) → kaynak: «Son işlemler»
+- **SPK md 49** — banka: (boş) → kaynak: «Önseçim evrakının saklanması»
+- **SPK md 50** — banka: (boş) → kaynak: «İtiraz hakkı»
+- **SPK md 51** — banka: (boş) → kaynak: «Önseçim tutanağı ve tutanağın iptali»
+- **SPK md 52** — banka: (boş) → kaynak: «Mahalli seçimler yoklaması»
+- **SPK md 53** — banka: (boş) → kaynak: «Disiplin suçları ve cezaları»
+- **SPK md 54** — banka: (boş) → kaynak: «Disiplin kurulları üyelerinin seçilmesi»
+- **SPK md 55** — banka: (boş) → kaynak: «Disiplin kurullarının çalışması»
+- **SPK md 56** — banka: (boş) → kaynak: «Disiplin işleriyle ilgili görüşme ve karar yasağı»
+- **SPK md 57** — banka: (boş) → kaynak: «Disiplin cezalarına itiraz»
+- **SPK md 58** — banka: (boş) → kaynak: «Af yetkisi»
+- **SPK md 59** — banka: (boş) → kaynak: «Disiplin konusunda tedbir kararı»
+- **SPK md 60** — banka: (boş) → kaynak: «Tutulacak defter ve kayıtlar»
+- **SPK md 61** — banka: (boş) → kaynak: «Gelirler ve kaynakları»
+- **SPK md 62** — banka: (boş) → kaynak: «Giriş ve üyelik aidatı»
+- **SPK md 63** — banka: (boş) → kaynak: «Milletvekili aidatı»
+- **SPK md 64** — banka: (boş) → kaynak: «Milletvekili aday adaylığı aidatı»
+- **SPK md 65** — banka: (boş) → kaynak: «Satış bedelleri»
+- **SPK md 66** — banka: (boş) → kaynak: «Bağışlar»
+- **SPK md 67** — banka: (boş) → kaynak: «Ticari faaliyet, kredi ve borç alma yasağı»
+- **SPK md 68** — banka: (boş) → kaynak: «Taşınmaz mal edinme»
+- **SPK md 69** — banka: (boş) → kaynak: «Gelirlerin sağlanmasında usul»
+- **SPK md 70** — banka: (boş) → kaynak: «Giderlerin yapılmasında usul»
+- **SPK md 71** — banka: (boş) → kaynak: «Mali sorumluluk»
+- **SPK md 72** — banka: (boş) → kaynak: «Borç verme yasağı»
+- **SPK md 73** — banka: (boş) → kaynak: «Parti bütçeleri ve kesinhesabı»
+- **SPK md 74** — banka: (boş) → kaynak: «Kesinhesabın gönderilmesi»
+- **SPK md 75** — banka: (boş) → kaynak: «Denetim»
+- **SPK md 76** — banka: (boş) → kaynak: «Hazinece elkoyma»
+- **SPK md 77** — banka: (boş) → kaynak: «Paraya çevirme»
+- **SPK md 78** — banka: (boş) → kaynak: «Demokratik Devlet düzeninin korunması ile ilgili yasaklar»
+- **SPK md 79** — banka: (boş) → kaynak: «Bağımsızlığın korunması»
+- **SPK md 80** — banka: (boş) → kaynak: «Devletin tekliği ilkesinin korunması»
+- **SPK md 81** — banka: (boş) → kaynak: «Azınlık yaratılmasının önlenmesi»
+- **SPK md 82** — banka: (boş) → kaynak: «Bölgecilik ve ırkçılık yasağı»
+- **SPK md 83** — banka: (boş) → kaynak: «Eşitlik ilkesinin korunması»
+- **SPK md 84** — banka: (boş) → kaynak: «Atatürk ilke ve inkılaplarının korunması»
+- **SPK md 85** — banka: (boş) → kaynak: «Atatürk'e saygı»
+- **SPK md 86** — banka: (boş) → kaynak: «Laiklik ilkesinin korunması ve halifeliğin istenemeyeceği»
+- **SPK md 87** — banka: (boş) → kaynak: «Dini ve dince kutsal sayılan şeyleri istismar yasağı»
+- **SPK md 88** — banka: (boş) → kaynak: «Dini gösteri yasağı»
+- **SPK md 89** — banka: (boş) → kaynak: «Diyanet İşleri Başkanlığının yerinin korunması»
+- **SPK md 90** — banka: (boş) → kaynak: «Tüzük ve programlar ile parti faaliyetlerine ilişkin sınırlamalar»
+- **SPK md 91** — banka: (boş) → kaynak: «Yan kuruluşlar yasağı»
+- **SPK md 92** — banka: (boş) → kaynak: «Dernek, sendika, vakıf, kooperatif ve meslek kuruluşlarıyla siyasi ilişki ve işbirliği yasağı»
+- **SPK md 93** — banka: (boş) → kaynak: «Parti içi çalışmaların demokrasi esaslarına uygun olma zorunluluğu»
+- **SPK md 94** — banka: (boş) → kaynak: «Üniforma giydirme ve güvenlik kuvvetlerinin görevlerini üstlendirme yasağı»
+- **SPK md 95** — banka: (boş) → kaynak: «Kapatılan siyasi partiler ve mensuplarının durumu»
+- **SPK md 96** — banka: (boş) → kaynak: «Kullanılamayacak parti adları ve işaretler»
+- **SPK md 97** — banka: (boş) → kaynak: «12 Eylül 1980 Harekatına karşı beyan ve tutum yasağı»
+- **SPK md 98** — banka: (boş) → kaynak: «Görevli mahkeme ve savcılık»
+- **SPK md 99** — banka: (boş) → kaynak: «Siyasi partilerle ilgili yasakları inceleme kurulu»
+- **SPK md 100** — banka: (boş) → kaynak: «Siyasi partilerle ilgili yasaklara aykırılık halinde dava açılması»
+- **SPK md 101** — banka: (boş) → kaynak: «Anayasadaki yasaklara aykırılık halinde partilerin kapatılması»
+- **SPK md 102** — banka: (boş) → kaynak: «Cumhuriyet Başsavcılığının isteklerine uyulmaması halinde yapılacak işlem»
+- **SPK md 103** — banka: (boş) → kaynak: «Bir siyasi partinin yasak eylemlere odak olması hali»
+- **SPK md 104** — banka: (boş) → kaynak: «Diğer sebeplerle başvuru»
+- **SPK md 105** — banka: (boş) → kaynak: «Seçimlere katılmama nedeniyle dava açılması»
+- **SPK md 106** — banka: (boş) → kaynak: «İdari mercilerin, savcıların ve mahkemelerin görevi»
+- **SPK md 107** — banka: (boş) → kaynak: «Kapatılan partinin malları»
+- **SPK md 108** — banka: (boş) → kaynak: «Kapanma kararının kapatmaya ilişkin hükmün sonuçlarına etkili olamayacağı»
+- **SPK md 109** — banka: (boş) → kaynak: «Kapanma kararı»
+- **SPK md 110** — banka: (boş) → kaynak: «Kapanan siyasi partilerin malları»
+- **SPK md 111** — banka: (boş) → kaynak: «Cumhuriyet Başsavcılığına ve Anayasa Mahkemesine gerekli bilgilerin verilmemesi»
+- **SPK md 112** — banka: (boş) → kaynak: «Oylamaya hile karıştırılması»
+- **SPK md 113** — banka: (boş) → kaynak: «Parti defter ve kayıtlarının tutulmaması, tahrifi, defterlerin yok edilmesi veya gizlenmesi»
+- **SPK md 114** — banka: (boş) → kaynak: «Gerçek dışı üye kaydı yapılması»
+- **SPK md 115** — banka: (boş) → kaynak: «Organlarda görev alanların bildirilmemesi»
+- **SPK md 116** — banka: (boş) → kaynak: «Kanuna aykırı bağış, kredi veya borç alınması, borç verilmesi»
+- **SPK md 117** — banka: (boş) → kaynak: «Kanuna aykırı sair davranışlar»
+- **SPK md 118** — banka: (boş) → kaynak: «Genel ceza hükümleri»
+- **SPK md 119** — banka: (boş) → kaynak: «Özel yasaklılarla ilgili cezalar»
+- **SPK md 120** — banka: (boş) → kaynak: «Seçimlerde alınan tedbirlere uymama»
+- **SPK md 121** — banka: (boş) → kaynak: «Diğer kanunların genel olarak uygulanacak hükümleri»
+- **SPK md 122** — banka: (boş) → kaynak: «Uygulanmayacak kanun hükümleri»
+- **SPK md 123** — banka: (boş) → kaynak: «Yürürlük»
+- **SPK md 124** — banka: (boş) → kaynak: «Yürütme»
+- **SPK md Ek 1** — banka: (boş) → kaynak: «Devletçe yardım»
+- **SPK md Ek 7** — banka: (boş) → kaynak: «Defter, sicil ve kayıtların tutulma usulü»
+- **2839 s. K. md 2** — banka: (boş) → kaynak: «Seçim sistemi ve usulü»
+- **2839 s. K. md 3** — banka: (boş) → kaynak: «Milletvekili sayısı ve dağılımı»
+- **2839 s. K. md 4** — banka: (boş) → kaynak: «Seçim çevreleri ve çıkaracağı milletvekili sayısı»
+- **2839 s. K. md 5** — banka: (boş) → kaynak: «Seçim çevreleri ve çıkaracakları milletvekili sayısının ilanı»
+- **2839 s. K. md 6** — banka: (boş) → kaynak: «Seçim dönemi, seçimin başlangıcı ve seçim günü»
+- **2839 s. K. md 7** — banka: (boş) → kaynak: «Ara seçimi»
+- **2839 s. K. md 8** — banka: (boş) → kaynak: «Seçimin yenilenmesi»
+- **2839 s. K. md 9** — banka: (boş) → kaynak: «Sürelerin tespiti»
+- **2839 s. K. md 10** — banka: (boş) → kaynak: «Seçilme yeterliği»
+- **2839 s. K. md 11** — banka: (boş) → kaynak: «Milletvekili seçilemeyecek olanlar»
+- **2839 s. K. md 12** — banka: (boş) → kaynak: «Adaylık»
+- **2839 s. K. md 12/A** — banka: (boş) → kaynak: «Seçim İttifakı»
+- **2839 s. K. md 13** — banka: (boş) → kaynak: «İller toplamının en az yarısında tam aday göstermeyen siyasi partilerin durumu»
+- **2839 s. K. md 14** — banka: (boş) → kaynak: «İller toplamının yarısından fazlasında aday gösteren partilerin durumu»
+- **2839 s. K. md 15** — banka: (boş) → kaynak: «İtiraz üzerine meydana gelen eksikler»
+- **2839 s. K. md 16** — banka: (boş) → kaynak: «Siyasi partilerin adayları ve bağımsız adaylar»
+- **2839 s. K. md 17** — banka: (boş) → kaynak: «Kurullarda görevli hakimlerin durumu»
+- **2839 s. K. md 18** — banka: (boş) → kaynak: «Adaylık için görevden çekilmesi gerekenler»
+- **2839 s. K. md 19** — banka: (boş) → kaynak: «Görevden ayrılmaya ilişkin hükümler»
+- **2839 s. K. md 20** — banka: (boş) → kaynak: «Siyasi partilerin aday listelerini vermeleri»
+- **2839 s. K. md 21** — banka: (boş) → kaynak: «Bağımsız adayların müracaatı»
+- **2839 s. K. md 22** — banka: (boş) → kaynak: «Adaylara karşı itiraz»
+- **2839 s. K. md 23** — banka: (boş) → kaynak: «Adayların incelenmesi»
+- **2839 s. K. md 24** — banka: (boş) → kaynak: «Adayların ilanı»
+- **2839 s. K. md 25** — banka: (boş) → kaynak: «Adaylıktan istifa ve ölüm»
+- **2839 s. K. md 26** — banka: (boş) → kaynak: «Kullanılacak oy pusulasının şekli»
+- **2839 s. K. md 27** — banka: (boş) → kaynak: «Birleşik oy pusulalarının mahalline yollanması ve mühürlenmesi»
+- **2839 s. K. md 28** — banka: (boş) → kaynak: «Oyların kullanma şekli»
+- **2839 s. K. md 29** — banka: (boş) → kaynak: «Geçerli oyların hesabı»
+- **2839 s. K. md 30** — banka: (boş) → kaynak: «Sayımın tutanağa geçirilmesi»
+- **2839 s. K. md 31** — banka: (boş) → kaynak: «İlçelerde seçim sonuçlarının birleştirilmesi»
+- **2839 s. K. md 32** — banka: (boş) → kaynak: «İl Seçim kurullarında birleştirme»
+- **2839 s. K. md 33** — banka: (boş) → kaynak: «Genel baraj ve hesaplanması»
+- **2839 s. K. md 34** — banka: (boş) → kaynak: «Bir seçim çevresinde siyasi partiler, ittifaklar ve bağımsız adayların elde edecekleri milletvekili sayısının hesabı»
+- **2839 s. K. md 35** — banka: (boş) → kaynak: «Siyasi parti adaylarından seçilenlerin tespiti»
+- **2839 s. K. md 36** — banka: (boş) → kaynak: «Milletvekili seçilenlerin Yüksek Seçim Kuruluna bildirilmesi ve tutanakların verilmesi»
+- **2839 s. K. md 37** — banka: (boş) → kaynak: «Seçim sonuçlarının yayımı»
+- **2839 s. K. md 38** — banka: (boş) → kaynak: «Seçim sonuçlarının Devlet İstatistik Enstitüsü Başkanlığı tarafından yayımlanması»
+- **2839 s. K. md 39** — banka: (boş) → kaynak: «Seçimin veya tutanağın iptali»
+- **2839 s. K. md 40** — banka: (boş) → kaynak: «Seçim belgelerinin saklanması»
+- **2839 s. K. md 41** — banka: (boş) → kaynak: «Bağımsız adayların emaneten yatırdıkları para hakkında yapılacak işlemler»
+- **2839 s. K. md 42** — banka: (boş) → kaynak: «Özel hüküm bulunmayan hallerdeki uygulama»
+- **2839 s. K. md 43** — banka: (boş) → kaynak: «Değiştirilen Kanun Hükümleri»
+- **2839 s. K. md 63** — banka: (boş) → kaynak: «Seçimde oy kullanmayanlar»
+- **2839 s. K. md 64** — banka: (boş) → kaynak: «Yürürlükten kaldırılan kanunlar»
+- **2839 s. K. md 65** — banka: (boş) → kaynak: «Yürürlük»
+- **2839 s. K. md 66** — banka: (boş) → kaynak: «Yürütme»
+- **6216 s. K. md 43** — banka: (boş) → kaynak: «Dosya üzerinden inceleme ve gerekçeyle bağlı olmama»
+- **TBMM İçtüzüğü md 2** — banka: (boş) → kaynak: «Üye tamsayısı»
+- **TBMM İçtüzüğü md 4** — banka: (boş) → kaynak: «Yasama yılının başlaması»
+- **TBMM İçtüzüğü md 6** — banka: (boş) → kaynak: «Araverme»
+- **TBMM İçtüzüğü md 7** — banka: (boş) → kaynak: «Tatilde veya aravermede toplantı»
+- **TBMM İçtüzüğü md 8** — banka: (boş) → kaynak: «Geçici Başkanlık divanı»
+- **TBMM İçtüzüğü md 9** — banka: (boş) → kaynak: «Başkanlık Divanının kuruluşu»
+- **TBMM İçtüzüğü md 11** — banka: (boş) → kaynak: «Parti gruplarının Başkanlık Divanında temsili»
+- **TBMM İçtüzüğü md 12** — banka: (boş) → kaynak: «Başkanlık Divanında boşalma»
+- **TBMM İçtüzüğü md 13** — banka: (boş) → kaynak: «Başkanlık Divanının görevleri»
+- **TBMM İçtüzüğü md 14** — banka: (boş) → kaynak: «Başkanın görevleri»
+- **TBMM İçtüzüğü md 15** — banka: (boş) → kaynak: «Başkanvekillerinin görevleri»
+- **TBMM İçtüzüğü md 16** — banka: (boş) → kaynak: «Katip Üyelerin görevleri»
+- **TBMM İçtüzüğü md 17** — banka: (boş) → kaynak: «İdare Amirlerinin görevleri»
+- **TBMM İçtüzüğü md 18** — banka: (boş) → kaynak: «Siyasi parti gruplarının kuruluşu»
+- **TBMM İçtüzüğü md 19** — banka: (boş) → kaynak: «Danışma Kurulu»
+- **TBMM İçtüzüğü md 21** — banka: (boş) → kaynak: «Parti gruplarının komisyonlarda temsili»
+- **TBMM İçtüzüğü md 22** — banka: (boş) → kaynak: «Komisyon üyeliklerinde boşalma»
+- **TBMM İçtüzüğü md 24** — banka: (boş) → kaynak: «Komisyon başkanı, başkanvekili, sözcü ve katibinin seçimi»
+- **TBMM İçtüzüğü md 25** — banka: (boş) → kaynak: «Tatil ve ara verme sırasında komisyonların çalışması»
+- **TBMM İçtüzüğü md 26** — banka: (boş) → kaynak: «Komisyonların toplantıya çağrılması»
+- **TBMM İçtüzüğü md 27** — banka: (boş) → kaynak: «Komisyon başkanı, toplantı ve karar yeter sayısı»
+- **TBMM İçtüzüğü md 28** — banka: (boş) → kaynak: «Komisyonlara devam»
+- **TBMM İçtüzüğü md 29** — banka: (boş) → kaynak: «Komisyonlarda söz alma»
+- **TBMM İçtüzüğü md 31** — banka: (boş) → kaynak: «Komisyon toplantılarına girebilecek olanlar»
+- **TBMM İçtüzüğü md 32** — banka: (boş) → kaynak: «Komisyonlarda kapalı oturum»
+- **TBMM İçtüzüğü md 33** — banka: (boş) → kaynak: «Komisyon tutanakları»
+- **TBMM İçtüzüğü md 34** — banka: (boş) → kaynak: «Görüş alma, görüş bildirme»
+- **TBMM İçtüzüğü md 35** — banka: (boş) → kaynak: «Komisyonların yetkisi, toplantı yeri ve zamanı»
+- **TBMM İçtüzüğü md 36** — banka: (boş) → kaynak: «Bekleme süresi»
+- **TBMM İçtüzüğü md 38** — banka: (boş) → kaynak: «Anayasa'ya uygunluğun incelenmesi»
+- **TBMM İçtüzüğü md 39** — banka: (boş) → kaynak: «Erteleme»
+- **TBMM İçtüzüğü md 40** — banka: (boş) → kaynak: «Başbakanlığa haber verme»
+- **TBMM İçtüzüğü md 41** — banka: (boş) → kaynak: «Bakanlıklarla yazışma»
+- **TBMM İçtüzüğü md 42** — banka: (boş) → kaynak: «Komisyon raporları»
+- **TBMM İçtüzüğü md 43** — banka: (boş) → kaynak: «Komisyonlarda yeniden görüşme»
+- **TBMM İçtüzüğü md 44** — banka: (boş) → kaynak: «Eski raporun benimsenmesi»
+- **TBMM İçtüzüğü md 45** — banka: (boş) → kaynak: «Genel Kurulda komisyonların temsili»
+- **TBMM İçtüzüğü md 46** — banka: (boş) → kaynak: «Komisyon toplantılarının düzeni»
+- **TBMM İçtüzüğü md 47** — banka: (boş) → kaynak: «Komisyonlar bülteni»
+- **TBMM İçtüzüğü md 48** — banka: (boş) → kaynak: «Arşive verilecek komisyon dosyaları»
+- **TBMM İçtüzüğü md 49** — banka: (boş) → kaynak: «Gündem»
+- **TBMM İçtüzüğü md 50** — banka: (boş) → kaynak: «Özel gündem»
+- **TBMM İçtüzüğü md 51** — banka: (boş) → kaynak: «Gelen kağıtlar listesi»
+- **TBMM İçtüzüğü md 52** — banka: (boş) → kaynak: «Genel Kurulda bekletilme süresi»
+- **TBMM İçtüzüğü md 53** — banka: (boş) → kaynak: «Teşekkür, tebrik ve temenniler»
+- **TBMM İçtüzüğü md 54** — banka: (boş) → kaynak: «Toplantı günleri»
+- **TBMM İçtüzüğü md 55** — banka: (boş) → kaynak: «Birleşimin açılması ve kapanması»
+- **TBMM İçtüzüğü md 56** — banka: (boş) → kaynak: «Kıyafet»
+- **TBMM İçtüzüğü md 57** — banka: (boş) → kaynak: «Yoklama»
+- **TBMM İçtüzüğü md 58** — banka: (boş) → kaynak: «Geçen tutanak hakkında düzeltme»
+- **TBMM İçtüzüğü md 59** — banka: (boş) → kaynak: «Gündem dışı konuşma»
+- **TBMM İçtüzüğü md 60** — banka: (boş) → kaynak: «Söz alma, konuşmalar ve yazılı konuşmalar»
+- **TBMM İçtüzüğü md 61** — banka: (boş) → kaynak: «Söz sırası ve söz sırasını değiştirme»
+- **TBMM İçtüzüğü md 63** — banka: (boş) → kaynak: «Usul hakkında konuşma»
+- **TBMM İçtüzüğü md 64** — banka: (boş) → kaynak: «Başkanın görüşme ve oylamalara katılamaması»
+- **TBMM İçtüzüğü md 65** — banka: (boş) → kaynak: «Görüşmelerde genel düzen»
+- **TBMM İçtüzüğü md 66** — banka: (boş) → kaynak: «Başkanın söz kesmesi»
+- **TBMM İçtüzüğü md 67** — banka: (boş) → kaynak: «Konuşma üslubu»
+- **TBMM İçtüzüğü md 68** — banka: (boş) → kaynak: «Gürültü ve kavga»
+- **TBMM İçtüzüğü md 69** — banka: (boş) → kaynak: «Açıklama hakkı»
+- **TBMM İçtüzüğü md 70** — banka: (boş) → kaynak: «Kapalı oturumlar»
+- **TBMM İçtüzüğü md 71** — banka: (boş) → kaynak: «Kapalı oturum tutanakları»
+- **TBMM İçtüzüğü md 72** — banka: (boş) → kaynak: «Görüşmelerin tamamlanması»
+- **TBMM İçtüzüğü md 73** — banka: (boş) → kaynak: «Kanun tasarıları ve komisyonlara havale»
+- **TBMM İçtüzüğü md 74** — banka: (boş) → kaynak: «Kanun teklifleri»
+- **TBMM İçtüzüğü md 75** — banka: (boş) → kaynak: «Geri alma ve benimseme»
+- **TBMM İçtüzüğü md 76** — banka: (boş) → kaynak: «Reddedilen kanun tekliflerinin yeniden verilememesi»
+- **TBMM İçtüzüğü md 78** — banka: (boş) → kaynak: «Hükümetin çekilmesi halinde kanun tasarı ve teklifleri»
+- **TBMM İçtüzüğü md 80** — banka: (boş) → kaynak: «Raporda ret istemi»
+- **TBMM İçtüzüğü md 82** — banka: (boş) → kaynak: «Komisyon metninin önce oylanması»
+- **TBMM İçtüzüğü md 84** — banka: (boş) → kaynak: «Anayasa'ya aykırılık önergeleri»
+- **TBMM İçtüzüğü md 85** — banka: (boş) → kaynak: «Tetkik Kurulu ve maddi hatalar»
+- **TBMM İçtüzüğü md 86** — banka: (boş) → kaynak: «Son konuşmalar»
+- **TBMM İçtüzüğü md 88** — banka: (boş) → kaynak: «Metnin veya maddenin geri istenmesi»
+- **TBMM İçtüzüğü md 94** — banka: (boş) → kaynak: «Anayasada değişiklik tekliflerinin kabulü»
+- **TBMM İçtüzüğü md 95** — banka: (boş) → kaynak: «Seçimlerin yenilenmesi kararı»
+- **TBMM İçtüzüğü md 97** — banka: (boş) → kaynak: «Sorulamayacak konular»
+- **TBMM İçtüzüğü md 98** — banka: (boş) → kaynak: «Sözlü sorunun gündeme alınması ve cevaplandırılması»
+- **TBMM İçtüzüğü md 99** — banka: (boş) → kaynak: «Yazılı sorunun cevabı»
+- **TBMM İçtüzüğü md 100** — banka: (boş) → kaynak: «Başkanlıktan sorular»
+- **TBMM İçtüzüğü md 101** — banka: (boş) → kaynak: «Genel görüşmenin tarifi»
+- **TBMM İçtüzüğü md 102** — banka: (boş) → kaynak: «Genel görüşmenin açılması»
+- **TBMM İçtüzüğü md 103** — banka: (boş) → kaynak: «Genel görüşme için özel gündem»
+- **TBMM İçtüzüğü md 104** — banka: (boş) → kaynak: «Meclis araştırmasının tarifi ve açılması»
+- **TBMM İçtüzüğü md 105** — banka: (boş) → kaynak: «Meclis Araştırma Komisyonu ve yetkileri»
+- **TBMM İçtüzüğü md 106** — banka: (boş) → kaynak: «Gensoruda usul»
+- **TBMM İçtüzüğü md 108** — banka: (boş) → kaynak: «Meclis soruşturması önergesinin görüşülmesi»
+- **TBMM İçtüzüğü md 109** — banka: (boş) → kaynak: «Meclis soruşturması komisyonunun kuruluşu»
+- **TBMM İçtüzüğü md 110** — banka: (boş) → kaynak: «Meclis soruşturması komisyonunun çalışma usulü ve süresi»
+- **TBMM İçtüzüğü md 111** — banka: (boş) → kaynak: «Meclis soruşturması komisyonunun yetkileri»
+- **TBMM İçtüzüğü md 112** — banka: (boş) → kaynak: «Soruşturmanın sonuçlandırılması»
+- **TBMM İçtüzüğü md 113** — banka: (boş) → kaynak: «Siyasi parti gruplarında soruşturmayla ilgili görüşme yapılamaması»
+- **TBMM İçtüzüğü md 115** — banka: (boş) → kaynak: «Dilekçe Komisyonu»
+- **TBMM İçtüzüğü md 116** — banka: (boş) → kaynak: «Dilekçelerin Başkanlık Divanınca incelenmesi»
+- **TBMM İçtüzüğü md 117** — banka: (boş) → kaynak: «Dilekçelerin Komisyon Genel Kurulunca incelenmesi»
+- **TBMM İçtüzüğü md 119** — banka: (boş) → kaynak: «Komisyon Genel Kurulu kararlarına itiraz»
+- **TBMM İçtüzüğü md 120** — banka: (boş) → kaynak: «Dilekçeler hakkındaki kesin kararların sonucu»
+- **TBMM İçtüzüğü md 131** — banka: (boş) → kaynak: «Yasama dokunulmazlığının kaldırılması istemi ve görüşüleceği komisyon»
+- **TBMM İçtüzüğü md 132** — banka: (boş) → kaynak: «Hazırlık Komisyonu ve görüşmeleri»
+- **TBMM İçtüzüğü md 133** — banka: (boş) → kaynak: «Karma Komisyon raporu»
+- **TBMM İçtüzüğü md 134** — banka: (boş) → kaynak: «Savunma hakkı»
+- **TBMM İçtüzüğü md 135** — banka: (boş) → kaynak: «Üyeliğin düşmesi»
+- **TBMM İçtüzüğü md 136** — banka: (boş) → kaynak: «Üyelikten istifa, hükümlülük ve kısıtlanma»
+- **TBMM İçtüzüğü md 137** — banka: (boş) → kaynak: «Milletvekilliği ile bağdaşmayan bir görevi sürdürme»
+- **TBMM İçtüzüğü md 138** — banka: (boş) → kaynak: «Milletvekillerinin devamsızlığı»
+- **TBMM İçtüzüğü md 139** — banka: (boş) → kaynak: «Oylama şekilleri»
+- **TBMM İçtüzüğü md 140** — banka: (boş) → kaynak: «İşaretle oylamanın yapılacağı haller»
+- **TBMM İçtüzüğü md 141** — banka: (boş) → kaynak: «İşaretle oylamada usul»
+- **TBMM İçtüzüğü md 142** — banka: (boş) → kaynak: «Açık oylamanın zorunlu olduğu haller»
+- **TBMM İçtüzüğü md 143** — banka: (boş) → kaynak: «Açık oylama istemi»
+- **TBMM İçtüzüğü md 144** — banka: (boş) → kaynak: «Açık oylamanın sonuçlanması»
+- **TBMM İçtüzüğü md 145** — banka: (boş) → kaynak: «Birden fazla açık oylamanın bir arada yapılması»
+- **TBMM İçtüzüğü md 146** — banka: (boş) → kaynak: «Karar yeter sayısı»
+- **TBMM İçtüzüğü md 147** — banka: (boş) → kaynak: «Gizli oylama»
+- **TBMM İçtüzüğü md 148** — banka: (boş) → kaynak: «Gizli oylama usulü»
+- **TBMM İçtüzüğü md 149** — banka: (boş) → kaynak: «Oylamanın manasının belirtilmesi»
+- **TBMM İçtüzüğü md 150** — banka: (boş) → kaynak: «Seçimlerde usul»
+- **TBMM İçtüzüğü md 151** — banka: (boş) → kaynak: «Devamsızlık ve izin»
+- **TBMM İçtüzüğü md 152** — banka: (boş) → kaynak: «Devamsızlık cetveli»
+- **TBMM İçtüzüğü md 153** — banka: (boş) → kaynak: «Devamsızlığın mücyyidesi»
+- **TBMM İçtüzüğü md 154** — banka: (boş) → kaynak: «İki ay için izin alanların ödenek ve yollukları»
+- **TBMM İçtüzüğü md 155** — banka: (boş) → kaynak: «Tutanak nevileri, tutulması ve tutanakta düzeltme»
+- **TBMM İçtüzüğü md 156** — banka: (boş) → kaynak: «Disiplin cezalarının nevileri»
+- **TBMM İçtüzüğü md 157** — banka: (boş) → kaynak: «Uyarma»
+- **TBMM İçtüzüğü md 158** — banka: (boş) → kaynak: «Uyarma cezasının verilmesi»
+- **TBMM İçtüzüğü md 159** — banka: (boş) → kaynak: «Söz söylemekten yasaklama»
+- **TBMM İçtüzüğü md 160** — banka: (boş) → kaynak: «Kınama»
+- **TBMM İçtüzüğü md 161** — banka: (boş) → kaynak: «Meclisten geçici çıkarma»
+- **TBMM İçtüzüğü md 162** — banka: (boş) → kaynak: «Meclisten geçici çıkarma cezasının sonuçları»
+- **TBMM İçtüzüğü md 164** — banka: (boş) → kaynak: «Kolluk tedbirleri»
+- **TBMM İçtüzüğü md 165** — banka: (boş) → kaynak: «Silah taşıma yasağı»
+- **TBMM İçtüzüğü md 166** — banka: (boş) → kaynak: «Çalışma salonlarına girme yasağı ve ziyaretçiler»
+- **TBMM İçtüzüğü md 168** — banka: (boş) → kaynak: «Basın»
+- **TBMM İçtüzüğü md 169** — banka: (boş) → kaynak: «Dinleyiciler»
+- **TBMM İçtüzüğü md 170** — banka: (boş) → kaynak: «T.B.M.M. içinde suç işlenmesi»
+- **TBMM İçtüzüğü md 171** — banka: (boş) → kaynak: «İçhizmetlere dair mevzuat»
+- **TBMM İçtüzüğü md 172** — banka: (boş) → kaynak: «Türkiye Büyük Millet Meclisinin heyetle temsili»
+- **TBMM İçtüzüğü md 174** — banka: (boş) → kaynak: «Hal tercümesi varakası»
+- **TBMM İçtüzüğü md 175** — banka: (boş) → kaynak: «Tanıtıcı belgeler»
+- **TBMM İçtüzüğü md 176** — banka: (boş) → kaynak: «Türkiye Büyük Millet Meclisi Bütçesinin hazırlanması»
+- **TBMM İçtüzüğü md 177** — banka: (boş) → kaynak: «Harcamaların denetimi»
+- **TBMM İçtüzüğü md 178** — banka: (boş) → kaynak: «Harcamaların vize edilmesi»
+- **TBMM İçtüzüğü md 179** — banka: (boş) → kaynak: «Eşya ve demirbaşların denetlenmesi»
+- **TBMM İçtüzüğü md 180** — banka: (boş) → kaynak: «Kesin hesap»
+- **TBMM İçtüzüğü md 181** — banka: (boş) → kaynak: «İçtüzüğün değiştirilmesi»
+- **TBMM İçtüzüğü md 182** — banka: (boş) → kaynak: «Türkiye Büyük Millet Meclisi kararlarının yayımlanması ve yürürlüğe girmesi»
+- **TBMM İçtüzüğü md 183** — banka: (boş) → kaynak: «Sürelerin tatil ve araverme sırasında işlememesi»
+- **TBMM İçtüzüğü md 184** — banka: (boş) → kaynak: «Dahili Nizamnamenin yürürlükten kalkması»
+- **TBMM İçtüzüğü md 185** — banka: (boş) → kaynak: «Yürürlük tarihi»
+- **TBMM İçtüzüğü md 186** — banka: (boş) → kaynak: «Yürütme»
+- **6136 md 17** — banka: (boş) → kaynak: «Ek»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 2** — banka: (boş) → kaynak: «Kapsam»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 3** — banka: (boş) → kaynak: «Dayanak»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 4** — banka: (boş) → kaynak: «Tanımlar»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 5** — banka: (boş) → kaynak: «Koruyucu ve destekleyici tedbirler»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 6** — banka: (boş) → kaynak: «Aile ve Sosyal Politikalar Bakanlığına(1) başvuru, bildirim mükellefiyeti ve yükümlülükler»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 7** — banka: (boş) → kaynak: «Acil korunma kararı alınması»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 8** — banka: (boş) → kaynak: «Koruyucu ve destekleyici tedbir kararı alınmasında yetki ve usûl»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 9** — banka: (boş) → kaynak: «Koruyucu ve destekleyici tedbir kararlarının gönderilmesi»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 10** — banka: (boş) → kaynak: «Tedbir kararının değiştirilmesi veya süresinin uzatılması»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 11** — banka: (boş) → kaynak: «Tedbir kararının kaldırılması veya sona ermesi»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 12** — banka: (boş) → kaynak: «Danışmanlık tedbiri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 13** — banka: (boş) → kaynak: «Eğitim tedbiri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 14** — banka: (boş) → kaynak: «Bakım tedbiri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 15** — banka: (boş) → kaynak: «Barınma tedbiri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 16** — banka: (boş) → kaynak: «Sağlık tedbiri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 17** — banka: (boş) → kaynak: «Bakım ve barınma tedbirleri ile ilgili yardım ve destek talebi»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 18** — banka: (boş) → kaynak: «Tedbir kararlarının uygulanması, takibi ve denetimi»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 19** — banka: (boş) → kaynak: «Merkezî Koordinasyon»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 20** — banka: (boş) → kaynak: «İllerde koordinasyon»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 21** — banka: (boş) → kaynak: «İlçelerde koordinasyon»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 22** — banka: (boş) → kaynak: «Tedbir kararlarının kaydı ve işlemlerin başlatılması»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 23** — banka: (boş) → kaynak: «Koruyucu ve destekleyici tedbir kararları defteri»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 24** — banka: (boş) → kaynak: «Koruyucu ve destekleyici tedbir kararları kartonu»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 25** — banka: (boş) → kaynak: «Hizmet içi eğitim»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 26** — banka: (boş) → kaynak: «Gizlilik»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 27** — banka: (boş) → kaynak: «Giderler»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 29** — banka: (boş) → kaynak: «Elektronik ortamda kayıt»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 30** — banka: (boş) → kaynak: «Yürürlük»
+- **Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik md 31** — banka: (boş) → kaynak: «Yürütme»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 2** — banka: (boş) → kaynak: «Kapsam»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 3** — banka: (boş) → kaynak: «Tanımlar»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 4** — banka: (boş) → kaynak: «Zarar tespit komisyonları»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 5** — banka: (boş) → kaynak: «Komisyonun görevleri»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 6** — banka: (boş) → kaynak: «Başvurunun süresi, şekli, incelenmesi ve sonuçlandırılması»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 7** — banka: (boş) → kaynak: «Karşılanacak zararlar»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 8** — banka: (boş) → kaynak: «Zararın tespiti»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 9** — banka: (boş) → kaynak: «Yaralanma, engelli hâle gelme ve ölüm hâllerinde yapılacak ödemeler»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 10** — banka: (boş) → kaynak: «Zararların karşılanma şekli»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 11** — banka: (boş) → kaynak: «Mahsup edilecek miktarlar»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 12** — banka: (boş) → kaynak: «Zararın karşılanmasına ilişkin sulhname»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 13** — banka: (boş) → kaynak: «Zararın karşılanması»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 14** — banka: (boş) → kaynak: «Denetim ve sorumluluk»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 15** — banka: (boş) → kaynak: «İstisna ve muaflıklar»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 16** — banka: (boş) → kaynak: «Tebligat»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 17** — banka: (boş) → kaynak: «Yönetmelik»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 18** — banka: (boş) → kaynak: «Yürürlük»
+- **5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun md 19** — banka: (boş) → kaynak: «Yürütme»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 3** — banka: (boş) → kaynak: «Hukuki dayanak»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 4** — banka: (boş) → kaynak: «Tanımlar»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 5** — banka: (boş) → kaynak: «Komisyonların kuruluşu»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 6** — banka: (boş) → kaynak: «Komisyon üyeleri»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 7** — banka: (boş) → kaynak: «Komisyonun görevleri»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 8** — banka: (boş) → kaynak: «Komisyonlara yapılacak başvuruların süresi, şekli ve sonuçlandırılması»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 9** — banka: (boş) → kaynak: «Komisyonun toplanması ve gündem»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 10** — banka: (boş) → kaynak: «Bilgi ve belgelerin toplanması»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 12** — banka: (boş) → kaynak: «Komisyonun harcamaları ve bilirkişi ücretleri»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 16** — banka: (boş) → kaynak: «Zararın tespiti»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 18** — banka: (boş) → kaynak: «Kamu görevlilerine ödenmiş olan tazminatların mahsubu»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 21** — banka: (boş) → kaynak: «Yaralanma, engelli hâle gelme ve ölüm hâllerinde yapılacak ödemeler»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 22** — banka: (boş) → kaynak: «Tazminata esas yaralanma ve engellilik derecelerinin tespiti»
+- **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik md 26** — banka: (boş) → kaynak: «Zararın karşılanması»
+- **ETK md Geçici 1** — banka: (boş) → kaynak: «Geçici Maddeler»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 2** — banka: (boş) → kaynak: «İnhisar dışında idarece yapılabilecek işler»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 3** — banka: (boş) → kaynak: «İspirto ve ispirtolu içkilere ait umumi hükümler»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 7** — banka: (boş) → kaynak: «Cezalar»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 12** — banka: (boş) → kaynak: «Şaraba ait hükümler»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 19** — banka: (boş) → kaynak: «İspirto ve ispirtolu içkilerle diğer maddelerin satışı»
+- **4250 Sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu md 24** — banka: (boş) → kaynak: «Ceza hükümleri»
+- **2575 Danıştay Kanunu md 77** — banka: (boş) → kaynak: «İtiraz süresi»
+- **TCK md 66** — banka: (boş) → kaynak: «Dava zamanaşımı»
+- **TCK md 75** — banka: (boş) → kaynak: «Önödeme»
+- **TCK md 81** — banka: (boş) → kaynak: «Kasten öldürme»
+- **TCK md 112** — banka: (boş) → kaynak: «Eğitim ve öğretim hakkının engellenmesi»
+- **TCK md 179** — banka: (boş) → kaynak: «Trafik güvenliğini tehlikeye sokma»
+- **TCK md 190** — banka: (boş) → kaynak: «Uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma»
+- **TCK md 197** — banka: (boş) → kaynak: «Parada sahtecilik»
+- **TCK md 294** — banka: (boş) → kaynak: «Kaçmaya imkan sağlama»
+- **PVSK md 4/A** — banka: (boş) → kaynak: «Durdurma ve kimlik sorma»
+- **PVSK md 5** — banka: (boş) → kaynak: «Parmak izi ve fotoğrafların kayda alınması»
+- **PVSK md 9** — banka: (boş) → kaynak: «Önleme araması»
+- **PVSK md 13/A** — banka: (boş) → kaynak: «Kayıp çocukların araştırılması»
+- **PVSK md 16** — banka: (boş) → kaynak: «Zor ve silah kullanma»
+- **PVSK md Ek 6** — banka: (boş) → kaynak: «Adlî görev ve yetkiler»
+- **CGTİHK md 12** — banka: (boş) → kaynak: «Gençlik kapalı ceza infaz kurumları»
+- **CMK md 230** — banka: (boş) → kaynak: «Hükmün gerekçesinde gösterilmesi gereken hususlar»
+- **CMK md 243** — banka: (boş) → kaynak: «Katılmanın hükümsüz kalması»
+- **CMK md 247** — banka: (boş) → kaynak: «Kaçağın tanımı»
+- **CMK md 253** — banka: (boş) → kaynak: «Uzlaştırma»
+- **CMK md 274** — banka: (boş) → kaynak: «Eski hâle getirme süresi içinde istinaf süresinin işlemesi»
+- **CMK md 289** — banka: (boş) → kaynak: «Hukuka kesin aykırılık hâlleri»
+- **Sayıştay K. md 8** — banka: (boş) → kaynak: «Hesapların verilmesi, muhasebe birimlerinin ve muhasebe yetkililerinin bildirilmesi»
+- **6706 s. K. md 24** — banka: (boş) → kaynak: «Soruşturmanın veya kovuşturmanın yabancı devlete devredilmesi»
+- **5326 md 31** — banka: (boş) → kaynak: «Masrafların ve vekalet ücretinin ödenmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 2** — banka: (boş) → kaynak: «Kapsam»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 3** — banka: (boş) → kaynak: «Tanımlar»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 4** — banka: (boş) → kaynak: «Kamu maliyesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 5** — banka: (boş) → kaynak: «Kamu maliyesinin temel ilkeleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 6** — banka: (boş) → kaynak: «Hazine birliği»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 7** — banka: (boş) → kaynak: «Malî saydamlık»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 8** — banka: (boş) → kaynak: «Hesap verme sorumluluğu»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 9** — banka: (boş) → kaynak: «Stratejik planlama ve performans esaslı program bütçe»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 10** — banka: (boş) → kaynak: «Bakanlar»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 11** — banka: (boş) → kaynak: «Üst yöneticiler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 12** — banka: (boş) → kaynak: «Bütçe türleri ve kapsamı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 13** — banka: (boş) → kaynak: «Bütçe ilkeleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 14** — banka: (boş) → kaynak: «Gelir ve giderleri etkileyecek kanun teklifleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 15** — banka: (boş) → kaynak: «Merkezî yönetim bütçe kanununun kapsamı ve düzeni»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 16** — banka: (boş) → kaynak: «Orta vadeli program (…) ve bütçe hazırlama rehberi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 17** — banka: (boş) → kaynak: «Merkezî yönetim bütçesinin hazırlanması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 18** — banka: (boş) → kaynak: «Merkezî yönetim bütçe kanun teklifinin sunulması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 19** — banka: (boş) → kaynak: «Merkezî yönetim bütçe kanun teklifinin görüşülmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 20** — banka: (boş) → kaynak: «Ödeneklerin kullanılması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 21** — banka: (boş) → kaynak: «Ödenek aktarmaları»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 22** — banka: (boş) → kaynak: «Merkez dışı birimlere ödenek gönderme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 23** — banka: (boş) → kaynak: «Yedek ödenek»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 24** — banka: (boş) → kaynak: «Örtülü ödenek»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 25** — banka: (boş) → kaynak: «Kamu yatırım projeleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 26** — banka: (boş) → kaynak: «Yüklenmeye girişilmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 27** — banka: (boş) → kaynak: «Ertesi yıla geçen yüklenme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 28** — banka: (boş) → kaynak: «Gelecek yıllara yaygın yüklenmeler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 29** — banka: (boş) → kaynak: «Bütçelerden yardım yapılması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 30** — banka: (boş) → kaynak: «Bütçe politikası, gelir ve giderlerin izlenmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 31** — banka: (boş) → kaynak: «Harcama yetkisi ve yetkilisi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 32** — banka: (boş) → kaynak: «Harcama talimatı ve sorumluluk»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 33** — banka: (boş) → kaynak: «Giderin gerçekleştirilmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 34** — banka: (boş) → kaynak: «Ödenemeyen giderler ve bütçeleştirilmiş borçlar»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 35** — banka: (boş) → kaynak: «Ön ödeme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 36** — banka: (boş) → kaynak: «Gelir politikası ve ilkeleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 37** — banka: (boş) → kaynak: «Gelirlerin dayanakları»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 38** — banka: (boş) → kaynak: «Gelirlerin toplanması sorumluluğu»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 39** — banka: (boş) → kaynak: «Özel gelirler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 40** — banka: (boş) → kaynak: «Bağış ve yardımlar»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 41** — banka: (boş) → kaynak: «Faaliyet raporları»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 42** — banka: (boş) → kaynak: «Kesin hesap kanunu»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 43** — banka: (boş) → kaynak: «Genel uygunluk bildirimi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 44** — banka: (boş) → kaynak: «Taşınır ve taşınmaz işlemleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 45** — banka: (boş) → kaynak: «Taşınır ve taşınmaz edinme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 46** — banka: (boş) → kaynak: «Taşınır ve taşınmaz satışı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 47** — banka: (boş) → kaynak: «Taşınmaz tahsisi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 48** — banka: (boş) → kaynak: «Mal yönetiminde etkililik ve sorumluluk»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 49** — banka: (boş) → kaynak: «Muhasebe sistemi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 50** — banka: (boş) → kaynak: «Kayıt zamanı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 51** — banka: (boş) → kaynak: «Kamu gelir ve giderlerinin yılı ve mahsup dönemi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 52** — banka: (boş) → kaynak: «Kapsam, temel ilkeler ve kurumsal çevre»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 53** — banka: (boş) → kaynak: «Malî istatistiklerin hazırlanması ve açıklanması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 54** — banka: (boş) → kaynak: «Malî istatistiklerin değerlendirilmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 55** — banka: (boş) → kaynak: «İç kontrolün tanımı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 56** — banka: (boş) → kaynak: «İç kontrolün amacı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 57** — banka: (boş) → kaynak: «Kontrolün yapısı ve işleyişi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 58** — banka: (boş) → kaynak: «Ön malî kontrol»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 59** — banka: (boş) → kaynak: «Malî kontrol yetkilisinin nitelikleri ve atanması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 60** — banka: (boş) → kaynak: «Malî hizmetler birimi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 61** — banka: (boş) → kaynak: «Muhasebe hizmeti ve muhasebe yetkilisinin yetki ve sorumlulukları»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 62** — banka: (boş) → kaynak: «Muhasebe yetkilisinin nitelikleri ve atanması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 63** — banka: (boş) → kaynak: «İç denetim»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 64** — banka: (boş) → kaynak: «İç denetçinin görevleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 65** — banka: (boş) → kaynak: «İç denetçinin nitelikleri ve atanması»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 66** — banka: (boş) → kaynak: «İç Denetim Koordinasyon Kurulu»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 67** — banka: (boş) → kaynak: «İç Denetim Koordinasyon Kurulunun görevleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 68** — banka: (boş) → kaynak: «Dış denetim»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 69** — banka: (boş) → kaynak: «(…) Sayıştayın denetlenmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 70** — banka: (boş) → kaynak: «Ödenek üstü harcama»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 71** — banka: (boş) → kaynak: «Kamu zararı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 72** — banka: (boş) → kaynak: «Yetkisiz tahsil ve ödeme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 73** — banka: (boş) → kaynak: «Para cezaları ve yetkili merciler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 74** — banka: (boş) → kaynak: «Zamanaşımı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 75** — banka: (boş) → kaynak: «Malî yönetim ve kontrol sisteminin denetimi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 76** — banka: (boş) → kaynak: «Kamu idarelerinin sorumluluğu»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 77** — banka: (boş) → kaynak: «Sosyal güvenlik kurumları ve mahallî idareler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 78** — banka: (boş) → kaynak: «Kurumlardan alınacak hasılat payı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 79** — banka: (boş) → kaynak: «Kamu alacaklarının silinmesi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 80** — banka: (boş) → kaynak: «Yetki»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 81** — banka: (boş) → kaynak: «Yürürlükten kaldırılan hükümler»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 82** — banka: (boş) → kaynak: «Yürürlük»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md 83** — banka: (boş) → kaynak: «Yürütme»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md Ek 2** — banka: (boş) → kaynak: «Müşterek fon hesabı»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md Ek 3** — banka: (boş) → kaynak: «FATİH Projesi kapsamında mal ve hizmet alımları ile yapım işleri»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md Ek 7** — banka: (boş) → kaynak: «Mücbir sebep»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md Geçici 15** — banka: (boş) → kaynak: «Gelir ve ödenek kaydetme yetkisi»
+- **5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu md Geçici 21** — banka: (boş) → kaynak: «İç denetçi kadrolarına atanma»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 2** — banka: (boş) → kaynak: «Dayanak»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 3** — banka: (boş) → kaynak: «Tanımlar»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 4** — banka: (boş) → kaynak: «İzleme merkezi»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 5** — banka: (boş) → kaynak: «İzleme merkezi amirinin görevleri»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 6** — banka: (boş) → kaynak: «İzleme personelinin görevleri»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 7** — banka: (boş) → kaynak: «Teknik yöntemlerle takip uygulama ekibinin görevleri»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 8** — banka: (boş) → kaynak: «Vakanın tespiti»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 9** — banka: (boş) → kaynak: «Vakanın değerlendirilmesi»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 10** — banka: (boş) → kaynak: «Karar talebi»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 11** — banka: (boş) → kaynak: «Kararın tebliği»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 12** — banka: (boş) → kaynak: «Kararın uygulanması»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 13** — banka: (boş) → kaynak: «Kararın ihlali»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 14** — banka: (boş) → kaynak: «Karara itiraz»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 15** — banka: (boş) → kaynak: «Kararın devam etmesi ve kaldırılması»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 16** — banka: (boş) → kaynak: «İzleme ünitelerinin teslimi ve takılması»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 17** — banka: (boş) → kaynak: «İzleme ünitelerinin çıkarılması ve geri alınması»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 18** — banka: (boş) → kaynak: «İzleme ünitelerinin zarar görmesi halinde yapılacak işlemler»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 19** — banka: (boş) → kaynak: «Kurumlararası koordinasyon ve eğitim»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 20** — banka: (boş) → kaynak: «Verilerin tutulması ve paylaşılması»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 21** — banka: (boş) → kaynak: «Yürürlük»
+- **Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair Yönetmelik md 22** — banka: (boş) → kaynak: «Yürütme»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 2** — banka: (boş) → kaynak: «İlk derece mahkemeleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 3** — banka: (boş) → kaynak: «Bölge adliye mahkemeleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 4** — banka: (boş) → kaynak: «Hukuk mahkemeleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 5** — banka: (boş) → kaynak: «Hukuk mahkemelerinin kuruluşu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 6** — banka: (boş) → kaynak: «Hukuk mahkemelerinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 7** — banka: (boş) → kaynak: «Hukuk mahkemelerinin yargı çevresi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 8** — banka: (boş) → kaynak: «Ceza mahkemeleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 9** — banka: (boş) → kaynak: «Ceza mahkemelerinin kuruluşu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 10** — banka: (boş) → kaynak: «Sulh ceza hâkimliği»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 11** — banka: (boş) → kaynak: «Asliye ceza mahkemesinin görevi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 12** — banka: (boş) → kaynak: «Ağır ceza mahkemesinin görevi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 13** — banka: (boş) → kaynak: «Diğer ceza mahkemelerinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 14** — banka: (boş) → kaynak: «Mahkemenin görevinin belirlenmesi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 15** — banka: (boş) → kaynak: «Ceza mahkemelerinin yargı çevresi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 16** — banka: (boş) → kaynak: «Cumhuriyet başsavcılığının kuruluşu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 17** — banka: (boş) → kaynak: «Cumhuriyet başsavcılığının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 18** — banka: (boş) → kaynak: «Cumhuriyet başsavcısının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 19** — banka: (boş) → kaynak: «Cumhuriyet başsavcıvekilinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 20** — banka: (boş) → kaynak: «Cumhuriyet savcısının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 21** — banka: (boş) → kaynak: «Cumhuriyet savcılarının yetkisi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 22** — banka: (boş) → kaynak: «Duruşmalarda Cumhuriyet başsavcılığını temsil»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 23** — banka: (boş) → kaynak: «Adlî yargı ilk derece mahkemesi adalet komisyonu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 24** — banka: (boş) → kaynak: «Müdürlükler»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 25** — banka: (boş) → kaynak: «Kuruluş»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 26** — banka: (boş) → kaynak: «Bölge adliye mahkemelerinin oluşumu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 27** — banka: (boş) → kaynak: «Bölge adliye mahkemesi başkanlığı»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 28** — banka: (boş) → kaynak: «Bölge adliye mahkemesi ceza daireleri başkanlar kurulu ve hukuk daireleri başkanlar kurulu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 29** — banka: (boş) → kaynak: «Bölge adliye mahkemesi daireleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 30** — banka: (boş) → kaynak: «Bölge adliye mahkemesi Cumhuriyet başsavcılığı»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 31** — banka: (boş) → kaynak: «Bölge adliye mahkemesi adalet komisyonu»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 32** — banka: (boş) → kaynak: «Müdürlükler»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 33** — banka: (boş) → kaynak: «Bölge adliye mahkemelerinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 34** — banka: (boş) → kaynak: «Başkanın görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 35** — banka: (boş) → kaynak: «Başkanlar kurulunun görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 35/A** — banka: (boş) → kaynak: «Hukuk daireleri iş bölümü incelemesi»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 36** — banka: (boş) → kaynak: «Hukuk dairelerinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 37** — banka: (boş) → kaynak: «Ceza dairelerinin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 38** — banka: (boş) → kaynak: «Daire başkanlarının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 39** — banka: (boş) → kaynak: «Üyelerin görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 40** — banka: (boş) → kaynak: «Cumhuriyet başsavcısının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 41** — banka: (boş) → kaynak: «Cumhuriyet savcılarının görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 42** — banka: (boş) → kaynak: «Bölge adliye mahkemesi adalet komisyonunun görevleri»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 43** — banka: (boş) → kaynak: «Bölge adliye mahkemesi başkanı, daire başkanları ve üyelerin nitelikleri ve atanmaları»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 44** — banka: (boş) → kaynak: «Cumhuriyet başsavcısı, başsavcıvekili ve savcılarının nitelikleri ve atanmaları»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 45** — banka: (boş) → kaynak: «İstek üzerine atama»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 46** — banka: (boş) → kaynak: «Toplantı ve karar»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 47** — banka: (boş) → kaynak: «Soruşturma ve kovuşturma usulü»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 48** — banka: (boş) → kaynak: «Denetleme»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 49** — banka: (boş) → kaynak: «Değiştirilen hükümler»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 54** — banka: (boş) → kaynak: «Kaldırılan hükümler»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 55** — banka: (boş) → kaynak: «Yürürlük»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md 56** — banka: (boş) → kaynak: «Yürütme»
+- **5235 Sayılı Adlî Yargı İlk Derece Mahkemeleri Kuruluş, Görev ve Yetkileri Hakkında Kanun md Ek 1** — banka: (boş) → kaynak: «Yargı çevresinin değişmesi»
+- **YTK md 2** — banka: (boş) → kaynak: «Kapsam»
+- **YTK md 3** — banka: (boş) → kaynak: «Yardım toplayabilecek olanlar»
+- **YTK md 4** — banka: (boş) → kaynak: «Yardımın isteğe bağlı olması»
+- **YTK md 5** — banka: (boş) → kaynak: «Yardım toplama şekilleri»
+- **YTK md 6** — banka: (boş) → kaynak: «İzin alma zorunluğu»
+- **YTK md 7** — banka: (boş) → kaynak: «İzin vermeye yetkili makamlar»
+- **YTK md 8** — banka: (boş) → kaynak: «Başvuru»
+- **YTK md 9** — banka: (boş) → kaynak: «Başvurunun incelenmesi ve izin»
+- **YTK md 10** — banka: (boş) → kaynak: «Süre»
+- **YTK md 11** — banka: (boş) → kaynak: «Sorumlu Kurul»
+- **YTK md 12** — banka: (boş) → kaynak: «Gazete ve dergilerin uyacağı hususlar»
+- **YTK md 13** — banka: (boş) → kaynak: «Kamu görevlilerinin çalışabilmesi»
+- **YTK md 14** — banka: (boş) → kaynak: «Sorumluluk»
+- **YTK md 15** — banka: (boş) → kaynak: «İzin veren makamca yapılacak işler»
+- **YTK md 16** — banka: (boş) → kaynak: «Faaliyetlerin denetimi»
+- **YTK md 17** — banka: (boş) → kaynak: «Kesinhesabın çıkarılması»
+- **YTK md 18** — banka: (boş) → kaynak: «Denetim sonucu»
+- **YTK md 19** — banka: (boş) → kaynak: «Denetleme raporu»
+- **YTK md 20** — banka: (boş) → kaynak: «Denetçilere verilecek ücret»
+- **YTK md 24** — banka: (boş) → kaynak: «Yardım toplama faaliyetinin giderleri»
+- **YTK md 25** — banka: (boş) → kaynak: «Kalan yardımın devri»
+- **YTK md 26** — banka: (boş) → kaynak: «Basımevlerinin sorumluluğu»
+- **YTK md 27** — banka: (boş) → kaynak: «Yabancı temsilciliklerce yardım toplama»
+- **YTK md 28** — banka: (boş) → kaynak: «Yardımın Devlet malı sayılması»
+- **YTK md 29** — banka: (boş) → kaynak: «Cezalar»
+- **YTK md 30** — banka: (boş) → kaynak: «Yönetmelik»
+- **YTK md 31** — banka: (boş) → kaynak: «Saklı tutulan hükümler»
+- **YTK md 32** — banka: (boş) → kaynak: «Kaldırılan hükümler»
+- **YTK md 33** — banka: (boş) → kaynak: «Yürürlük»
+- **YTK md 34** — banka: (boş) → kaynak: «Yürütme»
+- **ÖGH md 20** — banka: (boş) → kaynak: «İdari para cezası veya yaptırım gerektiren fiiller»
