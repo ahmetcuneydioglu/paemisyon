@@ -1,0 +1,174 @@
+# ink-p2 — bankadaki en benzer sorular (bütün banka, 7948 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ink-p2-01
+ADAY: Mondros Ateşkes Anlaşması'nın ardından başlayan işgallerden hangisinde, bölgedeki kuvvetlerin komutanı olan Mustafa Kemal karşı koyma kararı almış, İstanbul Hükûmeti ise ateşkesin bozulmaması için buranın teslim edilmesini istemiştir?
+ADAY DOĞRU: İskenderun'un işgali
+  — skor 0.33 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id bc11e463-b6f1-433b-8a95-91fa961fb9b7
+    Mustafa Kemal Atatürk, 28 Mayıs 1919’da komutanlara, yöneticilere ve millî kuruluşlara gönderdiği Havza Genelgesi ile; • İzmir’in işgali ve diğer işgallerin mitingler düzenlenerek protesto edilmesini, • Düzenlenen ulusal gösterilerde, Hristiyan halka karşı saldırı, gösteri ve düşmanlık yapılmamasını, • İstanbul Hükûmeti ve büyük devletlerin temsilcilerine protesto telgrafları çekilmesini, • Askerî
+    A) İşgallerin haksızlığını tüm dünyaya duyurmayı
+    B) Halkı işgallere karşı bilinçlendirmeyi
+    C) İstanbul Hükûmetinin otoritesini güçlendirmeyi  ✔
+    D) Millî birlik ve beraberlik ruhu oluşturmayı
+    E) İşgallere karşı silahlı mücadele hazırlığı yapmayı
+  — skor 0.29 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id cd91ad3c-abe7-49df-8226-fea6f9aaa3d4
+    Mondros Ateşkes Antlaşması’nın maddelerine dayanarak Osmanlı ordularının terhis edilmesiyle Anadolu’da askerî boşluk oluşmuş, bu durum halkın işgallere karşı mücadele etme gerekliliğini doğurmuştur. Türk milleti kendiliğinden örgütlenerek yaşadıkları yerdeki işgal ordularına karşı bölgesel direniş güçlerini oluşturmuştur. Kuvayımilliye adı verilen bu güçler, işgal ordularını yıpratarak ve yavaşlat
+    A) Yerel kurtuluşu sağlamak amacıyla kurulmuşlardır.
+    B) Gönüllü katılım yoluyla oluşmuş birliklerdir.
+    C) Türk halkı tarafından desteklenmişlerdir.
+    D) Tek bir merkezden yönetilen düzenli ordu niteliğindeki kuvvetlerdir.  ✔
+    E) Kurulmalarında halkın kendi güvenliğini sağlama ihtiyacı etkili olmuştur.
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 43c43992-7d52-47d6-84ee-8d0d92a2ae4f
+    Aşağıdakilerden hangisi Mondros Ateşkes Antlaşması’nın imzalanmasından sonra başlayan işgallere tepki göstermek ve karşı koymak amacıyla kurulmuş cemiyetlerden değildir?
+    A) Millî Kongre Cemiyeti
+    B) Kilikyalılar Cemiyeti
+    C) Anadolu Kadınları Müdafaa-i Vatan Cemiyeti
+    D) Wilson Prensipleri Cemiyeti  ✔
+    E) İzmir Redd-i İlhak Heyet-i Millîyesi
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id c21b3949-9438-429a-b5e6-eb13d3bf77d6
+    Mondros Ateşkes Antlaşması’nın aşağıdaki maddelerinden hangisi Osmanlı Devleti’nin topraklarında yapılacak işgallere karşı halkın kamuoyu oluşturmasını engellemeye yöneliktir?
+    A) Hükûmet haberleşmesi dışında bütün haberleşme, ulaşım araç ve gereçleri İtilaf Devletleri’nin kontrolünde olacak.  ✔
+    B) Osmanlı ordusunda bulunan bütün harp gemileri teslim edilecek ve Osmanlı Devleti limanlarında alıkonulacak.
+    C) Sınırların korunması ve iç güvenliğin sağlanması dışında Osmanlı ordusu terhis edilecek.
+    D) Çanakkale ve İstanbul boğazları açılacak, Karadeniz’e geçiş serbest olacak, Çanakkale ve Karadeniz istihkâmları İtilaf Devletlerince işgal edilecek.
+    E) Hicaz, Yemen, Suriye ve Irak’ta bulunan askerî birlikler İtilaf Devletleri’ne teslim olacak.
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 10f87729-1a80-4390-87df-d5f649fa53a4
+    Yıldırım Orduları Grup Komutanlığı ve VII. Ordu’nun faaliyetlerinin sona erdirilmesi üzerine Mustafa Kemal, 13 Kasım 1918’de Harbiye Nezare emrine verildiğinden dolayı İstanbul’a dönmüştür. Mustafa Kemal’in İstanbul’da kalmayı tercih etmeyerek Anadolu’ya geçmek istemesinin sebebi aşağıdakilerden hangisidir?
+    A) İngilizlerin Osmanlı Mebuslar Meclisi’ni dağıtması
+    B) Anadolu’da Padişah'a karşı ayaklanmaların başlaması
+    C) İstanbul Hükûme 'nin teslimiyetçi tutumu  ✔
+    D) Mustafa Kemal’in askerlik görevine son verilmesi
+    E) İstanbul Hükûme 'nin Sevr Antlaşması’nı imzalaması
+
+## ink-p2-02
+ADAY: BMM Hükûmeti temsilcilerinin 1921 yılında imzaladığı aşağıdaki belgelerden hangisi BMM'nin onayını ALAMAMIŞTIR?
+ADAY DOĞRU: Fransa ile Londra'da imzalanan ikili anlaşma
+  — skor 0.35 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 43030c5c-cdd3-453d-9b5e-098d82dd5302
+    I. İnönü Muharebesi’nde Yunanlıların yenilgiye uğraması üzerine İtilaf Devletleri, Londra’da bir konferans yapılmasına karar vermişlerdir. Konferansa İstanbul Hükûmeti’nin yanında BMM’yi temsilen bir yetkiliyi de davet etmişlerdir. Buna göre aşağıdakilerden hangisine ulaşılabilir?
+    A) İtilaf Devletleri, I. İnönü yenilgisini kabul etmemişlerdir.
+    B) İtilaf Devletleri'nin Anadolu’daki işgalleri sona ermiştir.
+    C) I. İnönü Muharebesi'nden sonra İtilaf Devletleri barış yanlısıdır.
+    D) İtilaf Devletleri, BMM’nin hukuki varlığını kabul etmek istememişlerdir.  ✔
+    E) Londra Konferansı’ndan sonra Yunanlılar geri çekilmiştir.
+  — skor 0.34 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 22f7598c-f9c0-4aec-94f9-532df16193f9
+    Kütahya-Eskişehir Muharebeleri’nden sonra şu gelişmeler yaşanmıştır: I. İtalya, II. İnönü Muharebesi sonrası başlattığı Anadolu’dan çekilme hareketini durdurmuştur. II. Hükûmet merkezinin ve Meclisin Kayseri’ye taşınması gündeme gelmiştir. III. TBMM Hükûmeti ile anlaşma zemini arayan Fransa, ikili görüşmeleri erteleme kararı almıştır. IV. İsmet Paşa, Genelkurmay Başkanlığı görevinden alınarak yeri
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+  — skor 0.29 | Anayasa Hukuku / Anayasa | published | id e2584113-bdfb-47a3-a67d-6765a30b169c
+    1921 Anayasası’nın bazı maddeleri şunlardır: • Yönetim usulü halkın kendi kaderini bizzat ve bilfiil idare etmesi esasına dayanır. • Yürütme gücü ve kanun yapma yetkisi milletin tek ve gerçek temsilcisi olan Büyük Millet Meclisinde toplanır. • Türkiye Devleti, Büyük Millet Meclisince yönetilir. Hükûmeti “Büyük Millet Meclisi Hükûmeti” adını alır. Buna göre, 1921 Anayasası ile ilgili aşağıdakilerde
+    A) Millî egemenlik anlayışını güvence altına aldığı
+    B) Meclis hükûmeti sistemini esas aldığı
+    C) Yargı yetkisini kullanma hakkını BMM’ye verdiği  ✔
+    D) BMM’yi ülke yönetiminde tek güç olarak kabul ettiği
+    E) Ülke yönetimini Kuvvetler Birliği ilkesine dayandırdığı
+  — skor 0.26 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 858c370d-82ae-4746-9b17-c4d7815213b2
+    TBMM Hükûmeti ile Fransa arasında 20 Ekim 1921’de imzalanan Ankara Antlaşması’nda Hatay ile ilgili alınan kararlar arasında aşağıdakilerden hangisi yoktur?
+    A) Türklerin kültürel haklarının korunması
+    B) İskenderun bölgesinde özel bir yönetim kurulması
+    C) Türkçe’nin resmî dil kabul edilmesi
+    D) Hatay’ın Türkiye sınırlarına dâhil edilmesi  ✔
+  — skor 0.26 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 5d87105a-95e0-4ebb-aefa-b3027dd6dcb9
+    20 Ekim 1921 tarihinde TBMM Hükûmeti ile Fransa arasında imzalanan Ankara Antlaşması'yla ilgili aşağıdakilerden hangisi söylenemez?
+    A) Fransa Anadolu'dan askerlerini çekecektir.
+    B) Güney cephesi mücadeleleri sona ermiştir.
+    C) Sakarya zaferi sonrasındaki görüşmeler sonucunda imzalanmıştır.
+    D) İtilaf Devletleri arasındaki görüş ayrılıkları belirginleşmiştir.
+    E) TBMM Hükûmeti adına antlaşmayı Refet Bey imzalamıştır.  ✔
+
+## ink-p2-03
+ADAY: TBMM Hükûmeti ile Sovyet Rusya arasında imzalanan Moskova Antlaşması'nda Boğazlar konusunda aşağıdaki çözümlerden hangisi benimsenmiştir?
+ADAY DOĞRU: Boğazların geleceğinin, Karadeniz'e kıyısı bulunan devletlerin katılacağı bir konferansta belirlenmesi
+  — skor 0.28 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id d63f2c64-9e6f-4037-987d-244658f0bd63
+    Sakarya Savaşı’nın diplomatik ve siyasi sonuçları arasında aşağıdakilerden hangisi yer almaz?
+    A) TBMM’nin uluslararası saygınlığının artması
+    B) Kafkas devletleriyle Kars Antlaşmasının imzalanması
+    C) Sovyet Rusya ile Moskova Antlaşmasının imzalanması  ✔
+    D) Fransa’nın Güney Cephesi’ni boşaltması
+    E) Ukrayna’yla dostluk antlaşmasının yapılması
+  — skor 0.26 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 2ec71dce-9dc0-43cd-8066-c3ecb718f10c
+    Musul Sorunu'nda Milletler Cemiyetinin İngiltere'nin çıkarlarına uygun olacak şekilde Türkiye aleyhine bir tutumda olmasından dolayı Türkiye'nin 17 Aralık 1925'te Paris'te tarafsızlık ve saldırmazlık antlaşması imzaladığı devlet aşağıdakilerden hangisidir?
+    A) Sovyet Rusya  ✔
+    B) Fransa
+    C) ABD
+    D) Almanya
+    E) İtalya
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 1b812edc-cb6c-49d7-bb87-36e2db965d38
+    Aşağıdakilerden hangisi, Türkiye’yi Lozan’da imzalanan Boğazlar Sözleşmesi’ni değiştirmeye yönelten uluslararası gelişmelerden biri değildir?
+    A) Mussolini’nin Türkiye’yi de içeren yayılmacı bir politika izlemesi
+    B) Sovyet Rusya’nın Boğazlar konusunda Türkiye’ye karşı düşmanca tavır alması  ✔
+    C) Milletler Cemiyetinin barışı korumada etkili olamayacağının anlaşılması
+    D) İtalya’nın Habeşistan’a saldırması
+    E) Almanya’nın yayılmacı bir politika izlemesi
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id e4a8f9dc-a9dc-426b-b13f-8b61e8d3511e
+    Birinci İnönü Savaşı’ndan sonra yaşanan; I. Ethem İsyanı’nın bastırılması, II. SSCB ile Moskova Antlaşması’nın imzalanması, III. 1921 Anayasası’nın kabulü, IV. İtilaf Devletlerinin TBMM’yi Londra Konferansı'na davet etmesi gelişmelerden hangileri TBMM’nin hukuksal varlığının tanındığına kanıt olarak gösterilebilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III
+    D) II ve IV  ✔
+    E) I, III ve IV
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 0f0bf705-212e-4ad2-905a-faa78d29a206
+    Moskova Antlaşması’nın aşağıdaki maddelerinden hangisi her iki devlette de rejim değişikliği yaşandığını göstermektedir?
+    A) Taraflardan birinin tanımadığı antlaşmayı diğeri de tanımayacaktır.
+    B) Rusya Misak-ı Millî’yi tanıyacaktır.
+    C) Batum Gürcistan’a verilecektir.
+    D) Çarlık Rusya ile Osmanlı Devleti arasında imzalanmış olan antlaşmalar geçersiz sayılacaktır.  ✔
+    E) Sovyet Rusya kapitülasyonların kaldırılmasını kabul edecektir.
+
+## ink-p2-04
+ADAY: Meclisin, süresi dolan Başkomutanlık yetkisini uzatmaması üzerine Mayıs 1922'de gizli oturumda yanıtlanan muhalefet eleştirisi aşağıdakilerden hangisidir?
+ADAY DOĞRU: Sakarya'dan sonra aylar geçmesine karşın ordunun taarruza geçmemesi
+  — skor 0.17 | Analitik Düşünme ve Türkçe / Türkçe / Dil Bilgisi | published | id a0c722be-af0b-4c73-a7e0-ae2ad0fbce93
+    (I) Kitapların, özellikle de romanların, bir okurun yaşamındaki yeri nedir? (II) Çocuklukta, ilk gençlikte ya da daha geç dönemlerde okunan kimi romanların tadı, nasıl olur da üzerinden yıllar geçmesine karşın unutulmaz? (III) Yazarımız, benzer soruları kendine sormuş olmalı ki çocukluğundan bugüne değin yaşamında iz bırakan kitaplardan söz eden bir yapıt ortaya koymuş. (IV) Yapıtın ön sözünde bel
+    A) I.
+    B) II.
+    C) III.  ✔
+    D) IV.
+    E) V.
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 599e2430-ec54-4577-9c4a-eb1d0daf9098
+    Büyük Taarruz için yapılan hazırlık çalışmaları arasında; I. Başkomutanlık süresinin uzatılması, II. Sovyet Rusya’dan silah ve malzeme yardımı alınması, III. İstanbul’dan silah ve cephane kaçırılması gibi gelişmelerden hangileri gösterilebilir?
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+
+## ink-p2-05
+ADAY: I. Türkiye İktisat Kongresi'nin toplanması II. Lozan'da görüşmelerin ikinci döneminin başlaması III. Lozan Konferansı'nın sonuç alınamadan dağılması IV. Türkiye'nin barış projesini bir nota ile İtilaf Devletleri'ne bildirmesi Bu gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?
+ADAY DOĞRU: III – I – IV – II
+  — skor 0.26 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id a53595d7-5dcc-4af4-9539-3340e66f5b79
+    I. II. İnönü Savaşı II. İstiklal Marşı'nın Kabulü III. Mudanya Ateşkes Antlaşması IV. Lozan Barış Antlaşması Yukarıdaki gelişmelerin kronolojik sıralamasının doğru olabilmesi için hangilerinin yerinin değiştirilmesi gerekir?
+    A) I ve II  ✔
+    B) I ve III
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+  — skor 0.26 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id d206fffb-7e41-4bf6-9acf-14ef0ff714e9
+    I. Lozan Antlaşması'nın yapılması II. Londra Konferansı III. Erzurum Kongresi IV. Amasya Görüşmeleri Bu gelişmelerin oluş sırası aşağıdakilerden hangisidir?
+    A) I - IV - III - II
+    B) II - III - IV - I
+    C) III - IV - II - I  ✔
+    D) IV - II - III - I
+    E) III - II - I - IV
+  — skor 0.23 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id d83180d8-4025-4a7e-8686-40e685112f64
+    I. İstanbul’un İtilaf devletleri tarafından işgali, II. Son Osmanlı Mebusan Meclisinin açılması, III. Amasya Görüşmesi, IV. Misak-ı Millî’nin kabulü Yukarıda verilen gelişmelerin kronojik açıdan doğru sıralanışı aşağıdakilerin hangisinde verilmiştir?
+    A) III - IV - I - II
+    B) IV - I - III - II
+    C) III - II - IV - I  ✔
+    D) II - IV - I - III
+    E) II - III - IV - I
+  — skor 0.23 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 6a7704df-3fab-4519-8c22-14d2ba05d440
+    I. Amasya Genelgesi II. Amasya Görüşmeleri III. Sivas Kongresi IV. Erzurum Kongresi Yukarıdaki gelişmelerin kronolojik sıralanışı aşağıdaki hangi seçenekte doğru olarak verilmiştir?
+    A) I - II - III - IV
+    B) I - IV - III - II  ✔
+    C) II - I - IV - III
+    D) II - IV - I - III
+    E) III - I - IV - II
+  — skor 0.23 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3d7131ac-dd17-4e0a-af52-63fb04baa185
+    17 Şubat 1923’te yeni Türk Devleti’nin ekonomi politikasını belirlemek ve ülkeyi kalkındırmak için Türkiye İktisat Kongresi toplanmıştır. Atatürk, kongrenin açılış konuşmasında ülke ekonomisine bir yön verilmesi gereğini hatırlatmıştır. Siyasal, askerî zaferlerin ekonomik zaferlerle taçlandırılması gerektiğini söyleyerek ekonomik bağımsızlığın önemine vurgu yapmıştır. Aşağıdakilerden hangisi Atatü
+    A) Kapitülasyonların kaldırılması
+    B) Kabotaj Kanunu’nun çıkarılması
+    C) Şeriye ve Evkaf Vekaletinin kaldırılması  ✔
+    D) Teşvik-i Sanayi Kanunu’nun çıkarılması

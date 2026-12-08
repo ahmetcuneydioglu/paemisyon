@@ -1,0 +1,200 @@
+# 5442-p1 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5442-p1-01
+ADAY: 5442 sayılı Kanun'a göre, valinin ilde çıkan olaylar nedeniyle askerî birlikten yardım istemesi hâlinde, istenen askerî kuvvetin çapı ve görevde kalış süresi sırasıyla aşağıdakilerden hangileri tarafından belirlenir?
+ADAY DOĞRU: Askerî birliğin komutanı – Vali
+  — skor 0.37 | Polis Mevzuatı / Olağanüstü Hâl ve Sıkıyönetim Mevzuatı | published | id 5c492262-baa3-4e6d-a9c0-104dc5db5da5
+    2935 sayılı Olağanüstü Hal Kanunu’na göre; olağanüstü hal ilan edilen bölgenin valisinin, askerî birliklerden yardım istemesi durumunda uyulması gereken hükümlerden hangisi yanlıştır?
+    A) Acil durumlarda bu istek, sonradan yazılı şekle dönüştürülmek kaydıyla sözlü olarak yapılabilir.
+    B) Çapı il valisi tarafından tayin edilen ve muhtemel olaylar için istenen askerî kuvvet, olaylara hızla el koymaya uygun yerde hazır bulundurulur.  ✔
+    C) Güvenlik kuvvetleri ile yardıma gelen askerî kuvvet arasındaki iş birliği ve koordinasyon, emir ve komutaya ilişkin esaslar, bölge valisi ile bölgedeki en üst askerî komutan tarafından tespit edilir.
+    D) Güvenlik kuvvetleri ile yardıma gelen askerî birliğin belirli görevleri beraber yapmaları hâlinde komuta, sevk ve idare, görev verilen askerî birliğin komutanı veya askerî birliklerin en kıdemli komutanı tarafından üstlenilir.
+    E) Askerî kuvvet kullanılan durumların gerektirdiği harcamalar İçişleri Bakanlığı bütçesine konulan ödenekten, ödeme emri beklenmeksizin yapılır.
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id e76ba782-4cab-4486-b137-b4af467a61a3
+    (A) hakkında kuvvetli suç şüphesinin varlığını gösteren somut kanıtların varlığına dayanılarak zimmet suçunu işlediği gerekçesiyle soruşturma başlatılmıştır. Cumhuriyet savcısı (C), (A)'nın tutuklanmasını istemeyi düşünmektedir. Olayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Hakkında tutuklama kararı istenildiğinde (A), kendisinin seçeceği veya baro tarafından görevlendirilecek bir müdafinin yardımından yararlanır.
+    B) (A)'nın tutuklanmasına (C)'nin istemi üzerine sulh ceza yargıcı tarafından karar verilebilir.
+    C) (A) hakkında tutuklama kararı verilmesi durumunda (C), soruşturma evresinde tutuklamanın artık gereksiz olduğu kanısına varırsa (A)'yı resen serbest bırakabilir.
+    D) Hakkında tutuklama kararı verilmesi durumunda (A), soruşturma evresinin her aşamasında salıverilmesini isteyebilir.
+    E) (A) hakkında soruşturma aşamasında tutukluluk süresi en çok 2 yıl olup gerekçesi gösterilerek 1 yıl daha uzatılabilir.  ✔
+  — skor 0.16 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id f4d522e3-35c8-4453-9051-338b1ba721b8
+    5442 sayılı İl İdaresi Kanunu'nun yürürlükteki hükümlerine göre, vali ilde kimin temsilcisi ve idari yürütme vasıtasıdır?
+    A) Cumhurbaşkanının  ✔
+    B) İçişleri Bakanının
+    C) Bakanlar Kurulunun
+    D) Türkiye Büyük Millet Meclisinin
+    E) İl genel meclisinin
+  — skor 0.16 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 75dadf06-71cc-40db-8cb8-a112fa64294b
+    5442 sayılı İl İdaresi Kanunu’na göre “valilerin hukuki durumları, görev ve yetkileri” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Bakanlıklar ve tüzel kişiliği haiz genel müdürlükler, il genel idare teşkilatına ait bütün işleri doğrudan doğruya valiliklere yazarlar.
+    B) İlin her yönden genel idare ve genel gidişini düzenlemek ve denetlemekten sorumludur.
+    C) Vali, ilde bakanların temsilcisi ve idari yürütme vasıtasıdır.  ✔
+    D) Vali, kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın neşir ve ilanını ve uygulanmasını sağlamak ve talimat ve emirleri yürütmekle ödevlidir.
+
+## 5442-p1-02
+ADAY: 5442 sayılı Kanun'a göre, valinin isteği üzerine yardıma gelen askerî birliğin belirli bir görevi polisle birlikte yapması hâlinde komuta, sevk ve idareyi aşağıdakilerden hangisi üstlenir?
+ADAY DOĞRU: Askerî birliklerin en kıdemli komutanı
+  — skor 0.21 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id d54c934d-4d54-4bcb-8051-6d943112e1c6
+    Millî Mücadele Dönemi’nde meydana gelen aşağıdaki gelişmelerin hangisinden sonra Batı Cephesi’nin komutasını üstlenen Refet Paşa’nın bu görevine son verilmiştir?
+    A) Aslıhanlar - Dumlupınar Taarruzu’nun başarısızlıkla sonuçlanması  ✔
+    B) Kütahya - Eskişehir Savaşlarının meydana gelmesi
+    C) Londra Konferansından herhangi bir sonuç alınamaması
+    D) TBMM’de Mustafa Kemal’e karşı muhalefet yapılması
+    E) Mustafa Kemal’in başkomutanlık görevine getirilmesi
+  — skor 0.16 | Polis Mevzuatı / 657 Sayılı Devlet Memurları Kanunu | published | id b89bc321-6e58-49f4-97db-81a3094e03ea
+    Memura, eşinin doğum yapması halinde ve isteği üzerine verilecek babalık izni süresi aşağıdakilerden hangisidir?
+    A) 5 gün
+    B) 7 gün
+    C) 1 hafta
+    D) 10 gün  ✔
+    E) 12 gün
+  — skor 0.16 | Yabancı Dil / İngilizce | published | id ca19e763-730d-4519-b953-5c7ded80dd06
+    The main task of INTERPOL is to enable all the police officers in the world to work together to make the world a safer place.
+    A) İNTERPOL’ün temel görevi, dünyayı daha güvenli bir yer hâline getirmektir ve bunun için dünyadaki tüm polislerin birlikte çalışmasını sağlar.
+    B) Dünyadaki tüm polislerin birlikte çalışmasını sağlayan İNTERPOL’ün en önemli görevi, dünyayı daha güvenli bir yer hâline getirmektir.
+    C) Öncelikli görevi dünyadaki tüm polislerin birlikte çalışmasını sağlamak olan İNTERPOL, dünyayı daha güvenli bir yer hâline getirmek için çaba harcar.
+    D) İNTERPOL’ün başlıca görevi, dünyayı daha güvenli bir yer hâline getirmek için dünyadaki tüm polislerin birlikte çalışmasını sağlamaktır.  ✔
+    E) İNTERPOL, dünyadaki tüm polislerin birlikte çalışmasını sağlayarak dünyayı daha güvenli bir yer hâline getirmeye çalışır.
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id cd91ad3c-abe7-49df-8226-fea6f9aaa3d4
+    Mondros Ateşkes Antlaşması’nın maddelerine dayanarak Osmanlı ordularının terhis edilmesiyle Anadolu’da askerî boşluk oluşmuş, bu durum halkın işgallere karşı mücadele etme gerekliliğini doğurmuştur. Türk milleti kendiliğinden örgütlenerek yaşadıkları yerdeki işgal ordularına karşı bölgesel direniş güçlerini oluşturmuştur. Kuvayımilliye adı verilen bu güçler, işgal ordularını yıpratarak ve yavaşlat
+    A) Yerel kurtuluşu sağlamak amacıyla kurulmuşlardır.
+    B) Gönüllü katılım yoluyla oluşmuş birliklerdir.
+    C) Türk halkı tarafından desteklenmişlerdir.
+    D) Tek bir merkezden yönetilen düzenli ordu niteliğindeki kuvvetlerdir.  ✔
+    E) Kurulmalarında halkın kendi güvenliğini sağlama ihtiyacı etkili olmuştur.
+
+## 5442-p1-03
+ADAY: 5442 sayılı Kanun'a göre, kişilerin can ve mal emniyetini sağlamak amacıyla aldığı bir tedbirin uygulanması için belediyenin itfaiye araçlarından yararlanmak isteyen vali, belediyenin araçları vermemesi hâlinde aşağıdakilerden hangisini yapar?
+ADAY DOĞRU: Emir ve talimatını kolluk aracılığıyla uygular.
+  — skor 0.37 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id b68e6e82-d016-442f-83c0-3f74c1ce7e1f
+    5442 sayılı İl İdaresi Kanunu’na göre, kamu düzenini ve güvenliğini veya kişilerin can ve mal emniyetini tehlikeye düşürecek toplumsal olayların baş göstermesi hâlinde vali tarafından kamu düzenini sağlamak amacıyla alınan ve usulüne göre ilan olunan karar ve tedbirlere aykırı davrananlar, ne kadar hapis cezasıyla cezalandırılır?
+    A) Bir aydan altı aya kadar
+    B) Üç aydan bir yıla kadar  ✔
+    C) Altı aydan iki yıla kadar
+    D) Altı aydan üç yıla kadar
+    E) Bir yıldan üç yıla kadar
+  — skor 0.18 | Polis Mevzuatı / 5901 Sayılı Türk Vatandaşlığı Kanunu | published | id b225c8be-c098-47f6-95dd-c2c343cadfbc
+    5901 sayılı Türk Vatandaşlığı Kanunu'nun çıkma izni almak suretiyle Türk vatandaşlığını kaybedenlere ilişkin 28 inci maddesi hükümleri bakımından aşağıdakilerden hangileri doğrudur? I. Bu kişilere kimlik numarası verilmez; işlemlerinde yalnızca Mavi Kart numarası kullanılır. II. Mavi Kartlılar Kütüğünün elektronik ortamda tutulmasına ilişkin usul ve esaslar Bakanlıkça belirlenir. III. Kamu kurum v
+    A) Yalnız I
+    B) I ve II
+    C) II ve III  ✔
+    D) I ve III
+    E) I, II ve III
+  — skor 0.16 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id d742e8b0-b75e-4bee-95c9-d6aa7aa7fb75
+    5442 sayılı İl İdaresi Kanunu’na göre, vali lüzum gördüğü zamanlarda idarede birliğin sağlanması için gereken tedbirlerin alınmasını görüşmek ve kararlaştırmak amacıyla idare şube başkanlarını yılda kaç defadan az olmamak üzere heyet hâlinde toplar?
+    A) İki
+    B) Üç
+    C) Dört  ✔
+    D) Beş
+    E) Altı
+
+## 5442-p1-04
+ADAY: 5442 sayılı Kanun'a göre, kaymakam ilçedeki genel ve özel kolluk kuvvetleri mensuplarının yerlerini aşağıdaki usullerden hangisiyle değiştirebilir?
+ADAY DOĞRU: Valinin tasvibiyle
+  — skor 0.37 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 0b3d5761-cd46-4b24-ba3b-39dfd8b88449
+    5442 sayılı İl İdaresi Kanunu’na göre, Türk Silahlı Kuvvetleri, genel kolluk kuvvetlerinin imkân ve kabiliyetlerini aşan durumlarda terörle mücadele için gerekli olması hâlinde aşağıdaki usullerin hangisiyle görevlendirilir?
+    A) Valinin teklifi üzerine Millî Savunma Bakanı kararıyla
+    B) İçişleri Bakanlığının teklifi üzerine Cumhurbaşkanı kararıyla  ✔
+    C) İl emniyet müdürünün teklifi üzerine İçişleri Bakanı kararıyla
+    D) Valinin teklifi üzerine Millî Güvenlik Kurulu kararıyla
+    E) İl jandarma komutanının teklifi üzerine Genelkurmay Başkanı kararıyla
+  — skor 0.34 | İdare Hukuku / İdare Hukuku | published | id cbb2504c-4e73-404b-8b50-2228226a902b
+    5442 sayılı İl İdaresi Kanunu'na göre valinin il sınırları içindeki kolluk kuvvet ve teşkilatının amiri olmasıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Genel kolluk kuvvetlerinin imkân ve kabiliyetlerini aşan durumlarda terörle mücadele için gerekli olması hâlinde re'sen Türk Silahlı Kuvvetleri'ni görevlendirebilir.  ✔
+    B) Kamu düzeni ve güvenliğinin olağan hayatı durduracak şekilde bozulduğu hâllerde 15 günü geçmemek üzere belirli yerlere giriş ve çıkışı kamu düzenini bozabileceği şüphesi bulunan kişiler için sınırlayabilir.
+    C) Memleketin sınır ve kıyı emniyetini sağlar, sınır ve kıyı emniyetiyle ilgili bütün işleri yürürlükte bulunan hükümlere göre yürütür.
+    D) Jandarma, polis, gümrük muhafaza ve diğer özel kolluk kuvvetlerinin bütün ast ve üstlerinin il içine münhasır olmak üzere geçici veya sürekli olarak yerlerini değiştirebilir.
+    E) Lüzumu hâlinde kolluk amir ve memurlarına suç faillerinin bulunması için gereken emirleri verebilir.
+  — skor 0.33 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 6cbcc5a2-7272-4241-b6d3-4904be9241eb
+    5442 sayılı İl İdaresi Kanunu’na göre, “ilçe idaresi ve teşkilatı” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kaymakam, ilçede valinin idari yürütme vasıtasıdır.  ✔
+    B) İlçenin genel idaresinden kaymakam sorumludur.
+    C) Bakanlıkların kuruluş mevzuatına göre ilçede lüzumu kadar teşkilatı bulunur.
+    D) İlçedeki genel idare teşkilatının başında bulunanlar ilçe idare şube başkanlarıdır.
+    E) İlçe idare şube başkanlarının emri altında çalışanlar ilçenin ikinci derecede memurlarıdır.
+  — skor 0.32 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 449cc8ee-ac16-45b6-8112-2311f73ed766
+    5442 sayılı İl İdaresi Kanunu’na göre, “kaymakamların hukuki durumları, görev ve yetkileri” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kaymakamlarca resen verilen cezalar kesindir.
+    B) Kaymakamlarca resen verilen cezalar tebliğ tarihinden itibaren sicile geçer.
+    C) Kaymakam, ilçe sınırları içinde bulunan genel ve özel kolluk amirlerinin ikinci dereceden sicil amiridir.  ✔
+    D) Kaymakam, Cumhuriyet Bayramı’nda ilçede yapılacak resmî törenlere başkanlık yapar ve tebrikleri kabul eder.
+    E) Kaymakam, memleketin sınır ve kıyı emniyetiyle ilgili bütün işleri yürürlükte bulunan hükümlere göre sağlar ve yürütür.
+  — skor 0.32 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id fcfdf768-4302-40ae-b883-2a5558d864ac
+    I. Uyarma II. Kınama III. Aylıktan kesme IV. Kademe ilerlemesinin durdurulması 5442 sayılı İl İdaresi Kanunu’na göre; kaymakam, ilçenin idare şube başkanlarıyla ikinci derecedeki memurlarına, genel ve özel kolluk amir ve memurlarına Memurin Kanundaki usulüne uygun olarak savunmasını aldıktan sonra numaralanmış cezalardan hangilerini verir ve uygular?
+    A) I ve II  ✔
+    B) I ve III
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+
+## 5442-p1-05
+ADAY: 5442 sayılı Kanun'a göre, ilçedeki kolluk kuvvetleriyle önlenemeyecek olağanüstü ve ani olaylar karşısında kalan kaymakam, hemen valiye bilgi vererek yardım istemesinin yanında aşağıdakilerden hangisine de haber verir?
+ADAY DOĞRU: En yakın askerî komutanlara
+  — skor 0.23 | Polis Mevzuatı / Olağanüstü Hâl ve Sıkıyönetim Mevzuatı | published | id 5c492262-baa3-4e6d-a9c0-104dc5db5da5
+    2935 sayılı Olağanüstü Hal Kanunu’na göre; olağanüstü hal ilan edilen bölgenin valisinin, askerî birliklerden yardım istemesi durumunda uyulması gereken hükümlerden hangisi yanlıştır?
+    A) Acil durumlarda bu istek, sonradan yazılı şekle dönüştürülmek kaydıyla sözlü olarak yapılabilir.
+    B) Çapı il valisi tarafından tayin edilen ve muhtemel olaylar için istenen askerî kuvvet, olaylara hızla el koymaya uygun yerde hazır bulundurulur.  ✔
+    C) Güvenlik kuvvetleri ile yardıma gelen askerî kuvvet arasındaki iş birliği ve koordinasyon, emir ve komutaya ilişkin esaslar, bölge valisi ile bölgedeki en üst askerî komutan tarafından tespit edilir.
+    D) Güvenlik kuvvetleri ile yardıma gelen askerî birliğin belirli görevleri beraber yapmaları hâlinde komuta, sevk ve idare, görev verilen askerî birliğin komutanı veya askerî birliklerin en kıdemli komutanı tarafından üstlenilir.
+    E) Askerî kuvvet kullanılan durumların gerektirdiği harcamalar İçişleri Bakanlığı bütçesine konulan ödenekten, ödeme emri beklenmeksizin yapılır.
+  — skor 0.17 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 09caf6d8-f65c-4513-b034-20cfbfef2419
+    Bir bölge valisi, bölgesine dâhil (X) ilinin iki ilçesinde bütün toplantıları yirmi gün süreyle ertelemiştir. Aynı dönemde (X) ilinin valisi de suç işleneceğine dair açık ve yakın tehlike bulunduğu gerekçesiyle başka bir ilçede bütün toplantıları yasaklamak istemektedir. 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu’na göre bu olayla ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?
+    A) Bölge valisinin ertelemesi yetkisizdir; erteleme yalnızca il bütünü için yapılabilir, ilçe düzeyinde yapılamaz.
+    B) Bölge valisinin ertelemesi geçerlidir; ancak bütün toplantıların yasaklanması yalnızca İçişleri Bakanlığınca yapılabilir.
+    C) Bölge valisinin ertelemesi süre ve yer bakımından yetkisi içindedir; vali de şartı gerçekleşmişse ilçede bütün toplantıları yasaklayabilir.  ✔
+    D) Bölge valisi bütün toplantıları yalnızca yasaklayabilir; bu maddedeki erteleme yetkisi ise valiye aittir.
+    E) Valinin kararı ancak belirli bir toplantı için verilebilir; ilçenin tamamını kapsayan bir yasaklama kararı veremez.
+  — skor 0.16 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id fcfdf768-4302-40ae-b883-2a5558d864ac
+    I. Uyarma II. Kınama III. Aylıktan kesme IV. Kademe ilerlemesinin durdurulması 5442 sayılı İl İdaresi Kanunu’na göre; kaymakam, ilçenin idare şube başkanlarıyla ikinci derecedeki memurlarına, genel ve özel kolluk amir ve memurlarına Memurin Kanundaki usulüne uygun olarak savunmasını aldıktan sonra numaralanmış cezalardan hangilerini verir ve uygular?
+    A) I ve II  ✔
+    B) I ve III
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+  — skor 0.15 | Ceza Hukuku / Türk Ceza Kanunu | published | id e4da8ac7-4546-4a12-b4f6-75b4013f1656
+    Ahmet, maaşını geç ödeyen patronu Burak'ı yaralaması için kardeşi Kemal'a talimat verir. Burak'ı yaralamak için yanına giden Kemal, Burak'ı yaralar ancak o esnada çay vermek için patronun odasına giren ve olaya şahit olan Çağrı'yı gördüklerini kimseye anlatmaması için tehdit eder. Tehditlere aldırış etmeyen ve patronunun yaralandığını gören Çağrı, Kemal'ı alıkoyarak derhal kolluk kuvvetlerine habe
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II
+    E) II ve III
+
+## 5442-p1-06
+ADAY: 5442 sayılı Kanun'a göre, bir il idare şube başkanının mevzuata uygun bulmadığını yazıyla bildirdiği emrinde ısrar eden vali, yazılı olarak emir vermesinin yanında aşağıdakilerden hangisini yapar?
+ADAY DOĞRU: İşi ilgili mercie yazar.
+  — skor 0.21 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 9e2c7a3d-2ddd-4156-9c85-f67857d01bd2
+    5442 sayılı İl İdaresi Kanunu’na göre, valiler, hesabata ve teknik hususlara ait işlerde aşağıdakilerden hangisine vali adına imza yetkisi verebilir?
+    A) İl genel meclisi üyelerine
+    B) Belediye başkanlarına
+    C) Kaymakamlara
+    D) İdare şube başkanlarına  ✔
+    E) Belediye meclis üyelerine
+  — skor 0.21 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id d742e8b0-b75e-4bee-95c9-d6aa7aa7fb75
+    5442 sayılı İl İdaresi Kanunu’na göre, vali lüzum gördüğü zamanlarda idarede birliğin sağlanması için gereken tedbirlerin alınmasını görüşmek ve kararlaştırmak amacıyla idare şube başkanlarını yılda kaç defadan az olmamak üzere heyet hâlinde toplar?
+    A) İki
+    B) Üç
+    C) Dört  ✔
+    D) Beş
+    E) Altı
+  — skor 0.20 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id fcfdf768-4302-40ae-b883-2a5558d864ac
+    I. Uyarma II. Kınama III. Aylıktan kesme IV. Kademe ilerlemesinin durdurulması 5442 sayılı İl İdaresi Kanunu’na göre; kaymakam, ilçenin idare şube başkanlarıyla ikinci derecedeki memurlarına, genel ve özel kolluk amir ve memurlarına Memurin Kanundaki usulüne uygun olarak savunmasını aldıktan sonra numaralanmış cezalardan hangilerini verir ve uygular?
+    A) I ve II  ✔
+    B) I ve III
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+  — skor 0.19 | Ceza Hukuku / Türk Ceza Kanunu | published | id a550e065-e989-4656-bc5a-5dc69dd2c972
+    I. Emrin hukuka uygunluğunun denetlenmesi yasa tarafından engellenebilir. II. Emir hukuka aykırı olmakla birlikte, amir emrinde ısrar eder ve bu emrini sözlü veya yazılı olarak yenilerse emir yerine getirilir. III. Konusu suç oluşturan emirde amir ısrar eder ve bu emrini yazı ile yenilerse emir yerine getirilir. IV. Konusu suç oluşturan bir emri, amiri ısrar edip yazılı olarak yenilemeden yerine g
+    A) I ve III
+    B) Yalnız I
+    C) I, II ve III
+    D) II, III ve IV  ✔
+    E) I, II, III ve IV
+  — skor 0.18 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 66822d54-2374-4644-b62b-2f9a26354c52
+    5442 sayılı İl İdaresi Kanunu’na göre vali, il idare kuruluna başkanlık etmek üzere aşağıdakilerden hangisini görevlendirebilir?
+    A) İl sınırları içinde en fazla nüfusa sahip belediye başkanını
+    B) İl sınırları içinde en fazla nüfusa sahip ilçe kaymakamını
+    C) Vali muavinini  ✔
+    D) İl genel meclisi başkanını
+    E) İl özel idaresi genel sekreterini

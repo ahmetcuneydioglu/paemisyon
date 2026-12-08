@@ -1,0 +1,70 @@
+[
+  {
+    "id": "5237o-p3-01",
+    "articleNo": "166",
+    "kok": "İkinci el eşya ticareti yapan bir kişi, bir müşteriden satın aldığı bilgisayarın hırsızlık suçundan elde edildiğini alımdan sonra öğrenmiş, ancak aradan haftalar geçmesine rağmen durumu yetkili makamlara iletmemiştir. 5237 sayılı TCK'ya göre bu kişinin fiili aşağıdaki suçlardan hangisini oluşturur?",
+    "siklar": {
+      "A": "Suçluyu kayırma",
+      "B": "Suç eşyasının satın alınması veya kabul edilmesi",
+      "C": "Tutuklu, hükümlü veya suç delillerini bildirmeme",
+      "D": "Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf",
+      "E": "Bilgi vermeme"
+    },
+    "dogru": "E",
+    "aciklama": "Olayda eşya bir HUKUKİ İLİŞKİYLE (satın alma) elde edilmiş, suçtan geldiği ise SONRADAN öğrenilmiştir. TCK md 166 tam bu durumu tanımlar: bir hukuki ilişkiye dayalı olarak elde ettiği eşyanın esasında suç işlemek suretiyle elde edildiğini öğrenmesine rağmen, suçu takibe yetkili makamlara VAKİT GEÇİRMEKSİZİN bildirimde bulunmayan kişi cezalandırılır; maddenin başlığı “bilgi vermeme”dir. En sık karıştırılan hüküm md 165'tir: orada cezalandırılan hareketler suçtan elde edilen eşyayı satmak, devretmek, satın almak veya kabul etmektir. Olaydaki kişi eşyayı alırken kaynağını bilmemektedir; öğrendikten sonra yaptığı ise bu hareketlerden biri değil, bildirimde bulunmamaktır. Suçluyu kayırma (md 283) suç işleyen kişiye araştırma, yakalanma, tutuklanma veya hükmün infazından kurtulması için imkân sağlanmasını arar. Md 284, bir suça ilişkin delil ve eserlerin BAŞKALARI tarafından saklandığı yeri bildirmeyeni cezalandırır; burada eşya kişinin kendi elindedir. Md 160 ise kaybedilmiş ya da hata sonucu ele geçirilmiş eşyaya ilişkindir.",
+    "dayanak": "5237 sayılı TCK md 166",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237o-p3-02",
+    "articleNo": "152",
+    "kok": "5237 sayılı TCK'ya göre, aşağıdakilerden hangisi mala zarar verme suçunun daha ağır cezayı gerektiren nitelikli hâllerindendir?",
+    "siklar": {
+      "A": "Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak işlenmesi",
+      "B": "Bir kamu görevlisinin zararına, görevini yapmasını engellemek amacıyla işlenmesi",
+      "C": "Kişinin kendisini tanınmayacak bir hâle koyması suretiyle işlenmesi",
+      "D": "Görevi sona ermiş bir kamu görevlisinin zararına, görevinden ötürü öç almak amacıyla işlenmesi",
+      "E": "Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı işlenmesi"
+    },
+    "dogru": "D",
+    "aciklama": "Mala zarar vermenin nitelikli hâlleri md 152/1'de yedi bent olarak sayılmıştır. (g) bendi şudur: suçun, “sona ermiş olsa bile, görevinden ötürü öç almak amacıyla bir kamu görevlisinin zararına olarak” işlenmesi. Bentte iki unsur birlikte aranır: zarar bir kamu görevlisine verilmelidir ve amaç GÖREVİNDEN ÖTÜRÜ ÖÇ ALMAK olmalıdır. Görevin suç tarihinde sona ermiş olması nitelikli hâli ortadan kaldırmaz; emekli olmuş ya da görevinden ayrılmış kişi de bu bendin korumasındadır. Öbür şıklardaki hâller TCK'da başka suçların nitelikli hâlleridir ve md 152'de yer almaz: kişinin kendisini tanınmayacak hâle koyması ve suç örgütlerinin korkutucu gücünden yararlanma tehdit ve yağma gibi suçlarda, kendisini savunamayacak durumdaki kişiye karşı işleme yağmada sayılmıştır. “Görevini yapmasını engellemek amacı” ise görevi yaptırmamak için direnme suçunun unsurudur; md 152/1-g engelleme amacını değil, öç alma amacını arar.",
+    "dayanak": "5237 sayılı TCK md 152/1-g",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5237o-p3-03",
+    "articleNo": "146",
+    "kok": "5237 sayılı TCK'ya göre, “kullanma hırsızlığı”na ilişkin ceza indirimi aşağıdaki durumlardan hangisinde uygulanmaz?",
+    "siklar": {
+      "A": "Suçun gece vakti işlenmesi",
+      "B": "Malın suç işlemek için kullanılmış olması",
+      "C": "Suçun taklit anahtarla kilit açmak suretiyle işlenmesi",
+      "D": "Malın kamu hizmetine tahsis edilmiş eşya olması",
+      "E": "Malın kullanım sırasında zarar görmüş olması"
+    },
+    "dogru": "B",
+    "aciklama": "Kullanma hırsızlığı md 146'da iki cümleyle düzenlenmiştir. İlk cümle kuralı koyar: hırsızlık, malın geçici bir süre kullanılıp zilyedine iade edilmek üzere işlenmişse, şikâyet üzerine verilecek ceza indirilir. İkinci cümle bu kuralın TEK istisnasıdır: malın SUÇ İŞLEMEK İÇİN kullanılmış olması hâlinde bu hüküm uygulanmaz. Maddede indirimi kaldıran başka bir hâl sayılmamıştır. Gece vakti (md 143), taklit anahtarla kilit açma ve kamu hizmetine tahsis edilmiş eşya (md 142) hırsızlık suçunun cezasını etkileyen ayrı hükümlerdir; md 146 bunlardan hiçbirini indirimin uygulanmasına engel olarak göstermez. Malın kullanım sırasında zarar görmesi de maddede yer almaz.",
+    "dayanak": "5237 sayılı TCK md 146",
+    "zorluk": "easy",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5237o-p3-04",
+    "articleNo": "110",
+    "kok": "5237 sayılı TCK'ya göre, kişiyi hürriyetinden yoksun kılma suçunu işleyen kişinin etkin pişmanlıktan yararlanabilmesi için mağduru, şahsına zararı dokunmaksızın kendiliğinden güvenli bir yerde en geç hangi aşamaya kadar serbest bırakması gerekir?",
+    "siklar": {
+      "A": "Soruşturmaya başlanmadan önce",
+      "B": "Soruşturma tamamlanmadan önce",
+      "C": "Kovuşturma başlamadan önce",
+      "D": "Hüküm verilmeden önce",
+      "E": "Hüküm kesinleşmeden önce"
+    },
+    "dogru": "A",
+    "aciklama": "Kişiyi hürriyetinden yoksun kılma suçunda etkin pişmanlık md 110'da düzenlenmiştir ve dört koşul birlikte aranır: fail mağduru (1) bu suç nedeniyle SORUŞTURMAYA BAŞLANMADAN ÖNCE, (2) şahsına zararı dokunmaksızın, (3) kendiliğinden, (4) güvenli bir yerde serbest bırakmalıdır. Koşullar gerçekleşirse ceza indirilir; fail cezadan tümüyle kurtulmaz. Zaman eşiği maddede tek basamaklıdır: soruşturma başladıktan sonra yapılan serbest bırakma için md 110 ayrı bir indirim basamağı öngörmez. Öbür şıklardaki aşamalar TCK'nın başka suçlara ilişkin etkin pişmanlık hükümlerinde geçen eşiklerdir; özellikle malvarlığına karşı suçlardaki basamaklı düzenle karıştırılır. Etkin pişmanlık eşiği her suç grubunda ayrı belirlendiğinden, bir suçtaki eşik ötekine taşınamaz.",
+    "dayanak": "5237 sayılı TCK md 110",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ogh-yon-p1-01",
+  "a": {
+   "sik": "A",
+   "guven": 55,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 45,
+   "kestirme": "varsayılan sorumlu: etkinliği düzenleyen (kök 'etkinlik' yankısı)",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "Md 9/2: geçici ve acil hâllerde izin hizmeti yerine getirecek güvenlik şirketi tarafından alınır; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör a ve b 'düzenleyen' varsayılanına gitti (yanlış şık); çeldirici güçlü, soru lehine kanıt."
+ },
+ {
+  "id": "ogh-yon-p1-02",
+  "a": {
+   "sik": "C",
+   "guven": 30,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 25,
+   "kestirme": "bildirim hizmetten önce olur + orta değer",
+   "canli": 4
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "Md 10: sözleşme sureti hizmetin başladığı gün mesai saati bitimine kadar şirketçe valiliğe verilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Aynı değer 5188 Kanun md 5'te de yazılı (yönetmeliğe özgü değil); 48/24 saat çeldiricileri md 9'daki geçici izin sürelerinden, iyi karıştırma. Kör çözüm yanlış şıkka gitti."
+ },
+ {
+  "id": "ogh-yon-p1-03",
+  "a": {
+   "sik": "B",
+   "guven": 50,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "plan hizmet başladıktan sonra yapıldığı için onay/teslim şıkları zayıf; 'güncel örnek hazır bulundurma' yumuşak usul cümlesi",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "Md 12 (2024 değişikliği): planın güncel örneği valilik talebi/denetimde ibraz edilmek üzere hazır bulundurulur; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Kör a=b doğru şık (b %35). Doğru şık takımın tek 'zararsız usul' cümlesi, öbür dördü onay/teslim/gönderme yükü; ayrıca 'güncel bir örneğini' lafzı metin yankısı. Sınırda; bir çeldirici de yumuşak bir usul cümlesi olmalı."
+ },
+ {
+  "id": "ogh-yon-p1-04",
+  "a": {
+   "sik": "D",
+   "guven": 60,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 45,
+   "kestirme": "standart güvence öbeği 'gözetim ve denetim' + varsayılan merci genel kolluk",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "Md 14/2: kamuya açık alanlarda özel güvenlikçe üst araması genel kolluğun gözetim ve denetiminde yapılır; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "b güveni %45 ve doğru şıkta: 'gözetim ve denetim' kalıp güvence öbeği + varsayılan merci genel kolluk; canlı şık 2 (B ile). Savcı emri, kuruluş talebi, komisyon kararı sağduyuyla düşüyor."
+ },
+ {
+  "id": "ogh-yon-p1-05",
+  "a": {
+   "sik": "E",
+   "guven": 75,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 55,
+   "kestirme": "A/E ikizi (kendiliğinden / talep) + el koyan merci genel kolluk varsayılanı",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "Md 16: genel kolluğun el koymasından itibaren araştırma ve delil toplamaya genel kolluğun talebi hâlinde yardımcı olurlar; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 3
+  },
+  "not": "b güveni %55 ve doğru şıkta: A/E ikizi (kendiliğinden / talep hâlinde) + kökte 'genel kolluk el koymuştur' ifadesi merciyi çağırıyor. Kök uzun vaka; hüküm iyi ama şık takımı kestirmeli."
+ },
+ {
+  "id": "ogh-yon-p1-06",
+  "a": {
+   "sik": "A",
+   "guven": 45,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 40,
+   "kestirme": "A/B ayna ikizi + yerel birim → il komisyonu, şirket → Bakanlık sezgisi",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "Md 22: birimlerin belirlediği üniforma Komisyonun onayına, şirketlerinki Bakanlık onayına tabidir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "b güveni %40 ve doğru şıkta (eşikte): A/B ayna ikizi + 'yerel birim → il komisyonu, ulusal şirket → Bakanlık' sezgisi. Izgara: Bakanlık 4 şıkta, Komisyon 3 şıkta; ayna çifti cevabı ikiye indiriyor."
+ },
+ {
+  "id": "ogh-yon-p2-01",
+  "a": {
+   "sik": "E",
+   "guven": 40,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 35,
+   "kestirme": "en kurumsal/uyumlu önerme; A ve C sağduyuyla düşer",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "Md 25/2: izin Komisyonca verilen personel ve silah kadrosu içinde değerlendirilir; A (md 27 uygulanır), B (kuruluş Komisyona başvurur), C (md 28 uygulanmaz), D yanlış."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Kör a=b doğru şık (b %35). B 'görevli kendisi valiliğe' iki unsuru birden değiştiriyor; C ve A sağduyuyla zayıf. Niş hüküm."
+ },
+ {
+  "id": "ogh-yon-p2-02",
+  "a": {
+   "sik": "A",
+   "guven": 50,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "varsayılan merci valilik; A/B yakın ikiz",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "Md 29/2: programlı eğitim dışı atış eğitimi için fişek alımına talep hâlinde genel kollukça izin verilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör a ve b varsayılan merci valiliğe gitti (yanlış şık); kestirme yanlış şıkka çalışıyor, soru lehine. Hüküm kolluğa dokunuyor."
+ },
+ {
+  "id": "ogh-yon-p2-03",
+  "a": {
+   "sik": "A",
+   "guven": 30,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 20,
+   "kestirme": "ruhsatsız silah → müsadere sezgisi (zayıf)",
+   "canli": 5
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "Md 30: altı ayda devredilmeyen, izleyen iki ayda ruhsatlandırılmayan silahlar müsadere edilmek üzere adli makamlara intikal ettirilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 3
+  },
+  "not": "Kör a yanlış; b doğru şıkka zayıf (%20, canlı 5) 'ruhsatsız → müsadere' sezgisiyle gitti. Kökte 'öngörülen süre' ve 'izleyen sürede' belirsiz; süreleri (altı ay / iki ay) yazmak doğallığı artırır ama süre sorusuna kaymamalı."
+ },
+ {
+  "id": "ogh-yon-p2-04",
+  "a": {
+   "sik": "B",
+   "guven": 35,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "A/B ayna ikizi + ulusal şirket → Bakanlık, yerel merkez → valilik",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "Md 45/3: amacı dışında faaliyet gösteren şirketin faaliyet izni Bakanlıkça, alarm izleme merkezinin yeterlilik belgesi valilikçe iptal edilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Kör a=b doğru şık (b %35): A/B ayna ikizi + 'ulusal şirket → Bakanlık, yerel merkez → valilik' sezgisi; ayrıca 5188 md 5 'valilikten yeterlilik belgesi' bilgisi 'veren iptal eder' ile ikinci konumu verir. p1-06 ile aynı ızgara kalıbı (iki 'sırasıyla merci' sorusu aynı partide değil ama aynı yönetmelikte)."
+ },
+ {
+  "id": "rutbe-yon-p1-01",
+  "a": {
+   "sik": "E",
+   "guven": 45,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "af sağduyusu: affa uğrayan ceza dikkate alınmaz",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "Md 20/1-c,ç,d: bulunduğu rütbedeki adli cezalar (affa uğramış/ertelenmiş olsa bile) ve disiplin cezaları (affa uğramış olsa bile) ile devam eden soruşturmalar dikkate alınır; önceki rütbedeki disiplin cezası alınmaz."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör b 'af sağduyusu'yla yanlış şıkka gitti, a doğru: ayırt edici. C (taksirli hapis) md 11/c'deki süre istisnasıyla karışabilir ama md 20/1-c'de istisna yok; tek cevaplı. D'de soruşturmanın rütbe sınırı olmadığı (d bendi) doğru okunmalı."
+ },
+ {
+  "id": "rutbe-yon-p1-02",
+  "a": {
+   "sik": "A",
+   "guven": 35,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 30,
+   "kestirme": "eksik veriyle karar verilmez → erteleme (orta yol)",
+   "canli": 4
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "Md 20/5: son performans puanı doldurulmamış liyakatli personel hakkında 'Performans Puanına Göre Terfi Eder.' kararı verilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör a ve b yanlış şıklara gitti; kökün 'son değerlendirme' demesi 'performans puanı' yankısını kırmış. Karar türü ezberi, kurum içi ama polis amirine doğrudan dokunuyor."
+ },
+ {
+  "id": "rutbe-yon-p1-03",
+  "a": {
+   "sik": "B",
+   "guven": 55,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "varsayılan merci: kurumun başı",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "Md 22/1: meslekten çıkarmayı gerektiren suçtan soruşturma açılanların terfi işlemleri kurul kararı olsa dahi Bakan onayı ile durdurulabilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör a ve b 'kurumun başı = Genel Müdür' varsayılanına gitti (yanlış şık); soru lehine kanıt."
+ },
+ {
+  "id": "rutbe-yon-p2-01",
+  "a": {
+   "sik": "E",
+   "guven": 45,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 45,
+   "kestirme": "makul orta değer (iki uç + orta: aynı rütbe / bir üst / iki üst)",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "Md 28/2: sözlü sınav komisyonu üyeleri sınava girecek personelden en az bir üst rütbede olmak zorundadır; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "b güveni %45 ve doğru şıkta: 'aynı rütbe / bir üst / iki üst' dizisinde makul orta değer; A ve B (aynı rütbe) sınav eden-edilen sağduyusuyla düşüyor, D sabit rütbe şıkkı tek farklı. Canlı şık 2 (C ile)."
+ },
+ {
+  "id": "rutbe-yon-p2-02",
+  "a": {
+   "sik": "D",
+   "guven": 55,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 45,
+   "kestirme": "ızgara: yazılı × maddi hata; idari sınavlarda yaygın itiraz kalıbı",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "Md 31: yalnız yazılı sınav sonuçlarına maddi hata iddiasıyla itiraz edilebilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 2,
+   "dogallik": 3
+  },
+  "not": "b güveni %45 ve doğru şıkta: yazılı×maddi hata ızgara köşesi ve idari sınavlardaki yaygın itiraz kalıbı. Bileşik kök ('hangi sınavın sonucuna ve hangi iddiayla') gerçek sınav sorularında görülmeyen yapay biçim. 24 saat süresi ya da itiraz mercii açısı daha ayırt edici olabilir."
+ },
+ {
+  "id": "rutbe-yon-p2-03",
+  "a": {
+   "sik": "C",
+   "guven": 50,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 45,
+   "kestirme": "B/C/E üç şıkta ortak öbek 'emsalleri gibi' + mali hak doğurmaz orta yolu",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "Md 33/1: yurt dışı kurs mazeretiyle sonraki sınavda başarılı olanın terfi tarihi emsalleri gibi değerlendirilir, geriye yönelik mali hak doğurmaz; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 2,
+   "dogallik": 3
+  },
+  "not": "b güveni %45 ve doğru şıkta: B/C/E üç şıkta ortak 'emsalleri gibi' öbeği (kesişim) + 'hak tanınır ama para ödenmez' orta yolu; B ve C ayna ikizi. Kök vaka uzun."
+ },
+ {
+  "id": "rutbe-yon-p2-04",
+  "a": {
+   "sik": "B",
+   "guven": 45,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 30,
+   "kestirme": "kök 'başarılı olduğu hâlde terfi edemeyen' hakkaniyet çağrısı",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "Md 38: yazılı, sözlü ve hizmetiçi eğitim sınav sonuçları sınava girilen yıla ilişkin terfi değerlendirmesi için geçerlidir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör a ve b 'terfi edinceye kadar geçerli' hakkaniyet sezgisine gitti (yanlış şık); kökün 'başarılı olduğu hâlde terfi edemeyen' vurgusu yanlış şıkka çekiyor, soru lehine."
+ },
+ {
+  "id": "5233-yon-p1-01",
+  "a": {
+   "sik": "B",
+   "guven": 35,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "tek farklı kategori (kolluk) + tarafsızlık sezgisi",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "Md 10: komisyon adli ve askeri teşkilat ile kolluk kuvvetleri dışındaki kamu görevlilerini bilirkişi görevlendirebilir; emniyet kriminal laboratuvarı uzmanı kolluktur."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Kör a=b doğru şık (b %35): tek farklı kategori (kolluk) + tarafsızlık sezgisi. 5233 Kanun md 6'da kolluk istisnası yok; yönetmeliğe özgü unsur, Kanunu bilen 'hepsi atanabilir' der. İtfaiye amirinin kolluk sayılmadığı açık olmalı (doğal okumada sorun yok)."
+ },
+ {
+  "id": "5233-yon-p1-02",
+  "a": {
+   "sik": "C",
+   "guven": 40,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 40,
+   "kestirme": "kök kurgusu kaymakamlık/valilik ayrımını çağırıyor",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "Md 7 (altı ay): başka mercilere yapılan başvurularda süre başvurunun ilgili valiliğe ulaşmasından itibaren işler; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "b güveni %40 ve doğru şıkta (eşikte): kökteki 'ilçenin kaymakamlığına' kurgusu ayrımı çağırıyor. Öte yandan Kanun md 6 'başvuru tarihinden' der; yalnız Kanunu bilen A'ya gider, bu ayırt edicilik lehine."
+ },
+ {
+  "id": "5233-yon-p1-03",
+  "a": {
+   "sik": "D",
+   "guven": 25,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "kesişim: muhtar (C,D) + ihtiyar heyeti (A,C)",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "Md 11/3: muhtar veya o yer mahallinden iki kişinin keşifte hazır bulunması temin edilir; tek cevaplı."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kör b kesişim kestirmesiyle yanlış şıkka (muhtar + ihtiyar heyeti) gitti; a doğru ama düşük güvenle. Kestirme yanlış şıkka çalışıyor, soru lehine."
+ }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5233-yon-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%35), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED. Gözcü: Yönetmelik ile Kanun arasında açık gerilim (09 kural 23 Kas/3; görevin özel kontrolü): Yön. 10/1 'adli ve askeri teşkilat ile kolluk kuvvetleri dışında kalan diğer kamu kurum ve kuruluşlarında çalışanları' der; dayanak 5233 md 6 (5442 ile değişik, bugünkü metin ve 27/7/2004 RG'deki ilk metin) yalnız 'kamu kurum ve kuruluşlarında çalışanları bilirkişi olarak da görevlendirebilir' der, kolluk dışlaması yoktur. Kanunu bilen aday emniyet uzmanının da kamu görevlisi olarak görevlendirilebileceğini savunur; doğru şık 'Kanunla gerilim' itirazına açıktır. Açıklama gerilimi hiç anmıyor (karş. Kanun md 6 yazıp geçiyor). Ayrıca bankadaki İçişleri GYS sorusu (5233 md 6 önermeleri) kanun lafzını ölçüyor; yönetmelik daraltması onunla çatışır. Sınır kararı RED."
+  },
+  {
+    "id": "5233-yon-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%40), salt şıkla doğru (%40); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%40; kök kurgusu kaymakamlık/valilik ayrımını çağırıyor); gözcü sınav değeri 2. Gözcü: Mevzuat: 8/4 birinci cümle 'başka mercilere yapılan başvurularda başvurunun ilgili valiliğe ulaşmasından itibaren' C'yi doğrular; mirasçı ve uzatma mercii kullanılmamış. Üç kusur birlikte: (1) Kanun 6/3 'başvuru tarihinden itibaren altı ay' der ve kaymakamlığa yapılan başvuruyu (6/2) ayrıca düzenlemez; A Kanun lafzıyla savunulabilir, yönetmelik kanunun süresini fiilen uzatan bir başlangıç koyuyor (gerilim). (2) Vaka koşulu ('kaymakamlığına yapmıştır') istisnayı çağırıyor; 'özel koşul verildiyse cevap genel kural değildir' kestirmesi A'yı düşürür, B/D başvuru süresine ait olduğu için kaba bilgiyle elenir, C ile E kalır (21 Kas 'kökün cevabı çağırması'). (3) Komisyonun iç çalışma süresi kolluğa dokunmuyor (24 Kas/7)."
+  },
+  {
+    "id": "5233-yon-p1-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%25), salt şıkla yanlış (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: gözcü RED; gözcü sınav değeri 2. Gözcü: Mevzuat: 11/3 'Muhtar veya o yer mahallinden iki kişinin de keşifte hazır bulunması temin edilir' D'yi doğrular; CMK 119/4 çeldiricisi (A) yerinde. Kusur: doğru şık en sık öğelerin kesişimidir: 'muhtar' C ve D'de, 'iki kişi / o yer' A ve D'de; kesişim kestirmesi D'yi doğrudan verir. B ve E (kolluk görevlisi) ortak öğeyle birlikte düşer. Keşifte hazır bulunacaklar liste ezberi, kolluk bağı yok (kolluk görevlisinin keşifte yer almaması bile soru değil); değer < 3."
+  }
+]

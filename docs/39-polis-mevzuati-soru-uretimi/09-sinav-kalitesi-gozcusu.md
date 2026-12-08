@@ -241,3 +241,27 @@ ya da bankadaki komşu kanun sorusu gözden kaçtı (7245-p1-06). Orkestratör y
 4. **Son turda sınır kararı RED'dir.** 5253-p2-01 hukuken temizdi, üç rol ONAY verdi; taze kör çözücü ayırt ediciliğe 2
    verdi. İkinci dalgada "bankaya girmese bir şey kaybedilmez" ölçütü soruyu düşürür.
 5. **zsh'de parti listesi `${=P}` ile bölünür**; düz `$P` tek argüman olur.
+
+## Orkestratör kuralları (24 Kas 2026) — tur 19 dalga 1 (CMK + 5442; polis mevzuatı dışında ilk tur)
+1. **Dolu derste analistin "bankada yok" kaydı varsayımdır.** Madde etiketleri güvenilmez: 139/4 bankada md 139 "yanlıştır"
+   sorusunun doğru önermesi, 331/4 md 39 etiketiyle, 161/5'in öbür yarısı md 161 sorusunda basılıydı. Üretici her yuvayı
+   hükmün anahtar sözcükleriyle bankada arar; kalite gözcüsü analistin kaydına dayanmaz.
+2. **Yayındaki kusurlu soru yeni soruyu da düşürür.** Çeldirici, bankadaki bir sorunun (yanlış da olsa) anahtarıyla
+   çatışıyorsa o soruyu çalışmış aday çeldiriciyi savunur (253/3 ↔ #462). Önce banka sorusu düzeltilir, yuva sonra açılır.
+3. **Köke hükmün GEREKÇESİ yazılmaz.** İki cümleli kök "kural + neden" verince istisna mantıkla çıkar (117/3, 2. tur RED).
+4. **Revizyondan sonra partiler arası doğru şık örtüşmesi yeniden taranır.** Bir sorunun doğru şıkkı kanun ibaresine
+   çekilince komşu partideki sorunun doğru şıkkıyla aynı öbeği taşıyabilir (5442 11/H ↔ 11/I, iki yönlü sızıntı). Parti
+   kontrol betiği yalnız tam metni yakalar; ortak öbeği orkestratör sayar.
+5. **Gözcünün kendi önerisi kestirme açabilir ve öneren gözcü bunu göremez** (117/3 kökü, 169/7 "sicil iki şıkta", 11/H
+   ibare). İkinci turda taze kör çözücü bu yüzden zorunludur; üç RED bu kanıttan çıktı.
+6. **İki konumlu "sırasıyla" sorusunda sağduyu her konumu ayrı ayrı veriyorsa ızgara biçimi kurtarmaz** (11/D: "güç
+   komutanın, süre isteyenin"). Kusur hükümdedir; yuva o açıyla yeniden açılmaz.
+7. **Kolluğa dokunmayan kurum içi işleyiş ve mahkeme içi usul ayrıntısı bu derslerde de düşer** (5442 md 23, md 59;
+   CMK 250/9). Analistin "O" (orta) dediği ve ◆ işareti taşımayan yuva üretilmeden bırakılabilir.
+8. **Salt süre/oran ezberi, kolluk bağı zayıfsa sınırdadır; son turda sınır RED'dir** (172/3). Oran sorusu ancak bankada
+   gerçek bir karıştırma çifti varsa geçer (250/4 ↔ 251/3).
+9. **Üreticinin "kestirmesiz kuramadım, çıkardım" kararı geçerli sonuçtur.** Dört soru revizyonda böyle çıktı; hiçbiri
+   zorla kurtarılmadı. Revizyon talimatı bu çıkışı açıkça serbest bırakır.
+10. **Zorluk etiketleri iyimserdir** (üretici 10 "hard", gözcüler 3). Etiket sınav gözcüsünün değerlendirmesine çekilir.
+11. **Betik notu:** `doc39-bankaya-yaz.ts` dosyaları `ONEK-` ile süzer; alt partili adlarda (`5271a-…`) `ONEK=5271a` ve
+    `ETIKET="5271 sayılı CMK"` birlikte verilir.

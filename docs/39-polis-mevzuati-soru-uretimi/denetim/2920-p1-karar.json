@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2920-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör: bilgiyle doğru (%50), salt şıkla doğru (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: rötuş üreticide uygulandı (anahtar ve şık yapısı değişmedi). Gözcü: Mevzuat: E = 102/1 ('kolluk görevlileri olaya elkoyuncaya kadar'); 102'de 2008 sonrası değişiklik yok. A CMK süresi (102'de yok), B 102/2 bildirim ödevi, C 102/1 tedbir şartı, D metinde yok: hepsi yanlış. Analistin yasakladığı 'inilen ilk havaalanı / uçuş sona erinceye' yazılmamış. Kusur (açıklama): 'Ceza muhakemesindeki gözaltı süresi bu yetkiye taşınamaz', 'gözaltı kurumunu kaptana devretmez; yalnız ... hava aracında tutulmasını sağlar' cümleleri metinde olmayan öğreti yorumudur (analist ⚑, şüpheli nokta 5); metne dayalı cümlelerle değiştirildi. Risk (kör çözücüye): salt sağduyu 'pilot kolluk gelene kadar tutar' doğru şıkka gidebilir; doğal rakip değerler ikinci doğru olduğu için yazılamıyor. 'Gözaltı' sözcüğü bilgili adayı A'ya çekiyor (ayırt edici), ama b ≥ %40 çıkarsa kural işler. Rötuş anahtarı ve şıkları değiştirmez."
+  },
+  {
+    "id": "2920-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%45), salt şıkla doğru (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: C = 40, 7519 ek fıkra 3 ('havaalanı mülki idare amirinin yazılı emrine istinaden genel kolluk gözetiminde'), yürürlükte; A ve E'nin 'genel ve özel kolluk' değeri bir sonraki fıkradaki (şüpheli bagaj) gerçek değer; B, D 2559/CMK alışkanlığı. Tek doğru. 7519'a açılmış iptal davası doğrulanamadı (analist). Izgara: 1. konum mülki(A,C)/savcı(D,E)/hâkim(B); 2. konum genel(B,C)/genel ve özel(A,E)/adli(D). {mülki,savcı}×{genel,g+ö} alt ızgarasında 3 hücre dolu (A,C,E), boş hücre (savcı, genel) — 2×2+1 değil. Kesişim puanları A=C=E=2, B=D=1: tekil kesişim yok; L-köşesi A'ya (yanlış) gider. Sağduyu 'idari arama → mülki amir' A/C'ye daraltır, oradan yazı tura. Bankada: 2559 'polisin korunan tesislere girişte emirsiz arama' ve Önleme Aramaları Yön. stadyum sorusu (mülki amir) farklı ölçüm; mükerrer değil. 5188 md 7 genel giriş araması yetkisi kökteki '2920 sayılı Kanun'a göre' kaydıyla çatışmıyor. Dil: temiz; şık uzunlukları dengeli."
+  },
+  {
+    "id": "2920-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%55), salt şıkla yanlış (%30); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: B = 9/3 ('derhal varsa havaalanı yöneticisine, yoksa en yakın mülki amire veya zabıta yetkilisine'); vakada yönetici var, tek doğru. C aynı fıkranın gerçek değeri (yalnız yönetici yoksa); A, D, E fıkrada muhatap değil. Eski adlar (9/2 'Gümrük ve Tekel', 'Ulaştırma Bakanlığı') kullanılmamış. Kök üç aktörü (yönetici, ATC, kolluk) birlikte veriyor: koşul B, C ve D'yi birlikte destekliyor, kökün cevabı kilitlemesi yok (21 Kas kuralı). Sağduyu pilot→ATC (D) ve uluslararası iniş→gümrük (E) yanlışa gidiyor; kolluk varsayılanı C'ye gidiyor: lehte. Değer 3: kolluğa dönük yarı çeldiricide; ölçülen 'varsa/yoksa' sırası sınavlık ama polis bağı orta. Dil: temiz."
+  },
+  {
+    "id": "2920-p1-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%30), salt şıkla yanlış (%25); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: A = 93/1-d → 141/2 (iki aydan iki yıla); 141/1'in (b,c,e,g) kademesi B olarak çeldirici; C metinde yok (tek uydurma); D 143 son fıkra (SHGM Genel Müdürü); E md 47/144 mülki idare amiri İPC. Açıklamadaki 141 bent dağılımı ve 47'deki mülki amir İPC'si metinle doğrulandı. md 94 (7590, 2026) soruya hiçbir yerde girmiyor: 141/1'in 94'e yollaması yalnız B kademesini ilgilendirir, doğru şık 141/2. İzin istisnasını veren eski 'Ulaştırma Bakanlığı' anılmamış. Bankadaki İHA sorusunun cevabı (mülki amir) burada yanlış şık; çatışma yok (o soru İHA uçuşu). Kestirme: 'fotoğraf hafif → en hafif hapis ya da İPC' sezgisi A ile D/E arasında bölünür; 'yasak bölge = güvenlik' sezgisi B'ye. Dil: temiz."
+  },
+  {
+    "id": "2920-p1-05",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör: bilgiyle yanlış (%25), salt şıkla yanlış (%20); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş üreticide uygulandı (anahtar ve şık yapısı değişmedi). Gözcü: Mevzuat: B = 144/2 üçüncü cümle ('en geç üç gün içinde'); 'aynı gün' satıcı yükümlülüğü (aynı fıkra, güçlü gerçek çeldirici). AYM 2023 iptali (E.2023/83, K.2023/74, 4/5/2023) 144'ün eski dördüncü fıkrasını (SHGM düzenlemelerine aykırılık İPC'si) kapsıyordu; o fıkra 7519 ile mülga; kayıt fıkrası (KHK 674 kökenli) etkilenmedi, resmî metinde şerhsiz duruyor. Kökte gram eşiği, TL ve İPC mercii yok (§6 uygun). Kusur (açıklama): 'on beş gün ... sicil değişikliğinin işletilmesi' 2920'de YOK (metinde 'on beş gün' hiç geçmiyor; ondört gün yük ihbarı). Yedi gün (bagaj hasarı ihbarı, md 128) ve otuz gün (Ek 1 tebligat/ilan) doğru. Uydurma kısım düzeltildi. Değer 3: salt süre, ama aynı cümlede gerçek karıştırma çifti var ve kayıtlar kollukla paylaşılıyor. Rötuş anahtarı ve şıkları değiştirmez."
+  }
+]

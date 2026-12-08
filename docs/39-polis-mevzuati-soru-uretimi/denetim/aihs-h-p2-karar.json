@@ -1,0 +1,20 @@
+[
+  {
+    "id": "aihs-h-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%80), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: gerekmedi, yalnız açıklama, gözcü metni orkestratörce aynen işlendi. Gözcü: Mevzuat: 6/1 son cümlesi ahlak, kamu düzeni, ulusal güvenlik, küçüklerin çıkarları, tarafların özel hayatı sayar ('morals, public order or national security … private life of the parties'); kamu güvenliği adıyla yok. 'Açıkça sayılan' kilidi hem altıncı (çeviri kaymalı) nedenden hem 'kamu güvenliği kamu düzeninin alt türü' okumasından doğacak iki okumayı kapatıyor; 9/2, 10/2, 11/2'de kamu güvenliği ayrı değer olarak geçtiği lafızla doğrulandı. CMK 182/2 ve Anayasa 141 'genel ahlak veya kamu güvenliği' (lafızla doğrulandı): ayna yanlış yöne çeker (lehte). Banka: 'basına ve dinleyici' her yerde 0; tur 21'de MSHUS 14/1 kapatma nedenleri sorusu yok. Rötuş yalnız açıklamada: 9/2'de ulusal güvenlik geçmediği hâlde 'din… özgürlüklerine… ulusal güvenlikten AYRI' cümlesi üç maddeyi birlikte anıyordu; maddeler ayrıştırıldı. Not: p2-02 ve tur 21 iheb-p1-02/eskhus-p1-01 ile aynı denemede çıkmamalı."
+  },
+  {
+    "id": "aihs-h-p2-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: 'ülkenin ekonomik refahı' yalnız 8/2'de geçer (aihs.txt'in tamamında, protokoller dahil tek isabet; özgünde 'economic well-being of the country'); A, C, D 10/2'ye, B 6/1'e özgü; 8/2'de de bulunan hiçbir amaç şıkta yok. 'Açıkça sayılan' kilidi B'nin 'başkalarının hakları' ve C'nin 'ulusal güvenlik' içinde okunmasını kapatıyor. Anayasa 20/2 sayımında ekonomik amaç yok (lafızla doğrulandı); ayna doğruyu vermez. Banka: 'ekonomik refah' üç bankada 0. Üç çeldirici (gizli bilgiler, küçüklerin çıkarları, kısmen toprak bütünlüğü) özel hayatla ilişkili görünüyor; en uzun şık çeldirici. Çapraz sızıntı denetçisine: tur 21 iheb-p1-02 ('genel refah' doğru sınırlama amacı) ve eskhus-p1-02 ('genel refahın artırılması') 'refah' sözcüğüyle zayıf ipucu verebilir; aynı denemede çıkmamalı. p2-01 ile de aynı denemede çıkmamalı."
+  },
+  {
+    "id": "aihs-h-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%88), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 3}. RED/ROTUS: salt şıkla doğru (%45; öncül sıklığı (III beş şıkta, I dört şıkta) + sağduyu: yabancıya kısıtlama uyrukça ayrım olduğundan ayrımcılık yasağı (IV) zorunlu olarak kapsamda; din özgürlüğü (II) siyasal etkinlik değil → I, III, IV). Gözcü: Mevzuat: md 16 yalnız 10, 11 ve 14'ü anar ('Nothing in Articles 10, 11 and 14'); öncüller madde başlıklarıyla birebir, md 9 anılmaz; 'açıkça belirtilmiştir' kilidi, anılmayan madde için de mantıken doğru okunabilecek önermeyi kapatıyor. Anayasa 16 genel kural, ayırt etmez (bankadaki md 16 sorusu yalnız 'milletlerarası hukuka uygun kanunla'). Banka: 'siyasal etkinlik' 0; [28] ('siyasi faaliyette bulunma hakkı' katalogda yok) kısıtlama hükmüyle çatışmaz. Öncüllü oran 1/5. Kör çözücüye risk notu: I ve III kök yankısıyla bütün şıklarda/dördünde; ayırt edici iki öğe II (din 'siyasal değil' sezgisiyle düşebilir) ve IV ('yabancıya farklı kısıtlama ayrımcılık yasağıyla çatışır, istisnada anılmalı' işlev muhakemesiyle girebilir). İkisi birlikte doğruya %40 civarı götürebilir; b-modu ölçümü belirleyici."
+  }
+]

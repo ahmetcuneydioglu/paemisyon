@@ -1,0 +1,79 @@
+# iheb-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## iheb-p1-01
+ADAY: İnsan Hakları Evrensel Beyannamesi'ne göre, zulüm karşısında başka ülkelere sığınma hakkı aşağıdaki hâllerden hangisinde ileri sürülemez?
+ADAY DOĞRU: Siyasi nitelik taşımayan bir suçtan doğan kovuşturmanın bulunması
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id 2c96289d-3854-4fc7-9379-4735d1b65e4b
+    İnsan Hakları Evrensel Beyannamesinin bağlayıcılığı olmamasının en önemli nedeni aşağıdakilerden hangisidir?
+    A) Hukuken denetim mekanizmasının olmaması
+    B) Dünya genelinde kabul görmemesi
+    C) Antlaşma niteliği taşımaması  ✔
+    D) Kabul eden devletlerin çekince koyabilmesi
+    E) Tüm haklara yer vermesi.
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id ca0e4ee0-63d7-4e6a-856e-c65c60bb276e
+    İnsan haklarının nitelikleri arasında yer alan devlete karşı ileri sürülebilme niteliği devlete aşağıdaki hangi ödevi yüklemez?
+    A) Tanıma
+    B) Temin
+    C) Dokunma  ✔
+    D) Koruma
+    E) Tedarik
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 1a69ff35-975a-49c3-aba7-5473dfe07b3c
+    İnsan Hakları Evrensel Beyannamesi Birleşmiş Milletler Genel Kurulu tarafından kabul edildiği ve günümüzde “İnsan Hakları Günü” olarak kutlanan tarih aşağıdakilerden hangisidir?
+    A) 16 Aralık 1946
+    B) 21 Aralık 1947
+    C) 10 Aralık 1948  ✔
+    D) 15 Aralık 1949
+    E) 28 Aralık 1950
+  — skor 0.19 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bd476797-cc78-47f6-9576-160bcc93a044
+    Bütün insanlar hür, haysiyet ve haklar bakımından eşit doğarlar. Akıl ve vicdana sahiptirler ve birbirlerine karşı kardeşlik zihniyeti ile hareket etmelidirler. Bu ifade aşağıdaki uluslararası belgelerden hangisinin ilk maddesidir?
+    A) Gelişme Hakkına Dair Bildiri
+    B) İnsan Hakları Evrensel Beyannamesi  ✔
+    C) Devlete Sığınmaya İlişkin Beyanname
+    D) Birleşmiş Milletler Binyıl Zirvesi Bildirgesi
+    E) Kadınlara Karşı Şiddetin Tasfiye Edilmesine Dair Bildiri
+
+## iheb-p1-02
+ADAY: İnsan Hakları Evrensel Beyannamesi'ne göre, herkesin haklarını kullanırken ve özgürlüklerinden yararlanırken tabi olabileceği, kanunla belirlenen sınırlamaların amaçları arasında aşağıdakilerden hangisi yer almaz?
+ADAY DOĞRU: Ulusal güvenliğin haklı gereklerini karşılamak
+  — skor 0.22 | Polis Mevzuatı / 5901 Sayılı Türk Vatandaşlığı Kanunu | published | id 4cf0b5e7-7dac-493b-862f-89d91a98f8e5
+    5901 sayılı Türk Vatandaşlığı Kanunu'na göre, çıkma izni almak suretiyle Türk vatandaşlığını kaybeden kişilerin sosyal güvenliğe ilişkin kazanılmış hakları bakımından aşağıdakilerden hangisi doğrudur?
+    A) Bu haklar saklı olup kullanımında ilgili kanunlardaki hükümlere tabi olunur.  ✔
+    B) Bu haklar, vatandaşlığın kaybedildiği tarihte kendiliğinden sona erer.
+    C) Bu hakların kullanımı, ilgilinin Türkiye'de ikamet etmesi şartına bağlanmıştır.
+    D) Bu haklar yalnızca üçüncü dereceye kadar olan altsoy bakımından saklı tutulmuştur.
+    E) Bu hakların kullanılabilmesi için ayrıca Bakanlıktan izin alınması gerekir.
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id de8e27f7-2c4f-4296-a105-88fcf080fe3e
+    Aşağıdakilerden hangisi “Türkiye İnsan Hakları ve Eşitlik Kurumu”nun amaçları arasında değildir?
+    A) Hukuken tanınmış hak ve hürriyetlerden yararlanmada ayrımcılığı desteklemek  ✔
+    B) İşkence ve kötü muameleyle etkin mücadele etmek
+    C) İnsan onurunu temele alarak, insan haklarını korumak ve geliştirmek
+    D) Kişilerin eşit muamele görme hakkını güvence altına almak
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id a411496b-5d47-4b25-8afc-a2e51aab3522
+    Aşağıdakilerden hangisi İnsan Hakları Eşitlik Kurumu Kanunun amaçları arasında yer almaz?
+    A) İnsan onurunu temel alarak insan haklarının korunması ve geliştirilmesi
+    B) Kişilerin eşit muamele görme hakkının güvence altına alınması
+    C) Hukuken tanınmış hak ve hürriyetlerden yararlanmada ayrımcılığın önlenmesi ile bu ilkeler doğrultusunda faaliyet göstermek
+    D) İşkence ve kötü muameleyle etkin mücadele etmek ve bu konuda ulusal önleme mekanizması görevini yerine getirmek
+    E) İnsan hakları ile alakalı yasal düzenlemelerin önerilmesi usul ve esaslarını belirlemek.  ✔
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 1a69ff35-975a-49c3-aba7-5473dfe07b3c
+    İnsan Hakları Evrensel Beyannamesi Birleşmiş Milletler Genel Kurulu tarafından kabul edildiği ve günümüzde “İnsan Hakları Günü” olarak kutlanan tarih aşağıdakilerden hangisidir?
+    A) 16 Aralık 1946
+    B) 21 Aralık 1947
+    C) 10 Aralık 1948  ✔
+    D) 15 Aralık 1949
+    E) 28 Aralık 1950
+  — skor 0.20 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bd476797-cc78-47f6-9576-160bcc93a044
+    Bütün insanlar hür, haysiyet ve haklar bakımından eşit doğarlar. Akıl ve vicdana sahiptirler ve birbirlerine karşı kardeşlik zihniyeti ile hareket etmelidirler. Bu ifade aşağıdaki uluslararası belgelerden hangisinin ilk maddesidir?
+    A) Gelişme Hakkına Dair Bildiri
+    B) İnsan Hakları Evrensel Beyannamesi  ✔
+    C) Devlete Sığınmaya İlişkin Beyanname
+    D) Birleşmiş Milletler Binyıl Zirvesi Bildirgesi
+    E) Kadınlara Karşı Şiddetin Tasfiye Edilmesine Dair Bildiri

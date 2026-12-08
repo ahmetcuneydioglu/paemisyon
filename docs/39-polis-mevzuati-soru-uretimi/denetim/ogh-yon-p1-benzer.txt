@@ -1,0 +1,214 @@
+# ogh-yon-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ogh-yon-p1-01
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, toplantı, konser, sahne gösterileri ve benzeri etkinliklerde geçici özel güvenlik izni kim tarafından alınır?
+ADAY DOĞRU: Hizmeti yerine getirecek güvenlik şirketi
+  — skor 0.36 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id b5061330-f482-4739-9a7e-3d1a29b19afd
+    Adlî ve Önleme Aramaları Yönetmeliği’nde özel güvenlik görevlilerinin yetkileri sayılırken kimlik sorma yetkisi, aşağıdakilerin hangisinde AÇIKÇA öngörülmüştür?
+    A) Koruma ve güvenliğini sağladıkları alanlara girmek isteyenler bakımından
+    B) Yangın, deprem gibi tabiî afet durumlarında girdikleri işyeri ve konutlarda
+    C) Umuma açık istirahat ve eğlence yerlerinin genel güvenlik denetiminde
+    D) Yerleşim yerlerinin giriş ve çıkışlarında yapılan önleme amaçlı kontrollerde
+    E) Konser ve sahne gösterisi gibi etkinlikler ile cenaze ve düğün törenlerinde  ✔
+  — skor 0.30 | İdare Hukuku / İdare Hukuku | published | id 89c254a6-9792-4f62-87ca-02b1602a9326
+    (A) İl Özel İdaresi ile imtiyaz sözleşmesi yapan (B) Şirketi, üstlendiği kamu hizmetini mali sıkıntılar nedeniyle yürütemez hâle gelmiş ve taahhüt ettiği yükümlülükleri yerine getirememiştir. Bu durumda (A) İl Özel İdaresinin başvurabileceği yollardan biri aşağıdakilerden hangisidir?
+    A) (B)'ye emprevizyon nedeniyle tazminat ödemek
+    B) Sözleşmeyi değiştirebilmek için (B)'nin rızasını beklemek
+    C) Uyuşmazlığı çözmesi için Danıştaydan bağlayıcı karar istemek
+    D) İmtiyaza geçici olarak el koymak  ✔
+    E) Hizmeti imtiyaz sahibinin seçeceği başka bir şirkete devrettirmek
+  — skor 0.28 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 06f9bd3f-06ea-4072-8ca8-1179476ea671
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun hükümlerine göre koruma ve güvenlik hizmetini yerine getirecek personelin, bulundurulabilecek veya taşınabilecek silah ve teçhizatın azami miktarını ve niteliğini, gerekli hallerde diğer fiziki ve aletli güvenlik tedbirlerini belirlemeye yetkili olan makam aşağıdakilerden hangisidir?
+    A) İçişleri Bakanı
+    B) Vali
+    C) Özel Güvenlik Komisyonu  ✔
+    D) İl Emniyet Müdürü
+    E) Özel Güvenlik Denetleme Başbakanlığı
+  — skor 0.24 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.24 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6635560-3ba7-4758-8102-ee9e63abc3b8
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, mülki idare amirlerince istenen ilave tedbirleri almayan kişi, kurum, kuruluş veya şirketlerin yöneticilerine kaç Türk lirası idari para cezası verilir?
+    A) Bin
+    B) Üç bin
+    C) Beş bin
+    D) Altı bin  ✔
+    E) On bin
+
+## ogh-yon-p1-02
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik şirketinin bir kuruluşa sağlayacağı koruma ve güvenlik hizmeti için düzenlenen yazılı sözleşmenin bir sureti, şirket tarafından valiliğe ne zaman verilir?
+ADAY DOĞRU: Hizmetin başladığı gün mesai saati bitimine kadar
+  — skor 0.29 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6635560-3ba7-4758-8102-ee9e63abc3b8
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, mülki idare amirlerince istenen ilave tedbirleri almayan kişi, kurum, kuruluş veya şirketlerin yöneticilerine kaç Türk lirası idari para cezası verilir?
+    A) Bin
+    B) Üç bin
+    C) Beş bin
+    D) Altı bin  ✔
+    E) On bin
+  — skor 0.25 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 8c55bf79-95ac-4d1c-9c1b-e32610585667
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, göreve başlayan özel güvenlik görevlileri işveren tarafından en geç kaç gün içinde valiliğe bildirilir?
+    A) Yedi
+    B) On
+    C) On beş  ✔
+    D) Yirmi bir
+    E) Otuz
+  — skor 0.24 | Polis Mevzuatı / 657 Sayılı Devlet Memurları Kanunu | published | id 5acea304-fb37-4bd8-9719-8277f599c4fb
+    I. Refakat izninin bitiminden itibaren, sağlık kurulu raporuyla belgelendirilmesi şartıyla, istekleri üzerine 18 aya kadar aylıksız izin verilebilir. II. Üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen memurlar ile memur olmayan eşin münferit olarak evlat edinmesi hâlinde memur olan eşlerine, istekleri üzerine 36 aya kadar aylıksız izin verilir. III. Aylıksız izi
+    A) Yalnız I
+    B) I ve II
+    C) I ve III  ✔
+    D) II ve III
+    E) I ve IV
+  — skor 0.22 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.22 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a33dd36b-e601-48ee-8fe4-37d27aa79fef
+    Süre hafta olarak belirlenmişse, sürenin sona ereceği gün nasıl belirlenir?
+    A) Haftanın son iş günü mesai başlangıcında
+    B) Tebligatın yapıldığı günden itibaren yedi gün sayılarak
+    C) Tebligatın yapıldığı günün, son haftada isim itibarıyla karşılığı olan günün mesai saati bitiminde  ✔
+    D) Tebligattan sonraki ilk Pazartesi günü
+    E) Tebligat tarihinden itibaren tam yedi gün sonraki günün başında
+
+## ogh-yon-p1-03
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre özel güvenlik birimleri ve özel güvenlik şirketleri, hizmet verecekleri tesis ve alanlara ilişkin koruma ve güvenlik planlarını hizmetin başladığı tarihten itibaren en geç otuz gün içinde hazırlar. Bu planla ilgili yüküm
+ADAY DOĞRU: Planın güncel bir örneğini ibraz edilmek üzere hazır bulundurmak
+  — skor 0.19 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 8c55bf79-95ac-4d1c-9c1b-e32610585667
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, göreve başlayan özel güvenlik görevlileri işveren tarafından en geç kaç gün içinde valiliğe bildirilir?
+    A) Yedi
+    B) On
+    C) On beş  ✔
+    D) Yirmi bir
+    E) Otuz
+  — skor 0.19 | Polis Mevzuatı / 5395 Sayılı Çocuk Koruma Kanunu | published | id 15acf77a-235a-496a-94e6-e592c3292d32
+    Çocuk Koruma Kanununa Göre Verilen Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik’e göre, “acil korunma kararı alınması” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Hâkim tarafından, üç gün içinde talep hakkında karar verilir.
+    B) Acil korunma kararı en fazla otuz günlük süre ile sınırlı olmak üzere verilebilir.
+    C) Hâkim, çocuğun bulunduğu yerin gizli tutulmasına ve gerektiğinde kişisel ilişkinin tesisine karar verebilir.
+    D) Kurum tarafından çocuğun Kuruma geldiği tarihten itibaren en geç yedi gün içinde çocuk hâkimine müracaat edilir.  ✔
+    E) Çocuğun, ailesine teslim edilip edilmeyeceğine veya uygun görülen başkaca bir tedbire hâkim tarafından karar verilir.
+  — skor 0.19 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.19 | Polis Mevzuatı / 5395 Sayılı Çocuk Koruma Kanunu | published | id 56503f88-e117-4cf2-95e4-1489135e2459
+    Çocuk teslimine dair bir ilamın yerine getirilmesi sürecinde yükümlü anneye teslim emri tebliğ edilmiştir. Anne, emirde belirtilen gün ve saatte çocuğu belirlenen yere getirmemiş, haklı bir mazeret de bildirmemiştir. Müdürlük, çocuğu bulunduğu yerden almak için kolluktan yardım istemiştir. 5395 sayılı Çocuk Koruma Kanunu’na göre kolluk birimleri bu talep karşısında nasıl hareket eder?
+    A) Talebi, Cumhuriyet savcısından yazılı emir alındıktan sonra yerine getirir.
+    B) Talebi, aile mahkemesinden ayrı bir zorlama kararı alınmasını bekleyerek yerine getirir.
+    C) Talebi, zor kullanmaksızın, teslim işleminin güvenliğini sağlamakla sınırlı olarak derhâl yerine getirir.
+    D) Talebi, çocuk hâkiminden acil korunma kararı alınmış olması şartıyla yerine getirir.
+    E) Talebi, ayrıca bir emir veya karar aranmaksızın, zor kullanma dâhil derhâl yerine getirir.  ✔
+  — skor 0.18 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+
+## ogh-yon-p1-04
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, kamuya açık alanlarda özel güvenlik görevlilerince yapılacak üst araması aşağıdakilerden hangisine uygun olarak yapılır?
+ADAY DOĞRU: Genel kolluğun gözetim ve denetiminde
+  — skor 0.47 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 5139b039-093e-4b99-98eb-4b08663c222a
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre; spor alanlarının çevresinde, stadyum veya spor salonu girişleri ile turnike girişlerinde, müsabakayla ilgili olarak hâkim kararı veya gecikmesinde sakınca olan hâllerde aşağıdakilerden hangisinin yazılı izni ile kolluk tarafından veya kolluğun denetiminde, özel güvenlik görevlilerince üst araması yapılır?
+    A) Mülki amir  ✔
+    B) Kolluk amiri
+    C) Belediye başkanı
+    D) İçişleri Bakan Yardımcısı
+    E) Gençlik ve Spor Bakan Yardımcısı
+  — skor 0.32 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id 6a6d88f4-37d3-42e7-9b2a-1fb3eef55ccc
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu'na göre, olay yeri dışında kalan ve o suça ilişkin delil elde edilebileceği yönünde kuvvetli şüphe sebebi bulunan konut, işyeri ve kamuya açık olmayan kapalı alanlarda yapılacak işlemlerde hangi hükümler uygulanır?
+    A) Ceza Muhakemesi Kanunu'nun arama ve elkoymaya ilişkin hükümleri  ✔
+    B) PVSK'nın önleme aramasına ilişkin hükümleri
+    C) Kabahatler Kanunu hükümleri
+    D) İl İdaresi Kanunu hükümleri
+    E) Herhangi bir karar veya emir aranmaksızın polis resen işlem yapar.
+  — skor 0.30 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id f40430d0-846d-4817-8b89-a8dd58e9554e
+    5188 sayılı Kanun'a göre, bir suçun işlendiğini göreviyle bağlantılı olarak öğrendiği hâlde yetkili genel kolluğa bilgi vermeyen özel güvenlik görevlisine uygulanacak yaptırım aşağıdakilerden hangisidir?
+    A) İdari para cezası
+    B) Üç aydan bir yıla kadar hapis cezası
+    C) Altı ay süreyle özel güvenlik alanında görev alamama
+    D) Bir yıl süreyle özel güvenlik alanında görev alamama  ✔
+    E) Özel güvenlik alanında bir daha çalışamama
+  — skor 0.30 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 7e6e5e57-c086-414e-b4fe-574c17af3356
+    Adli ve Önleme Aramaları Yönetmeliği’ne göre, aşağıdakilerden hangisi önleme araması yapılabilen yerler arasında yer almaz?
+    A) Yerleşim yerlerinin giriş ve çıkışları
+    B) Her türlü toplu taşıma veya seyreden taşıt araçları
+    C) Halkın topluca bulunduğu veya toplanabileceği yerler
+    D) Konut, yerleşim yeri ve kamuya açık olmayan özel iş yerleri ve eklentileri  ✔
+    E) Özel hukuk tüzel kişileri ile kamu kurumu niteliğindeki meslek kuruluşları veya sendikaların genel kurul toplantılarının yapıldığı yerin yakın çevresi
+  — skor 0.30 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 8b83def2-3284-429e-bb5d-7ff9ff056068
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre, aşağıdakilerden hangisinde önleme araması yapılamaz?
+    A) Her türlü toplu taşıma veya seyreden taşıt araçlarında
+    B) Halkın topluca bulunduğu veya toplanabileceği yerlerde
+    C) Konutta, yerleşim yerinde ve kamuya açık olmayan özel işyerlerinde  ✔
+    D) Umumi veya umuma açık yerlerde veya öğrenci yurtlarında veya eklentilerinde
+
+## ogh-yon-p1-05
+ADAY: Bir alışveriş merkezinde görevli özel güvenlik görevlileri, görev alanlarında işlenen bir hırsızlık suçunun şüphelisini yakalamış, olay yerini ve delilleri muhafaza altına almıştır. Ardından genel kolluk olaya el koymuştur. Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e g
+ADAY DOĞRU: Genel kolluğun talebi hâlinde bu faaliyete yardımcı olurlar.
+  — skor 0.18 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 749df330-37e1-49ba-bdae-3b02a6621586
+    Bir parkta işlenen yaralama olayının ardından olay yerine gelen kolluk görevlileri, herkesin girip çıkabildiği bu alanda sebep ve sonuç ilişkisini ortaya koyacak delillerin bulunması için bilimsel ve teknik araştırma işlemleri yapmak istemektedir. Adlî ve Önleme Aramaları Yönetmeliği’ne göre bu işlemler bakımından aşağıdaki ifadelerden hangisi doğrudur?
+    A) İşlemlerin yapılabilmesi sulh ceza hâkiminin kararına bağlıdır.
+    B) İşlemlerin yapılabilmesi için Cumhuriyet savcısının yazılı emri gerekir.
+    C) İşlemlerin yapılabilmesi için kolluk âmirinin yazılı emri gerekir.
+    D) İşlemlerin yapılabilmesi için ayrıca bir emir veya karar gerekmez.  ✔
+    E) İşlemlerin yapılabilmesi için mülkî âmirin yazılı emri gerekir.
+  — skor 0.15 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 14ab2241-4b97-4538-9ace-95efd8a0754c
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, “gizli soruşturmacı görevlendirilmesi” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Soruşturma konusu suçun işlendiği hususunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması ve başka surette delil elde edilememesi hâlinde, kamu görevlileri gizli soruşturmacı olarak Cumhuriyet savcısı tarafından görevlendirilir.
+    B) Soruşturmacı görevlendirilmesine ilişkin karar ve diğer belgeler ilgili mahkemece muhafaza edilir.
+    C) Soruşturmacı görevlendirilmesi suretiyle elde edilen kişisel bilgiler, görevlendirildiği ceza soruşturması ve kovuşturması dışında kullanılabilir.
+    D) Soruşturmacı, kovuşturma evresinde tanık olarak dinlenmesinin zorunlu olması hâlinde ses ya da görüntüsü değiştirilmeden özel ortamda dinlenir.
+    E) Soruşturmacı, faaliyetlerini izlemekle görevlendirildiği örgüte ilişkin her türlü araştırmada bulunmak ve bu örgütün faaliyetleri çerçevesinde işlenen suçlarla ilgili delilleri toplamakla yükümlüdür.  ✔
+
+## ogh-yon-p1-06
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik birimlerince belirlenen üniforma ve teçhizat ile özel güvenlik şirketlerince kullanılacak üniforma ve teçhizat sırasıyla hangi mercilerin onayına tabidir?
+ADAY DOĞRU: Komisyon – Bakanlık
+  — skor 0.36 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 06f9bd3f-06ea-4072-8ca8-1179476ea671
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun hükümlerine göre koruma ve güvenlik hizmetini yerine getirecek personelin, bulundurulabilecek veya taşınabilecek silah ve teçhizatın azami miktarını ve niteliğini, gerekli hallerde diğer fiziki ve aletli güvenlik tedbirlerini belirlemeye yetkili olan makam aşağıdakilerden hangisidir?
+    A) İçişleri Bakanı
+    B) Vali
+    C) Özel Güvenlik Komisyonu  ✔
+    D) İl Emniyet Müdürü
+    E) Özel Güvenlik Denetleme Başbakanlığı
+  — skor 0.34 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.32 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 4e46158e-65db-4f16-8626-946b3f0e521f
+    5188 sayılı Kanun'a göre, bir fabrikanın korunması sürekli olarak bir özel güvenlik şirketine gördürüldüğünde, görevlilerin kullanacağı silah ve teçhizat aşağıdakilerden hangisi tarafından temin edilir?
+    A) Özel güvenlik şirketi
+    B) Komisyondan izin alan şirket
+    C) Hizmeti talep eden kuruluş  ✔
+    D) Valilik
+    E) Özel güvenlik komisyonu
+  — skor 0.26 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 010f5820-12fd-4de6-9d7b-135c80724123
+    5188 sayılı Kanun'a göre, özel güvenlik birimlerini, özel güvenlik şirketlerini ve özel güvenlik eğitimi veren kurumları denetlemeye yetkili olanlar aşağıdakilerin hangisinde birlikte verilmiştir?
+    A) Valilikler ve özel güvenlik komisyonları
+    B) İçişleri Bakanlığı ve valilikler  ✔
+    C) İçişleri Bakanlığı ve il emniyet müdürlükleri
+    D) İçişleri Bakanlığı ve özel güvenlik komisyonları
+    E) İl emniyet müdürlükleri ve özel güvenlik komisyonları
+  — skor 0.25 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6635560-3ba7-4758-8102-ee9e63abc3b8
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, mülki idare amirlerince istenen ilave tedbirleri almayan kişi, kurum, kuruluş veya şirketlerin yöneticilerine kaç Türk lirası idari para cezası verilir?
+    A) Bin
+    B) Üç bin
+    C) Beş bin
+    D) Altı bin  ✔
+    E) On bin

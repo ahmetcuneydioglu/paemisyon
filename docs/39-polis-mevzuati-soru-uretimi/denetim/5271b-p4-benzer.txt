@@ -1,0 +1,20 @@
+# 5271b-p4 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271b-p4-01
+ADAY: 5271 sayılı CMK'ya göre, zorlama amaçlı elkoymanın uygulanabildiği suçlardan biri nedeniyle hakkında soruşturma başlatılan şüpheli usulüne göre yapılan tebligata uymamış ve verilen zorla getirme kararının da yerine getirilemediği tutanakla saptanmışsa, Cumhuriyet savcısı şüphelinin kaçak olduğuna ka
+ADAY DOĞRU: Çağrının gazete ve konut kapısında ilânına karar vermesi
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 5696f9ce-686a-4e51-a3fd-bbb133ac6d9c
+    Uyuşturucu madde ticareti suçundan yürütülen bir soruşturmada, postada bulunan bir pakete hâkim kararıyla elkonulmuştur. 5271 sayılı CMK'ya göre, elkoyma işlemini yerine getiren kolluk memurlarının bu paketi açabilmesi aşağıdakilerden hangisine bağlıdır?
+    A) Cumhuriyet savcısının talimatına  ✔
+    B) Hâkimin ayrıca karar vermesine
+    C) Kolluk amirinin yazılı emrine
+    D) Posta görevlilerinin hazır bulunmasına
+    E) Paketin sahibinin hazır bulunmasına
+  — skor 0.15 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id dedaed14-2ac3-40b2-b37f-4d28e3cf08ce
+    5271 sayılı CMK'ya göre keşifle ilgili; I. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından yapılabilir. II. Tutuklu bulunan sanığın, mahkemece zorunlu sayılan hâllerde keşifte hazır bulundurulmasına karar verilebilir. III. Var olan durum ve olayın özel niteliğine göre varlığı umulup da elde edilemeyen delillerin yokluğu keşif tutanağına yazılır. ifadelerinden hangileri doğrudur
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔

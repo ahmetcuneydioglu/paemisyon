@@ -1,0 +1,70 @@
+[
+  {
+    "id": "rutbe-yon-p2-01",
+    "articleNo": "28",
+    "kok": "Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, rütbe terfi sınavlarında sözlü sınav için oluşturulan komisyonun üyelerinde aranan rütbe şartı aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sınava girecek personelle aynı rütbede olup ondan kıdemli olmak",
+      "B": "Sınava girecek personelle en az aynı rütbede olmak",
+      "C": "Sınava girecek personelden en az iki üst rütbede olmak",
+      "D": "Birinci Sınıf Emniyet Müdürü veya daha üst rütbede olmak",
+      "E": "Sınava girecek personelden en az bir üst rütbede olmak"
+    },
+    "dogru": "E",
+    "aciklama": "Sözlü sınav için oluşturulan komisyonun üyeleri, 28 inci maddenin ikinci fıkrasına göre SINAVA GİRECEK PERSONELDEN EN AZ BİR ÜST RÜTBEDE olmak zorundadır. Ölçüt sabit bir rütbe değil, adaya göre belirlenen göreli bir şarttır; bu yüzden belirli bir rütbeyi şart koşan şık (D) yanlıştır. Aynı rütbe yeterli değildir ve kıdem bu eksikliği gidermez (A, B). İki üst rütbe (C) ise hükmün aradığından fazlasını ister. Bu şart, sınav komisyonlarının genel yapısını düzenleyen 26 ncı maddeyle karıştırılmamalıdır: yazılı ve sözlü sınav komisyonları Genel Müdürün onayıyla belirlenir ve emniyet müdürü rütbesini haiz bir başkan ile dört üye ve yeteri kadar yedek üyeden oluşur. Sözlü sınava, yazılı sınavda yüz üzerinden en az elli puan alanlar çağrılır; komisyon adayı yazılı sınav konularına ilişkin bilgi düzeyi, kavrama ve ifade, sevk ve idare, özgüven ve ikna, analitik düşünme ile planlama, eşgüdüm ve denetim başlıklarında yüz tam puan üzerinden değerlendirir ve sözlü sınav puanı üyelerin verdiği puanların aritmetik ortalamasıdır.",
+    "dayanak": "Rütbe Terfi Yön. md 28/2 (karş. md 26/3, 28/1, 28/3)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "rutbe-yon-p2-02",
+    "articleNo": "31",
+    "kok": "Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, rütbe terfi sınavlarında öngörülen itiraz yolu hangi sınavın sonucuna ve hangi iddiayla açıktır?",
+    "siklar": {
+      "A": "Sözlü sınav – maddi hata",
+      "B": "Yazılı sınav – soruların içeriği",
+      "C": "Yazılı ve sözlü sınav – soruların içeriği",
+      "D": "Yazılı sınav – maddi hata",
+      "E": "Sözlü sınav – puanlama ölçütleri"
+    },
+    "dogru": "D",
+    "aciklama": "Yönetmeliğin 31 inci maddesine göre YAZILI SINAV sonuçlarına, MADDİ HATA bulunduğu iddiasıyla, neticelerin ilanından itibaren en geç yirmi dört saat içinde Polis Akademisi Başkanlığında oluşturulan sınav komisyonlarına doğrudan ya da bu komisyona gönderilmek üzere kadrosundaki birimine yazılı olarak itiraz edilebilir. Sınav komisyonu maddi hata olup olmadığını inceler ve sonucunu bir gün içinde duyurur. Hükmün iki sınırı vardır. Birincisi sınav türüdür: itiraz yolu yazılı sınav sonuçları için düzenlenmiştir; Yönetmelik sözlü sınav sonucu için bir itiraz yolu öngörmez (A, E). İkincisi itirazın konusudur: itiraz maddi hata iddiasıyla sınırlıdır; soruların içeriğine yönelik bir itiraz yolu yoktur (B, C). Bu ayrım, itiraz üzerine komisyonun yapacağı incelemenin de konusunu belirler: komisyon yalnız maddi hata olup olmadığını inceler.",
+    "dayanak": "Rütbe Terfi Yön. md 31",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "rutbe-yon-p2-03",
+    "articleNo": "33",
+    "kok": "Dördüncü Sınıf Emniyet Müdürlüğüne terfi sınavına çağrılan bir emniyet amiri, yurt dışı kurs görevi nedeniyle sınava girememiştir. Mazeretinin bitiminden sonra açılan ilk yazılı ve sözlü sınavda başarılı olmuş ve üst rütbeye terfiine karar verilmiştir. Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre bu personelle ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Rütbe terfi tarihi, başarılı olduğu sınavın yapıldığı yıla göre belirlenir.",
+      "B": "Rütbe terfi tarihi emsalleri gibi değerlendirilir ve aradaki döneme ait mali hakları geriye yönelik ödenir.",
+      "C": "Rütbe terfi tarihi emsalleri gibi değerlendirilir; ancak bu durum geriye yönelik mali hak doğurmaz.",
+      "D": "Mazeret nedeniyle açılan sınava katılabilmesi için mazeretini Yüksek Değerlendirme Kuruluna kabul ettirmesi gerekir.",
+      "E": "Rütbe terfi tarihi emsalleri gibi değerlendirilir; ancak yeni rütbedeki kıdemi terfi kararının tarihinden başlar."
+    },
+    "dogru": "C",
+    "aciklama": "Mazeret sınavını 33 üncü madde düzenler. Birinci fıkraya göre sınava çağrılmalarına rağmen metinde sayılan yurt dışı görevler (yurt dışı eğitim, yurt dışı kurs ve diğer yurt dışı görevler gibi) ile sağlık mazeretleri sebebiyle yazılı ve sözlü sınavlara giremeyenler, mazeretin bitimini müteakip açılacak İLK yazılı ve sözlü sınava iştirak ettirilir. Bu sınavlarda başarılı olup üst rütbeye terfiine karar verilenlerin RÜTBE TERFİ TARİHİ EMSALLERİ GİBİ değerlendirilir; ANCAK bu durum GERİYE YÖNELİK HERHANGİ BİR MALİ HAK DOĞURMAZ. Hüküm iki sonucu birbirinden ayırır: terfi tarihi geriye çekilir, mali haklar geriye işlemez. Asıl tuzak B'dir: terfi tarihi geriye götürülünce mali hakların da onu izleyeceği düşünülür. Terfi tarihinin sınav yılına göre belirlenmesi (A) hükmün koruduğu emsal tarihini yok sayar. Kıdem, bir rütbeye terfi tarihinden itibaren bulunulan rütbede geçen hizmet süresidir (md 4); terfi tarihi emsallerle aynı olduğuna göre kıdemi terfi kararının tarihinden başlatmak (E) aynı korumayı kıdem yönünden ortadan kaldırır. Mazeretin bir kurulca kabulü (D) metinde aranmaz. İkinci fıkraya göre sayılan mazeretler dışında sınava katılmayanlar herhangi bir hak iddiasında bulunamaz.",
+    "dayanak": "Rütbe Terfi Yön. md 33 (karş. md 4/1-ğ)",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "rutbe-yon-p2-04",
+    "articleNo": "38",
+    "kok": "Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik'e göre, Dördüncü Sınıf Emniyet Müdürlüğüne terfi için yapılan yazılı ve sözlü sınavlar ile yöneticilikle ilgili hizmetiçi eğitimde başarılı olduğu hâlde terfi edemeyen personelin bu sınav sonuçları hangi terfi değerlendirmesi için geçerlidir?",
+    "siklar": {
+      "A": "Sadece sınava girdiği yıla ilişkin terfi değerlendirmesi için",
+      "B": "Terfi edinceye kadar sonraki yıllar için de",
+      "C": "Sınava girdiği yıldan itibaren beş yıl içindeki terfi değerlendirmeleri için",
+      "D": "Sözlü sınav sonucu o yıl için, yazılı sınav sonucu sonraki yıllar için de",
+      "E": "Hizmetiçi eğitim sonucu o yıl için, yazılı ve sözlü sınav sonuçları sonraki yıllar için de"
+    },
+    "dogru": "A",
+    "aciklama": "Sınav sonuçlarının geçerliliğini düzenleyen 38 inci madde 2020 değişikliğiyle bugünkü kısa biçimini almıştır: YAZILI, SÖZLÜ VE HİZMETİÇİ EĞİTİM SINAV SONUÇLARI, SINAVA GİRİLEN YILA İLİŞKİN terfi değerlendirmesi için geçerlidir. Sınavları ve hizmetiçi eğitimi başarıyla tamamlayan personel o yılın değerlendirmesinde terfi edemezse başarısı bir sonraki yıla taşınmaz. Hüküm üç sonucu aynı kurala bağlar; bu yüzden sonuçlardan birini koruyup ötekini düşüren karma çözümler (D, E) metinle bağdaşmaz. 'Terfi edinceye kadar' geçerlilik (B) ve belirli bir yıl sayısı boyunca geçerlilik (C) adayın hakkaniyet sezgisinden gelir: başardığı sınavın terfi edemediği için boşa gitmeyeceğini düşünür. Yönetmelik bu sezgiye yer vermez. Bu yüzden sınava katılma hakkını sınırlayan kural da önem kazanır: her yeni yılın sınavı, kanunla sayıca sınırlandırılmış katılma hakkından birini kullanmak demektir.",
+    "dayanak": "Rütbe Terfi Yön. md 38 (karş. md 23/2)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  }
+]

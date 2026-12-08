@@ -1,0 +1,20 @@
+[
+  {
+    "id": "iskence-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%75), salt şıkla yanlış (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 14/1 ikinci cümle 'bakmakla yükümlü olduğu muhtaçları' (özgünde 'his dependants'); D anlamca eşdeğer bugünkü ifade, açıklama resmî ibareyi parantezle anıyor. A (yasal mirasçılar), B, C (akrabalık/birlikte yaşama), E (mahkeme takdiri) metinde yok; 14/2 millî hukuktaki hakları saklı tutar ama Sözleşme'nin kendisinin yetkili kıldığı kişiler sorulduğu için A ikinci doğru değil. Banka: ih-ders ve TCK benzerlerinde ölüm hâlinde tazminat hakkı sahibi ölçülmemiş (TCK benzerleri 'işkence sonucu ölüm' nitelikli hâli; farklı ölçüm). Grup D ile temas yok. Not: kolluk bağı orta-zayıf (sınav değeri 3, sınırda); destekten yoksun kalma tazminatı (iç hukuk) benzetmesi D'ye götürebilir — kör çözümde bakılmalı. A güçlü ve doğal çeldirici."
+  },
+  {
+    "id": "iskence-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED. Gözcü: Mevzuat temiz: E md 6/3 lafzı ('vatansız ise mutad olarak ikamet ettiği Devletin'); C'nin md 6/4 bildirimiyle karıştırılması açıklamada doğru. Ancak ölçülen unsur Sözleşme'ye özgü değil, genel hukukun yerleşik bağlama noktasıdır (vatansızda mutad mesken/ikamet; MÖHUK ve uluslararası usul) ve sağduyu da vatansız kişinin fiilî bağı olarak 'yaşadığı devlet'e gider: genel hukuk bilgisinin karşıladığı hüküm (09, 21 Kas kuralı). Kolluk bağı dar: yalnız Sözleşme md 6/1 uyarınca (evrensel yetkiyle) tutulan vatansız işkence şüphelisi; komisyonun bu açıdan sorması zayıf. Canlı şık fiilen D (BMMYK) ve E; ayırt edicilik 2. Sınır kararı RED."
+  },
+  {
+    "id": "iskence-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla doğru (%50); puan {'sinavDegeri': 3, 'ayirtEdicilik': 2, 'dogallik': 3}. RED/ROTUS: salt şıkla doğru (%50; en sık değer (şikâyetçi dört şıkta) + 'şikâyet ya da verilen delil sonucu' sağduyusunda doğal ikinci kişi tanık; B şikâyetçisiz diye düşer, E en kapsamlı ama müdafi/aile zayıf); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat: md 13 ikinci cümle 'Şikayetçinin ve tanıkların' (özgünde 'the complainant and witnesses'); C tam küme. A, D, E (müdafi, aile) ve B (bilirkişi, şikâyetçi eksik) metinde yok. Kök şahadet sözcüğünü kullanmıyor ('bu süreç sonucunda'); md 12 eşiğine ya da çeviri kusurlu ibarelere dayanmıyor. Izgara: şikâyetçi 4 şıkta, müdafi/tanık/aile ikişer, bilirkişi tek (B'de; B şikâyetçisiz olduğu için zaten düşer). Banka: ih-ders'te 'tanık' 0; 5726 (Tanık Koruma) bilgisi tanığın yakınlarını da koruma kapsamına alır, D/E'ye götürür (lehte). p1-04 açıklaması md 13'ü yalnız 'şikâyet hakkı' diye anıyor, koruma kapsamını basmıyor; grup D ile temas yok. Risk (kör çözücüye): 'şikâyet ve tanıklık eden misillemeye uğrar' sezgisi C'yi verebilir; kör çözümde bakılmalı."
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "5237g-p1-01",
+    "articleNo": "10",
+    "kok": "5237 sayılı TCK'ya göre, yabancı ülkede Türkiye namına görev üstlenmiş olup bundan dolayı orada bir suç işleyen ve bu fiilden o ülkede mahkûm edilen kişinin Türkiye'de yargılanmasıyla ilgili aşağıdakilerden hangisi geçerlidir?",
+    "siklar": {
+      "A": "Yargılanması Adalet Bakanının talebine bağlıdır.",
+      "B": "Yargılanması yabancı hükûmetin şikâyetine bağlıdır.",
+      "C": "Yabancı ülkedeki mahkûmiyet yargılanmasına engeldir.",
+      "D": "Bu fiilden dolayı Türkiye'de yeniden yargılanır.",
+      "E": "Yargılanması, suçun cezasının aşağı sınırına bağlıdır."
+    },
+    "dogru": "D",
+    "aciklama": "“Görev suçları” başlıklı 10 uncu maddeye göre yabancı ülkede Türkiye namına memuriyet veya görev üstlenmiş olup da bundan dolayı bir suç işleyen kimse, bu fiile ilişkin olarak yabancı ülkede hakkında mahkûmiyet hükmü verilmiş bulunsa BİLE Türkiye'de yeniden yargılanır. Madde bu sonucu bir makamın talebine, şikâyete ya da cezanın ağırlığına bağlamamıştır; doğru cevap D'dir. C, vatandaşın yabancı ülkede işlediği öteki suçlar için 11 inci maddenin birinci fıkrasında aranan koşuldur: orada “yabancı ülkede hüküm verilmemiş olması” gerekir; görev suçunda yabancı mahkûmiyet yargılamaya engel olmaz. E'deki ceza eşiği de aynı fıkranın koşuludur: orada suçun, aşağı sınırı bir yıldan az olmayan hapis cezasını gerektirmesi aranır. A'daki talep, 13 üncü maddenin üçüncü fıkrasında yalnız o maddenin birinci fıkrasının (a) ve (b) bentlerindeki suçlar için öngörülmüştür. B'deki yabancı hükûmet şikâyeti 11 inci maddenin ikinci fıkrasına aittir. Suçun yabancı ülkede işlenmiş olması görev suçunu 9 uncu maddeden de ayırır: o madde Türkiye'de işlenen suçtan dolayı yabancı ülkede hüküm verilmesini düzenler.",
+    "dayanak": "5237 sayılı TCK md 10",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5237g-p1-02",
+    "articleNo": "11",
+    "kok": "5237 sayılı TCK'ya göre, bir Türk vatandaşının yabancı ülkede işlediği ve aşağı sınırı bir yıldan az hapis cezasını gerektiren suçta yargılama yapılması için aranan şikâyet, aşağıdakilerden hangisinden itibaren altı ay içinde yapılmalıdır?",
+    "siklar": {
+      "A": "Suçun işlendiği tarih",
+      "B": "Zarar görenin fiili ve faili öğrendiği tarih",
+      "C": "Vatandaşın Türkiye'ye girdiği tarih",
+      "D": "Zarar görenin, vatandaşın Türkiye'de bulunduğunu öğrendiği tarih",
+      "E": "Geri verilme isteminin kabul edilmediği tarih"
+    },
+    "dogru": "C",
+    "aciklama": "Vatandaşın yabancı ülkede işlediği suç aşağı sınırı bir yıldan az hapis cezasını gerektirdiğinde yargılama şikâyete bağlıdır ve 11 inci maddenin ikinci fıkrasına göre bu şikâyet “vatandaşın Türkiye'ye girdiği tarihten itibaren altı ay içinde” yapılmalıdır. Doğru cevap C'dir. Süre aynıdır ama başlangıç, şikâyete bağlı suçlardaki genel kuraldan FARKLIDIR: 73 üncü maddenin ikinci fıkrasında altı ay, şikâyet hakkı olan kişinin fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar (B). 11 inci madde süreyi zarar görenin bilgisine değil, failin Türkiye'ye girişine bağlamıştır; bu nedenle D de yanlıştır. A, dava zamanaşımının kural olarak işlemeye başladığı andır (66/6). E'deki geri verilme isteminin kabul edilmemiş olması, mağdurun yabancı olduğu hâlde yabancı fail için 12 nci maddenin üçüncü fıkrasında aranan koşullardandır; bir süre başlangıcı değildir.",
+    "dayanak": "5237 sayılı TCK md 11/2",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5237g-p1-03",
+    "articleNo": "12",
+    "kok": "Bir yabancı, yabancı ülkede bir Türk vatandaşının zararına, aşağı sınırı en az bir yıl hapis cezasını gerektiren bir suç işlemiş, orada hüküm verilmeden Türkiye'ye gelmiştir. 5237 sayılı TCK'ya göre bu kişi aşağıdakilerden hangisi üzerine cezalandırılır?",
+    "siklar": {
+      "A": "Adalet Bakanının istemi",
+      "B": "Suçtan zarar görenin şikâyeti",
+      "C": "Cumhuriyet savcısının istemi",
+      "D": "Yabancı hükûmetin şikâyeti",
+      "E": "Failin uyruğunda bulunduğu devletin istemi"
+    },
+    "dogru": "B",
+    "aciklama": "Yabancının yabancı ülkede işlediği suçta 12 nci madde, suçun KİME karşı işlendiğine göre ayrı yollar öngörür. İkinci fıkraya göre birinci fıkrada belirtilen suçun bir Türk vatandaşının veya Türk kanunlarına göre kurulmuş özel hukuk tüzel kişisinin zararına işlenmesi ve failin Türkiye'de bulunması hâlinde, bu suçtan dolayı yabancı ülkede hüküm verilmemiş olması koşulu ile fail “suçtan zarar görenin şikayeti üzerine” Türk kanunlarına göre cezalandırılır. Olayda suç bir Türk vatandaşının zararına işlenmiştir, fail Türkiye'dedir ve yabancı ülkede hüküm verilmemiştir; doğru cevap B'dir. A, aynı maddenin iki ayrı hâline aittir: suç Türkiye'nin zararına işlenmişse yargılama Adalet Bakanının istemine bağlıdır (12/1); mağdur yabancı ise fail yine Adalet Bakanının istemi ile yargılanır (12/3). Suçun bir Türk vatandaşının zararına işlenmesi bu iki hâlin dışındadır. D'deki yabancı hükûmet, vatandaşın işlediği suça ilişkin 11 inci maddede geçer. E'deki devlet, 12/3'te istem sahibi olarak değil, geri verilme istemini kabul etmeyen hükûmet olarak anılır. C'deki istem, hak yoksunluklarına ilişkin 17 nci maddeye aittir.",
+    "dayanak": "5237 sayılı TCK md 12/2",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237g-p1-04",
+    "articleNo": "14",
+    "kok": "5237 sayılı TCK'ya göre, yabancı ülkede suç işleyip Türkiye'de bulunan bir Türk vatandaşı hakkında, bu suçun yer aldığı kanun maddesinde hapis cezası ile adli para cezasından birinin uygulanması seçimlik sayılmışsa aşağıdakilerden hangisi geçerlidir?",
+    "siklar": {
+      "A": "Yargılama, zarar görenin şikâyetine bağlıdır.",
+      "B": "Yargılama, Adalet Bakanının istemine bağlıdır.",
+      "C": "Soruşturma koşulu bakımından hapis cezası esas alınır.",
+      "D": "Yabancı ülkede hüküm verilmemişse Türk kanunlarına göre cezalandırılır.",
+      "E": "Soruşturma veya kovuşturma açılmaz."
+    },
+    "dogru": "E",
+    "aciklama": "“Seçimlik cezalarda soruşturma” başlıklı 14 üncü madde, vatandaşın ve yabancının yabancı ülkede işlediği suçlara ilişkin 11 ve 12 nci maddelerde belirtilen hâller için ayrı bir kural koyar: soruşturma konusu suçun yer aldığı kanun maddesinde hapis cezası ile adli para cezasından birinin uygulanması seçimlik sayılmış ise “soruşturma veya kovuşturma açılmaz.” Doğru cevap E'dir. Kanun burada cezalardan birini ölçü almaz, yargılamayı bir şikâyete ya da isteme de bağlamaz; yolu bütünüyle kapatır. C, seçimlik cezaya Kanun'un BAŞKA kurumlarda bağladığı “şu ceza esas alınır” türünden sonucu bu hâle taşır; 14 üncü maddede böyle bir ölçü yoktur. A, 11 inci maddenin ikinci fıkrasının, aşağı sınırı bir yıldan az hapis cezasını gerektiren suçlar için öngördüğü yoldur; ceza seçimlik sayılmışsa bu yola da gidilmez. D, 11 inci maddenin birinci fıkrasındaki genel kuralın koşuludur. B'deki istem ise yabancının Türkiye'nin zararına işlediği suçta aranır (12/1).",
+    "dayanak": "5237 sayılı TCK md 14",
+    "zorluk": "hard",
+    "tur": "kavram"
+  }
+]

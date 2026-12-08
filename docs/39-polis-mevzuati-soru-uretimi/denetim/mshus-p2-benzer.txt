@@ -1,0 +1,130 @@
+# mshus-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## mshus-p2-01
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, olağanüstü bir durumda Sözleşme'den doğan yükümlülüklerine aykırı tedbirler alan Taraf Devlet, uygulamaktan kaçındığı hükümleri ve buna yol açan nedenleri hangi yolla ve kime bildirir?
+ADAY DOĞRU: Birleşmiş Milletler Genel Sekreteri aracılığıyla Taraf diğer Devletlere
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.18 | Anayasa Hukuku / T.C. Anayasası | published | id d491270f-8372-4db2-9da4-c2bd155b81de
+    1982 Anayasası'na göre olağanüstü hâllerde, uluslararası hukuktan doğan yükümlülükler ihlal edilmemek kaydıyla aşağıdaki güvencelerden hangisinin kullanılması, durumun gerektirdiği ölçüde kısmen veya tamamen durdurulabilir veya bunun için Anayasa'da öngörülen güvencelere aykırı tedbirler alınabilir?
+    A) Savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında kişinin yaşama hakkına, maddi ve manevi varlığının bütünlüğüne dokunulamaz.
+    B) Kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz ve bunlardan dolayı suçlanamaz.
+    C) Suç ve cezalar geçmişe yürütülemez.
+    D) Kimsenin konut dokunulmazlığı ihlal edilemez.  ✔
+    E) Suçluluğu mahkeme kararıyla saptanıncaya kadar kimse suçlu sayılamaz.
+  — skor 0.18 | Anayasa Hukuku / T.C. Anayasası | published | id 0ed79f6e-1681-4525-bb53-9f88ef2336d6
+    1982 Anayasası m. 10'a göre "Herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir. Kadınlar ve erkekler eşit haklara sahiptir. Devlet, bu eşitliğin yaşama geçmesini sağlamakla yükümlüdür. Bu maksatla alınacak tedbirler eşitlik ilkesine aykırı olarak yorumlanamaz." Buna göre, 1982 Anayasası'nın 10. maddesi göz
+    A) Vazife şehitlerinin çocukları
+    B) Gaziler
+    C) Harp şehitlerinin eşleri
+    D) Yoksullar  ✔
+    E) Yaşlılar
+  — skor 0.17 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 5fb41a6c-1654-4357-85ed-c1c66bd46217
+    Aşağıda 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun'un kapsamına ilişkin üç önerme verilmiştir. I. Jandarma Genel Komutanlığında görev yapan sözleşmeli er hakkında 7068 sayılı Kanun uygulanır. II. Jandarma Genel Komutanlığında görev yapan uzman jandarma hakkında 7068 sayılı Kanun uygulanır. III. Askerlik hizmetini yerine getirmek üzere Sahil Güvenlik Komutanlığı emrine verilen yüküm
+    A) I ve II  ✔
+    B) I, II ve III
+    C) Yalnız II
+    D) I ve III
+    E) Yalnız III
+  — skor 0.17 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 3136de3b-8cdb-4eec-85f3-b63bb6c50f6a
+    Bir sözleşmeci taraf sözleşmenin kendisi açısından yürüklüğe girdiği tarihten itibaren …. yıllık bir süre sonunda Avrupa Konseyi Genel Sekreterine …. Ay öncesinden verilecek bir ihbarla sözleşmeyi feshedebilir. Avrupa İnsan Hakları Sözleşmesini imzalayan ve onaylayan devlet fesih işlemi için yukarıdaki boşluklara aşağıdakilerden hangisi gelmelidir?
+    A) Bir – beş
+    B) Beş – bir
+    C) Beş – üç
+    D) Beş –altı  ✔
+    E) Bir – altı
+
+## mshus-p2-02
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'nin işkence ile zalimane, insanlık dışı ya da küçük düşürücü muamele veya cezalandırma yasağını düzenleyen hükmünde, bu yasağın kapsamında özellikle belirtilen husus aşağıdakilerden hangisidir?
+ADAY DOĞRU: Rızası olmadan tıbbi ya da bilimsel deneye tabi tutulmaması
+  — skor 0.23 | Anayasa Hukuku / T.C. Anayasası | published | id 423f994b-a98f-4130-afc6-a22bdba6e144
+    Anayasaya göre, aşağıdakilerden hangisi vücut bütünlüğüne dokunulabilecek istisnai hallerden biri değildir?
+    A) Tıbbi zorunluluklar
+    B) Bir ayaklanmanın veya isyanın bastırılması
+    C) Rızası olmadan bilimsel ve tıbbi deneylere tabi tutulması  ✔
+    D) Meşru müdafaa hali
+    E) Tutuklunun kaçmasının önlenmesi
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id 44ca3bcd-7881-4907-ba32-a68e1fda4968
+    Birleşmiş Milletler İşkence ve Diğer Zalimane, İnsanlık Dışı veya Küçültücü Muamele ve Cezaya Karşı Sözleşmeye ek protokolle oluşturulan İşkenceyi Önleme Alt Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Alt Komite 25 üyeden oluşur.
+    B) Alt Komite üyelerinin görev süresi 4 yıldır.
+    C) Alt Komite her yıl İşkenceye Karşı Komiteye rapor sunar.
+    D) Taraf devlet işbirliği içinde bulunmazsa Alt Komitenin doğrudan elindeki raporu kamuoyuyla paylaşma hakkı vardır.  ✔
+    E) Alt Komite, İşkenceye Karşı Komite ile işbirliği hâlinde çalışır.
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id 52278812-9f7a-4fb8-9959-8e3b87134537
+    Ülkemizde İşkence ve Diğer Zalimane, Gayrıinsani veya Küçültücü Muamele veya Cezaya Karşı Birleşmiş Milletler Sözleşmesi’ne Ek İhtiyari Protokol Hükümleri çerçevesinde ulusal önleme mekanizması olarak görev yapan kurum aşağıdakilerden hangisidir?
+    A) Türkiye İnsan Hakları ve Eşitlik Kurumu  ✔
+    B) İl ve İlçe İnsan Hakları Kurulları
+    C) TBMM İnsan Hakları Komisyonu
+    D) Kişisel Verileri Koruma Kurumu
+    E) TBMM Kadın Erkek Fırsat Eşitliği Komisyonu
+
+## mshus-p2-03
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'de yer alıp İnsan Hakları Evrensel Beyannamesi'nde karşılığı bulunmayan kural aşağıdakilerden hangisidir?
+ADAY DOĞRU: Fiilden sonra yasada daha hafif bir ceza öngörülürse failin bu cezadan yararlanması
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id 0667b3b0-934d-4154-8895-7465e4adc2c2
+    I. Kanunilik ilkesi hem ceza hem de güvenlik tedbirleri için geçerlidir. II. İdarenin düzenleyici işlemleri ile ceza konulamamasına karşılık hangi fiilin suç oluşturacağına ilişkin, kanunun kapsam ve koşulları bakımından belirlediği çerçeve hükmün içeriği, idarenin genel ve düzenleyici işlemleri ile doldurulabilir. III. Kanunların suç ve ceza içeren hükümlerinin uygulanmasında kıyas yapılamaz. IV.
+    A) I ve II
+    B) I ve III  ✔
+    C) I ve IV
+    D) II ve III
+    E) III ve IV
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id a9648954-78ef-4a33-8d62-cce61db8a87f
+    İnsan haklarını evrensel bir değer olarak uluslararası ilişkiler ve hukuk alanına taşıyan ilk bağlayıcı uluslararası hukuk belgesi aşağıdakilerden hangisidir?
+    A) Fransız İnsan ve Yurttaş Hakları Bildirisi
+    B) İnsan Hakları Evrensel Beyannamesi
+    C) Birleşmiş Milletler Sözleşmesi  ✔
+    D) Avrupa Konseyi Sözleşmesi
+    E) ABD Anayasası
+  — skor 0.21 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bd476797-cc78-47f6-9576-160bcc93a044
+    Bütün insanlar hür, haysiyet ve haklar bakımından eşit doğarlar. Akıl ve vicdana sahiptirler ve birbirlerine karşı kardeşlik zihniyeti ile hareket etmelidirler. Bu ifade aşağıdaki uluslararası belgelerden hangisinin ilk maddesidir?
+    A) Gelişme Hakkına Dair Bildiri
+    B) İnsan Hakları Evrensel Beyannamesi  ✔
+    C) Devlete Sığınmaya İlişkin Beyanname
+    D) Birleşmiş Milletler Binyıl Zirvesi Bildirgesi
+    E) Kadınlara Karşı Şiddetin Tasfiye Edilmesine Dair Bildiri
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id 7624d8ad-7fe3-4d72-bdf0-90d051f92e3e
+    Başlangıçta bağlayıcı olmayan İnsan Hakları Evrensel Beyannamesine bağlayıcılık aşağıdakilerden hangisiyle kazandırılmıştır?
+    A) Uluslararası Adalet Divanının açılması
+    B) İkiz Sözleşmelerin kabul edilmesi  ✔
+    C) İnsan Hakları Mahkemesinin açılması
+    D) Avrupa Sözleşmesinin imzalanması
+    E) Uluslararası Ceza Mahkemesinin açılması
+
+## mshus-p2-04
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, ayrımcılığa, düşmanlığa ya da şiddete kışkırtma niteliğini alacak biçimde savunulması yasalarla yasaklanan nefret türlerinden biri aşağıdakilerden hangisidir?
+ADAY DOĞRU: Ulusal nefret
+  — skor 0.26 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.17 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 1b812edc-cb6c-49d7-bb87-36e2db965d38
+    Aşağıdakilerden hangisi, Türkiye’yi Lozan’da imzalanan Boğazlar Sözleşmesi’ni değiştirmeye yönelten uluslararası gelişmelerden biri değildir?
+    A) Mussolini’nin Türkiye’yi de içeren yayılmacı bir politika izlemesi
+    B) Sovyet Rusya’nın Boğazlar konusunda Türkiye’ye karşı düşmanca tavır alması  ✔
+    C) Milletler Cemiyetinin barışı korumada etkili olamayacağının anlaşılması
+    D) İtalya’nın Habeşistan’a saldırması
+    E) Almanya’nın yayılmacı bir politika izlemesi
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 05864e8c-de26-4672-9973-6685516c0fb7
+    I. Çok partili siyasi yaşam, II. Tüm yurttaşların haklarının güvence altına alınması, III. Seçim ve halk iradesinin temsil edilmesi Yukarıda verilenlerden hangilerinin ‘‘Cumhuriyetçilik’’ ilkesinin savunulduğu düşüncelerden biri olduğu söylenebilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) II ve III
+    E) I, II ve III  ✔

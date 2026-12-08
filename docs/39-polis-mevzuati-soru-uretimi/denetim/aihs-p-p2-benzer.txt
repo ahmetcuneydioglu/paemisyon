@@ -1,0 +1,40 @@
+# aihs-p-p2 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-p-p2-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne Ek 16 No.lu Protokol'e göre, Sözleşme ve protokollerinde tanımlanan hak ve özgürlüklerin yorumlanması veya uygulanmasıyla ilgili ilke sorunları üzerine Avrupa İnsan Hakları Mahkemesinden danışma görüşü isteyebilecek olan aşağıdakilerden hangisidir?
+ADAY DOĞRU: Tarafların bildirdiği en yüksek mahkemeler
+  — skor 0.34 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.31 | İnsan Hakları / İnsan Hakları | published | id 71d75220-a8f8-4355-acab-21fd919f2919
+    Avrupa Konseyi tarafından 4 Kasım 1950’de Roma’da imzalanan ve 3 Eylül 1953’te yürürlüğe giren insan hak ve özgürlüklerinin korunmasına ilişkin 59 madde ve ek protokollerden oluşan sözleşme aşağıdakilerden hangisidir?
+    A) Avrupa İnsan Hakları Sözleşmesi  ✔
+    B) İnsan Hakları Evrensel Bildirgesi
+    C) Medeni ve Siyasal Haklar Sözleşmesi
+    D) Ekonomik, Sosyal ve Kültürel Haklar Sözleşmesi
+    E) Kadınlara Karşı Her Türlü Ayrımcılığın Ortadan Kaldırılmasına İlişkin Sözleşmesi
+  — skor 0.29 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.26 | İnsan Hakları / İnsan Hakları | published | id b1ce21d9-d870-4328-bf80-119118d2f880
+    Bir Daire kararının verildiği tarihten itibaren - - - ay içinde ve istisnai durumlarda, dava taraflarından her biri davanın Büyük Daire’ye gönderilmesini isteyebilir. Avrupa İnsan Hakları Mahkemesi ile ilgili bu hükümde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+    A) Üç  ✔
+    B) Dört
+    C) Altı
+    D) Dokuz

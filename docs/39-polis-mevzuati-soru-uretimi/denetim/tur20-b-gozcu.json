@@ -1,0 +1,82 @@
+[
+ {
+  "id": "5199-p1-01",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: D = 28/A/2 lafzı (altı aydan dört yıla kadar hapis); 7527 ile değişen '13 üncü maddenin birinci, ikinci ve üçüncü fıkrası' ibaresi açıklamada güncel; AYM E.2024/151 28/A/2'yi oybirliğiyle reddetti. Çeldiricilerin hepsi metindeki gerçek aralık ve hiçbiri kasten öldürmeye bağlı değil: A 28/A/5 (dövüştürme; 'veya adli para' kısmı şıkta yok, sorun değil), B Ek 1/3, C 28/A/3–4, E 28/A/1. Kökte 13. madde/ötanazi anılmıyor (§6'ya uygun). Kalite: yeni suç tipi, kolluğun ihbarını en sık aldığı hüküm; ancak salt aralık ezberi, değer 3. Kestirme sayımı: alt sınır kipi 'altı ay' (B,C,D), üst sınır kipi 'iki yıl' (A,B) → kesişim B'ye gider; orta değer C; doğru D hiçbir sayısal kestirmede değil. Bankada 5199 ölçümü yok; benzerlik yalnız biçim (2911/6136 aralık soruları). Dil: temiz. Not: açıklamadaki 'kök ... esas alır' gibi üretici meta cümleleri biçimsel; ONAY + not."
+ },
+ {
+  "id": "5199-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: C = 28/A/7 (veteriner hekim → yarı oranında artırım). Kök tek hayvan ve tek fiil; 28/A/6 üst üste binmiyor. İşkence 28/A/4 (14/1-m) suçu; kedi ev hayvanı. 'Hayvan koruma gönüllüsü' (eski metin) kullanılmamış. Çeldiriciler: B iki kat 28/2 (kabahat; gerçek karıştırma çifti), D üç kat md 30 (tekrar, para cezası), E 28/A/3'ün yaptırım türü; A üçte bir 5199'da yok (doğrulandı: metinde 'üçte' geçmiyor), tek uydurma. Hiçbiri metne göre doğru değil. Kalite: suç–kabahat ölçü ayrımı (28/A/7 ↔ 28/2) iyi bir A açısı. Risk (kör çözücüye): bankada 'yarı oranında artırılır' sık doğru cevap (2911 tertip edenler, 6458 md 102, 5607); TCK alışkanlığıyla 'üçte bir / yarı' ikilisine daralma beklenir; b-güveni ≥ %40 çıkarsa kural işler. Dil: temiz."
+ },
+ {
+  "id": "5199-p1-03",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "hard",
+  "gerekce": "Mevzuat: B = 28/A/8 birinci-ikinci cümle (il/ilçe müdürlüğünün başvurusu, muhakeme şartı); AYM E.2021/97 K.2022/36 ret, hüküm yürürlükte. Kök suçüstünü açıkça dışlıyor (üçüncü cümle) ve hayvan sahipsiz (son cümledeki sahip şikâyeti yolu kapalı); sahipsiz kedi 3/f gereği 'evcil hayvan', 28/A/4 kapsamında. A, C, D metne göre yanlış; tek cevaplı. Kalite: hükmün en yüksek değerli açısı (D 're'sen' genel kural tuzağı). Kusur: şık takımında hayvanla ilgili tek RESMÎ makam B; A özel kişi, C valilik izni (fail sıradan kişi, zayıf), E veteriner raporu (zayıf). Kökteki 'suçüstü hâli yoktur' + 'bakımından doğrudur' kalıbı özel bir şart arandığını sezdiriyor; özel şart adayları içinde 'hayvan → Tarım' sezgisi B'yi salt sağduyuyla buldurabilir. Rötuş: zayıf E yerine, sahipsiz hayvanda gerçek ve güçlü bir yerel aktör (belediye: Ek 1/2, 17/3) konur; şık 28/A/8'e göre yanlıştır, partide başka sorunun cevabı değildir (p1-04 'belediye encümeni' çeldiricisiyle ayrı öbek). Anahtar değişmez; şık yapısı değiştiği için tek soruluk ek kör kontrol gerekir.",
+  "rotus": {
+   "siklar.E": "Soruşturma, belediyenin suç duyurusunda bulunmasına bağlıdır.",
+   "aciklama": "Bu suçlarda soruşturma özel bir şarta bağlanmıştır. 28/A maddesinin sekizinci fıkrasına göre, sahibi tarafından işlenenler de dahil olmak üzere maddedeki suçlar hakkında soruşturma yapılması, TARIM VE ORMAN BAKANLIĞININ İL VEYA İLÇE MÜDÜRLÜKLERİ tarafından CUMHURİYET BAŞSAVCILIĞINA YAZILI BAŞVURUDA bulunulmasına bağlıdır ve bu başvuru MUHAKEME ŞARTI niteliğindedir. İhbar kolluğa ya da savcılığa ulaşmış olsa bile başvuru yapılmadan soruşturma yürütülemez; suçlarda geçerli olan re'sen soruşturma kuralı burada işlemez. Kökte iki unsur bilinçli olarak verilmiştir. Birincisi SUÇÜSTÜ HÂLİNİN bulunmamasıdır: fıkranın üçüncü cümlesine göre suçüstü hâlinde soruşturma genel hükümlere göre yapılır, yani başvuru beklenmez. İkincisi hayvanın SAHİPSİZ olmasıdır: fıkranın son cümlesi, bazı suçların başka bir kişi tarafından sahipli hayvana karşı işlenmesi hâlinde hayvan sahibinin şikâyeti üzerine de soruşturma yapılacağını öngörür; bu yol sahipsiz hayvanda bulunmaz. Hayvan koruma derneklerine fıkrada şikâyet hakkı tanınmamıştır. Valilik izni memurların yargılanmasındaki izin sistemini çağrıştırır; hayvanlara karşı suçlarda böyle bir izin öngörülmemiştir. Belediyeler sahipsiz hayvanların kaydı ve bakımevine götürülmesiyle yükümlüdür; ancak fıkra soruşturmayı belediyenin suç duyurusuna bağlamaz, başvuru yetkisini yalnız Tarım ve Orman Bakanlığının il veya ilçe müdürlüklerine tanır."
+  }
+ },
+ {
+  "id": "5199-p1-04",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: E = 11/2 ikinci cümle ('Bakanlığın uygun görüşü alınarak il hayvanları koruma kurullarından izin alınmak suretiyle'). A Bakanlık yalnız uygun görüş verir, izin vermez: hüküm iki işlemi ayırıyor, tek doğru. B 'mahallin en büyük mülki amiri': il kurulu valinin başkanlığında toplanır (md 15/1), ama izin kurulun işlemidir; iç içe sayılmaz, analist önerisiyle uyumlu ('vali' yazılmamış). C, D metinde yok. Kalite: deve güreşi gibi gösterilerde kolluk izin denetimi; 28/A/5 saklı tutma bağı açıklamada doğru. Bankada ölçüm yok. Risk (kör çözücüye): doğru şık Kanunun adını yankılıyor ('hayvanları koruma'); 'kanun kendi kurduğu kurula yetki verir' sezgisi E'ye gidebilir; Bakanlık şıkkı ana rakip. b ≥ %40 ise kural işler. Parti arası not: B (mülki amir) 5199-p2-01'in doğru şıkkıydı; p2-01 RED olduğu için temas kalkıyor."
+ },
+ {
+  "id": "5199-p2-01",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "Mevzuat: C = 17/1 lafzı, tek doğru; 25 bağı açıklamada doğru. Kusur kestirmede: şıklarda Bakanlığın taşra temsilcisi olabilecek TEK merkezi idare makamı C; A ve B mahalli idare, D kolluk, E yargı. 'Bakanlık yetkisini ildeki temsilcisine devreder' hiyerarşi varsayılanı cevabı salt şıktan verir (22 Kas kural 5'in türü; bankada 2911 ve 5393 sorularında 'mahallin en büyük mülki amiri' sık doğru cevap). Asıl rakip olabilecek Tarım ve Orman il müdürlüğü analist §7 gereği yazılamıyor (iki okumalı + p1-03 sızıntısı); vali/kaymakam iç içe. Kestirmesiz bir takım kurulamıyor; ölçülen bilgi (devir, İPC mercii) de 3'te. Sınır kararı RED."
+ },
+ {
+  "id": "2920-p1-01",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: E = 102/1 ('kolluk görevlileri olaya elkoyuncaya kadar'); 102'de 2008 sonrası değişiklik yok. A CMK süresi (102'de yok), B 102/2 bildirim ödevi, C 102/1 tedbir şartı, D metinde yok: hepsi yanlış. Analistin yasakladığı 'inilen ilk havaalanı / uçuş sona erinceye' yazılmamış. Kusur (açıklama): 'Ceza muhakemesindeki gözaltı süresi bu yetkiye taşınamaz', 'gözaltı kurumunu kaptana devretmez; yalnız ... hava aracında tutulmasını sağlar' cümleleri metinde olmayan öğreti yorumudur (analist ⚑, şüpheli nokta 5); metne dayalı cümlelerle değiştirildi. Risk (kör çözücüye): salt sağduyu 'pilot kolluk gelene kadar tutar' doğru şıkka gidebilir; doğal rakip değerler ikinci doğru olduğu için yazılamıyor. 'Gözaltı' sözcüğü bilgili adayı A'ya çekiyor (ayırt edici), ama b ≥ %40 çıkarsa kural işler. Rötuş anahtarı ve şıkları değiştirmez.",
+  "rotus": {
+   "aciklama": "Kaptan pilotun cezai yetkileri 102 nci maddede düzenlenmiştir. Birinci fıkraya göre sorumlu kaptan pilot, hava aracında işlenen suç veya kabahatlerle ilgili delilleri toplamak ve saklamakla yükümlüdür; can ve mal güvenliğini tehdit eden veya gecikilmesinde zarar doğabilecek durumlarda gerekli tedbirleri almaya, KOLLUK GÖREVLİLERİ OLAYA EL KOYUNCAYA KADAR kişileri gözaltında tutmaya, kişilerin üzerini veya eşyasını aramaya, suçun işlenmesinde kullanılan veya kullanılmasına teşebbüs edilen ya da bulundurulması suç veya kabahat oluşturan eşyayı alıkoymaya bizzat veya emrindeki diğer mürettebatla birlikte yetkilidir. Madde tutmanın sınırını bir SÜRE olarak değil, kolluğun olaya EL KOYMASI olarak belirlemiştir; yirmi dört saat gibi bir azami süre 102 nci maddede yer almaz. Sık karıştırılan hüküm aynı maddenin ikinci fıkrasıdır: kaptan pilot durumu EN KISA ZAMANDA YETKİLİ MAKAMLARA intikal ettirmek, yurt dışında ise Türk konsolosluğuna bildirmek veya bildirilmesini sağlamak ve her iki hâlde AYRINTILI RAPOR vermekle yükümlüdür. Bu bildirim bir ödevdir; madde tutma yetkisini bildirimin yapılmasına bağlı olarak sona erdirmez. Can ve mal güvenliğini tehdit eden durum ise tedbir alma yetkisinin şartıdır, tutmanın bitiş anı değildir. Cumhuriyet savcısının talimatı da maddede bu yetkinin sınırı olarak gösterilmemiştir."
+  }
+ },
+ {
+  "id": "2920-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "hard",
+  "gerekce": "Mevzuat: C = 40, 7519 ek fıkra 3 ('havaalanı mülki idare amirinin yazılı emrine istinaden genel kolluk gözetiminde'), yürürlükte; A ve E'nin 'genel ve özel kolluk' değeri bir sonraki fıkradaki (şüpheli bagaj) gerçek değer; B, D 2559/CMK alışkanlığı. Tek doğru. 7519'a açılmış iptal davası doğrulanamadı (analist). Izgara: 1. konum mülki(A,C)/savcı(D,E)/hâkim(B); 2. konum genel(B,C)/genel ve özel(A,E)/adli(D). {mülki,savcı}×{genel,g+ö} alt ızgarasında 3 hücre dolu (A,C,E), boş hücre (savcı, genel) — 2×2+1 değil. Kesişim puanları A=C=E=2, B=D=1: tekil kesişim yok; L-köşesi A'ya (yanlış) gider. Sağduyu 'idari arama → mülki amir' A/C'ye daraltır, oradan yazı tura. Bankada: 2559 'polisin korunan tesislere girişte emirsiz arama' ve Önleme Aramaları Yön. stadyum sorusu (mülki amir) farklı ölçüm; mükerrer değil. 5188 md 7 genel giriş araması yetkisi kökteki '2920 sayılı Kanun'a göre' kaydıyla çatışmıyor. Dil: temiz; şık uzunlukları dengeli."
+ },
+ {
+  "id": "2920-p1-03",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: B = 9/3 ('derhal varsa havaalanı yöneticisine, yoksa en yakın mülki amire veya zabıta yetkilisine'); vakada yönetici var, tek doğru. C aynı fıkranın gerçek değeri (yalnız yönetici yoksa); A, D, E fıkrada muhatap değil. Eski adlar (9/2 'Gümrük ve Tekel', 'Ulaştırma Bakanlığı') kullanılmamış. Kök üç aktörü (yönetici, ATC, kolluk) birlikte veriyor: koşul B, C ve D'yi birlikte destekliyor, kökün cevabı kilitlemesi yok (21 Kas kuralı). Sağduyu pilot→ATC (D) ve uluslararası iniş→gümrük (E) yanlışa gidiyor; kolluk varsayılanı C'ye gidiyor: lehte. Değer 3: kolluğa dönük yarı çeldiricide; ölçülen 'varsa/yoksa' sırası sınavlık ama polis bağı orta. Dil: temiz."
+ },
+ {
+  "id": "2920-p1-04",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: A = 93/1-d → 141/2 (iki aydan iki yıla); 141/1'in (b,c,e,g) kademesi B olarak çeldirici; C metinde yok (tek uydurma); D 143 son fıkra (SHGM Genel Müdürü); E md 47/144 mülki idare amiri İPC. Açıklamadaki 141 bent dağılımı ve 47'deki mülki amir İPC'si metinle doğrulandı. md 94 (7590, 2026) soruya hiçbir yerde girmiyor: 141/1'in 94'e yollaması yalnız B kademesini ilgilendirir, doğru şık 141/2. İzin istisnasını veren eski 'Ulaştırma Bakanlığı' anılmamış. Bankadaki İHA sorusunun cevabı (mülki amir) burada yanlış şık; çatışma yok (o soru İHA uçuşu). Kestirme: 'fotoğraf hafif → en hafif hapis ya da İPC' sezgisi A ile D/E arasında bölünür; 'yasak bölge = güvenlik' sezgisi B'ye. Dil: temiz."
+ },
+ {
+  "id": "2920-p1-05",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "Mevzuat: B = 144/2 üçüncü cümle ('en geç üç gün içinde'); 'aynı gün' satıcı yükümlülüğü (aynı fıkra, güçlü gerçek çeldirici). AYM 2023 iptali (E.2023/83, K.2023/74, 4/5/2023) 144'ün eski dördüncü fıkrasını (SHGM düzenlemelerine aykırılık İPC'si) kapsıyordu; o fıkra 7519 ile mülga; kayıt fıkrası (KHK 674 kökenli) etkilenmedi, resmî metinde şerhsiz duruyor. Kökte gram eşiği, TL ve İPC mercii yok (§6 uygun). Kusur (açıklama): 'on beş gün ... sicil değişikliğinin işletilmesi' 2920'de YOK (metinde 'on beş gün' hiç geçmiyor; ondört gün yük ihbarı). Yedi gün (bagaj hasarı ihbarı, md 128) ve otuz gün (Ek 1 tebligat/ilan) doğru. Uydurma kısım düzeltildi. Değer 3: salt süre, ama aynı cümlede gerçek karıştırma çifti var ve kayıtlar kollukla paylaşılıyor. Rötuş anahtarı ve şıkları değiştirmez.",
+  "rotus": {
+   "aciklama": "İnsansız hava aracı kaydında 144 üncü maddenin ikinci fıkrası iki ayrı süre öngörür. İnsansız hava aracı satan şirketlerin sorumlu işleticileri ve yöneticileri, ilgili araçlara ilişkin bilgileri AYNI GÜN İÇİNDE Sivil Havacılık Genel Müdürlüğünün kayıt sistemine kaydetmekle yükümlüdür. Aracı YURT DIŞINDAN BİREYSEL OLARAK GETİREN ya da YURT İÇİNDE DEVRALAN kişi ise aracı EN GEÇ ÜÇ GÜN İÇİNDE sisteme kaydettirmelidir; kaydettirmeyen hakkında idari para cezası öngörülmüştür. En güçlü tuzak 'aynı gün' süresidir: bu süre satıcı şirketin yükümlülüğüdür. Fıkra, kayıtların suç işlenmesinin önlenmesi ve suç soruşturmalarında kullanılmak üzere KOLLUK BİRİMLERİYLE PAYLAŞILACAĞINI da hükme bağlar. Yedi ve otuz günlük süreler Kanunun başka hükümlerinde (yolcu bagajındaki hasarın taşıyana ihbarı, havaalanında bekleyen hava aracının malikine yapılan tebligat veya ilan) geçer; on beş günlük bir süre ise insansız hava aracı kaydı için öngörülmemiştir."
+  }
+ }
+]

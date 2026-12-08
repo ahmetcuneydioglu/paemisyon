@@ -1,0 +1,80 @@
+[
+ {
+  "id": "bm-andlasmasi-p1-01",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 5 iki cümlesi 1945 metni ve un.org metninde aynı; D lafza uygun (askıya alma: GK tavsiyesi + GA; iade: GK). [İH]/[UF] hüküm, sayı, devlet adı, 'süreli/süresiz' yok. Banka: 4/2 kabul ([332], [465]) ve Genel Sekreter atama (98c1db33) kalıbını ölçüyor; md 5 ölçülmemiş, cevap alışverişi yok. Kalite sorunu ızgara: ilk yarı T=3/K=2, ikinci yarı T=2/K=2/G=1; ızgara merkezi A ile D, 'iki yarısı farklı' şıklar B-C-D; kesişim tek başına D'yi veriyor. C'yi (K, G) yapınca ızgara merkezi B-E'ye, kesişim B'ye kayar; A'daki simetrik tuzak korunur. Ayrıca kök md 5'in şartını eksik veriyor: işlemi yapan Güvenlik Konseyidir (lafza sadakat; bu ek çeldiricileri güçlendirir, anahtarı ele vermez). Şık yapısı değiştiği için ek kör kontrol gerekir.",
+  "rotus": {
+   "kok": "Birleşmiş Milletler Andlaşması'na göre, hakkında Güvenlik Konseyince önleyici veya zorlayıcı bir işleme girişilmiş olan bir üye devletin üyelikten doğan hak ve ayrıcalıkları kullanmasının askıya alınması ile bu hak ve ayrıcalıkların yeniden kullanılmasına izin verilmesi sırasıyla nasıl olur?",
+   "siklar.C": "Güvenlik Konseyi kararıyla – Genel Kurul kararıyla",
+   "aciklama": "5 inci madde iki cümleden oluşur ve iki işlemi farklı mercilere bağlar. Birinci cümleye göre, hakkında Güvenlik Konseyince önleyici veya zorlayıcı bir işleme girişilen üye, Güvenlik Konseyinin TAVSİYESİ üzerine GENEL KURULCA üyelikten doğan hak ve ayrıcalıkları kullanmaktan alıkonulabilir. İkinci cümleye göre ise bu hak ve ayrıcalıkların yeniden kullanılmasına GÜVENLİK KONSEYİ TEK BAŞINA izin verebilir; iade için Genel Kurul kararı aranmaz. Doğru cevap D'dir. Tuzak, iki işlemin aynı usule bağlı olduğunu sanmaktır (A): askıya alma, Andlaşma'nın üyelikle ilgili başka işlemlerinde de görülen 'Konsey tavsiyesi + Genel Kurul kararı' kalıbına uyar, ama iade bu kalıbın dışında bırakılmıştır. B, C ve E, askıya almayı Güvenlik Konseyinin tek başına yapabildiğini varsayar; oysa Konsey bu aşamada yalnız tavsiye eder, kararı Genel Kurul verir. C ayrıca iadeyi Genel Kurula bırakarak iki organın rolünü tersine çevirir. Askıya alma üyeliği sona erdirmez: devlet Teşkilatın üyesi olmaya devam eder, yalnız üyelikten doğan hak ve ayrıcalıkları kullanamaz. (Resmî çeviride Güvenlik Konseyi için 'Güvenlik Meclisi' denir.)"
+  }
+ },
+ {
+  "id": "bm-andlasmasi-p1-02",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 96/1-2 değişmedi (un.org aynı); C lafza uygun, A (devletler), B (GK için yetkilendirme), D (uzman kuruluşu GK yetkilendirir), E (Genel Sekreter) metne göre yanlış; bugünkü uygulamada da Genel Sekreter ve devletler istişari görüş isteyemez. Banka boş ('istişari' yalnız AİHM md 47 sorusunda, [65]; ayrı belge). [İH]/[UF]/çeviri kusuru yok. Dil kusuru: yalnız C kökteki 'Uluslararası Adalet Divanından istişari görüş' ifadesini aynen yineliyor, öbür dört şık 'Divandan' diyor (kök yankısı). C ayrıca tek koşulsuz/en geniş önerme ('herhangi bir'); bu ölçülen değerin kendisi olduğu için kalır, kör çözücüye bırakılır.",
+  "rotus": {
+   "siklar.C": "Genel Kurul, herhangi bir hukuki mesele hakkında Divandan istişari görüş isteyebilir."
+  }
+ },
+ {
+  "id": "bm-andlasmasi-p1-03",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 35/2 1945 metni ve un.org metninde aynı ('accepts in advance ... the obligations of pacific settlement'); B lafza uygun. A (GK kararlarına uyma taahhüdü; md 25'in üyelere yükümlülüğü, şart değil), C (93/2 Divan Statüsü şartı), D (üye aracılığı), E (karşı taraf rızası) metne göre yanlış. Kök GK'yı anıyor; 35/2 GA'yı da kapsar ama kök yalnız GK'yı sorduğu için tek okumalı. Banka boş (benzer en yüksek skor 0.17, ilgisiz). [İH]/[UF]/çeviri kusuru yok. Risk: A, B, E üçü 'önceden' yapısında; B'deki 'barışçı çözüm' BM kimliğiyle örtüşüyor (sağduyu payı orta). Kör çözücüye bırakıldı."
+ },
+ {
+  "id": "bm-andlasmasi-p1-04",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat doğru: md 102/2 değişmedi; E lafza uygun, D'deki Divan istisnası md 7/92 karşısında yanlış. Ama sınav değeri 3'ün altında: antlaşma tescili İnsan Hakları dersine ve kolluğa bağsız, 21-ek tuzak 5'teki imza/onay/yürürlük ailesine (antlaşma işlemleri) yakın; analist de 'O, sınırda' dedi. Ayrıca şık takımı 3 geçerlilik + 2 'ileri sürme' olarak bölünüyor: D/E ikizi kestirme veriyor ve D'nin 'Divan önünde evet, öbür organlarda hayır' ayrımı yapay; ikizden mutlak ve sade olan E kalıyor. Sınır kararı RED."
+ },
+ {
+  "id": "bm-andlasmasi-p2-01",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 2/7 1945 metni ve un.org metninde aynı; tek açık istisna VII. bölüm zorlama tedbirleri, A doğru. D fıkranın ikinci yasağı (istisna değil), B (33/2), C (14), E (99) zorlayıcı olmayan yetkiler; kök 'Andlaşma'da açıkça öngörülen' diye kilitli, öğreti tartışmasına (VI. bölüm tavsiyeleri müdahale mi) kapı açmıyor. 'İnsan hakları iç işi mi' önermesi yok (§6/9). Banka boş ('iç işler/millî yetki' grep boş). [İH]/[UF] yok: A'daki 'barışın tehdit edildiğini tespit' md 39'un bir hâli, değişmemiş hüküm. Kökte 'zorlama' sözcüğü yok. A en uzun şık değil. Risk: A takımdaki tek zorlayıcı işlem; kör çözücüye bırakıldı."
+ },
+ {
+  "id": "bm-andlasmasi-p2-02",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "Mevzuat doğru (md 41/42 değişmedi; A, B, C, E 41'de sayılı; abluka 42'de; silah ambargosu yok). Ama yapısal sağduyu kestirmesi: kök 'silahlı kuvvet kullanılmasını gerektirmeyen tedbirler'i soruyor ve abluka genel dilde askerî/silahlı bir işlemdir; madde bilgisi olmadan tek farklı kategori olarak seçilir (salt şık güveni yüksek, tur 20 kuralı: b.sik=anahtar ve güven>=40 RED). 42'deki öbür öğeler (hava/deniz/kara kuvvetleriyle gösteri, harekât) de aynı ölçüde silahlı olduğundan dar rötuşla kurtarılamaz; anahtarı 41 dışı silahsız bir tedbire taşımak da ancak 'silah ambargosu' ile olur ki §6/10 yasak. Üretici de 'kolay' diye işaretledi. §6 'sağduyuyla çözülen hüküm'."
+ },
+ {
+  "id": "bm-andlasmasi-p2-03",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 51 1945 metni ve un.org metninde aynı; B lafza uygun ('alıncaya kadar'). A (önceden izin) ve E (GA tespiti) metinde yok; C bildirimin hem zamanını (derhal) hem muhatabını (GK) değiştiriyor; D 'münferit veya müşterek' lafzına aykırı. Öğreti (önleyici meşru müdafaa, devlet dışı aktör) şıkta yok. Banka boş ('meşru müdafaa' grep boş). En uzun şık D (yanlış). p2-04 ile çapraz eleme: p2-04 A, 51'in bildirim düzenini çeldirici olarak taşıyor ve buradaki C'nin bozuk bir bildirim olduğunu sezdirebilir; ama B'yi vermiyor, A/D/E kalıyor. p2-03 A ('önceden izin') p2-04'ün doğru kuralıdır; tek başına bilgi aktarmıyor (hangi rejimin hangi hükme ait olduğunu söylemiyor). Çapraz eleme zayıf; aynı denemede birlikte çıkmamaları önerilir."
+ },
+ {
+  "id": "bm-andlasmasi-p2-04",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 53/1'in ilk iki cümlesi 1945 metni ve un.org metninde aynı ('without the authorization of the Security Council'); C doğru. 'Düşman devlet' istisnası [UF] ne şıkta ne açıklamada; kökteki eylem düşman devlete yöneltilmiş değil, C genel kural olarak iki metne göre de doğru. A (51/54 bildirim-haberdar etme düzeni), B (52/2 sırasının tersi), D, E metinde yok. Varsayılan merci kırılmış: GK A, B, C'de üç ayrı rolle (bildirim/önce görüşme/izin) geçiyor. Banka boş ('bölgesel' yalnız ilgisiz AK/azınlık dilleri sorularında). Açıklamadaki 'bölge teşkili' parantezi kurala uygun. p2-03 ile çapraz eleme: yukarıdaki not; karar değiştirmez."
+ },
+ {
+  "id": "ak-statusu-p1-01",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 8 1949 metni ve ETS 001 konsolide kopyası (lagen/coe) aynı; C lafza uygun (çekilmeye davet; uyulmazsa Komitenin belirleyeceği tarihten itibaren üyeliğin sona erdiğine karar). A (AİHM tespiti), B (çıkarma yok; md 9 ile karıştırma), D (kendiliğinden sona erme), E (Meclis karar verir) hem 1949 metnine hem bugüne göre yanlış. E 1951 statü niteliğindeki karara (Meclise danışma) dokunmuyor: 'karar verir' önermesi danışma kuralı altında da yanlış (§6/6 ihlali yok). Askıya alma mercii sorulmuyor (§6/7). D'deki 'üç ay' md 7'den (değişmemiş, izinli sayı) ve yanlış şıkta. Kökte md 3 içeriği yazılı, md 3 sorusu partide yok, sızıntı yok. Banka boş. Risk: C 'basamaklı orta yol' (B ve D iki uç); kör çözücüye bırakıldı."
+ },
+ {
+  "id": "ak-statusu-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat: md 4 1949 metni ve ETS 001 konsolide kopyasında aynı ('shall become a member on the deposit ... with the Secretary General of an instrument of accession'); E doğru. A, B, D Statü'de yok; C bugünkü siyasi teamüle (AİHS'i imza taahhüdü) de rağmen Statü'ye ve uygulamaya göre yanlış (üyelik onaydan önce kazanılır). Açıklamadaki 20/c 'üçte iki' değişmemiş ve izinli; 1951 'Meclise danışma' kararı ne şıkta ne açıklamada önerme olarak geçmiyor (§6/6 temiz). BM 4/2 'tavsiye + karar' kalıbı şıkta yok (§6/14 temiz). Banka boş (AK üyelik usulü ölçülmemiş). Risk: D/E ikizi ve 'belgenin tevdii' genel antlaşma hukuku sezgisi; sınav değeri sınırda ama BM üyeliğe kabul sorularının bankada sorulduğu göz önüne alınınca 3. Kör çözücüye bırakıldı."
+ }
+]

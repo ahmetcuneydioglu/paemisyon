@@ -1,0 +1,70 @@
+[
+ {
+  "id": "bm-andlasmasi-p1-01",
+  "articleNo": "5",
+  "kok": "Birleşmiş Milletler Andlaşması'na göre, hakkında Güvenlik Konseyince önleyici veya zorlayıcı bir işleme girişilmiş olan bir üye devletin üyelikten doğan hak ve ayrıcalıkları kullanmasının askıya alınması ile bu hak ve ayrıcalıkların yeniden kullanılmasına izin verilmesi sırasıyla nasıl olur?",
+  "siklar": {
+   "A": "Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla – Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla",
+   "B": "Güvenlik Konseyi kararıyla – Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla",
+   "C": "Güvenlik Konseyi kararıyla – Genel Kurul kararıyla",
+   "D": "Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla – Güvenlik Konseyi kararıyla",
+   "E": "Güvenlik Konseyi kararıyla – Güvenlik Konseyi kararıyla"
+  },
+  "dogru": "D",
+  "aciklama": "5 inci madde iki cümleden oluşur ve iki işlemi farklı mercilere bağlar. Birinci cümleye göre, hakkında Güvenlik Konseyince önleyici veya zorlayıcı bir işleme girişilen üye, Güvenlik Konseyinin TAVSİYESİ üzerine GENEL KURULCA üyelikten doğan hak ve ayrıcalıkları kullanmaktan alıkonulabilir. İkinci cümleye göre ise bu hak ve ayrıcalıkların yeniden kullanılmasına GÜVENLİK KONSEYİ TEK BAŞINA izin verebilir; iade için Genel Kurul kararı aranmaz. Doğru cevap D'dir. Tuzak, iki işlemin aynı usule bağlı olduğunu sanmaktır (A): askıya alma, Andlaşma'nın üyelikle ilgili başka işlemlerinde de görülen 'Konsey tavsiyesi + Genel Kurul kararı' kalıbına uyar, ama iade bu kalıbın dışında bırakılmıştır. B, C ve E, askıya almayı Güvenlik Konseyinin tek başına yapabildiğini varsayar; oysa Konsey bu aşamada yalnız tavsiye eder, kararı Genel Kurul verir. C ayrıca iadeyi Genel Kurula bırakarak iki organın rolünü tersine çevirir. Askıya alma üyeliği sona erdirmez: devlet Teşkilatın üyesi olmaya devam eder, yalnız üyelikten doğan hak ve ayrıcalıkları kullanamaz. (Resmî çeviride Güvenlik Konseyi için 'Güvenlik Meclisi' denir.)",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 5",
+  "zorluk": "medium",
+  "tur": "ayrinti"
+ },
+ {
+  "id": "bm-andlasmasi-p1-02",
+  "articleNo": "96",
+  "kok": "Birleşmiş Milletler Andlaşması'na göre, Uluslararası Adalet Divanından istişari görüş istenmesine ilişkin aşağıdakilerden hangisi doğrudur?",
+  "siklar": {
+   "A": "Üye devletler, taraf oldukları bir uyuşmazlıktaki hukuki bir mesele hakkında Divandan istişari görüş isteyebilir.",
+   "B": "Güvenlik Konseyi, Divandan istişari görüşü ancak Genel Kurulun yetkilendirmesi üzerine isteyebilir.",
+   "C": "Genel Kurul, herhangi bir hukuki mesele hakkında Divandan istişari görüş isteyebilir.",
+   "D": "Uzman kuruluşlar, Güvenlik Konseyince yetkilendirilirlerse faaliyet alanlarındaki hukuki meseleler için istişari görüş isteyebilir.",
+   "E": "Genel Sekreter, barışı tehlikeye düşürebilecek hukuki bir mesele hakkında Divandan istişari görüş isteyebilir."
+  },
+  "dogru": "C",
+  "aciklama": "96 ncı maddenin birinci fıkrasına göre Genel Kurul veya Güvenlik Konseyi, Uluslararası Adalet Divanından HERHANGİ BİR hukuki mesele hakkında istişari görüş isteyebilir. Bu iki organın yetkisi doğrudan Andlaşma'dan doğar. Doğru cevap C'dir. B yanlıştır: Güvenlik Konseyi de birinci fıkrada sayılmıştır, yetkilendirmeye ihtiyaç duymaz. Yetkilendirme kuralı ikinci fıkradadır ve yalnız Teşkilatın DİĞER organları ile uzman kuruluşlar içindir: bunlar Genel Kurulca yetkilendirilmeleri hâlinde ve yalnız faaliyet alanlarında karşılaştıkları hukuki meseleler hakkında görüş isteyebilir. D bu kuralı kurar ama yetkiyi veren organı değiştirir; yetkilendirme Genel Kurula aittir. A en sık yapılan hatadır: 96 ncı madde istişari görüş isteyebilecekler arasında devletleri saymaz. E, Genel Sekreterin barışı tehlikeye düşürebilecek konularda Güvenlik Konseyinin dikkatini çekme yetkisini istişari görüş yetkisiyle karıştırır.",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 96/1-2 (karş. md 99)",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ },
+ {
+  "id": "bm-andlasmasi-p1-03",
+  "articleNo": "35",
+  "kok": "Birleşmiş Milletler üyesi olmayan bir devlet, taraf olduğu bir uyuşmazlık üzerine Güvenlik Konseyinin dikkatini çekmek istemektedir.\nBirleşmiş Milletler Andlaşması'na göre bu devletin bunu yapabilmesi için aranan şart aşağıdakilerden hangisidir?",
+  "siklar": {
+   "A": "Uyuşmazlık hakkında Güvenlik Konseyinin vereceği kararlara uymayı önceden taahhüt etmesi",
+   "B": "Uyuşmazlık için Andlaşma'daki barışçı çözüm yükümlülüklerini önceden kabul etmesi",
+   "C": "Uluslararası Adalet Divanı Statüsüne taraf olma şartlarını yerine getirmiş bulunması",
+   "D": "Başvurusunun bir üye devlet aracılığıyla Güvenlik Konseyine iletilmiş olması",
+   "E": "Uyuşmazlığın öbür tarafının bu başvuruya önceden rıza göstermiş olması"
+  },
+  "dogru": "B",
+  "aciklama": "35 inci madde Güvenlik Konseyinin ya da Genel Kurulun dikkatini çekme imkânını üyeler ve üye olmayanlar için ayrı düzenler. Birinci fıkraya göre her üye devlet, 34 üncü maddede anılan nitelikteki bir uyuşmazlık veya durum üzerine bu organların dikkatini doğrudan çekebilir. İkinci fıkra üye OLMAYAN devlete aynı imkânı yalnız taraf olduğu uyuşmazlık için ve bir şartla tanır: o uyuşmazlık bakımından Andlaşma'da öngörülen BARIŞÇI ÇÖZÜM YÜKÜMLÜLÜKLERİNİ ÖNCEDEN KABUL etmesi. Doğru cevap B'dir. A en güçlü çeldiricidir: üyelerin Güvenlik Konseyi kararlarını kabul ve uygulama yükümlülüğü Andlaşma'nın başka bir hükmünde düzenlenmiştir, ama üye olmayan devletin dikkat çekebilmesi için aranan şart bu değildir. C, üye olmayan devletlerin Divan Statüsüne taraf olabilmesinin ayrı bir usule bağlanmasından gelir; o, Divana erişimin şartıdır, Konseyin dikkatini çekmenin değil. D ve E Andlaşma'da yer almayan aracılık ve rıza şartlarıdır.",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 35/2 (karş. md 35/1, 93/2)",
+  "zorluk": "medium",
+  "tur": "vaka"
+ },
+ {
+  "id": "bm-andlasmasi-p1-04",
+  "articleNo": "102",
+  "kok": "Bir üye devletin Birleşmiş Milletler Andlaşması'nın yürürlüğe girmesinden sonra yaptığı uluslararası bir antlaşma Sekretaryada tescil edilmemiştir.\nBirleşmiş Milletler Andlaşması'na göre bu durumun sonucu aşağıdakilerden hangisidir?",
+  "siklar": {
+   "A": "Antlaşma tescil edilmediği için kendiliğinden hükümsüz hâle gelir.",
+   "B": "Antlaşma Sekretaryada tescil edilinceye kadar yürürlüğe girmez.",
+   "C": "Antlaşma, tescil yükümlülüğünü yerine getirmeyen taraf bakımından bağlayıcılığını yitirir.",
+   "D": "Taraflar antlaşmayı Uluslararası Adalet Divanı önünde ileri sürebilir, öteki organlar önünde süremez.",
+   "E": "Taraflardan hiçbiri antlaşmayı Birleşmiş Milletlerin bir organı önünde ileri süremez."
+  },
+  "dogru": "E",
+  "aciklama": "102 nci maddenin birinci fıkrası, Andlaşma'nın yürürlüğe girmesinden sonra bir üyenin yaptığı her uluslararası antlaşma veya anlaşmanın mümkün olan en kısa sürede Sekretaryada tescil edilmesini ve Sekretaryaca yayımlanmasını öngörür. İkinci fıkra bu yükümlülüğün yaptırımını belirler: tescil edilmemiş antlaşmanın taraflarından HİÇBİRİ onu Teşkilatın bir ORGANI önünde ileri süremez. Doğru cevap E'dir. Yaptırım antlaşmanın geçerliliğine ya da yürürlüğüne dokunmaz; Andlaşma tescili bir geçerlilik veya yürürlük şartı yapmaz, yalnız antlaşmanın Birleşmiş Milletler organları önünde dayanak olarak kullanılmasını engeller. A ve B bu ayrımı kaçırır; 'tescil edilmeyen işlem hükümsüzdür' sezgisi iç hukuktaki şekil şartlarından gelir. C yaptırımı tescili ihmal eden tarafa sınırlar; oysa hüküm antlaşmanın taraflarından hiçbirine bu imkânı tanımaz. D, Divanı Teşkilatın dışında bir yargı yeri sanmaktan doğar: Uluslararası Adalet Divanı Birleşmiş Milletlerin başlıca yargı organıdır, yani yasak onun önünde de geçerlidir. (Resmî çeviride Sekretarya için 'Sekreterlik', organ için 'uzuv' denir.)",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 102/2 (karş. md 102/1, 92)",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ }
+]

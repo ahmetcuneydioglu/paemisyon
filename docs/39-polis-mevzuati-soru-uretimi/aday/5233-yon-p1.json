@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5233-yon-p1-01",
+    "articleNo": "10",
+    "kok": "Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre, zarar tespit komisyonu aşağıdaki kamu görevlilerinden hangisini bilirkişi olarak görevlendiremez?",
+    "siklar": {
+      "A": "İl özel idaresinde görevli bir inşaat mühendisi",
+      "B": "Emniyet teşkilatına ait bir kriminal laboratuvarda görevli uzman",
+      "C": "Bir devlet hastanesinde görevli uzman hekim",
+      "D": "Belediye itfaiye müdürlüğünde görevli bir itfaiye amiri",
+      "E": "İl tarım ve orman müdürlüğünde görevli bir ziraat mühendisi"
+    },
+    "dogru": "B",
+    "aciklama": "Yönetmeliğin 10 uncu maddesinin birinci fıkrasına göre komisyon, ilgili kamu kurum ve kuruluşlarından başvuru konusuyla ilgili her türlü bilgi, belge ve yardım isteyebileceği gibi, ADLİ VE ASKERİ TEŞKİLAT İLE KOLLUK KUVVETLERİ DIŞINDA KALAN diğer kamu kurum ve kuruluşlarında çalışanları bilirkişi olarak görevlendirebilir. Emniyet teşkilatı bir kolluk kuvvetidir; bu teşkilatın kriminal laboratuvarında çalışan uzman, ceza muhakemesinde sıkça bilirkişilik yapsa da zarar tespit komisyonunca bilirkişi olarak görevlendirilemez. Tuzak tam buradadır: aday bilirkişiliği uzmanlıkla eşleştirir ve en 'bilirkişi gibi' görünen kriminal uzmanını eler. Oysa Yönetmeliğin ölçütü uzmanlık değil, çalışılan teşkilattır. İl özel idaresi, devlet hastanesi, belediye ve il tarım ve orman müdürlüğü bu dışlamaya girmeyen kamu kurum ve kuruluşlarıdır; itfaiye de bir kolluk kuvveti değildir. Bilirkişi olamayanlara ilişkin ikinci bir yasak daha vardır: komisyon üyeleri de bilirkişi olarak görevlendirilemez. Komisyon, bunların dışında gerekli gördüğü uzmanları çalıştırabilir veya onlardan görüş alabilir; görevlendirilen kamu görevlileri de komisyonun verdiği görevleri öncelikle yerine getirir.",
+    "dayanak": "5233 Yön. md 10/1 (karş. md 10/3; 5233 sayılı Kanun md 6)",
+    "zorluk": "hard",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5233-yon-p1-02",
+    "articleNo": "8",
+    "kok": "Terör eylemi nedeniyle konutu hasar gören bir kişi, zarar başvurusunu ikamet ettiği ilçenin kaymakamlığına yapmıştır. Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre komisyonun bu başvuruya ilişkin çalışmalarını tamamlaması için öngörülen süre hangi tarihten itibaren işlemeye başlar?",
+    "siklar": {
+      "A": "Başvurunun kaymakamlığa yapıldığı tarihten",
+      "B": "Zarar konusu olayın öğrenildiği tarihten",
+      "C": "Başvurunun ilgili valiliğe ulaştığı tarihten",
+      "D": "Zarar konusu olayın meydana geldiği tarihten",
+      "E": "Başvurunun komisyon gündemine alındığı tarihten"
+    },
+    "dogru": "C",
+    "aciklama": "Komisyonun çalışma süresinin başlangıcı 8 inci maddenin dördüncü fıkrasında iki duruma göre belirlenir: başvuru ilgili valiliğe yapılmışsa süre BAŞVURU TARİHİNDEN, BAŞKA MERCİLERE yapılan başvurularda ise BAŞVURUNUN İLGİLİ VALİLİĞE ULAŞMASINDAN itibaren işler. İkinci fıkraya göre ilgili valilik dışındaki valiliklere, kaymakamlıklara, Türkiye Cumhuriyeti dış temsilciliklerine, diğer bakanlıklar ile kamu kurum ve kuruluşlarına yapılan başvurular ilgili valiliğe gönderilir; kaymakamlığa yapılan başvuru bu kapsamdadır. Tuzak genel kuralı (A) bu duruma uygulamaktır: kaymakamlığa yapılan başvuru geçerli bir başvurudur ve ilgili valiliğe gönderilir, ama komisyonun çalışma süresi başvurunun valiliğe ulaşmasıyla başlar. Olayın öğrenildiği ve meydana geldiği tarihler (B, D) birinci fıkradaki BAŞVURU süresinin başlangıçlarıdır; komisyonun çalışma süresiyle ilgileri yoktur. Gündeme alınma tarihi (E) metinde bir başlangıç olarak öngörülmemiştir.",
+    "dayanak": "5233 Yön. md 8/4 birinci cümle (karş. md 8/1, 8/2, md 9)",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5233-yon-p1-03",
+    "articleNo": "11",
+    "kok": "Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre, zarar tespit komisyonunca yapılan keşifte başvuru sahibi ve varsa şahitleri dışında aşağıdakilerden hangilerinin hazır bulunması temin edilir?",
+    "siklar": {
+      "A": "O yer ihtiyar heyetinden veya komşulardan iki kişinin",
+      "B": "Bölgede görevli bir kolluk görevlisinin",
+      "C": "Muhtar ile ihtiyar heyetinden bir üyenin",
+      "D": "Muhtar veya o yer mahallinden iki kişinin",
+      "E": "Zarar görenin komşularından bir kişi ile bir kolluk görevlisinin"
+    },
+    "dogru": "D",
+    "aciklama": "Keşif usulünü 11 inci madde düzenler: komisyon gerek görmesi hâlinde keşif yapabilir; keşif yeri, günü ve saati komisyon başkanınca komisyon üyeleri ve/veya bilirkişi ile başvuru sahibine ya da yetkili temsilcisine yazılı olarak bildirilir. Keşifte başvuru sahibinin kendisi, veli veya vasisi ya da yetkili temsilcisi ve varsa şahitleri hazır bulunur; ayrıca MUHTAR VEYA O YER MAHALLİNDEN İKİ KİŞİNİN de keşifte hazır bulunması temin edilir. Keşifte zararın nev'i, miktarı, zarar görenin kendi ihmal, kusur ve kastının bulunup bulunmadığı gibi hususlar tutanağa bağlanır ve tutanak hazır bulunanlarca imza altına alınır. En güçlü çeldirici A'dır ve kolluk görevlisinin en iyi bildiği hükümden gelir: Ceza Muhakemesi Kanununa göre Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur. Zarar tespitindeki keşif bir arama değildir ve Yönetmelik muhtarı ya da mahalleden iki kişiyi arar. Kolluk görevlisinin keşifte bulunması (B, E) öngörülmemiştir; muhtarla birlikte ihtiyar heyeti üyesinin aranması (C) da metinde yoktur.",
+    "dayanak": "5233 Yön. md 11/3 (karş. md 11/2, 11/4; CMK md 119/4)",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "2920-p1-01",
+  "articleNo": "102",
+  "kok": "2920 sayılı Kanun'a göre sorumlu kaptan pilot, hava aracında işlenen bir suç nedeniyle kişileri ne zamana kadar gözaltında tutmaya yetkilidir?",
+  "siklar": {
+   "A": "En çok yirmi dört saat süreyle",
+   "B": "Durum yetkili makamlara bildirilinceye kadar",
+   "C": "Can ve mal güvenliğini tehdit eden durum ortadan kalkıncaya kadar",
+   "D": "Cumhuriyet savcısından talimat alınıncaya kadar",
+   "E": "Kolluk görevlileri olaya el koyuncaya kadar"
+  },
+  "dogru": "E",
+  "aciklama": "Kaptan pilotun cezai yetkileri 102 nci maddede düzenlenmiştir. Birinci fıkraya göre sorumlu kaptan pilot, hava aracında işlenen suç veya kabahatlerle ilgili delilleri toplamak ve saklamakla yükümlüdür; can ve mal güvenliğini tehdit eden veya gecikilmesinde zarar doğabilecek durumlarda gerekli tedbirleri almaya, KOLLUK GÖREVLİLERİ OLAYA EL KOYUNCAYA KADAR kişileri gözaltında tutmaya, kişilerin üzerini veya eşyasını aramaya, suçun işlenmesinde kullanılan veya kullanılmasına teşebbüs edilen ya da bulundurulması suç veya kabahat oluşturan eşyayı alıkoymaya bizzat veya emrindeki diğer mürettebatla birlikte yetkilidir. Madde tutmanın sınırını bir SÜRE olarak değil, kolluğun olaya EL KOYMASI olarak belirlemiştir; yirmi dört saat gibi bir azami süre 102 nci maddede yer almaz. Sık karıştırılan hüküm aynı maddenin ikinci fıkrasıdır: kaptan pilot durumu EN KISA ZAMANDA YETKİLİ MAKAMLARA intikal ettirmek, yurt dışında ise Türk konsolosluğuna bildirmek veya bildirilmesini sağlamak ve her iki hâlde AYRINTILI RAPOR vermekle yükümlüdür. Bu bildirim bir ödevdir; madde tutma yetkisini bildirimin yapılmasına bağlı olarak sona erdirmez. Can ve mal güvenliğini tehdit eden durum ise tedbir alma yetkisinin şartıdır, tutmanın bitiş anı değildir. Cumhuriyet savcısının talimatı da maddede bu yetkinin sınırı olarak gösterilmemiştir.",
+  "dayanak": "2920 sayılı Kanun md 102/1",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ },
+ {
+  "id": "2920-p1-02",
+  "articleNo": "40",
+  "kok": "2920 sayılı Kanun'a göre özel güvenlik görevlilerinin havacılık tesislerine girişte kişilerin üstünü ve eşyasını teknik cihazlarla ve gerektiğinde el ile arayabilmesinin dayanağı ve gözetimi aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+  "siklar": {
+   "A": "Havaalanı mülki idare amirinin yazılı emrine istinaden, genel ve özel kolluk gözetiminde",
+   "B": "Sulh ceza hâkiminin kararına istinaden, genel kolluk gözetiminde",
+   "C": "Havaalanı mülki idare amirinin yazılı emrine istinaden, genel kolluk gözetiminde",
+   "D": "Cumhuriyet savcısının yazılı emrine istinaden, adli kolluk gözetiminde",
+   "E": "Cumhuriyet savcısının yazılı emrine istinaden, genel ve özel kolluk gözetiminde"
+  },
+  "dogru": "C",
+  "aciklama": "2920 sayılı Kanun'un 40 ıncı maddesine 2024'te 7519 sayılı Kanun'la eklenen fıkralara göre havacılık güvenlik tedbirleri, GENEL KOLLUĞUN GÖZETİMİNDE özel güvenlik görevlileri tarafından da yerine getirilebilir. Bu kapsamda özel güvenlik görevlileri, HAVAALANI MÜLKİ İDARE AMİRİNİN YAZILI EMRİNE İSTİNADEN ve GENEL KOLLUK GÖZETİMİNDE, havacılık tesislerine girişte kişilerin üstünü, eşya, bagaj, kargo ve diğer mallarını teknik cihazlarla ve gerektiğinde el ile kontrol edebilir ve arayabilir. En yakın tuzak hemen sonraki fıkradır: güvenlik kontrolü sırasında havacılık güvenliğinin ihlal edileceği şüphesi doğan bagaj, kargo ve mallar, yine havaalanı mülki idare amirinin yazılı emrine istinaden, ancak bu kez GENEL VE ÖZEL KOLLUK gözetiminde ve yolcusu veya sahibi olmaksızın aranabilir, açılabilir. Giriş araması ile şüpheli bagaj araması gözetim bakımından ayrışır. Hâkim kararı ve Cumhuriyet savcısının yazılı emri, adli arama ve önleme araması alışkanlığından gelir; bu fıkralar yargı kararı ya da savcı emri aramaz. Kanun ayrıca Ceza Muhakemesi Kanunu'nun adli aramaya ilişkin hükümlerini saklı tutar; suç şüphesi üzerine yapılacak adli arama bu güvenlik aramasının değil, o hükümlerin konusudur.",
+  "dayanak": "2920 sayılı Kanun md 40 (7519 ile eklenen fıkralar)",
+  "zorluk": "hard",
+  "tur": "kavram"
+ },
+ {
+  "id": "2920-p1-03",
+  "articleNo": "9",
+  "kok": "Yurt dışından gelen bir sivil hava aracı, zorunluluk nedeniyle gümrüklü olmayan bir havaalanına iniş yapmıştır. Havaalanında bir yönetici, bir hava trafik kontrol birimi ve kolluk görevlileri bulunmaktadır. 2920 sayılı Kanun'a göre hava aracının sorumlu pilotu bu durumu derhal kime duyurmakla yükümlüdür?",
+  "siklar": {
+   "A": "Sivil Havacılık Genel Müdürlüğüne",
+   "B": "İniş yapılan havaalanının yöneticisine",
+   "C": "En yakın mülki amire veya zabıta yetkilisine",
+   "D": "Havaalanındaki hava trafik kontrol birimine",
+   "E": "En yakın gümrük idaresine"
+  },
+  "dogru": "B",
+  "aciklama": "Yurt dışı bağlantılı uçuşlarda kural, 9 uncu maddenin birinci fıkrasına göre GÜMRÜKLÜ HAVAALANLARINDAN kalkış ve iniştir. Gümrüklü havaalanları dışında bir yere ZORUNLULUK nedeniyle iniş yapılırsa üçüncü fıkra sorumlu pilota bildirim yükümlülüğü yükler ve muhatabı bir SIRALAMA ile belirler: durum derhal VARSA HAVAALANI YÖNETİCİSİNE, YOKSA en yakın mülki amire veya zabıta yetkilisine duyurulur. Olayda iniş yöneticisi bulunan bir havaalanına yapıldığından muhatap havaalanı yöneticisidir. Mülki amir veya zabıta yetkilisi aynı fıkradaki gerçek bir değerdir; ancak yalnız havaalanı yöneticisi BULUNMADIĞINDA muhatap olur ve havaalanında kolluk görevlisinin bulunması bu sırayı değiştirmez. Gümrük idaresi, inişin gümrüklü olmayan bir yere yapılması nedeniyle akla gelir; hava trafik kontrol birimi ve Sivil Havacılık Genel Müdürlüğü de havacılık bağlamında doğal muhatap gibi görünür. Fıkra bunların hiçbirini bildirim muhatabı olarak saymaz.",
+  "dayanak": "2920 sayılı Kanun md 9/3",
+  "zorluk": "medium",
+  "tur": "vaka"
+ },
+ {
+  "id": "2920-p1-04",
+  "articleNo": "141",
+  "kok": "2920 sayılı Kanun'a göre, uçuş sırasında izin almaksızın fotoğraf çekme yasağı olan yerlerin fotoğrafını çeken kişi hakkında öngörülen yaptırım aşağıdakilerden hangisidir?",
+  "siklar": {
+   "A": "İki aydan iki yıla kadar hapis cezası",
+   "B": "Altı aydan üç yıla kadar hapis cezası",
+   "C": "Bir yıldan beş yıla kadar hapis cezası",
+   "D": "Sivil Havacılık Genel Müdürünce verilen idari para cezası",
+   "E": "Mahallin en büyük mülki idare amirince verilen idari para cezası"
+  },
+  "dogru": "A",
+  "aciklama": "Uçuş sırasındaki yasaklar 93 üncü maddede sekiz bent hâlinde sayılmıştır; (d) bendi FOTOĞRAF ÇEKME YASAĞI OLAN YERLERİN FOTOĞRAFINI ÇEKMEKTİR. Bu yasaklara aykırılığın yaptırımı 141 inci maddede İKİ KADEMELİ olarak düzenlenmiş ve bentler iki kademe arasında bölünmüştür. Birinci fıkra akrobatik uçuş, yere madde atma veya dökme, nesne çekme ile silah, cephane, patlayıcı gibi tehlikeli madde taşıma bentlerini ALTI AYDAN ÜÇ YILA kadar hapisle karşılar. İkinci fıkra ise paraşütle atlama, fotoğraf çekme, reklam ve propaganda ile gereksiz yayın ve haberleşme bentlerini İKİ AYDAN İKİ YILA kadar hapisle karşılar. Fotoğraf çekme yasağına aykırılık bu nedenle hafif kademeye girer; fiilin bir güvenlik ihlali gibi görünmesi adayı ağır kademeye çekebilir. İdari para cezası şıkları Kanundaki başka yaptırım düzenlerinden gelir: 143 üncü madde kapsamındaki kabahatlerde para cezasına Sivil Havacılık Genel Müdürü karar verir; mahallin en büyük mülki idare amiri ise havaalanı çevresindeki yapılaşma sınırlamalarına aykırılık gibi hâllerde idari para cezası verir. 93 üncü maddedeki fiiller ise SUÇ olarak düzenlenmiştir. Maddenin son fıkraları yasaklara özel veya genel nitelikte izinle istisna getirilebileceğini öngördüğünden kök izinsiz fiili esas alır.",
+  "dayanak": "2920 sayılı Kanun md 93/1-d, md 141/2",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ },
+ {
+  "id": "2920-p1-05",
+  "articleNo": "144",
+  "kok": "2920 sayılı Kanun'a göre, yurt dışından bireysel olarak getirdiği ya da yurt içinde devraldığı insansız hava aracını Sivil Havacılık Genel Müdürlüğünün kayıt sistemine kaydettirmesi gereken kişi, bu kaydı en geç ne kadar süre içinde yaptırmalıdır?",
+  "siklar": {
+   "A": "Aynı gün içinde",
+   "B": "Üç gün içinde",
+   "C": "Yedi gün içinde",
+   "D": "On beş gün içinde",
+   "E": "Otuz gün içinde"
+  },
+  "dogru": "B",
+  "aciklama": "İnsansız hava aracı kaydında 144 üncü maddenin ikinci fıkrası iki ayrı süre öngörür. İnsansız hava aracı satan şirketlerin sorumlu işleticileri ve yöneticileri, ilgili araçlara ilişkin bilgileri AYNI GÜN İÇİNDE Sivil Havacılık Genel Müdürlüğünün kayıt sistemine kaydetmekle yükümlüdür. Aracı YURT DIŞINDAN BİREYSEL OLARAK GETİREN ya da YURT İÇİNDE DEVRALAN kişi ise aracı EN GEÇ ÜÇ GÜN İÇİNDE sisteme kaydettirmelidir; kaydettirmeyen hakkında idari para cezası öngörülmüştür. En güçlü tuzak 'aynı gün' süresidir: bu süre satıcı şirketin yükümlülüğüdür. Fıkra, kayıtların suç işlenmesinin önlenmesi ve suç soruşturmalarında kullanılmak üzere KOLLUK BİRİMLERİYLE PAYLAŞILACAĞINI da hükme bağlar. Yedi, on beş ve otuz günlük süreler Kanunun başka hükümlerinde (yolcu bagajındaki hasarın taşıyana ihbarı, sicil kayıtlarındaki değişikliğin sicile işletilmesi, havaalanında bekleyen hava aracının malikine yapılan tebligat veya ilan) geçer; insansız hava aracı kaydıyla ilgileri yoktur.",
+  "dayanak": "2920 sayılı Kanun md 144/2",
+  "zorluk": "easy",
+  "tur": "ayrinti"
+ }
+]

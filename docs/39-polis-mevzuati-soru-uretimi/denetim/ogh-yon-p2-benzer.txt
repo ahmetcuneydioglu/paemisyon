@@ -1,0 +1,158 @@
+# ogh-yon-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ogh-yon-p2-01
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, genel kolluk kuvvetlerinden emekli olan bir özel güvenlik görevlisinin kendi adına taşıma ruhsatlı silahını özel güvenlik hizmetinde kullanması ile ilgili aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Komisyonca verilen personel ve silah kadrosu içinde değerlendirilir.
+  — skor 0.34 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id fc2e5d4f-673f-4145-8a51-a119890cb876
+    I. Güvenlikle ilgili bir meslek yüksekokulu bölümünden mezun olanlar silah eğitiminden muaftır. II. Genel kolluk kuvvetlerinden emekli olanlar, silahlı veya silahsız görev için öngörülen öğrenim şartından muaftır. III. Milli İstihbarat Teşkilatında üç yıl çalıştıktan sonra kendi isteğiyle ayrılanlar özel güvenlik temel eğitiminden muaftır. 5188 sayılı Kanun'a göre, numaralanmış ifadelerden hangile
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) I ve III
+    E) II ve III
+  — skor 0.32 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.29 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 06f9bd3f-06ea-4072-8ca8-1179476ea671
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun hükümlerine göre koruma ve güvenlik hizmetini yerine getirecek personelin, bulundurulabilecek veya taşınabilecek silah ve teçhizatın azami miktarını ve niteliğini, gerekli hallerde diğer fiziki ve aletli güvenlik tedbirlerini belirlemeye yetkili olan makam aşağıdakilerden hangisidir?
+    A) İçişleri Bakanı
+    B) Vali
+    C) Özel Güvenlik Komisyonu  ✔
+    D) İl Emniyet Müdürü
+    E) Özel Güvenlik Denetleme Başbakanlığı
+  — skor 0.25 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 0bc5c82a-a0c4-4744-948f-b2e82406168f
+    7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun'a göre, verilecek cezalarda bir derece hafif olanının uygulanabilmesi için personel hakkında aranan şart aşağıdakilerden hangisidir?
+    A) Kurumda geçmiş hizmetleri sırasında çalışmalarının olumlu bulunması ve iyi veya çok iyi derecede değerlendirme puanı alması  ✔
+    B) Disiplinsizliği samimi olarak ikrar etmiş olması
+    C) Hakkında daha önce hiçbir disiplin cezası uygulanmamış olması
+    D) Fiili taksirle işlemiş olması
+    E) Başarı veya üstün başarı belgesi almış olması
+  — skor 0.24 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 6efb3de2-df2c-44ac-96bc-a5f9fda87c02
+    Bir polis memuru, idarece kabul edilebilir bir mazereti olmaksızın, emrinde çalışan personeli ve birime tahsis edilmiş hizmet aracını kendi ev taşıma işinde kullanmıştır. 7068 sayılı Kanun'a göre bu memur hakkında uygulanması gereken disiplin cezası aşağıdakilerden hangisidir?
+    A) Kınama
+    B) Üç günlüğe kadar aylıktan kesme  ✔
+    C) Dört ila on günlüğe kadar aylıktan kesme
+    D) Onbir ila onbeş günlüğe kadar aylıktan kesme
+    E) Dört ay kısa süreli durdurma
+
+## ogh-yon-p2-02
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, programlı eğitimleri dışında personeline atış eğitimi yaptıracak kişi ve kuruluşların bu eğitim için fişek almalarına, talepte bulunmaları hâlinde hangi merci izin verir?
+ADAY DOĞRU: Genel kolluk
+  — skor 0.22 | Polis Mevzuatı / 5253 Sayılı Dernekler Kanunu | published | id d69c365b-9832-427b-b17d-746089f7f653
+    5253 sayılı Kanun'a göre, bir derneğin genel kolluk hizmetlerine hazırlayıcı öğretim ve eğitim faaliyetinde bulunması hâlinde öngörülen yaptırım aşağıdakilerden hangisidir?
+    A) Hapis cezası ve tesisin kapatılması  ✔
+    B) Hapis ve adlî para cezası ile derneğin feshi
+    C) Adlî para cezası ve derneğin feshi
+    D) İdarî para cezası ve tesisin kapatılması
+    E) Adlî para cezası
+  — skor 0.22 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6635560-3ba7-4758-8102-ee9e63abc3b8
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, mülki idare amirlerince istenen ilave tedbirleri almayan kişi, kurum, kuruluş veya şirketlerin yöneticilerine kaç Türk lirası idari para cezası verilir?
+    A) Bin
+    B) Üç bin
+    C) Beş bin
+    D) Altı bin  ✔
+    E) On bin
+  — skor 0.22 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id e685d0e5-3034-4119-8c94-4272a2485e28
+    7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun’a göre; emniyet hizmetleri sınıfında bulunanlardan 1’inci, 2’nci, 3’üncü ve 4’üncü meslek derecelerindeki personel hakkında meslekten çıkarma cezası vermeye aşağıdakilerden hangisi yetkilidir?
+    A) Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu
+    B) Bakanlık Yüksek Disiplin Kurulu  ✔
+    C) Emniyet Genel Müdürlüğü Merkez Disiplin Kurulu
+    D) Polis Teftiş Kurulu
+    E) İl Polis Disiplin Kurulu
+  — skor 0.22 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id ce4d20b2-e4b8-4d6d-95d4-21153626d9c5
+    7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun'un amaç maddesinde personeline ilişkin düzenleme yapılan teşkilatlar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?
+    A) Emniyet Genel Müdürlüğü - Jandarma Genel Komutanlığı - Sahil Güvenlik Komutanlığı  ✔
+    B) Emniyet Genel Müdürlüğü - Jandarma Genel Komutanlığı - Milli İstihbarat Teşkilatı
+    C) Emniyet Genel Müdürlüğü - Sahil Güvenlik Komutanlığı - Gümrük Muhafaza teşkilatı
+    D) Jandarma Genel Komutanlığı - Sahil Güvenlik Komutanlığı - Türk Silahlı Kuvvetleri
+    E) Emniyet Genel Müdürlüğü - Jandarma Genel Komutanlığı - Orman Genel Müdürlüğü
+  — skor 0.21 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+
+## ogh-yon-p2-03
+ADAY: Özel güvenlik izni iptal edilen bir kuruluşa ait yarı otomatik tabancalar, öngörülen süre içinde devredilmemiş; izleyen sürede de 6136 sayılı Kanuna göre ruhsatlandırılmamıştır. Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre bu tabancalar hakkında ne yapılır?
+ADAY DOĞRU: Müsadere edilmek üzere adli makamlara intikal ettirilir.
+  — skor 0.23 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.17 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.16 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a9f318c9-3142-45f9-850a-98a43352c467
+    I. Gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısının yazılı emriyle de askeri makamların katılımıyla adli kolluk görevlileri tarafından arama yapılabilir. II. Eşya müsaderesinin konusunu oluşturan mal varlığı değerlerini yanında bulunduran ve istem üzerine teslim etmekten kaçınan şüpheli hakkında disiplin hapsine ilişkin hükümler uygulanabilir. III. Hakkında arama işlemi uygulanan kims
+    A) Yalnız II
+    B) Yalnız III
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.16 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id c57e9b7e-9b73-49e9-af5d-2a3949a761ec
+    5188 sayılı Kanun'a göre, özel güvenlik alanında çalışacaklar hakkında yapılan güvenlik soruşturması ve verilen “çalışma izni” ile ilgili aşağıdakilerden hangisi YANLIŞTIR?
+    A) Şirket kurucu ve yöneticileri hakkında da güvenlik soruşturması yapılır.
+    B) Güvenlik soruşturması ve arşiv araştırması bir ay içinde tamamlanır.
+    C) Güvenlik soruşturması ve arşiv araştırması her kimlik verilmesi veya ihtiyaç duyulması hâlinde yenilenir.
+    D) Çalışma iznini valilik verir.
+    E) Şartları sonradan kaybeden görevlinin kimliği, eksiklik iki ay içinde giderilmezse iptal edilir.  ✔
+  — skor 0.16 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id 3eb21b6a-4663-4c88-8f44-16c0088fd4a1
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu'nun 8 inci maddesinde yazılı fiiller sebebiyle bir yıl içinde üç defa faaliyetten men edilen bir iş yerinde bu fiillerin tekrar işlenmesi hâlinde uygulanacak işlem aşağıdakilerden hangisidir?
+    A) Mahallin en büyük mülkî amiri tarafından iş yeri süresiz olarak kapatılır
+    B) İş yeri açma ve çalışma ruhsatı, mülkî amirin bildirimi üzerine belediye veya il özel idaresi tarafından beş iş günü içinde iptal edilir  ✔
+    C) İşletmeciye en son uygulanan idarî para cezası bir kat artırılarak uygulanır
+    D) İş yeri, belediye encümeni kararıyla altmış gün süreyle faaliyetten men edilir
+    E) Ruhsat, İçişleri Bakanlığının onayıyla yedi gün içinde iptal edilir
+
+## ogh-yon-p2-04
+ADAY: Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, amacı dışında faaliyet gösterdiği tespit edilen bir özel güvenlik şirketinin faaliyet izni ile bir alarm izleme merkezinin yeterlilik belgesi sırasıyla hangi mercilerce iptal edilir?
+ADAY DOĞRU: Bakanlık – Valilik
+  — skor 0.28 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id bf1a15e5-cf7f-446c-8aad-9836d5293ebf
+    Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e göre; özel güvenlik silah taşıma/bulundurma belgesinin rengi, şekli, muhtevası, basımı, dağıtımı ve hizmet bedeli aşağıdakilerden hangisi tarafından belirlenir?
+    A) Adalet Bakanlığı
+    B) İçişleri Bakanlığı  ✔
+    C) Cumhurbaşkanlığı
+    D) Millî Savunma Bakanlığı
+    E) Hazine ve Maliye Bakanlığı
+  — skor 0.21 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id 010f5820-12fd-4de6-9d7b-135c80724123
+    5188 sayılı Kanun'a göre, özel güvenlik birimlerini, özel güvenlik şirketlerini ve özel güvenlik eğitimi veren kurumları denetlemeye yetkili olanlar aşağıdakilerin hangisinde birlikte verilmiştir?
+    A) Valilikler ve özel güvenlik komisyonları
+    B) İçişleri Bakanlığı ve valilikler  ✔
+    C) İçişleri Bakanlığı ve il emniyet müdürlükleri
+    D) İçişleri Bakanlığı ve özel güvenlik komisyonları
+    E) İl emniyet müdürlükleri ve özel güvenlik komisyonları
+  — skor 0.20 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 9dba2bc6-31a4-4a81-bd7c-c50e800acf2b
+    Bir polis memurunun, milli güvenliği tehlikeye düşürmeye yönelik faaliyet gösteren bir teşekküle üye olmadığı, ancak bu yapıyla ilişki içerisinde bulunduğu disiplin soruşturması sonucunda tespit edilmiştir. 7068 sayılı Kanun'a göre bu fiil hangi disiplin cezasını gerektirir?
+    A) Yirmidört ay uzun süreli durdurma
+    B) Devlet memurluğundan çıkarma  ✔
+    C) Meslekten çıkarma
+    D) On ay kısa süreli durdurma
+    E) Zam ve tazminatlar hariç brüt aylıktan onbeş güne kadar kesinti
+  — skor 0.20 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6635560-3ba7-4758-8102-ee9e63abc3b8
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, mülki idare amirlerince istenen ilave tedbirleri almayan kişi, kurum, kuruluş veya şirketlerin yöneticilerine kaç Türk lirası idari para cezası verilir?
+    A) Bin
+    B) Üç bin
+    C) Beş bin
+    D) Altı bin  ✔
+    E) On bin
+  — skor 0.20 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 8c55bf79-95ac-4d1c-9c1b-e32610585667
+    5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’a göre, göreve başlayan özel güvenlik görevlileri işveren tarafından en geç kaç gün içinde valiliğe bildirilir?
+    A) Yedi
+    B) On
+    C) On beş  ✔
+    D) Yirmi bir
+    E) Otuz

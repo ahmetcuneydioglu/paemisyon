@@ -1,0 +1,153 @@
+# mshus-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## mshus-p1-01
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, ulusun hayatını tehdit eden ve varlığı resmen ilan edilmiş olağanüstü bir durumda dahi Taraf Devletin, Sözleşme'den doğan yükümlülüklerinden ayrılan tedbirlerle aykırılık getiremeyeceği hükümler arasında aşağıdakilerden hangisi yer alma
+ADAY DOĞRU: Suçluluğu kesinleşinceye kadar masum sayılma hakkı
+  — skor 0.17 | Anayasa Hukuku / T.C. Anayasası | published | id d491270f-8372-4db2-9da4-c2bd155b81de
+    1982 Anayasası'na göre olağanüstü hâllerde, uluslararası hukuktan doğan yükümlülükler ihlal edilmemek kaydıyla aşağıdaki güvencelerden hangisinin kullanılması, durumun gerektirdiği ölçüde kısmen veya tamamen durdurulabilir veya bunun için Anayasa'da öngörülen güvencelere aykırı tedbirler alınabilir?
+    A) Savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında kişinin yaşama hakkına, maddi ve manevi varlığının bütünlüğüne dokunulamaz.
+    B) Kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz ve bunlardan dolayı suçlanamaz.
+    C) Suç ve cezalar geçmişe yürütülemez.
+    D) Kimsenin konut dokunulmazlığı ihlal edilemez.  ✔
+    E) Suçluluğu mahkeme kararıyla saptanıncaya kadar kimse suçlu sayılamaz.
+  — skor 0.17 | Anayasa Hukuku / T.C. Anayasası | published | id 0ed79f6e-1681-4525-bb53-9f88ef2336d6
+    1982 Anayasası m. 10'a göre "Herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir. Kadınlar ve erkekler eşit haklara sahiptir. Devlet, bu eşitliğin yaşama geçmesini sağlamakla yükümlüdür. Bu maksatla alınacak tedbirler eşitlik ilkesine aykırı olarak yorumlanamaz." Buna göre, 1982 Anayasası'nın 10. maddesi göz
+    A) Vazife şehitlerinin çocukları
+    B) Gaziler
+    C) Harp şehitlerinin eşleri
+    D) Yoksullar  ✔
+    E) Yaşlılar
+
+## mshus-p1-02
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye Taraf bir Devletin ülkesinde yasal olarak bulunan bir yabancı hakkında, ulusal güvenlik bakımından zorunlu nedenler bulunduğu gerekçesiyle sınır dışı etme işlemi yürütülmektedir. Sözleşme'ye göre bu durumda dahi aranması zorunlu olan husus aş
+ADAY DOĞRU: Sınır dışı işleminin yasalara uygun verilmiş bir karara dayanması
+  — skor 0.17 | Polis Mevzuatı / 5682 Sayılı Pasaport Kanunu | published | id 4041c4d6-96a0-4df9-8022-2555d74d9269
+    Bir Türk vatandaşı, bulunduğu yabancı ülkeden sınır dışı edilerek Türkiye'ye dönmüş ve bir süre sonra yeniden pasaport almak üzere başvurmuştur. 5682 sayılı Pasaport Kanunu'na göre bu kişi bakımından aşağıdakilerden hangisi doğrudur?
+    A) Sınır dışı edilmiş olması sebebiyle kendisine hiçbir surette pasaport veya seyahat vesikası verilemez.
+    B) Kendisine ancak Cumhurbaşkanının onayı alınmak suretiyle pasaport verilebilir.
+    C) Çıkarılış sebebi göz önünde tutularak kendisine pasaport veya vesika verilmeyebilir.  ✔
+    D) Kendisine yalnızca bir yıl süreli ve tek bir ülke için geçerli pasaport düzenlenir.
+    E) Sınır dışı edilmiş olması, pasaport talebinin değerlendirilmesinde dikkate alınamaz.
+  — skor 0.15 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id f0c9a253-be04-4ab1-a1e4-fa975da69f38
+    Bulundurulması suç teşkil eden eşyanın ele geçirilmesi amacıyla, usulüne uygun karara dayanılarak bir evde arama yapılmaktadır. Evde, haklarında ayrıca bir karar bulunmayan başka kişiler de bulunmaktadır. Adlî ve Önleme Aramaları Yönetmeliği’ne göre bu kişiler bakımından aşağıdakilerden hangisi doğrudur?
+    A) Kimlik bilgileri tespit edilerek tutanağa geçirilmekle yetinilir.
+    B) Üstlerinin aranabilmesi için Cumhuriyet savcısından ayrıca yazılı emir istenir.
+    C) Güvenliğin sağlanması veya suç eşyasının elde edilmesi amacıyla üstleri aranır.  ✔
+    D) Aramanın bitmesine kadar evden çıkmalarına izin verilmez.
+    E) Üst araması ancak kendi rızalarıyla yapılabilir.
+
+## mshus-p1-03
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, özgürlüğünden yoksun bırakılan kişilere yapılacak muameleyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+ADAY DOĞRU: Küçük sanıklar, istisnai durumlar bulunduğunda yetişkin sanıklarla aynı yerde tutulabilir.
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.19 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 8cbc9596-45ac-47fa-b274-fa4886385c45
+    Avrupa Konseyi tarafından, 'Avrupa Konseyi Tâcının Mücevheri' olarak nitelendirilen ve öngördüğü denetim mekanizması ile benzerlerinden ayrılan uluslararası sözleşme aşağıdakilerden hangisidir?
+    A) Medeni ve Siyasi Haklara Dair Uluslararası Sözleşme
+    B) İnsan Haklarının ve Temel Özgürlüklerin Korunmasına İlişkin Avrupa Sözleşmesi  ✔
+    C) Avrupa Sosyal Şartı
+    D) İşkence ve İnsanlık Dışı veya Aşağılayıcı Muamele ve Cezaları Önleme Avrupa Sözleşmesi
+    E) Ulusal Azınlıkları Koruma Çerçeve Sözleşmesi
+  — skor 0.19 | Anayasa Hukuku / T.C. Anayasası | published | id ad208ffa-27aa-4e25-8bd8-40b98fc3f7d8
+    I. Bir siyasi partinin temelli kapatılabilmesi için Anayasa'nın 68. maddesinde yer alan eylemlerin odağı haline gelmiş olması gerekir. II. Odak olma hali, 2004 yılında yapılan Anayasa değişikliğiyle açıkça tanımlanmıştır. III. 2010 yılı Anayasa değişikliğiyle Anayasa Mahkemesince siyasi partilerin gerek kapatılmasına gerekse Devlet yardımından yoksun bırakılmasına karar verilmesi üye tam sayısının
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II
+    E) II ve III  ✔
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id 66b666e1-952c-4f2d-9b9d-07ceec56dfc1
+    I. Geri verilmesi istenilen kişinin etnik kökeni nedeniyle bir soruşturma veya kovuşturmaya maruz bırakılacağına ilişkin kuvvetli şüphe nedenlerinin bulunması durumunda geri verme isteminin kabulü Cumhurbaşkanının takdirindedir. II. Geri verme isteminin, ölüm cezası veya insan onuru ile bağdaşmayan bir ceza gerektiren suçlara ilişkin olması durumunda geri verme istemi kabul edilmez. III. Geri veri
+    A) Yalnız I
+    B) I ve III  ✔
+    C) II ve IV
+    D) I, II ve III
+    E) I, III ve IV
+
+## mshus-p1-04
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, bir suçla itham edilen kişiye itham edildiği suçla ilgili olarak tanınan asgari güvencelerden biri aşağıdakilerden hangisidir?
+ADAY DOĞRU: Kendi aleyhine tanıklığa ya da itirafa zorlanmaması
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.18 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id f9c4406f-dadb-47e1-baaa-ad4fdb3a9aa6
+    Mustafa Kemal Atatürk dış politika ile ilgili düşüncelerini, “Millî sınırlarımız içinde her şeyden önce kendi kuvvetimize dayanıp varlığımızı koruyarak millet ve memleketin gerçek mutluluğu ve kalkınmasına çalışmak; rastgele, bitmeyen emeller peşinde milleti uğraştırmamak, zarara uğratmamak; medeni dünyadan, medeni ve insanca muameleyi ve karşılıklı dostluğu beklemektir.” sözleriyle belirtmiştir. 
+    A) Dış siyaseti karşılıklı dostluk anlayışı ile yürütmek
+    B) Uluslararası kuruluşların dışında kalmak  ✔
+    C) Ülkenin ve dünyanın gerçeklerini dikkate almak
+    D) Millî menfaatleri esas almak
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 05864e8c-de26-4672-9973-6685516c0fb7
+    I. Çok partili siyasi yaşam, II. Tüm yurttaşların haklarının güvence altına alınması, III. Seçim ve halk iradesinin temsil edilmesi Yukarıda verilenlerden hangilerinin ‘‘Cumhuriyetçilik’’ ilkesinin savunulduğu düşüncelerden biri olduğu söylenebilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) II ve III
+    E) I, II ve III  ✔
+
+## mshus-p1-05
+ADAY: Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'de, silahlı kuvvetler ya da polis teşkilatı mensuplarına kullanımında yasal sınırlamalar konulmasının engellenmediği açıkça belirtilen hak aşağıdakilerden hangisidir?
+ADAY DOĞRU: Başkalarıyla dernek kurma hakkı
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id f9c4406f-dadb-47e1-baaa-ad4fdb3a9aa6
+    Mustafa Kemal Atatürk dış politika ile ilgili düşüncelerini, “Millî sınırlarımız içinde her şeyden önce kendi kuvvetimize dayanıp varlığımızı koruyarak millet ve memleketin gerçek mutluluğu ve kalkınmasına çalışmak; rastgele, bitmeyen emeller peşinde milleti uğraştırmamak, zarara uğratmamak; medeni dünyadan, medeni ve insanca muameleyi ve karşılıklı dostluğu beklemektir.” sözleriyle belirtmiştir. 
+    A) Dış siyaseti karşılıklı dostluk anlayışı ile yürütmek
+    B) Uluslararası kuruluşların dışında kalmak  ✔
+    C) Ülkenin ve dünyanın gerçeklerini dikkate almak
+    D) Millî menfaatleri esas almak
+  — skor 0.21 | Anayasa Hukuku / T.C. Anayasası | published | id d9c8755f-0daa-4e9c-84ee-5dc95398a461
+    I. Haberleşmenin gizliliği esastır. II. İstisnaların uygulanacağı kamu kurum ve kuruluşları kanunda belirtilir. III. Başkalarının hak ve özgürlüklerinin korunması sebebiyle sınırlanması mümkündür. 1982 Anayasası'na göre, haberleşme hürriyetine ilişkin yukarıda verilen ifadelerden hangileri doğrudur?
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+  — skor 0.21 | Anayasa Hukuku / T.C. Anayasası | published | id 2561d185-8878-4323-9c9d-09f7f8331e85
+    I. Grev hakkı II. Sendika kurma hakkı III. Vatan hizmeti IV. Dernek kurma hürriyeti V. Gösteri yürüyüşü düzenleme hakkı 1982 Anayasası'na göre yukarıda sayılanlardan hangileri siyasi haklar ve ödevler arasında sayılmıştır?
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve II
+    D) IV ve V
+    E) I, II ve V
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id 225e631c-31e6-4cf2-a3a1-a2f305f85531
+    I. Konut hakkı II. Çalışma ve sözleşme hürriyeti III. Çalışma hakkı ve ödevi IV. Sendika kurma hakkı 1982 Anayasası, yukarıda verilen sosyal ve ekonomik haklardan hangilerinde açık bir sınırlama öngörmemiştir?
+    A) I ve II
+    B) I ve III
+    C) II ve IV
+    D) I ve IV
+    E) I, II ve III  ✔

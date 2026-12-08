@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bm-andlasmasi-p2-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%90), salt şıkla doğru (%50); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%50; tek farklı kategori: yalnız A zorlayıcı, öbürleri tavsiye/davet; karışmama ilkesine istisna ancak zorlayıcı müdahale olabilir; D canlı kalır). Gözcü: Mevzuat: md 2/7 1945 metni ve un.org metninde aynı; tek açık istisna VII. bölüm zorlama tedbirleri, A doğru. D fıkranın ikinci yasağı (istisna değil), B (33/2), C (14), E (99) zorlayıcı olmayan yetkiler; kök 'Andlaşma'da açıkça öngörülen' diye kilitli, öğreti tartışmasına (VI. bölüm tavsiyeleri müdahale mi) kapı açmıyor. 'İnsan hakları iç işi mi' önermesi yok (§6/9). Banka boş ('iç işler/millî yetki' grep boş). [İH]/[UF] yok: A'daki 'barışın tehdit edildiğini tespit' md 39'un bir hâli, değişmemiş hüküm. Kökte 'zorlama' sözcüğü yok. A en uzun şık değil. Risk: A takımdaki tek zorlayıcı işlem; kör çözücüye bırakıldı."
+  },
+  {
+    "id": "bm-andlasmasi-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%70); puan {'sinavDegeri': 4, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%70; tek farklı kategori: abluka doğası gereği askerî/deniz kuvveti gerektirir; kökteki 'silahlı kuvvet gerektirmeyen' ölçütü onu doğrudan dışlar); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat doğru (md 41/42 değişmedi; A, B, C, E 41'de sayılı; abluka 42'de; silah ambargosu yok). Ama yapısal sağduyu kestirmesi: kök 'silahlı kuvvet kullanılmasını gerektirmeyen tedbirler'i soruyor ve abluka genel dilde askerî/silahlı bir işlemdir; madde bilgisi olmadan tek farklı kategori olarak seçilir (salt şık güveni yüksek, tur 20 kuralı: b.sik=anahtar ve güven>=40 RED). 42'deki öbür öğeler (hava/deniz/kara kuvvetleriyle gösteri, harekât) de aynı ölçüde silahlı olduğundan dar rötuşla kurtarılamaz; anahtarı 41 dışı silahsız bir tedbire taşımak da ancak 'silah ambargosu' ile olur ki §6/10 yasak. Üretici de 'kolay' diye işaretledi. §6 'sağduyuyla çözülen hüküm'."
+  },
+  {
+    "id": "bm-andlasmasi-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%90), salt şıkla doğru (%55); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%55; A/E önceden izin/tespit şartı meşru müdafaanın aciliyetiyle çelişir; D kolektif savunma genel bilgisiyle düşer (NATO); B ile C arasında güvenlik meselesi Konseyin işi sezgisi B). Gözcü: Mevzuat: md 51 1945 metni ve un.org metninde aynı; B lafza uygun ('alıncaya kadar'). A (önceden izin) ve E (GA tespiti) metinde yok; C bildirimin hem zamanını (derhal) hem muhatabını (GK) değiştiriyor; D 'münferit veya müşterek' lafzına aykırı. Öğreti (önleyici meşru müdafaa, devlet dışı aktör) şıkta yok. Banka boş ('meşru müdafaa' grep boş). En uzun şık D (yanlış). p2-04 ile çapraz eleme: p2-04 A, 51'in bildirim düzenini çeldirici olarak taşıyor ve buradaki C'nin bozuk bir bildirim olduğunu sezdirebilir; ama B'yi vermiyor, A/D/E kalıyor. p2-03 A ('önceden izin') p2-04'ün doğru kuralıdır; tek başına bilgi aktarmıyor (hangi rejimin hangi hükme ait olduğunu söylemiyor). Çapraz eleme zayıf; aynı denemede birlikte çıkmamaları önerilir."
+  },
+  {
+    "id": "bm-andlasmasi-p2-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 53/1'in ilk iki cümlesi 1945 metni ve un.org metninde aynı ('without the authorization of the Security Council'); C doğru. 'Düşman devlet' istisnası [UF] ne şıkta ne açıklamada; kökteki eylem düşman devlete yöneltilmiş değil, C genel kural olarak iki metne göre de doğru. A (51/54 bildirim-haberdar etme düzeni), B (52/2 sırasının tersi), D, E metinde yok. Varsayılan merci kırılmış: GK A, B, C'de üç ayrı rolle (bildirim/önce görüşme/izin) geçiyor. Banka boş ('bölgesel' yalnız ilgisiz AK/azınlık dilleri sorularında). Açıklamadaki 'bölge teşkili' parantezi kurala uygun. p2-03 ile çapraz eleme: yukarıdaki not; karar değiştirmez."
+  }
+]

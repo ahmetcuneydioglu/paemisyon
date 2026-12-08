@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ink-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4, p9: temiz); kör çözücü bilgiyle anahtarı buldu, salt şıkla yanlış şıkka gitti. Olgu 1.4.2-01'de açık ve genel bilgiyle örtüşüyor; P9 olan komutanlığın kaldırılış tarihi hiçbir alanda yok. İzmir çeldiricisi yakın (2.1.2-01: karşı konulmaması emri var, komutanlık kararı yok); Musul ve Adana gerçek işgaller. Kök komutanı Mustafa Kemal olarak verdiğinden Musul'daki benzer olay ikinci doğru olmuyor. Bankada İskenderun olayı ölçülmemiş."
+  },
+  {
+    "id": "ink-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%50, 2 canlı şık; ikiz şıklar (Fransa iki şıkta: biri onaylanmış, biri onaylanmamış olmalı) + tek farklı üslup (yalnız C 'ikili anlaşma', ötekiler 'antlaşma')). Gözcü: ROTUS."
+  },
+  {
+    "id": "ink-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%45, 2 canlı şık; ikiz şıklar (A ve E 'uluslararası komisyon', birlikte düşer) + sağduyu (taraf Sovyet Rusya: Karadeniz kıyıdaşları) + D Sevr/İtilaf çizgisi). Gözcü: ROTUS."
+  },
+  {
+    "id": "ink-p2-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: 2.5.5-06 yalnız 'eleştirilerin yanıtlandığını' yazıyor; hangi eleştiri olduğu 2.5.5-05'in akışından çıkarılmış, açık nedensellik yok. Gerçek tarihte o oturumdaki muhalefet eleştirisinin ağırlığı yetkinin kendisine ve kullanımına yönelikti; millî yükümlülük emirleri şıkkı bu yüzden savunulabilir. Kestirme: 1921'e ait iki şık kökteki tarihle, unvan şıkkı 'eleştiri' olmamasıyla düşüyor; 'Sakarya'dan sonra aylar' ifadesi Mayıs 1922'ye uyan tek şık."
+  },
+  {
+    "id": "ink-p2-05",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Tarihler 2.6.1-02'de ve doğru; ancak ilk olay (dağılma) ve son olay (ikinci dönem) mantıkla yerleşiyor, nota ile ikinci dönem de neden-sonuç olarak bitişik. Geriye yalnız kongre ile notanın sırası kalıyor; bu ayrım kongrenin bitişinden dört gün sonraki nota gününün ezberine dayanıyor. Düşük değerli gün ezberi; kronoloji kurgusu değişmeden kabul edilemez."
+  }
+]

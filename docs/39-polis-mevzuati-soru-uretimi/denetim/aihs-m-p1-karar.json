@@ -1,0 +1,20 @@
+[
+  {
+    "id": "aihs-m-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla yanlış (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: doğru şık md 26/4 lafzı ('Daire ve Büyük Daire'nin doğal üyesi'); A md 26/3 (yalnız tek yargıç) ve 26/4 ikinci cümle (yalnız yokluk/olanaksızlık hâlinde Başkanın listeden seçimi), B md 28/3 (yalnız komite), D ve E metinde yok. İçtihat, eski hâl, sayı yok; İngilizce 'ex officio member' ile örtüşüyor. Bankada ulusal yargıcın konumu hiç ölçülmemiş ([37]-D yalnız 21/3); benzer dosyada mükerrer yok. Dil temiz. Risk (kör çözücüye): şık düzeni dışlanma (A, E) / sınırlı katılım (B, D) / tam üyelik (C) biçiminde 2+2+1 okunabilir; 'doğal üye' terimi tanıdık gelebilir. Tarafsızlık sezgisi A'ya, orta yol D'ye çekiyor (lehte). Kendi salt şık tahminim ≈ %30."
+  },
+  {
+    "id": "aihs-m-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%45; tek farklı kategori: A/D/E 'bağlıdır' koşul şıkkı, C aracı; B tek koşulsuz 'hak' şıkkı. Kök yankısı: 'vatandaşı başvuruda bulunan' özel konumu bir hakkı çağırıyor; A-D ikizi (Başkan/Daire izni) birlikte düşüyor). Gözcü: Mevzuat temiz: doğru şık md 36/1 'hakkına sahiptir'; A md 36/2'nin daveti (vatandaşlık bağı olan Taraf için hak varken 'davetine bağlıdır' yanlış; üretici iki okumayı doğru kapatmış), C md 36/3 Komiser hükmünün çarpıtılması, D ve E metinde yok. Oluşum kökte iki oluşumla kilitli (§6/5 uyuldu). Bankada yalnız [72] (Komiser) var; ölçüm farklı, [72]'nin 'yazılı görüş ve duruşmaya katılma hakkı' kalıbı C'ye çekiyor (lehte). Sorun kestirme: A ('Başkan davetine bağlı') ve D ('Daire iznine bağlı') aynı 'mahkeme kapı tutar' sezgisinde ikiz; ikizler birlikte düşünce E (davalı vetosu) ve C (Komiser aracılığı) sağduyuyla elenir ve tek farklı kategori olan 'hak' kalır (kendi salt şık tahminim ≈ %50). Dar rötuş: D, analistin önerdiği çeldirici kaynağıyla değiştirilir; mahkeme ikizi bozulur, A en güçlü tek merci çeldiricisi olarak kalır. Anahtar değişmez, ancak şık değiştiği için tek soruluk ek kör kontrol gerekir."
+  },
+  {
+    "id": "aihs-m-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%30); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: gerekmedi, yalnız açıklama, gözcü metni orkestratörce aynen işlendi. Gözcü: Mevzuat: doğru şık md 47/2 birinci dışlama lafzı; A md 48 (Mahkeme karar verir), B md 47/1 (protokollerin yorumu açıkça görüş konusu), C iki dışlamaya da girmediği için 47/1'e göre konu olabilir (tek adımlık çıkarım, kabul edilebilir), E md 49/3 (Bakanlar Komitesi). 16. Protokol şıkta ve açıklamada yok; orkestratör kararına uygun (P16-1 sorusuyla aynı denemede çıkmamalı: D, oradaki 'Bakanlar Komitesi' çeldiricisini eletir). Not: B, analist §6/5'te 47/2 sorusu için yasaklanan 'protokollerin yorumu' çeldiricisidir; ancak yasak 'konusu olamaz' kökü için konmuştu, 'doğrudur' biçiminde B 47/1 lafzıyla doğrudan yanlış, ikinci doğru doğurmuyor. 'Hangisi doğrudur' dağılım kuralından sapma üreticinin gerekçesiyle kabul. Bankada yalnız [65] (oluşum); mükerrer yok. Rötuş yalnız açıklamada: 'Bu sınır, bir danışma görüşünün ileride bir başvuruda verilecek kararı önceden belirlemesini engeller' cümlesi maddede olmayan amaç yorumudur (öğreti), çıkarılır; C'nin yanlışlık gerekçesi lafza bağlanır. Şık değişmez, ek kör gerekmez."
+  }
+]

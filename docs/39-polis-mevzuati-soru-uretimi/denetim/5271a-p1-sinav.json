@@ -1,0 +1,50 @@
+[
+  {
+    "id": "5271a-p1-01",
+    "karar": "ONAY",
+    "korCevap": "B",
+    "metinCevap": "B",
+    "sinavDegeri": 5,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: yalnız açıklama rötuşu (büyük harf vurgusu tek ibareye indi); kök, şıklar, anahtar aynı. Birinci tur değerlendirmem değişmiyor: kör çözümde salt şık kestirmesi yanlış şıkka (A) gitmişti, çeldiriciler kolluğun başka yetkilerinin gerçek ölçütleri. (korCevap birinci turdaki kendi kör çözümümdür; taze çözücü bu soruyu çözmedi.)",
+    "oneri": ""
+  },
+  {
+    "id": "5271a-p1-02",
+    "karar": "RED",
+    "korCevap": "E",
+    "metinCevap": "E",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 3,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: metin ve anahtar temiz (117/3; yeni B 118/2, yeni D 120/1 metinden; tek doğru E). Birinci tur itirazlarımın biçim kısmı karşılandı: 'suçüstü / gecikmesinde sakınca' ikizi kırıldı, metin dışı D gitti, kök iki cümleye bölündü. Ama ayırt edicilik kusuru kapanmadı ve iki bağımsız canlandırma aynı yere vardı. Benim canlandırmam: E ≈%40, B–E çiftine iner, sağduyu E. Taze kör çözücü (b): E %40 (A %30), A–E çiftine iner, kestirme 'sıcak takip' sağduyusu + eleme; D'yi ölü şık saydı, C'yi 'her aramada zaten var' diye eledi. Yani iki çözücü de dar bir çifte inip sağduyuyla doğruyu gösterdi (talimat ölçütü: RED). Yapısal neden: yeni kök hükmün gerekçesini kendisi yazıyor ('orada bulunduğunun kabulüne olanak sağlayan olaylar'); bu gerekçe okununca istisnanın 'bulunmanın zaten gözlendiği hâl' olduğu mantıkla çıkıyor ve bunu taşıyan tek şık E. Kök sadeleştirme önerisi benimdi; kestirmeyi güçlendirdiğini kabul ediyorum. Çözücü hükmü tanıdığını beyan etti, (b) güveni tahmindir; bu yüzden şık yapısıyla birlikte tarttım: bir ölü şık (D), bir zayıf şık (C), cevabı kökün gerekçesinden türeten tek şık. Lehte olan: A (118/2'yi bilip 117'yi bilmeyen adayı çeker) ve B gerçek çeldiriciler. Sınırda; son turda sınır kararı RED.",
+    "oneri": "Yuva değerli (md 117 bankada boş); ileride yeniden denenirse kök gerekçeyi yazmamalı ve istisna 'hangi hâl' biçiminde değil, 117/2'nin ek şartının kendisi sorularak ölçülmeli (rapordaki birinci kurgu)."
+  },
+  {
+    "id": "5271a-p1-03",
+    "karar": "ONAY",
+    "korCevap": "A",
+    "metinCevap": "A",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: yalnız açıklama rötuşu (129/1 ↔ 129/3 ayrımı cümlesi eklendi; metne uygun: 129/1 katalog aramaz, katalog yalnız kolluğun açabilmesi içindir). Kök, şıklar, anahtar aynı. Birinci tur değerlendirmem değişmiyor: salt şık kestirmesi yanlış şıkka (B) gitmişti. (korCevap birinci turdaki kendi kör çözümümdür.)",
+    "oneri": ""
+  },
+  {
+    "id": "5271a-p1-04",
+    "karar": "RED",
+    "korCevap": "C",
+    "metinCevap": "C",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 3,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: birinci turda düştü / üretici çıkardı. Üreticinin gerekçesine katılıyorum: önerdiğim 'hangisi aranmaz' kurgusunda öbür dört şık çekirdek usul güvencesi olduğu için aranmayan şart salt şıkla öne çıkıyor; kestirmesiz kurulamadı.",
+    "oneri": ""
+  }
+]

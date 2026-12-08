@@ -1,0 +1,85 @@
+# 5237o-p6 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5237o-p6-01
+ADAY: 5237 sayılı TCK'ya göre, suç işleyen bir kişinin yakalanmaktan kurtulması için ona imkân sağlayan aşağıdaki kişilerden hangileri hakkında “suçluyu kayırma” suçundan cezaya hükmolunmaz? I. O suçu kendisiyle birlikte işlemiş olan kişi II. Kendisiyle aynı konutta yaşayan amcası III. Yeğeni
+ADAY DOĞRU: Yalnız I
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id b15f12bd-a235-443a-b5aa-2f2e83e2d6a3
+    I. Suçu ancak hukuken koruma ve gözetimle yükümlü bir kişi işleyebilir. II. Hamile olduğunu bildiği eşini çaresiz durumda terk etmek bu suçu oluşturur. III. Terk dolayısıyla mağdur bir hastalığa yakalanmış, yaralanmış veya ölmüşse sonucu nedeniyle ağırlaşmış suç hükümlerine göre cezaya hükmolunur. Terk suçu hakkında yukarıdaki ifadelerden hangileri yanlıştır?
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id 9742fa48-9b2d-4997-b542-8981fc119f86
+    Yalan tanıklık suçuyla ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Yargı mercilerince görevlendirilen tercümanın belgeleri gerçeğe aykırı çevirmesi yalan tanıklık değil, ayrı bir suç oluşturur. II. Aleyhine tanıklık yapılan kişi hakkında hak kısıtlaması doğuracak karar verildikten sonra fakat hükümden önce gerçeğin söylenmesi hâlinde cezaya hükmolunmaz. III. Tanıklıktan çekinme hakkı kendi
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) I ve III  ✔
+    E) I, II ve III
+  — skor 0.20 | Ceza Hukuku / Türk Ceza Kanunu | published | id c0141ba5-83c5-4bd2-bcb6-cddd11baf09e
+    5237 sayılı TCK'ya göre yağma suçuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Kişinin bir hukuki ilişkiye dayanan alacağını tahsil amacıyla tehdit veya cebir kullanması hâlinde ancak tehdit veya kasten yaralama suçuna ilişkin hükümler uygulanır.
+    B) Yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle verilecek cezada indirim yapılabilir.
+    C) Mağdurun herhangi bir vasıtayla kendisi bilmeyecek ve savunamayacak hâle getirilmesi yağma suçunda cebir sayılır.
+    D) Cebir veya tehdit kullanılarak mağdurun, kendisini veya başkasını borç altına sokabilecek bir senedi vermeye mecbur edilmesi hâlinde yağma suçuna ilişkin ceza verilir.
+    E) Yağma suçundan dolayı hakkında kovuşturma başlamadan önce etkin pişmanlık gösteren kişi hakkında cezaya hükmolunmaz.  ✔
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id aae5d840-a00b-405c-bbf6-e0d2212ff09e
+    Hırsızlık suçundan yakalanan kişi, kendisi hakkında soruşturma yapılmasını engellemek amacıyla kolluk görevlilerine karşı bir arkadaşına ait kimlik bilgilerini kullanmıştır. 5237 sayılı TCK'ya göre bu kişi, kimlik bilgilerini kullanması nedeniyle hangi suça ilişkin hükümlere göre cezalandırılır?
+    A) Suç uydurma
+    B) Suç üstlenme
+    C) Resmî belgede sahtecilik
+    D) İftira  ✔
+    E) Resmî belgenin düzenlenmesinde yalan beyan
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id 9c19b86e-5029-4857-b931-c912e02961cf
+    Kasten öldürme suçu işleyen Kemal'ın ceza almaması için Ahmet ve Burak, Kemal'ın İran üzerinden Suudi Arabistan'a kaçmasını sağlamıştır. Ahmet ve Burak hangi suçtan sorumludur?
+    A) Suçu bildirmeme
+    B) Suç kanıtlarını yok etme
+    C) Suçluyu kayırma  ✔
+    D) Suç üstlenme
+    E) Adil yargılamayı etkilemeye teşebbüs
+
+## 5237o-p6-02
+ADAY: 5237 sayılı TCK'ya göre, aşağıdakilerden hangisi “ısrarlı takip” suçunda daha ağır cezayı gerektiren hâllerden biri DEĞİLDİR?
+ADAY DOĞRU: Suçun kendini savunamayacak kişiye karşı işlenmesi
+  — skor 0.38 | Ceza Hukuku / Türk Ceza Kanunu | published | id f594e77a-0e5d-4334-9bf9-6077d27b4ca6
+    Aşağıdakilerden hangisi kişiyi hürriyetinden yoksun kılma suçunda cezayı artıran nitelikli hâllerden biri değildir?
+    A) Suçun birden fazla kişi tarafından birlikte işlenmesi
+    B) Suçun üçüncü derece kan veya kayın hısımlarına karşı işlenmesi  ✔
+    C) Suçun boşandığı eşe karşı işlenmesi
+    D) Suçun mağdurun önemli ekonomik kaybına neden olması
+    E) Suçun cinsel amaçla işlenmesi
+  — skor 0.36 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99f9fb7d-9630-4517-8ae7-00c5134e0485
+    5237 sayılı Türk Ceza Kanunu'na göre aşağıdakilerden hangisi taksirle yaralama suçunda cezanın arttırılmasını gerektiren hâllerden biri değildir?
+    A) Fiilin alt soy veya üst soydan birine karşı işlenmiş olması  ✔
+    B) Mağdurun yüzünde sabit ize yol açması
+    C) Mağdurun vücudunda kemik kırılmasına yol açması
+    D) Mağdurun duyularından birinin işlevinin sürekli zayıflamasına yol açması
+    E) Gebe bir kadının çocuğunun vaktinden önce doğmasına yol açması
+  — skor 0.35 | Ceza Hukuku / Türk Ceza Kanunu | published | id 8b67e781-ccd5-426f-9c0e-5cd16c11d20f
+    I. Mağdurun teyzesi II. Mağdurun öğretmeni III. Mağdurun eski kayınpederi IV. Mağdurun sütkardeşi 5237 sayılı TCK'ya göre reşit olmayanla cinsel ilişki suçunun yukarıdakilerden hangileri tarafından işlenmesi temel şekle göre daha ağır cezayı gerektirir?
+    A) Yalnız I
+    B) I ve III  ✔
+    C) II ve III
+    D) I ve IV
+    E) I, III ve IV
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 08996806-81b5-4ca8-b30c-9466d37c7104
+    I. Suçun gece vakti işlenmiş olması II. Suçun boşandığı eşe karşı işlenmiş olması III. Suçun birden fazla kimseye karşı işlenmiş olması 5237 sayılı TCK'ya göre yukarıdakilerden hangileri kasten öldürme suçunun cezasının artırılmasını gerektiren nitelikli şekilleri arasında yer almaz?
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve II
+    D) I ve III  ✔
+    E) II ve III
+  — skor 0.31 | Ceza Hukuku / Türk Ceza Kanunu | published | id 3e84ea8b-03f2-411d-8ff4-229edca00286
+    5237 sayılı TCK'ya göre “dilencilik” suçuyla ilgili, I. Sokakta kendisi dilenen kişi bu suçun failidir. II. Suçun eş tarafından işlenmesi hâlinde ceza artırılır. III. Ruh bakımından kendini idare edemeyecek durumdaki bir kişiyi dilencilikte araç olarak kullanmak bu suçu oluşturur. ifadelerinden hangileri doğrudur?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+
+## 5237o-p6-03
+ADAY: On beş yaşındaki bir çocuk, anne ve babasının bilgisi dışında evden ayrılarak kendi isteğiyle akrabası olmayan bir yetişkinin yanına gitmiştir. Bu kişi, çocuğun ailesine de yetkili makamlara da haber vermeden onu günlerce evinde barındırmıştır. 5237 sayılı TCK'ya göre bu kişinin hukuki durumu aşağıd
+ADAY DOĞRU: Şikâyet üzerine cezalandırılır.
+  (eşiği geçen benzer soru yok)

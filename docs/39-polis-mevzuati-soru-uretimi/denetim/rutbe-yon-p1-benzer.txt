@@ -1,0 +1,119 @@
+# rutbe-yon-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## rutbe-yon-p1-01
+ADAY: Bir başkomiserin üst rütbeye terfi için kurulda liyakat değerlendirmesi yapılacaktır. Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre kurul, bu değerlendirmede aşağıdakilerden hangisini dikkate almaz?
+ADAY DOĞRU: Komiser rütbesindeyken aldığı ve affa uğramamış kınama cezası
+  — skor 0.29 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.25 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id bb52131f-0ae4-44d6-bf0a-b40245dba0d2
+    Rütbelere terfi ettirilecek personelin kurullarda görüşülmesi - - - - göre, rütbelere terfiler ise - - - göre yapılır. 3201 sayılı Emniyet Teşkilatı Kanunu’na göre, bu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) kadro sayısına - kıdem sırasına
+    B) kıdem sırasına - liyakate  ✔
+    C) liyakate - kıdem sırasına
+    D) liyakate - kadro sayısına
+    E) kadro sayısına - liyakate
+  — skor 0.22 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.22 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 0187e726-e041-4edc-bfd4-f89ddb867a9c
+    RÜTBELER MESLEK DERECELERİ EN AZ BEKLEME SÜRELERİ I. Komiser 8 4 II. Başkomiser 7 3 III. Üçüncü Sınıf Emniyet Müdürü 4 2 Polis amirlerinin, rütbelerde ve meslek derecelerinde zorunlu en az bekleme süreleri rütbe sırası ile yukarıda gösterilmiştir. 3201 sayılı Emniyet Teşkilat Kanunu’na göre verilenler doğru-yanlış olarak değerlendirildiğinde sıralama hangisi olur? I. II. III.
+    A) Doğru Doğru Yanlış
+    B) Doğru Doğru Doğru  ✔
+    C) Yanlış Doğru Doğru
+    D) Doğru Yanlış Yanlış
+    E) Yanlış Yanlış Doğru
+  — skor 0.19 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 3942d051-e4e7-4b70-8a77-5ed680518e5d
+    3201 sayılı Emniyet Teşkilatı Kanunu’na göre, emniyet amirleri ile dördüncü ve üçüncü sınıf emniyet müdürlerinin liyakat koşullarını belirlemek ve terfilerini önermek üzere oluşturulan Genel Müdürlük Yüksek Değerlendirme Kurulunun başkanı aşağıdakilerden hangisidir?
+    A) Teftiş Kurulu Başkanı
+    B) Personel Dairesi Başkanı
+    C) Birinci Hukuk Müşaviri
+    D) Emniyet Genel Müdürü  ✔
+    E) İçişleri Bakanı
+
+## rutbe-yon-p1-02
+ADAY: Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre kurul, liyakatli olduğunu değerlendirdiği, ancak amirlerince düzenlenecek son değerlendirmesi kurul tarihi itibarıyla henüz doldurulmamış olan personel hakkında hangi kararı verir?
+ADAY DOĞRU: "Performans Puanına Göre Terfi Eder." kararı verir.
+  — skor 0.33 | Polis Mevzuatı / Emniyet Performans Değerlendirme Yönetmeliği | published | id e94bf936-1107-41b8-b3e3-f38cbb45a188
+    Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'ne göre personel, performans değerlendirme puanına hangi tarihe kadar ve nereye itiraz eder?
+    A) 1 Mart tarihine kadar, hâlen çalıştığı birimin birim amirliğine
+    B) 20 Şubat tarihine kadar, Genel Müdürlük Personel Dairesi Başkanlığına
+    C) Puanın bildirilmesinden itibaren yedi gün içinde, birinci değerlendirme amirliğine
+    D) 20 Şubat tarihine kadar, birimin personel işlerinden sorumlu şube müdürlüğüne/büro amirliğine  ✔
+    E) 1 Mart tarihine kadar, Genel Müdürlük bünyesinde oluşturulan Performans Değerlendirme Kuruluna
+  — skor 0.33 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.31 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id bb52131f-0ae4-44d6-bf0a-b40245dba0d2
+    Rütbelere terfi ettirilecek personelin kurullarda görüşülmesi - - - - göre, rütbelere terfiler ise - - - göre yapılır. 3201 sayılı Emniyet Teşkilatı Kanunu’na göre, bu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) kadro sayısına - kıdem sırasına
+    B) kıdem sırasına - liyakate  ✔
+    C) liyakate - kıdem sırasına
+    D) liyakate - kadro sayısına
+    E) kadro sayısına - liyakate
+  — skor 0.28 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.28 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 187f6eac-0423-4a62-b5de-2dd7147f3256
+    Aşağıda kıdem sırasının tespitinde kullanılan ölçütler karışık olarak verilmiştir: I. Sicil numarasının daha küçük olması II. Bulunulan rütbeye terfi tarihi III. Bulunulan rütbede alınan başarı ve üstün başarı belgesinin daha fazla olması IV. Performans değerlendirme puanının daha yüksek olması 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu ölçütlerin uygulanma sırası aşağıdakilerden hangisidir?
+    A) II - III - IV - I
+    B) II - IV - III - I  ✔
+    C) IV - II - III - I
+    D) II - IV - I - III
+    E) IV - III - II - I
+
+## rutbe-yon-p1-03
+ADAY: Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, meslekten çıkarmayı gerektiren bir suçtan dolayı hakkında idari soruşturma açılan bir polis amirinin rütbe terfi işlemleri, kurulca terfiine karar verilmiş olsa dahi kimin onayıyla durdurulabilir?
+ADAY DOĞRU: İçişleri Bakanının
+  — skor 0.28 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id dcaf3323-f355-45dc-b654-7f557ef62899
+    Bir il polis disiplin kurulu, hakkında disiplin soruşturması yürütülen bir personel hakkında meslekten çıkarma cezası verilmesine karar vermiştir. 7068 sayılı Kanun'a göre bu karar nasıl kesinleşir?
+    A) Valinin onayıyla
+    B) Valinin önerisi, Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulunun uygun görüşü ve Bakanın onayıyla  ✔
+    C) Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulunun onayıyla
+    D) Valinin önerisi ve Bakanlık Yüksek Disiplin Kurulunun kararıyla
+    E) İl polis disiplin kurulu kararı, ayrıca bir onay işlemine gerek olmaksızın ilgiliye tebliğ edilmekle kesinleşir.
+  — skor 0.26 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.19 | Polis Mevzuatı / 657 Sayılı Devlet Memurları Kanunu | published | id 95647f6e-6d34-40a3-a0ef-01e295bad47d
+    I. Disiplin amirleri uyarma, kınama ve aylıktan kesme cezalarını soruşturmanın tamamlandığı günden itibaren 15 gün içinde vermek zorundadırlar. II. Kademe ilerlemesinin durdurulması cezasını gerektiren hallerde soruşturma dosyası, kararını bildirmek üzere yetkili disiplin kuruluna 30 gün içinde tevdi edilir. III. Memurluktan çıkarma cezası için disiplin amirleri tarafından yaptırılan soruşturmaya 
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve III
+    D) II ve IV
+    E) I ve IV
+  — skor 0.19 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.17 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id af2ffe8a-3406-42cd-8e02-01c949ce5c90
+    7068 sayılı Kanun'un disiplin ceza puanına bağlı olarak meslekten çıkarma cezası verilmesini düzenleyen 12 nci maddesine ilişkin aşağıdaki ifadelerden hangileri doğrudur? I. Aynı disiplin dosyası kapsamında birden fazla disiplin cezası verilmesi hâlinde bu cezaların puanları toplanarak değerlendirmeye esas alınır. II. Disiplinsizliği alışkanlık hâline getirme nedeniyle verilen meslekten çıkarma ce
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III

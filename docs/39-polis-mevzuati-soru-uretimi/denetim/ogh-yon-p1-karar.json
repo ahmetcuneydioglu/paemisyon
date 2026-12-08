@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ogh-yon-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%55), salt şıkla yanlış (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 9/2 lafzı 'hizmeti yerine getirecek güvenlik şirketi tarafından alınır' C'yi doğrular; A, B, D, E metne göre yanlış (8/1'deki sürekli izin başvurusu kişi ve kuruluşlarındır, 9/2 geçici izni şirkete verir). İzni veren (5188 md 3/1: valilik) ile alan ayrımı korunmuş, şıklarda valilik yok. Banka: 5188-p1-01 para nakli izninin USULÜNÜ (valiliğin izni) ölçer; bu soru izni ALANI ölçer, mükerrer değil. Kolluğun etkinlik güvenliğindeki muhatabı: değer 3. Not: açıklamadaki 'yine bu şirketten ister (9/3)' metinde açıkça yazmaz ('ilgili şirket tarafından öngörülen tedbirlerin yetersiz görülmesi hâlinde valilik … istemeye yetkilidir'); çıkarımdır, biçimsel."
+  },
+  {
+    "id": "ogh-yon-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%30), salt şıkla yanlış (%25); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 10 (sözleşme fıkrası) 'başladığı gün mesai saati bitimine kadar' A'yı doğrular; D aynı fıkranın personel listesi/sigorta süresi (on beş gün), B ve C 9/2'nin 48 ve 24 saati, E 8/4'ün on iş günü: hepsi gerçek değer havuzundan ve bu fıkraya göre yanlış. İki doğru yok. Kalite: salt süre sorusu ama kolluk bağı var (bildirim il emniyet/jandarmaya bizzat yapılabilir; md 44 denetimde 'sözleşmelerin zamanında valiliğe bildirilip bildirilmediği' incelenir). D bankadaki GK sorusunun cevabı (göreve başlayanlar on beş gün içinde) ile aynı değer: güçlü çeldirici, iki doğru değil (konu farklı). Değer 3, sınırda; kör çözüm D'ye kayıyorsa lehine kanıt."
+  },
+  {
+    "id": "ogh-yon-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%50), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. Gözcü: Mevzuat: md 12 (5/7/2024 değişik) 'güncel bir örneğini valiliğin talep etmesi veya Bakanlık/valilik denetimlerinde ibraz edilmek üzere hazır halde bulundurur' B'yi doğrular; A, C, D, E metinde yok. Kök süreyi (otuz gün) verip yükümlülüğün niteliğini soruyor, tek okuma. KESTİRME RİSKİ (kör çözücüye bırakıldı): dört çeldiricinin dördü 'onaya sun / teslim et / gönder' kategorisinde, doğru şık tek 'elde tut' kategorisinde (tek farklı kategori). b.guven ≥ 40 çıkarsa RED. 2024 öncesi lafız doğrulanamadı; şıklardan biri eski kuralı birebir taşıyorsa (ör. 'valiliğe vermek') çeldirici olarak eski metin kullanılmış olur; A ve C eski lafzın birebir kopyası görünmüyor. Açıklamadaki 'kolluk planı … valiliğin talebi üzerine görür' çıkarımdır; metin 'valiliğin talep etmesi veya Bakanlık/valilik denetimlerinde ibraz' der (biçimsel)."
+  },
+  {
+    "id": "ogh-yon-p1-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%60), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; standart güvence öbeği 'gözetim ve denetim' + varsayılan merci genel kolluk); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Hukuken doğru (md 14/2 'genel kolluğun gözetim ve denetiminde') ama bankada aynı ölçüm var ve banka kökü cevabı yazıyor: yayındaki AÖAY md 23 sorusu (id 5139b039) kökünde 'kolluk tarafından veya kolluğun denetiminde, özel güvenlik görevlilerince üst araması yapılır' der (09 kural 23 Kas/5: banka kökü sızıntısı). Ölçülen bilgi 'özel güvenliğin üst araması kolluk denetiminde' AÖAY'dan bilinen kuralın kamuya açık alana genişletilmiş hâlidir; yönetmeliğe özgü yeni unsur yok. Ayrıca polis adayının varsayılanı ('genel kolluk') D ve B'de; B 'önceden bildirim' tek rakip. Açıklama 5188 md 7 emanet şartını (5188-p2-05'in cevabı) değeriyle yazıyor."
+  },
+  {
+    "id": "ogh-yon-p1-05",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%75), salt şıkla doğru (%55); puan {'sinavDegeri': 4, 'ayirtEdicilik': 2, 'dogallik': 3}. RED/ROTUS: gözcü RED; salt şıkla doğru (%55; A/E ikizi (kendiliğinden / talep) + el koyan merci genel kolluk varsayılanı); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat temiz (md 16 ikinci cümle 'genel kolluğun talebi halinde yardımcı olur'). Kusur ayırt edicilikte: (1) A ↔ E ikiz (genel kolluğun talebi olmasa da / talebi hâlinde), (2) A 'her durumda' – C 'hiç' – E 'talep olursa' iki uç + orta yol, (3) kök 'genel kolluk olaya el koymuştur' der, doğru şık aynı aktörü yankılar; B ve D başka aktörün izni/talebiyle kurulduğu için kök yankısıyla düşer. 'El koyan kolluk ister, özel güvenlik yardım eder' sağduyusu doğru şıkkı verir. Analistin uyarısı ('kör çözümde salt şıkla bulunuyorsa RED') gerçekleşmiş görünüyor; hüküm sağduyunun karşıladığı bir hükümdür, şık değişikliği kurtarmaz (21 Kas kuralı)."
+  },
+  {
+    "id": "ogh-yon-p1-06",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%45), salt şıkla doğru (%40); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%40; A/B ayna ikizi + yerel birim → il komisyonu, şirket → Bakanlık sezgisi). Gözcü: Mevzuat: md 22/1 birim üniforma/teçhizatı 'Komisyonun onayına sunulur', şirketlerinki 'Bakanlıkça onaylanır' → A. B ters çevrilmiş, C/D valilik (komisyon valiliğin altında ama metin Komisyonu ayrı merci olarak anar; 8/5'teki vali onayı yalnız izin kararlarına ilişkin), E il emniyet: metinde onay mercii değil. Izgara: B, C, D {Bakanlık, Valilik} × {Bakanlık, Komisyon} ızgarasının üç köşesi; A ve E dışarıda, doğru şık iki konumda da tekil değer taşımıyor (Bakanlık iki şıkta). Kanun 5 (faaliyet izni Bakanlık) bilgisi ikinci konumu verir, birinci konumda Komisyon/Valilik ayrımı gerçek bilgi ister: ayırt edici. Bankada üniforma onay mercii yok (5188-p1-09 sivil kıyafet). Not: açıklamadaki yelek/renk cümleleri gereksiz ama sızıntı değil."
+  }
+]

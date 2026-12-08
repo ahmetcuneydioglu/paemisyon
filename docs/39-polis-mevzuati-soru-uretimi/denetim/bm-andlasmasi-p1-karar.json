@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bm-andlasmasi-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: taze kör metinle anahtarı buldu, salt şıkla güven %35, puanlar 4/4/4. Gözcü: Mevzuat: md 5 iki cümlesi 1945 metni ve un.org metninde aynı; D lafza uygun (askıya alma: GK tavsiyesi + GA; iade: GK). [İH]/[UF] hüküm, sayı, devlet adı, 'süreli/süresiz' yok. Banka: 4/2 kabul ([332], [465]) ve Genel Sekreter atama (98c1db33) kalıbını ölçüyor; md 5 ölçülmemiş, cevap alışverişi yok. Kalite sorunu ızgara: ilk yarı T=3/K=2, ikinci yarı T=2/K=2/G=1; ızgara merkezi A ile D, 'iki yarısı farklı' şıklar B-C-D; kesişim tek başına D'yi veriyor. C'yi (K, G) yapınca ızgara merkezi B-E'ye, kesişim B'ye kayar; A'daki simetrik tuzak korunur. Ayrıca kök md 5'in şartını eksik veriyor: işlemi yapan Güvenlik Konseyidir (lafza sadakat; bu ek çeldiricileri güçlendirir, anahtarı ele vermez). Şık yapısı değiştiği için ek kör kontrol gerekir."
+  },
+  {
+    "id": "bm-andlasmasi-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%90), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: taze kör metinle anahtarı buldu, salt şıkla güven %25, puanlar 4/4/4. Gözcü: Mevzuat: md 96/1-2 değişmedi (un.org aynı); C lafza uygun, A (devletler), B (GK için yetkilendirme), D (uzman kuruluşu GK yetkilendirir), E (Genel Sekreter) metne göre yanlış; bugünkü uygulamada da Genel Sekreter ve devletler istişari görüş isteyemez. Banka boş ('istişari' yalnız AİHM md 47 sorusunda, [65]; ayrı belge). [İH]/[UF]/çeviri kusuru yok. Dil kusuru: yalnız C kökteki 'Uluslararası Adalet Divanından istişari görüş' ifadesini aynen yineliyor, öbür dört şık 'Divandan' diyor (kök yankısı). C ayrıca tek koşulsuz/en geniş önerme ('herhangi bir'); bu ölçülen değerin kendisi olduğu için kalır, kör çözücüye bırakılır."
+  },
+  {
+    "id": "bm-andlasmasi-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 35/2 1945 metni ve un.org metninde aynı ('accepts in advance ... the obligations of pacific settlement'); B lafza uygun. A (GK kararlarına uyma taahhüdü; md 25'in üyelere yükümlülüğü, şart değil), C (93/2 Divan Statüsü şartı), D (üye aracılığı), E (karşı taraf rızası) metne göre yanlış. Kök GK'yı anıyor; 35/2 GA'yı da kapsar ama kök yalnız GK'yı sorduğu için tek okumalı. Banka boş (benzer en yüksek skor 0.17, ilgisiz). [İH]/[UF]/çeviri kusuru yok. Risk: A, B, E üçü 'önceden' yapısında; B'deki 'barışçı çözüm' BM kimliğiyle örtüşüyor (sağduyu payı orta). Kör çözücüye bırakıldı."
+  },
+  {
+    "id": "bm-andlasmasi-p1-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%90), salt şıkla doğru (%45); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; A/B/C geçersizlik iddiası; tescil biçimsel yük olduğundan geçersizlik sağduyuyla düşer; D/E 'ileri sürme' ikizi, D'nin Divan ayrımı keyfi görünür → genel olan E); gözcü sınav değeri 2. Gözcü: Mevzuat doğru: md 102/2 değişmedi; E lafza uygun, D'deki Divan istisnası md 7/92 karşısında yanlış. Ama sınav değeri 3'ün altında: antlaşma tescili İnsan Hakları dersine ve kolluğa bağsız, 21-ek tuzak 5'teki imza/onay/yürürlük ailesine (antlaşma işlemleri) yakın; analist de 'O, sınırda' dedi. Ayrıca şık takımı 3 geçerlilik + 2 'ileri sürme' olarak bölünüyor: D/E ikizi kestirme veriyor ve D'nin 'Divan önünde evet, öbür organlarda hayır' ayrımı yapay; ikizden mutlak ve sade olan E kalıyor. Sınır kararı RED."
+  }
+]

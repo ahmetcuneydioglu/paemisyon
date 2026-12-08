@@ -1,0 +1,130 @@
+# rutbe-yon-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## rutbe-yon-p2-01
+ADAY: Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, rütbe terfi sınavlarında sözlü sınav için oluşturulan komisyonun üyelerinde aranan rütbe şartı aşağıdakilerden hangisidir?
+ADAY DOĞRU: Sınava girecek personelden en az bir üst rütbede olmak
+  — skor 0.45 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.29 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.27 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 5a65cd78-c4b6-42d0-ae2f-b73741e2142c
+    3201 sayılı Emniyet Teşkilat Kanunu'na göre, Emniyet Hizmetleri Sınıfı haricindeki kadrolu veya sözleşmeli personelin emniyet teşkilatına seçimi ve atanmaları ne şekilde yapılır?
+    A) Yalnızca 657 sayılı Kanuna göre yapılan merkezi sınav sonucuna göre
+    B) Yalnızca sözlü sınav ve mülakat sonucuna göre
+    C) Fiziki yeterlilik ve mülakat sınavı sonucuna göre
+    D) Merkezi sınava ilave olarak sözlü ve/veya uygulamalı sınav puanı ile diğer niteliklere göre  ✔
+    E) Emniyet Genel Müdürlüğünce yapılacak yazılı ve sözlü sınav ile mülakat sonuçları esas alınarak
+  — skor 0.25 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id bb52131f-0ae4-44d6-bf0a-b40245dba0d2
+    Rütbelere terfi ettirilecek personelin kurullarda görüşülmesi - - - - göre, rütbelere terfiler ise - - - göre yapılır. 3201 sayılı Emniyet Teşkilatı Kanunu’na göre, bu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) kadro sayısına - kıdem sırasına
+    B) kıdem sırasına - liyakate  ✔
+    C) liyakate - kıdem sırasına
+    D) liyakate - kadro sayısına
+    E) kadro sayısına - liyakate
+  — skor 0.20 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 917ffc70-a1f5-477a-aa3f-d9346146e843
+    3201 sayılı Emniyet Teşkilat Kanunu'na göre, Üçüncü Sınıf Emniyet Müdürü rütbesine terfide aranan zorunlu ikinci bölge hizmeti şartı ile ilgili aşağıdakilerden hangisi YANLIŞTIR?
+    A) Bu bölge hizmetinin en az bir kez yapılmış olması şartı karşılar.
+    B) Hâlen bu bölge hizmetini ifa ediyor olmak da yeterlidir.
+    C) Bu bölge hizmetinin, terfi tarihinden önceki beş yıl içinde tamamlanmış olması gerekir.  ✔
+    D) Ağır malullüğün belirlenmesi, Sosyal Güvenlik Kurumu Sağlık Kurulunun kararı doğrultusunda yapılır.
+    E) Aranan malullük derecesi, yaşamak için gereken hareketleri yapamayacak ve başkasının yardım ve desteğine muhtaç olacak derecede malul olmaktır.
+
+## rutbe-yon-p2-02
+ADAY: Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, rütbe terfi sınavlarında öngörülen itiraz yolu hangi sınavın sonucuna ve hangi iddiayla açıktır?
+ADAY DOĞRU: Yazılı sınav – maddi hata
+  — skor 0.29 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.29 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.23 | Polis Mevzuatı / Emniyet Performans Değerlendirme Yönetmeliği | published | id 347e7771-8b6f-45a2-80cf-6bef115738d2
+    Bir ilçe emniyet müdürlüğünde görevli polis memuru, performans değerlendirme puanına süresi içinde itiraz etmiş; itiraz üzerine yapılan ilk incelemede maddi hata tespit edilememiştir. Emniyet Genel Müdürlüğü Kurum İçi Bireysel Performans Değerlendirme Yönetmeliği'ne göre bu itirazı kim değerlendirir?
+    A) Personelin hâlen çalıştığı İlçe Emniyet Müdürü
+    B) Personel Dairesi Başkanı
+    C) Performans Değerlendirme Kurulu
+    D) Emniyet Genel Müdürü
+    E) Personelin hâlen çalıştığı İl Emniyet Müdürü  ✔
+  — skor 0.22 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 7c52fe90-fff8-417c-8865-8095a2243c92
+    3201 sayılı Emniyet Teşkilat Kanunu'na göre değerlendirme kurulları her yıl hangi ayda toplanır ve terfiler kural olarak her yıl hangi ayda topluca yapılır?
+    A) Mart - Mayıs
+    B) Mart - Haziran
+    C) Mayıs - Haziran  ✔
+    D) Mayıs - Mart
+    E) Haziran - Mayıs
+  — skor 0.21 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id bb52131f-0ae4-44d6-bf0a-b40245dba0d2
+    Rütbelere terfi ettirilecek personelin kurullarda görüşülmesi - - - - göre, rütbelere terfiler ise - - - göre yapılır. 3201 sayılı Emniyet Teşkilatı Kanunu’na göre, bu cümlede boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) kadro sayısına - kıdem sırasına
+    B) kıdem sırasına - liyakate  ✔
+    C) liyakate - kıdem sırasına
+    D) liyakate - kadro sayısına
+    E) kadro sayısına - liyakate
+
+## rutbe-yon-p2-03
+ADAY: Dördüncü Sınıf Emniyet Müdürlüğüne terfi sınavına çağrılan bir emniyet amiri, yurt dışı kurs görevi nedeniyle sınava girememiştir. Mazeretinin bitiminden sonra açılan ilk yazılı ve sözlü sınavda başarılı olmuş ve üst rütbeye terfiine karar verilmiştir. Emniyet Rütbe Terfileri ve Değerlendirme Kurull
+ADAY DOĞRU: Rütbe terfi tarihi emsalleri gibi değerlendirilir; ancak bu durum geriye yönelik mali hak doğurmaz.
+  — skor 0.33 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+
+## rutbe-yon-p2-04
+ADAY: Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre, Dördüncü Sınıf Emniyet Müdürlüğüne terfi için yapılan yazılı ve sözlü sınavlar ile yöneticilikle ilgili hizmetiçi eğitimde başarılı olduğu hâlde terfi edemeyen personelin bu sınav sonuçları hangi terfi değerlendirmesi için geçer
+ADAY DOĞRU: Sadece sınava girdiği yıla ilişkin terfi değerlendirmesi için
+  — skor 0.42 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id d131c04f-5f37-4c11-a69a-093a5b6d206c
+    Aşağıdakiler verilmiştir: I. Bulunulan rütbedeki en az bekleme süresinin tamamlanması II. Bekleme süresi içindeki yıl sayısı kadar iyi veya çok iyi performans değerlendirme puanı alınması III. Dördüncü Sınıf Emniyet Müdürü rütbesine terfi için yapılacak yazılı ve sözlü sınavda başarılı olunması IV. Kıdem sırasında ilk sırada yer alınması 3201 sayılı Emniyet Teşkilat Kanunu'na göre yukarıdakilerden
+    A) Yalnız I
+    B) I, II ve III  ✔
+    C) I ve II
+    D) II ve III
+    E) I, II, III ve IV
+  — skor 0.22 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 5a65cd78-c4b6-42d0-ae2f-b73741e2142c
+    3201 sayılı Emniyet Teşkilat Kanunu'na göre, Emniyet Hizmetleri Sınıfı haricindeki kadrolu veya sözleşmeli personelin emniyet teşkilatına seçimi ve atanmaları ne şekilde yapılır?
+    A) Yalnızca 657 sayılı Kanuna göre yapılan merkezi sınav sonucuna göre
+    B) Yalnızca sözlü sınav ve mülakat sonucuna göre
+    C) Fiziki yeterlilik ve mülakat sınavı sonucuna göre
+    D) Merkezi sınava ilave olarak sözlü ve/veya uygulamalı sınav puanı ile diğer niteliklere göre  ✔
+    E) Emniyet Genel Müdürlüğünce yapılacak yazılı ve sözlü sınav ile mülakat sonuçları esas alınarak
+  — skor 0.21 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 3942d051-e4e7-4b70-8a77-5ed680518e5d
+    3201 sayılı Emniyet Teşkilatı Kanunu’na göre, emniyet amirleri ile dördüncü ve üçüncü sınıf emniyet müdürlerinin liyakat koşullarını belirlemek ve terfilerini önermek üzere oluşturulan Genel Müdürlük Yüksek Değerlendirme Kurulunun başkanı aşağıdakilerden hangisidir?
+    A) Teftiş Kurulu Başkanı
+    B) Personel Dairesi Başkanı
+    C) Birinci Hukuk Müşaviri
+    D) Emniyet Genel Müdürü  ✔
+    E) İçişleri Bakanı
+  — skor 0.21 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 908519fd-23e8-4659-a1d6-4f11af3bf2af
+    Değerlendirme kurulları, o yıl içinde olağan toplantısının dışında ikinci kez toplanarak terfi değerlendirmesi yapmıştır. 3201 sayılı Emniyet Teşkilat Kanunu'na göre bu değerlendirme sonucunda terfi edecek personelin terfileri ne zaman yapılır?
+    A) Bir sonraki yılın olağan terfi döneminde
+    B) Kurul kararının Bakanca onaylandığı tarihte
+    C) Kurul kararının alındığı günü izleyen ay başında
+    D) Kurulun toplandığı ayı izleyen ayın sonunda
+    E) Toplantının yapıldığı ay sonunda  ✔
+  — skor 0.21 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 377a00ee-c90d-4295-912e-05e9682edd0e
+    3201 sayılı Emniyet Teşkilat Kanunu'na göre, bulundukları rütbedeki en fazla bekleme süresi dolduğu hâlde hizmete devam ettirilen Birinci Sınıf Emniyet Müdürlerinin durumu, hangi aralıklarla ve hangi merci tarafından ayrıca karara bağlanır?
+    A) Her yıl, Merkez Değerlendirme Kurulu
+    B) İki yılda bir, Yüksek Değerlendirme Kurulu  ✔
+    C) Her yıl, Yüksek Değerlendirme Kurulu
+    D) İki yılda bir, Bakan
+    E) Üç yılda bir, Yüksek Değerlendirme Kurulu

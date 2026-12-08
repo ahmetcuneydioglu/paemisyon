@@ -1,0 +1,103 @@
+# iskence-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## iskence-p1-01
+ADAY: Bir şüphelinin ifadesinin işkence yapılarak alındığı tespit edilmiştir. İşkenceye Karşı Sözleşme'ye göre bu ifade aşağıdaki durumların hangisinde delil olarak kullanılabilir?
+ADAY DOĞRU: İfade, ifadeyi alırken bu fiili işlemekle itham edilen kişi aleyhine kullanılacaksa
+  — skor 0.18 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id ae5520e0-be18-4d6e-a135-8a4305a2b1d8
+    2559 sayılı PVSK'nın Ek 3 üncü maddesine göre polisin, tespit edilmiş ikametgâh veya iş adreslerinden ayrılmamalarını isteyebileceği kişiler arasında aşağıdakilerden hangisi SAYILMAMIŞTIR?
+    A) Uyuşturucu maddelerle ilgili bir suç soruşturmasında ifadesine başvurulacak kişi
+    B) Kaçakçılıkla ilgili bir suç soruşturmasında ifadesine başvurulacak kişi
+    C) Anayasa düzeni ile ilgili bir suç soruşturmasında ifadesine başvurulacak kişi
+    D) Hırsızlıkla ilgili bir suç soruşturmasında ifadesine başvurulacak kişi  ✔
+    E) Vatandaşlık durumu tespit edilinceye kadar, vatandaşlık durumu belirsiz kişi
+  — skor 0.17 | Polis Mevzuatı / Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | published | id 5c9698b9-fafc-4c4a-b9f8-2ad8cd40883e
+    Gözaltı süresinin uzatılmasına ilişkin Cumhuriyet savcısının yazılı emrine karşı şüpheli hâkime başvurmuş; hâkim, şüphelinin ifadesi henüz alınmamışken serbest bırakılmasına karar vermiştir. Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre bu karar nasıl uygulanır?
+    A) Karar başsavcılığa derhâl iletilir, salıverme savcının onayına bağlıdır
+    B) Karar derhâl uygulanır ve şüpheli gözaltından salıverilir  ✔
+    C) Karar, savcının itiraz süresi geçtikten sonra uygulanır
+    D) Karar, şüphelinin ifadesi alındıktan sonra uygulanır
+    E) Karar, serbest bırakma tutanağı hâkimce onaylanınca uygulanır
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 46db9b90-a33c-4692-aa69-32714c26bea9
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, aşağıdakilerden hangisi ifade alma ve sorguda yasak usuller kapsamındadır?
+    A) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
+    B) Yüklenen suç hakkında açıklamada bulunmamasının kanuni hakkı olduğu söylenir.
+    C) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir.
+    D) Şüphelinin aynı olayla ilgili olarak yeniden ifadesinin alınması ihtiyacı ortaya çıktığında, bu işlem ancak Cumhuriyet savcısı tarafından yapılabilir.  ✔
+    E) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id f80575a0-05d3-44e4-9a00-8c68b0a458ce
+    5271 sayılı CMK'ya göre ifade alma ve sorgu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Şüphelinin ve sanığın özgür iradesini engelleyici nitelikte kötü davranma, işkence, yorma, aldatma gibi bedensel veya ruhsal müdahaleler yapılamaz.
+    B) Yasak usullerle elde edilen ifadeler rızayla verilmiş olsa bile delil olarak değerlendirilemez.
+    C) Müdafi hazır bulunmaksızın kollukça alınan ifade, hâkim veya mahkeme huzurunda şüpheli veya sanık tarafından doğrulanmadıkça hükme esas alınamaz.
+    D) Şüpheli veya sanığa kanuna aykırı bir yarar vaat edilemez.
+    E) Şüphelinin aynı olayla ilgili yeniden ifadesinin alınması ihtiyacı ortaya çıktığında, bu işlem ancak sulh ceza hâkimi tarafından yapılabilir.  ✔
+  — skor 0.17 | Polis Mevzuatı / Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | published | id 208c3643-0fef-4473-9bd1-ad347853b0d7
+    Kollukta ifadesi alınan bir şüphelinin, aynı olayla ilgili olarak yeniden ifadesinin alınması ihtiyacı ortaya çıkmıştır. Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre bu işlem kim tarafından yapılabilir?
+    A) İlk ifadeyi alan görevli dışındaki bir kolluk görevlisi tarafından yapılabilir
+    B) Cumhuriyet savcısının yazılı emri üzerine kolluk görevlilerince yapılabilir
+    C) Bu işlem ancak Cumhuriyet savcısının kendisi tarafından yapılabilir  ✔
+    D) Adlî kolluk âmirinin görevlendireceği bir görevli tarafından yapılabilir
+    E) Görevlendirilecek bir sulh ceza hâkimi eliyle yapılabilir
+
+## iskence-p1-02
+ADAY: İşkenceye Karşı Sözleşme'deki işkence tanımıyla ilgili aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Acıyı özel bir kişinin vermesi, kamu görevlisinin teşviki, rızası veya muvafakati varsa fiili tanım dışına çıkarmaz.
+  — skor 0.19 | Polis Mevzuatı / 6698 Sayılı Kişisel Verilerin Korunması Kanunu | published | id 2231a2bf-40cc-4de2-b35c-a167189db759
+    6698 sayılı Kanun'a göre, yeterlilik kararı ve uygun güvence bulunmayan bir durumda kamu kurumu, kamu hukukuna tâbi faaliyeti için aşağıdakilerden hangisine dayanarak yurt dışına kişisel veri AKTARAMAZ?
+    A) Aktarımın üstün bir kamu yararı için zorunlu olması
+    B) İlgili kişinin aktarıma açık rıza vermesi  ✔
+    C) Bir hakkın tesisi için zorunlu olması
+    D) Rızasını açıklayamayan kişinin hayatının korunması
+    E) Kamuya açık bir sicilden aktarım yapılması
+  — skor 0.17 | Polis Mevzuatı / 4982 Sayılı Bilgi Edinme Hakkı Kanunu | published | id 9c852081-7d81-4e12-85af-acc64f2e6e8d
+    4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre özel hayatın gizliliğiyle ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kişinin izin verdiği hâller saklıdır
+    B) Sağlık bilgileri koruma kapsamında olabilir
+    C) Mesleki ve ekonomik değerlere haksız müdahale oluşturacak bilgiler kapsam dışındadır
+    D) Kamu yararı bulunan her durumda ilgili kişinin rızası aranmaksızın kişisel bilgiler açıklanabilir  ✔
+    E) Şeref ve haysiyete haksız müdahale oluşturacak bilgiler kapsam dışındadır
+  — skor 0.16 | İdare Hukuku / 2575 Danıştay Kanunu | published | id d7b20700-c6af-4c7b-b81a-2528063116f9
+    I. Ankara'da görev yapan kamu görevlilerinin resmi törenlerde giyecekleri kıyafetlere ilişkin çıkarılan Cumhurbaşkanlığı genelgesi II. Sanayi yatırımlarının teşvik edilmesine ilişkin Doğu Anadolu Bölgesi illerinde geçerli olmak üzere çıkarılan Sanayi ve Teknoloji Bakanlığı yönetmeliği III. Basın İlan Kurumu genel müdürünün atanmasına ilişkin Cumhurbaşkanlığı kararı 2575 sayılı Danıştay Kanunu'na g
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve III  ✔
+    D) II ve III
+    E) I, II ve III
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id d444de41-26a6-467e-9326-0f0f66481622
+    6701 sayılı Türkiye İnsan Hakları ve Eşitlik Kurumu Kanunu hükümlerine göre bir kişinin kendi nam veya hesabına eylem ve işlemlerde bulunmaya yetkili kıldığı kişilere veya bir kamu görevlisinin diğer kişilere verdiği ayrımcılık yapılmasına yönelik hareketler şeklinde tanımı yapılan kavram aşağıdakilerden hangisidir?
+    A) Ayrımcılık talimatı  ✔
+    B) Ayrı tutma
+    C) Çoklu ayrımcılık
+    D) Doğrudan ayrımcılık
+    E) Dolaylı ayrımcılık
+  — skor 0.15 | Ceza Hukuku / Türk Ceza Kanunu | published | id 2e53ecf0-e698-432d-a741-f1cafa2b9e15
+    I. İlgilinin rızası varsa suç oluşmaz. II. Konut dokunulmazlığı ihlali gerçekleşirse özel hayatın gizliliği ihlali de aynı olayda mutlaka oluşur. III. İki sevgili arasındaki telefon konuşmasının dinlenmesi özel hayatın gizliliğini ihlal suçunu oluşturur. IV. Soruşturma ve kovuşturma şikâyete bağlıdır. Özel hayatın gizliliğini ihlal suçuyla ilgili hangileri yanlıştır?
+    A) I ve III
+    B) Yalnız II
+    C) II ve III  ✔
+    D) II ve IV
+    E) II, III ve IV
+
+## iskence-p1-03
+ADAY: İşkenceye Karşı Sözleşme'ye göre yetkili merciler, bir kişinin iade edileceği devlette işkenceye tabi tutulacağı tehlikesine dair esaslı sebepler bulunup bulunmadığını belirlerken tüm ilgili hususları göz önünde tutar. Sözleşme bu değerlendirmede göz önünde tutulacak hususlardan hangisini açıkça anm
+ADAY DOĞRU: O devlette sistemli biçimde yaygın, açık veya kitlesel insan hakları ihlalleri bulunup bulunmadığı
+  (eşiği geçen benzer soru yok)
+
+## iskence-p1-04
+ADAY: İşkenceye Karşı Sözleşme'ye göre, işkence derecesine varmayan zalimane, insanlık dışı veya küçültücü muamele veya ceza bakımından da uygulanacağı açıkça belirtilen yükümlülük aşağıdakilerden hangisidir?
+ADAY DOĞRU: Böyle bir fiilin işlendiğine inanmak için sebep bulunduğunda derhal ve tarafsız soruşturma yapılmasını sağlamak
+  — skor 0.33 | İnsan Hakları / İnsan Hakları | published | id 44ca3bcd-7881-4907-ba32-a68e1fda4968
+    Birleşmiş Milletler İşkence ve Diğer Zalimane, İnsanlık Dışı veya Küçültücü Muamele ve Cezaya Karşı Sözleşmeye ek protokolle oluşturulan İşkenceyi Önleme Alt Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Alt Komite 25 üyeden oluşur.
+    B) Alt Komite üyelerinin görev süresi 4 yıldır.
+    C) Alt Komite her yıl İşkenceye Karşı Komiteye rapor sunar.
+    D) Taraf devlet işbirliği içinde bulunmazsa Alt Komitenin doğrudan elindeki raporu kamuoyuyla paylaşma hakkı vardır.  ✔
+    E) Alt Komite, İşkenceye Karşı Komite ile işbirliği hâlinde çalışır.
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id 52278812-9f7a-4fb8-9959-8e3b87134537
+    Ülkemizde İşkence ve Diğer Zalimane, Gayrıinsani veya Küçültücü Muamele veya Cezaya Karşı Birleşmiş Milletler Sözleşmesi’ne Ek İhtiyari Protokol Hükümleri çerçevesinde ulusal önleme mekanizması olarak görev yapan kurum aşağıdakilerden hangisidir?
+    A) Türkiye İnsan Hakları ve Eşitlik Kurumu  ✔
+    B) İl ve İlçe İnsan Hakları Kurulları
+    C) TBMM İnsan Hakları Komisyonu
+    D) Kişisel Verileri Koruma Kurumu
+    E) TBMM Kadın Erkek Fırsat Eşitliği Komisyonu

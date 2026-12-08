@@ -1,0 +1,20 @@
+[
+  {
+    "id": "4207-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%35), salt şıkla yanlış (%30); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: D, md 3/8 + 5/6 lafzıyla doğru (yasağa aykırı hareket edenler doğrudan TCK md 194'e göre cezalandırılır; 4207'de bu fiil için İPC yok). A 5/7 (çalıştırma, her bir kişi), B 5/1 ilk cümle (tüketen, 5326 md 39), C metinde olmayan aşama, E md 7'nin sayımı (3/2, 3/4, 3/14, 4/3-4) dışında: dördü de metne göre yanlış. TL, ESKİ AD, dipnot sorunu yok; 4207'nin son değişikliği 2018 (analist cetveli). Açıklama metinle uyumlu. Kalite: tütün–alkol ayrımı (tütünde doğrudan suç, alkolde İPC + şartlı TCK) gerçek bir karıştırma; bankadaki 'market' sorusunu çalışan aday A/C'ye gider. Banka ve benzer dosyada aynı ölçüm yok. Dil: temiz. Risk (not): şıklar 2+2+1 kümelenir (A/C mülkî amir İPC, D/E TCK, B tek); 'çocuğa zararlı madde satmak suçtur' sağduyusu D/E'ye götürür ve D–E arasını yalnız md 7 bilgisi ayırır. 'Öngörülmeksizin' mutlak ifadesi ve E'nin 'en kapsamlı şık' görünümü kestirmeyi böler; salt şık güvenini %40'ın altında tahmin ediyorum, kör çözücü belirleyicidir. 4250-p1-02 ile çapraz ipucu yok (C'deki şart tekrardır, 4250'nin sağlık şartı hiçbir şıkta yok)."
+  },
+  {
+    "id": "4207-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%75), salt şıkla doğru (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. Gözcü: Mevzuat: C, md 2/2-a lafzı. A 2/1-ç (açık alan dahil yasak, istisna yok); B kapalı salon 2/1-a ya da 2/1-b kapsamında, 2/4 yalnız açık hava tesisleri için mahsus alana izin verir; D 2/2-b güzergâh şartını karşılamaz, şehir içi araç 2/1-c toplu taşıma; E 2/1-d, istisna yok. 2/3 (otel odası) şıkta yok. İkinci doğru yok. Kalite: liste bilgisi, ama D (güzergâh) ve B (açık/kapalı) çeldiricileri ayrımı ölçer; 'hastane' sezgisi doğru şıktan uzaklaştırır (lehe). Bankada mahsus alan sorusu yok (5326 md 39 eşleştirmesi merci ölçer). Kolluk bağı orta; değer 3. Dil: temiz, kök yankısı yok. Açıklama metinle uyumlu."
+  },
+  {
+    "id": "4207-p1-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle yanlış (%25), salt şıkla yanlış (%25); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: gözcü RED; gözcü sınav değeri 2. Gözcü: Hukuken doğru (md 5/1 ikinci cümle: özel ve herkesin girebildiği binaların açık alanı → belediye zabıta), ama soru 4207'ye özgü bilgiyi ölçmüyor: bankadaki yayında soru 21568f79 (5326 md 41, çevreyi kirletme) 'belediye sınırları içinde belediye zabıta görevlileri karar verir' önermesini doğru şık olarak basar ve izmarit bireysel atıktır. Komşu kanun aynı durumda aynı değeri veriyor (23 Kas ikinci bölüm kural 4; 22 Kas kural 4): 5326 md 41'i bilen aday 4207'yi bilmeden doğruyu bulur. Ayrıca A ve D ikizdir (ikisi de 5326 md 39'daki kolluk mercii): ikiz kestirmesi ikisini birlikte düşürür, C kökteki 'özel hukuk kişisine ait' olguyla elenir, B varsayılan dışı kalır; 'çöp → zabıta' sağduyusuyla E salt şıkla bulunur. 4207'ye özgü kol (kamu hizmet binasının açık alanı) yalnız çeldiricide kalmış. Rötuş anahtarı değiştirmeden kurtaramaz."
+  }
+]

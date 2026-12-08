@@ -1,0 +1,118 @@
+# 4207-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 4207-p1-01
+ADAY: 4207 sayılı Kanun'a göre, tütün ürünlerini on sekiz yaşını doldurmamış bir kişiye satan kişi hakkında uygulanacak yaptırım aşağıdakilerden hangisidir?
+ADAY DOĞRU: İdarî para cezası öngörülmeksizin Türk Ceza Kanunu'ndaki suç hükmüne göre cezalandırılır.
+  — skor 0.33 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 850651a3-6475-4b01-9940-150722ebf4fc
+    Bir kişi, sekiz ay önce 112 Acil Çağrı Merkezine asılsız ihbarda bulunması nedeniyle idarî para cezası almış; bu kez yine 112'yi meşgul etmek amacıyla arayarak görevlilerle konuşmuştur. 5326 sayılı Kabahatler Kanunu'na göre bu kişiye uygulanacak yaptırım hakkında aşağıdakilerden hangisi doğrudur?
+    A) Fiilin bir yıl içinde tekrarı söz konusu olduğundan idarî para cezası iki katı olarak uygulanır  ✔
+    B) İkinci fiil farklı türde olduğundan tekerrür hükmü uygulanmaz ve ceza normal miktarda verilir
+    C) Tekerrür nedeniyle idarî para cezası yerine hapis cezası uygulanır
+    D) Ceza üç katı olarak uygulanır ve kişinin hattı iptal edilir
+    E) İkinci fiil için ceza verilemez; aynı kişiye yılda bir kez ceza verilebilir
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id 66a44f65-2dc8-46a1-93a5-93fdac9d1fa3
+    I. Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla mahkûm olunan 30 gün ve daha az süreli hapis cezası ile eylemi işlediği tarihte 18 yaşını doldurmamış veya 65 yaşını bitirmiş bulunanların mahkûm edildiği 1 yıl veya daha az süreli hapis cezası, yargıç uygun görürse seçenek yaptırımlardan birine çevrilebilir. II. Uygulamada asıl mahkûmiyet çevrilen adli para cezası veya tedbirdir. III. H
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II
+    E) II ve III
+  — skor 0.30 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id f11f8de4-4ddb-4986-ad2f-5549d109312a
+    5326 sayılı Kabahatler Kanunu’na göre kabahatten dolayı sorumluluğun esasları ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kabahate iştirak için kasten ve hukuka aykırı işlenmiş bir fiilin varlığı yeterlidir.
+    B) İhmali davranışla işlenmiş kabahatin varlığı için kişi açısından belli bir icraî davranışta bulunma hususunda hukukî yükümlülüğün varlığı gereklidir.
+    C) Kabahatler, kanunda açıkça hüküm bulunmayan hâllerde, hem kasten hem de taksirle işlenebilir.
+    D) Fiili işlediği sırada on sekiz yaşını doldurmamış çocuk hakkında idarî para cezası uygulanamaz.  ✔
+  — skor 0.27 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 80e0e3c0-6d6b-470b-9a45-a631fe334bf0
+    5326 sayılı Kabahatler Kanunu'na göre içtima kurallarıyla ilgili; I. Bir fiil ile birden fazla kabahatin işlenmesi hâlinde, tanımlarda sadece idarî para cezası öngörülmüşse en ağır idarî para cezası verilir. II. Aynı kabahatin birden fazla işlenmesi hâlinde her bir kabahatle ilgili olarak ayrı ayrı idarî para cezası verilir. III. Kesintisiz fiille işlenebilen kabahatlerde, idarî yaptırım kararı ve
+    A) Yalnız I ve II
+    B) Yalnız II ve III
+    C) I, II ve III  ✔
+    D) I, III ve IV
+    E) I, II, III ve IV
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id fd9147d8-0855-4176-a67c-db2143a50d92
+    5237 sayılı Türk Ceza Kanunu'na göre, fiili işlediği sırada on beş yaşını doldurmuş olup da on sekiz yaşını doldurmamış olan bir kişinin ağırlaştırılmış müebbet hapis cezasını gerektiren bir suç işlemesi durumunda suçun işlenmesinin üzerinden kaç yıl geçmekle kamu davası düşer?
+    A) 8
+    B) 15
+    C) 20  ✔
+    D) 25
+    E) 30
+
+## 4207-p1-02
+ADAY: 4207 sayılı Kanun'a göre, aşağıdakilerin hangisinde tütün ürünleri tüketilmesine mahsus alan oluşturulabilir?
+ADAY DOĞRU: Ruh ve sinir hastalıkları hastaneleri
+  — skor 0.18 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 5accb632-3206-4df1-8317-56f81679893b
+    5326 sayılı Kabahatler Kanunu'na göre, tütün mamullerinin tüketilmesi kabahatinde idarî para cezası verme yetkisiyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?
+    A) Kamu hizmet binalarının kapalı alanları – ilgili idarî birim amirinin yetkili kıldığı kamu görevlileri
+    B) Özel hukuk kişilerince işletilen toplu taşıma araçları – ilk başvurulan kolluk birim yetkilileri
+    C) Kamuya ait toplu taşıma araçları – ilgili idarî birim amirinin yetkili kıldığı kamu görevlileri
+    D) Herkesin girebileceği özel binaların kapalı alanları – şikâyet üzerine en yakın kolluk birimi yetkilileri
+    E) Kamu hizmet binalarının kapalı alanları – şikâyet üzerine belediye zabıta görevlileri  ✔
+  — skor 0.16 | Ceza Hukuku / Türk Ceza Kanunu | published | id 3e84ea8b-03f2-411d-8ff4-229edca00286
+    5237 sayılı TCK'ya göre “dilencilik” suçuyla ilgili, I. Sokakta kendisi dilenen kişi bu suçun failidir. II. Suçun eş tarafından işlenmesi hâlinde ceza artırılır. III. Ruh bakımından kendini idare edemeyecek durumdaki bir kişiyi dilencilikte araç olarak kullanmak bu suçu oluşturur. ifadelerinden hangileri doğrudur?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.15 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e6bbdde7-26e6-4e84-a238-2af937f6ec14
+    Tarım ürünlerini, uygun koşulları oluşturarak mevsimi dışında üretmeye seracılık adı verilir. Bir yerde seracılık yapılabilmesi için kış sıcaklıklarının yüksek, güneşli gün sayısının fazla olması gereklidir. Buna göre, aşağıdaki şehirlerden hangisi seracılık için elverişlidir?
+    A) Rize
+    B) Kayseri
+    C) Erzurum
+    D) Antalya  ✔
+    E) Van
+  — skor 0.15 | Ceza Hukuku / Türk Ceza Kanunu | published | id 6f88e93a-1467-4a02-b049-9ddeff0eb6fb
+    Devlet hastanesindeki uzman doktor Ahmet, hastaneye gelen hastaları muayenehanesine yönlendirmiş; ücret ödeyenleri devlet hastanesindeki ameliyat sırasına öncelikle almıştır. Ahmet hangi suçtan sorumludur?
+    A) Rüşvet
+    B) İkna yoluyla irtikâp
+    C) İcbar yoluyla irtikâp  ✔
+    D) Görevi kötüye kullanma
+    E) Nüfuz ticareti
+  — skor 0.15 | Analitik Düşünme ve Türkçe / Analitik Akıl Yürütme | published | id d85427ab-ae62-46ce-85cf-329176aefa38
+    Silah ruhsatı başvurusunda kullanılmak üzere, tam teşekküllü devlet hastanesinden sağlık raporu almak için başvuran bir kişiden, 5 farklı poliklinikte muayene olması istenmiştir. Muayene süreci ile ilgili bilinenler şunlardır: - Rapor için muayene olunması gereken poliklinikler şunlardır: Dâhiliye, Nöroloji, Psikiyatri, Göz Hastalıkları, KBB Hastalıkları. - Psikiyatri polikliniğine KBB’den sonra, 
+    A) Psikiyatri
+    B) KBB Hastalıkları
+    C) Dâhiliye
+    D) Nöroloji  ✔
+    E) Göz Hastalıkları
+
+## 4207-p1-03
+ADAY: Bir kişi, özel hukuk kişisine ait ve herkesin girebildiği bir alışveriş merkezinin açık otoparkında içtiği sigaranın izmaritini yere atmıştır. 4207 sayılı Kanun'a göre bu kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?
+ADAY DOĞRU: Belediye zabıta görevlileri
+  — skor 0.30 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 0ac08f37-c02d-4991-b6ab-8a3977b49534
+    5326 sayılı Kabahatler Kanunu'na göre, yetkili makamların açık ve yazılı izni olmaksızın kaldırımları işgal eden veya buralarda mal satışa arz eden kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?
+    A) Kolluk veya belediye zabıta görevlileri
+    B) Yalnızca belediye zabıta görevlileri  ✔
+    C) Yalnızca kolluk görevlileri
+    D) Mahallin en büyük mülkî amiri
+    E) Belediye encümeni
+  — skor 0.29 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 64469e0c-fba6-44ad-85ff-75f104579890
+    Bir kişi, özel bir şirketçe işletilen halk otobüsünde sigara içmiştir. 5326 sayılı Kabahatler Kanunu'na göre bu kişiye idarî para cezasını vermeye yetkili olan aşağıdakilerden hangisidir?
+    A) Otobüs şoförü
+    B) İlk başvurulan kolluk birim yetkilileri  ✔
+    C) Belediye zabıta görevlileri
+    D) İlgili idarî birim amirinin yetkili kıldığı kamu görevlileri
+    E) Mahallin en büyük mülkî amiri
+  — skor 0.23 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 118d40c5-a5be-4ef7-9c6a-a2256b5a0f35
+    Bir seyyar satıcı, yoldan geçenlerin kolundan tutarak ve ısrarla peşlerinden giderek mal satmaya çalışmakta, istemediklerini söyleyenlere de yüksek sesle laf atmaktadır. 5326 sayılı Kabahatler Kanunu'na göre bu kişi hakkında uygulanacak yaptırım ve yetkili makam aşağıdakilerden hangisidir?
+    A) Rahatsız etme kabahatinden idarî para cezası; kolluk veya belediye zabıta görevlileri  ✔
+    B) Dilencilik kabahatinden idarî para cezası ve gelire elkoyma; mülkî amir
+    C) İşgal kabahatinden idarî para cezası; yalnızca belediye encümeni
+    D) Emre aykırı davranış kabahatinden idarî para cezası; sulh ceza hâkimi
+    E) Herhangi bir yaptırım uygulanamaz; ticari faaliyet serbesttir
+  — skor 0.20 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 21568f79-772f-4066-9a5c-92e5d961f43a
+    5326 sayılı Kabahatler Kanunu'na göre, çevreyi kirletme kabahatleriyle ilgili aşağıdakilerden hangisi doğrudur?
+    A) İdarî para cezasına belediye sınırları içinde belediye zabıta görevlileri, belediye sınırları dışında kolluk görevlileri karar verir; kirliliğin kişi tarafından derhal giderilmesi hâlinde ceza verilmeyebilir  ✔
+    B) İdarî para cezasına her yerde yalnızca kolluk görevlileri karar verir ve ceza hiçbir hâlde kaldırılamaz
+    C) İdarî para cezasına yalnızca çevre il müdürlükleri karar verir
+    D) Kirlilik derhal giderilse bile cezanın verilmesi zorunludur
+    E) Bu kabahatlerde ceza verme yetkisi mülkî amire aittir
+  — skor 0.20 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 902542ba-bcfc-4899-8dd9-7a1b40dd3b7c
+    5326 sayılı Kabahatler Kanunu'nun 43/A maddesine göre, maddede sayılan suçların bir tüzel kişinin yararına olarak işlenmesi hâlinde bu tüzel kişiye verilecek idarî para cezasına karar vermeye yetkili olan aşağıdakilerden hangisidir?
+    A) İlgili kamu kurumunun en üst amiri
+    B) Sayılan suçlardan dolayı yargılama yapmakla görevli mahkeme  ✔
+    C) Cumhuriyet başsavcısı
+    D) Mahallin en büyük mülkî amiri
+    E) Mali Suçları Araştırma Kurulu

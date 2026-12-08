@@ -1,0 +1,119 @@
+# 5271a-p1 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271a-p1-01
+ADAY: 5271 sayılı CMK'ya göre, mülki amirlerce belirlenecek kolluk amirlerinin kanunda sayılan suçlarda gözaltına alma kararı verebilmesi aşağıdakilerden hangisiyle sınırlıdır?
+ADAY DOĞRU: Suçüstü hâlleriyle
+  — skor 0.39 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a15438fb-357f-4519-a397-d7230949bbfe
+    Normal gözaltı süresi ile toplumsal olaylar sırasında toplu olarak işlenen suçlarda mülki amirce belirlenen kolluk amirinin verebileceği gözaltı süresi karşılaştırıldığında hangisi doğrudur?
+    A) Normal gözaltı 48 saat, toplumsal olaylarda 24 saattir
+    B) İkisi de 24 saattir
+    C) Normal gözaltı 12 saat, toplumsal olaylarda 48 saattir
+    D) Normal gözaltı 24 saat, toplumsal olaylarda toplu suçta kolluk amiri kararı kırk sekiz saate kadardır  ✔
+    E) İkisi de 48 saattir
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a5b0dfb4-e13e-43c4-9c34-5090e1636760
+    5271 sayılı CMK'ya göre yer göstermeyle ilgili; I. Şüpheli, öncesinde susma hakkını kullanmış olsa dahi kendisine yer gösterme işlemi yaptırabilir. II. Soruşturmayı geciktirmemek şartıyla müdafi de yer gösterme işlemi sırasında hazır bulunabilir. III. Cumhuriyet savcısı ve kanunda belirtilen suçlarda adli kolluk amiri tarafından yer gösterme işlemi yaptırılabilir. ifadelerinden hangisi yanlıştır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve III
+    E) I, II ve III
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id dceec07a-2f72-49a7-9674-336e4f69f46a
+    Toplumsal olaylar sırasında toplu olarak işlenen bir suçta, mülki amirce belirlenen kolluk amirinin kararıyla saat 14:00'te gözaltına alınan kişi, en geç kaç gün içinde hâkim önüne çıkarılmalıdır?
+    A) 3 gün
+    B) 4 gün  ✔
+    C) 5 gün
+    D) 1 gün
+    E) 2 gün
+  — skor 0.27 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 5139b039-093e-4b99-98eb-4b08663c222a
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre; spor alanlarının çevresinde, stadyum veya spor salonu girişleri ile turnike girişlerinde, müsabakayla ilgili olarak hâkim kararı veya gecikmesinde sakınca olan hâllerde aşağıdakilerden hangisinin yazılı izni ile kolluk tarafından veya kolluğun denetiminde, özel güvenlik görevlilerince üst araması yapılır?
+    A) Mülki amir  ✔
+    B) Kolluk amiri
+    C) Belediye başkanı
+    D) İçişleri Bakan Yardımcısı
+    E) Gençlik ve Spor Bakan Yardımcısı
+  — skor 0.26 | Polis Mevzuatı / Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | published | id a8360d9f-1e32-4004-b951-e6f328a90a8c
+    Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre, soruşturma ve kovuşturması şikâyete bağlı olmakla birlikte, beden veya akıl hastalığı, malûllük veya güçsüzlükleri nedeniyle kendilerini idareden aciz bulunanlara karşı işlenen suçüstü hâllerinde kişinin yakalanması bakımından aşağıdakilerden hangisi doğrudur?
+    A) Mağdurun kanunî temsilcisinin şikâyeti aranır
+    B) Yakalama için şikâyet şartı aranmaz  ✔
+    C) Cumhuriyet savcısının yazılı izni aranır
+    D) Sulh ceza hâkiminin vereceği karar aranır
+    E) Mağdurun yazılı rızası aranır
+
+## 5271a-p1-02
+ADAY: 5271 sayılı CMK'ya göre, şüpheli veya sanık dışındaki bir kişiye ait yerde arama, aranılan kişinin veya suç delillerinin orada bulunduğunun kabulüne olanak sağlayan olayların varlığına bağlıdır. Bu sınırlama aşağıdaki hâllerden hangisinde geçerli DEĞİLDİR?
+ADAY DOĞRU: Şüphelinin izlendiği sırada o yere girmesi
+  — skor 0.19 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id dedaed14-2ac3-40b2-b37f-4d28e3cf08ce
+    5271 sayılı CMK'ya göre keşifle ilgili; I. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından yapılabilir. II. Tutuklu bulunan sanığın, mahkemece zorunlu sayılan hâllerde keşifte hazır bulundurulmasına karar verilebilir. III. Var olan durum ve olayın özel niteliğine göre varlığı umulup da elde edilemeyen delillerin yokluğu keşif tutanağına yazılır. ifadelerinden hangileri doğrudur
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+  — skor 0.18 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 5f45f12a-95c7-4c1f-94ec-8cb65010bd7b
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, soruşturma veya kovuşturma konusu suçun işlendiğine ve bu suçlardan elde edildiğine dair somut delillere dayanan kuvvetli şüphe sebebi bulunan hâllerde, şüpheli veya sanığa ait el konulabilecekler arasında aşağıdakilerden hangisi sayılmamıştır?
+    A) Gerçek veya tüzel kişiler nezdindeki her türlü hak ve alacaklar
+    B) Ortağı bulunduğu şirketteki ortaklık payları
+    C) Kara, deniz veya hava ulaşım araçları
+    D) Yurt dışındaki banka hesapları  ✔
+    E) Kiralık kasa mevcutları
+  — skor 0.16 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 9ae13912-5243-4ac0-8990-74f959899a18
+    İddianamenin kabulünden hükmün kesinleşmesine kadar suç şüphesi altında bulunan kişiye ................. denir. Soruşturma evresinde suç şüphesi altında bulunan kişiye ise ................ denir. Paragrafta boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) sanık - şüpheli  ✔
+    B) müdafii - şüpheli
+    C) şüpheli - sanık
+    D) müdafii - avukat
+    E) müdafii - sanık
+  — skor 0.15 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a9f318c9-3142-45f9-850a-98a43352c467
+    I. Gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısının yazılı emriyle de askeri makamların katılımıyla adli kolluk görevlileri tarafından arama yapılabilir. II. Eşya müsaderesinin konusunu oluşturan mal varlığı değerlerini yanında bulunduran ve istem üzerine teslim etmekten kaçınan şüpheli hakkında disiplin hapsine ilişkin hükümler uygulanabilir. III. Hakkında arama işlemi uygulanan kims
+    A) Yalnız II
+    B) Yalnız III
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.15 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 644b6896-b45a-4c85-b1eb-fc2f72c36f48
+    A hakkında kuvvetli suç şüphesinin varlığını gösteren somut delillerin varlığına dayanılarak kasten öldürme suçunu işlediği gerekçesiyle soruşturma başlatılıyor. 5271 sayılı Ceza Muhakemesi Kanunu'na göre bu olayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) A hakkında tutuklama nedeni var sayılıp tutuklama kararı verilebilir.
+    B) A hakkında tutuklama kararı verilmesi hâlinde Cumhuriyet savcısı soruşturma evresinde tutuklamanın artık gereksiz olduğu kanısına vararak A'yı resen serbest bırakabilir.
+    C) Hakkında tutuklama kararı verilmesi hâlinde A, soruşturma evresinin her aşamasında salıverilmesini isteyebilir.
+    D) A hakkında soruşturma aşamasında tutukluluk süresi en çok 1 yıl 6 ay olup gerekçesi gösterilerek 6 ay daha uzatılabilir.  ✔
+    E) A'nın tutuklanmasına Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi tarafından karar verilebilir.
+
+## 5271a-p1-03
+ADAY: Uyuşturucu madde ticareti suçundan yürütülen bir soruşturmada, postada bulunan bir pakete hâkim kararıyla elkonulmuştur. 5271 sayılı CMK'ya göre, elkoyma işlemini yerine getiren kolluk memurlarının bu paketi açabilmesi aşağıdakilerden hangisine bağlıdır?
+ADAY DOĞRU: Cumhuriyet savcısının talimatına
+  — skor 0.25 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a5b0dfb4-e13e-43c4-9c34-5090e1636760
+    5271 sayılı CMK'ya göre yer göstermeyle ilgili; I. Şüpheli, öncesinde susma hakkını kullanmış olsa dahi kendisine yer gösterme işlemi yaptırabilir. II. Soruşturmayı geciktirmemek şartıyla müdafi de yer gösterme işlemi sırasında hazır bulunabilir. III. Cumhuriyet savcısı ve kanunda belirtilen suçlarda adli kolluk amiri tarafından yer gösterme işlemi yaptırılabilir. ifadelerinden hangisi yanlıştır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve III
+    E) I, II ve III
+  — skor 0.22 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id f3aeadbc-4b47-4286-95f1-fcfe5320c909
+    Uyuşturucu ticaretine ilişkin yapılan bir soruşturmada, şüpheli M'nin suçla ilgili deliller içerdiğinden şüphelenilen mektubunun postanede bulunduğu öğrenilmiştir. Ceza Muhakemesi Kanunu'na göre, bu mektuba el konulması için hangi merciin kararı gereklidir?
+    A) Adalet Bakanının kararı
+    B) Hâkimin veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının kararı  ✔
+    C) Kolluk amirinin yazılı emri
+    D) Sadece Cumhuriyet savcısının kararı
+    E) Sadece hâkim kararı
+  — skor 0.21 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a7c2e8ac-425b-4fae-a9e1-76ab640d1c02
+    I. Kolluk amiri II. Cumhuriyet savcısı III. Sulh ceza hâkimi 5271 sayılı CMK'ya göre soruşturma evresinde, yasal bir sebep olmaksızın tanıklıktan çekinen kişi hakkında disiplin hapsi kararı almaya yukarıdakilerden hangileri yetkilidir?
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.21 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 9084a8e8-e7dc-40af-bc84-5464305bd94a
+    Suç ihbarı üzerine olay yerine gelen adlî kolluk görevlilerinin, delillerin toplanması amacıyla olay yerinin dışındaki bir binanın içinde arama yapmaları gerekmiştir. Bu arama işlemi için hangi merciin kararı veya emri gereklidir?
+    A) Sadece kolluk amirinin yazılı emri
+    B) Hakim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri  ✔
+    C) İçişleri Bakanının kararı
+    D) İl Emniyet Müdürünün emri
+    E) Mahallin en büyük mülki idare amirinin emri
+  — skor 0.18 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2ac721e1-853d-4c34-a420-f815ba947f8c
+    5271 sayılı CMK'ya göre suçüstü hâli ile gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısına erişilemiyorsa bütün soruşturma işlemlerini yapmaya aşağıdakilerden hangisi yetkilidir?
+    A) O yerin en büyük mülki amiri
+    B) Sulh ceza hâkimi  ✔
+    C) Ağır ceza mahkemesi
+    D) Adalet bakanı
+    E) Kolluk amiri

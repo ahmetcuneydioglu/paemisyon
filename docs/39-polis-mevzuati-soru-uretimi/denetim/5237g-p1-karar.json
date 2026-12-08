@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5237g-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü: Bankada aynı hükmün aynası var: 87833813 (yabancı ülkede mahkûm olmasına rağmen yeniden yargılanabilen → görevli polis memuru) md 10'u ölçüyor; md 9 soruları (8a8c5d43, d624d942) ve md 8 vakası aynı 'yeniden yargılanır / mahkûmiyet engel değildir' cevabını üç kez basıyor. Cevap bu kümenin varsayılanı (analist kontrol listesi md 3). C şıkkı doğru şıkkın düz tersi: iki seçenekli soru."
+  },
+  {
+    "id": "5237g-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü: Mevzuat yönünden temiz (11/2 son cümle; bankada yok). Ama ölçülen şey bir sürenin başlangıç anı ezberi; kolluk işlemine dokunmuyor, muhakeme gerektirmiyor (09 orkestratör kuralı 8: kolluk bağı zayıf salt süre sorusu sınırda, sınır RED). C–D 'Türkiye' ikizi cevabı iki şıkka indiriyor."
+  },
+  {
+    "id": "5237g-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3); kör çözücü salt şıkla yanlış şıkka gitti. 12/2 lafzıyla doğru; bankadaki 12/1 sorusunun (862b864d, Adalet Bakanı) tamamlayıcısı, tekrarı değil; öğrenilmiş 'yabancı → Adalet Bakanı' kalıbı yanlışa götürüyor. Kök kanunun sözcüğünden sapıyor: fıkra 'Türk vatandaşının zararına işlenmesi' der, 'mağdur' sözcüğü yalnız 12/3'te geçer ve 'suçtan zarar gören' ile aynı kavram değildir; kök ve açıklama kanun ibaresine çekildi. Çeldirici ve açıklama atıfları (12/1, 12/3, 11/2, md 17) metinle doğrulandı."
+  },
+  {
+    "id": "5237g-p1-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör çözücü salt şıkla yanlış şıkka gitti. md 14 lafzıyla doğru; bankada ölçülmemiş. Kilit: kök md 13 kataloğunu dışlamıyor, ama katalogdaki maddelerde (76–80, 94–95, 152, 181, 188, 190, 197, 200, 202, 223, 227, 299–343) 'hapis veya adli para' seçimlik cezası betik taramasında çıkmadı; B (13/2 talebi) bu yüzden ikinci doğru olmuyor. 'Hapis cezası esas alınır' (66/4, 58/3 alışkanlığı) sezgisi yanlışa götürüyor; kestirme yok. Kolluk bağı orta, değer 3."
+  }
+]

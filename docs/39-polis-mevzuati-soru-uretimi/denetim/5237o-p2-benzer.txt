@@ -1,0 +1,119 @@
+# 5237o-p2 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5237o-p2-01
+ADAY: Hırsızlık suçundan yakalanan kişi, kendisi hakkında soruşturma yapılmasını engellemek amacıyla kolluk görevlilerine karşı bir arkadaşına ait kimlik bilgilerini kullanmıştır. 5237 sayılı TCK'ya göre bu kişi, kimlik bilgilerini kullanması nedeniyle hangi suça ilişkin hükümlere göre cezalandırılır?
+ADAY DOĞRU: İftira
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id cea15761-4b1c-4991-a3c4-3d07181009d2
+    I. Haksız olarak karşı tarafa saldıran Cem'in, karşı tarafın kendini korumaya yönelik fiiline sinirlenerek hakaret etmesi II. Hakkındaki yakalama emrini ifa eden kolluk görevlilerine Burak'ın hakaret etmesi III. Ahmet'in annesine taş atan 10 yaşındaki çocuğa, Ahmet'in hakaret etmesi IV. Deniz'in, kendisine haksız yere vuran kişiye sinirlenmesi ve ona hakaret etmesi Yukarıdaki durumların hangilerin
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve IV
+    D) II ve IV
+    E) III ve IV  ✔
+  — skor 0.22 | Ceza Hukuku / Türk Ceza Kanunu | published | id 3e4f8034-2217-44a5-ade4-74274cce48b0
+    I. (A)'nın ödemediği kira borçları için hakkında icra takibi başlatan ev sahibini tehdit etmesi II. (B)'nin karşı tarafa baltayla saldırdıktan sonra, karşı tarafın kendini korumaya yönelik eylemine kızıp ona hakaret etmesi III. (C)'nin, marketinde hırsızlık yapan kişiye sinirlenerek onu yaralaması IV. (D)'nin, kendisine işlediği suç nedeniyle soruşturma açan savcıyı dolandırması Yukarıdakilerin ha
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve III
+    D) II ve III
+    E) III ve IV
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id f3f8e8f8-2430-489e-868f-51714e153177
+    (A), kiralık deposunu boşatmayan kiracısı (B)'yi yaralaması için işçisi (İ)'ye emir verir. Depoya giden (İ), (B)'yi yaralar ve olayı gören karşı komşusu (T)'yi gördüklerini kimseye anlatmaması için ölümle tehdit eder. Eski tekvandocu olan (T), (İ)'yi yakalayıp derhâl kolluk görevlilerine haber verir. Buna göre, I. Amirin emrini ifa hukuka uygunluk nedeni olduğundan (İ), (B)'nin yaralanmasından fai
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) II ve III
+    E) II ve IV
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id 1d0d510a-d1e4-4635-bf8a-a14e4b34a13e
+    5237 sayılı Türk Ceza Yasası'na göre bir suç işleme kararının icrası kapsamında; I. aynı spor salonuna giden farklı kişilere ait dolaplarda aynı gece peş peşe hırsızlık, II. aynı kişiye karşı birer gün arayla işkence, III. birer hafta arayla aynı marketin deposundan beş kez hırsızlık suçlarının işlenmesi durumunda, hangi eylemler yönünden zincirleme suç hükümleri uygulanır?
+    A) Yalnız II
+    B) Yalnız III  ✔
+    C) I ve II
+    D) I ve III
+    E) II ve III
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id 94705db8-5c05-457b-9e2d-6e42fa2041ff
+    5237 sayılı Türk Ceza Kanunu'na göre, görevini yapmasını engellemek amacıyla kamu görevlisine karşı cebir veya tehdit kullanma suçunun yargı görevi yapan kişilere karşı işlenmesi hâlinde verilecek ceza aşağıdakilerden hangisidir?
+    A) Altı aydan üç yıla kadar hapis
+    B) Bir yıldan üç yıla kadar hapis
+    C) İki yıldan dört yıla kadar hapis  ✔
+    D) Üç yıldan yedi yıla kadar hapis
+    E) Beş yıldan on yıla kadar hapis
+
+## 5237o-p2-02
+ADAY: Birlikte yağma suçu işlediği kişinin yakalanmaktan kurtulması için ona saklanacağı bir yer sağlayan suç ortağı hakkında, 5237 sayılı TCK'ya göre “suçluyu kayırma” suçu yönünden aşağıdakilerden hangisi uygulanır?
+ADAY DOĞRU: Cezaya hükmolunmaz.
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 6dab1d30-3241-439a-a1d4-bd05db148ba5
+    Azmettirmeyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Azmettirmeden dolayı sorumluluğun doğumu için azmettirmeye konu olan suçun icrasına başlanmış olması gerekir.
+    B) İhmali davranışla işlenebilen suçlara azmettirme mümkündür.
+    C) Üst soy ve alt soy ilişkisinden doğan nüfuz kullanılmak suretiyle suça azmettirme hâlinde azmettirenin cezası artırılır.
+    D) Çocukların suça azmettirilmesi hâlinde azmettirenin cezası artırılır.
+    E) Azmettirenin belli olmaması hâlinde kim olduğunun ortaya çıkmasını sağlayan fail ve diğer suç ortağı hakkında cezaya hükmolunmaz.  ✔
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id c0141ba5-83c5-4bd2-bcb6-cddd11baf09e
+    5237 sayılı TCK'ya göre yağma suçuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Kişinin bir hukuki ilişkiye dayanan alacağını tahsil amacıyla tehdit veya cebir kullanması hâlinde ancak tehdit veya kasten yaralama suçuna ilişkin hükümler uygulanır.
+    B) Yağma suçunun konusunu oluşturan malın değerinin azlığı nedeniyle verilecek cezada indirim yapılabilir.
+    C) Mağdurun herhangi bir vasıtayla kendisi bilmeyecek ve savunamayacak hâle getirilmesi yağma suçunda cebir sayılır.
+    D) Cebir veya tehdit kullanılarak mağdurun, kendisini veya başkasını borç altına sokabilecek bir senedi vermeye mecbur edilmesi hâlinde yağma suçuna ilişkin ceza verilir.
+    E) Yağma suçundan dolayı hakkında kovuşturma başlamadan önce etkin pişmanlık gösteren kişi hakkında cezaya hükmolunmaz.  ✔
+  — skor 0.22 | Ceza Hukuku / Türk Ceza Kanunu | published | id b15f12bd-a235-443a-b5aa-2f2e83e2d6a3
+    I. Suçu ancak hukuken koruma ve gözetimle yükümlü bir kişi işleyebilir. II. Hamile olduğunu bildiği eşini çaresiz durumda terk etmek bu suçu oluşturur. III. Terk dolayısıyla mağdur bir hastalığa yakalanmış, yaralanmış veya ölmüşse sonucu nedeniyle ağırlaşmış suç hükümlerine göre cezaya hükmolunur. Terk suçu hakkında yukarıdaki ifadelerden hangileri yanlıştır?
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.21 | Polis Mevzuatı / 6222 Sayılı Sporda Şiddetin Önlenmesine Dair Kanun | published | id e555a1cc-afe7-42a8-b38c-89cbb00f7039
+    I. Kazanç veya sair menfaat temini hususunda anlaşmaya varılmış olması hâlinde dahi suç tamamlanmış gibi cezaya hükmolunur. II. Verilen hapis cezası, şartları varsa seçenek yaptırımlara çevrilebilir veya ertelenebilir. III. Şike suçu bakımından da Ceza Muhakemesi Kanunu'nun 135 inci maddesi hükümleri uygulanır. 6222 sayılı Kanun'a göre, şike suçu ile ilgili verilenlerden hangileri doğrudur?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) I ve III  ✔
+    E) II ve III
+  — skor 0.20 | Ceza Hukuku / Türk Ceza Kanunu | published | id fb79fe02-2417-4851-9a73-f37164014f3d
+    Uyuşturucu madde imal ve ticareti suçlarına iştirak eden kişi, resmî makamlar suçtan haberdar olmadan önce suç ortaklarını ve maddenin saklandığı yeri bildirmiş; bilgi maddenin ele geçirilmesini sağlamıştır. Sonuç nedir?
+    A) Ceza yarı oranında indirilir
+    B) Ceza dörtte bir oranında indirilir
+    C) Hakkında cezaya hükmolunmaz  ✔
+    D) Kamu davası beş yıl ertelenir
+    E) Yalnız adli para cezası verilir
+
+## 5237o-p2-03
+ADAY: 5237 sayılı TCK'ya göre, aşağıdakilerden hangisi “görevi yaptırmamak için direnme” suçunda daha ağır cezayı gerektiren hâllerden biri DEĞİLDİR?
+ADAY DOĞRU: Suçun imzasız mektupla veya özel işaretlerle işlenmesi
+  — skor 0.33 | Ceza Hukuku / Türk Ceza Kanunu | published | id 8b67e781-ccd5-426f-9c0e-5cd16c11d20f
+    I. Mağdurun teyzesi II. Mağdurun öğretmeni III. Mağdurun eski kayınpederi IV. Mağdurun sütkardeşi 5237 sayılı TCK'ya göre reşit olmayanla cinsel ilişki suçunun yukarıdakilerden hangileri tarafından işlenmesi temel şekle göre daha ağır cezayı gerektirir?
+    A) Yalnız I
+    B) I ve III  ✔
+    C) II ve III
+    D) I ve IV
+    E) I, III ve IV
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id f594e77a-0e5d-4334-9bf9-6077d27b4ca6
+    Aşağıdakilerden hangisi kişiyi hürriyetinden yoksun kılma suçunda cezayı artıran nitelikli hâllerden biri değildir?
+    A) Suçun birden fazla kişi tarafından birlikte işlenmesi
+    B) Suçun üçüncü derece kan veya kayın hısımlarına karşı işlenmesi  ✔
+    C) Suçun boşandığı eşe karşı işlenmesi
+    D) Suçun mağdurun önemli ekonomik kaybına neden olması
+    E) Suçun cinsel amaçla işlenmesi
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99f9fb7d-9630-4517-8ae7-00c5134e0485
+    5237 sayılı Türk Ceza Kanunu'na göre aşağıdakilerden hangisi taksirle yaralama suçunda cezanın arttırılmasını gerektiren hâllerden biri değildir?
+    A) Fiilin alt soy veya üst soydan birine karşı işlenmiş olması  ✔
+    B) Mağdurun yüzünde sabit ize yol açması
+    C) Mağdurun vücudunda kemik kırılmasına yol açması
+    D) Mağdurun duyularından birinin işlevinin sürekli zayıflamasına yol açması
+    E) Gebe bir kadının çocuğunun vaktinden önce doğmasına yol açması
+  — skor 0.28 | Ceza Hukuku / Türk Ceza Kanunu | published | id e5ba7044-c946-430f-9500-fd2a129e3aa9
+    Uyuşturucu veya uyarıcı madde imal ve ticareti suçunda aşağıdaki hâllerden hangisi cezayı bir kat artırır?
+    A) Maddenin eroin veya kokain olması
+    B) Suçun, suç işlemek için kurulmuş örgütün faaliyeti çerçevesinde işlenmesi  ✔
+    C) Suçun hastaneye iki yüz metreden yakın yerde işlenmesi
+    D) Suçun üç kişi tarafından birlikte işlenmesi
+    E) Suçun sağlık çalışanı tarafından işlenmesi
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id bade2a74-37c2-47b5-b234-ff8e89b7dfbc
+    5237 sayılı Türk Ceza Kanunu'na göre, "İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır." ifadesi aşağıdakilerden hangisinin tanımıdır?
+    A) Zincirleme suç
+    B) Bileşik suç
+    C) Fikri içtima  ✔
+    D) Tekerrür
+    E) Aynı neviden fikri içtima

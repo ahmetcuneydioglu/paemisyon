@@ -1,0 +1,119 @@
+# eskhus-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## eskhus-p1-01
+ADAY: Ekonomik, Sosyal ve Kültürel Haklara İlişkin Uluslararası Sözleşme'ye göre, herkesin sendika kurma ve sendikaya girme hakkı ile sendikaların özgürce faaliyette bulunma hakkına getirilebilecek sınırlamaların şartları ve sebepleri arasında aşağıdakilerden hangisi sayılmamıştır?
+ADAY DOĞRU: Kamu sağlığının ya da genel ahlakın korunması
+  — skor 0.28 | Anayasa Hukuku / T.C. Anayasası | published | id 225e631c-31e6-4cf2-a3a1-a2f305f85531
+    I. Konut hakkı II. Çalışma ve sözleşme hürriyeti III. Çalışma hakkı ve ödevi IV. Sendika kurma hakkı 1982 Anayasası, yukarıda verilen sosyal ve ekonomik haklardan hangilerinde açık bir sınırlama öngörmemiştir?
+    A) I ve II
+    B) I ve III
+    C) II ve IV
+    D) I ve IV
+    E) I, II ve III  ✔
+  — skor 0.22 | Anayasa Hukuku / T.C. Anayasası | published | id d4b8ec6b-a9eb-46c5-a34e-38ef2a54271b
+    1982 Anayasası'nda yer alan temel hak ve özgürlüklerin özel sınırlamaları ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?
+    A) Bilim ve sanat hürriyeti mutlak olarak tanınmış, herhangi bir sınırlama sebebi öngörülmemiştir.
+    B) Mülkiyet hakkının ancak kamu yararı amacıyla kanunla sınırlanabileceği belirtilmiştir.
+    C) Düzeltme ve cevap hakkına ilişkin sınırlama hükmüne yer verilmemiştir.
+    D) Düşünce ve kanaat hürriyeti ancak, milli güvenlik, kamu düzeni, suç işlenmesinin önlenmesi, genel sağlık ve genel ahlakın korunması sebeplerinden biri ile hâkim kararıyla sınırlanabilir.  ✔
+    E) Dini inanç hürriyeti mutlak olarak tanınmıştır.
+  — skor 0.22 | Anayasa Hukuku / T.C. Anayasası | published | id fef0a037-b536-4fd4-b5c4-f3d53bce86cf
+    1982 Anayasası'na göre aşağıdakilerden hangisi sosyal ve ekonomik haklar ve ödevlerden biridir?
+    A) Mülkiyet hakkı
+    B) Yerleşme ve seyahat hürriyeti
+    C) Toplantı ve gösteri yürüyüşü düzenleme hakkı
+    D) Vergi ödevi
+    E) Sendika kurma hakkı  ✔
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id 2561d185-8878-4323-9c9d-09f7f8331e85
+    I. Grev hakkı II. Sendika kurma hakkı III. Vatan hizmeti IV. Dernek kurma hürriyeti V. Gösteri yürüyüşü düzenleme hakkı 1982 Anayasası'na göre yukarıda sayılanlardan hangileri siyasi haklar ve ödevler arasında sayılmıştır?
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve II
+    D) IV ve V
+    E) I, II ve V
+
+## eskhus-p1-02
+ADAY: Ekonomik, Sosyal ve Kültürel Haklara İlişkin Uluslararası Sözleşme'nin bütün haklar bakımından öngördüğü genel sınırlama hükmüne göre Devlet, Sözleşme'de tanınan haklardan yararlanmayı ancak yasanın belirlediği ölçüde ve hakların niteliğiyle bağdaştığı ölçüde sınırlayabilir. Bu sınırlama yalnızca aş
+ADAY DOĞRU: Demokratik bir toplumda genel refahın artırılması
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.17 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.16 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 9dba126b-c695-47b5-8f12-2a2241d44e53
+    24 Ekim 1945 tarihinde dünya barışını, güvenliğini korumak ve devletler arasında ekonomik, toplumsal ve kültürel bir iş birliği oluşturmak için kurulan uluslararası örgüt aşağıdakilerden hangisidir?
+    A) Birleşmiş Milletler (BM)  ✔
+    B) Kuzey Atlantik Paktı (NATO)
+    C) Avrupa Konseyi (EC)
+    D) Avrupa Güvenlik İşbirliği Teşkilatı (AGİT)
+    E) Karadeniz Ekonomik İşbirliği Teşkilatı (KEl)
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 898b6ea8-e3a7-4a93-886d-0109f94648b0
+    Birleşmiş Milletler Ekonomik Sosyal ve Kültürel Haklar Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Komite 18 üyeden oluşur.
+    B) Komite üyelerinin görev süresi 4 yıldır.
+    C) Üyeler ekonomik ve sosyal Konsey tarafından seçilir.
+    D) Yılda en az iki kez Cenevre’de toplanır.
+    E) Kişisel ve Siyasal Haklar Sözleşmesiyle kurulmuştur.  ✔
+  — skor 0.16 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 8cbc9596-45ac-47fa-b274-fa4886385c45
+    Avrupa Konseyi tarafından, 'Avrupa Konseyi Tâcının Mücevheri' olarak nitelendirilen ve öngördüğü denetim mekanizması ile benzerlerinden ayrılan uluslararası sözleşme aşağıdakilerden hangisidir?
+    A) Medeni ve Siyasi Haklara Dair Uluslararası Sözleşme
+    B) İnsan Haklarının ve Temel Özgürlüklerin Korunmasına İlişkin Avrupa Sözleşmesi  ✔
+    C) Avrupa Sosyal Şartı
+    D) İşkence ve İnsanlık Dışı veya Aşağılayıcı Muamele ve Cezaları Önleme Avrupa Sözleşmesi
+    E) Ulusal Azınlıkları Koruma Çerçeve Sözleşmesi
+
+## eskhus-p1-03
+ADAY: Ekonomik, Sosyal ve Kültürel Haklara İlişkin Uluslararası Sözleşme'ye göre, Sözleşme'de tanınan ekonomik hakları hangi ölçüde yabancılara da vereceğini belirleme imkânı aşağıdakilerden hangisine tanınmıştır?
+ADAY DOĞRU: Gelişmekte olan ülkelere, insan haklarını ve kendi ulusal ekonomilerini dikkate almaları kaydıyla
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3bba3b5e-a268-4925-b45c-bdbf67f6c4b0
+    I. Dünya Savaşı’nın sonlarına doğru yayımlanan Wilson İlkelerinin; I. Yenen devletler, yenilen devletlerden toprak almayacaktır. II. Azınlıklara kendini yönetme hakkı tanınacaktır. III. Devletler arasında gizli antlaşmalar imzalanmayacaktır. IV. Boğazların yönetimi uluslararası bir komisyona bırakılacaktır. V. Ülkelerin gelişmelerini kısıtlayan uluslararası ekonomik engellemeler kaldırılacaktır. m
+    A) Yalnız II
+    B) II ve IV  ✔
+    C) IV ve V
+    D) l, II ve III
+    E) II, III ve IV
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id 0ac3cb86-a05e-4e25-8404-ef6f5c285c53
+    İnsan hak ve özgürlüklerinin sınıflandırılmasına ilişkin yaklaşımlardan biri olan kuşak sınıflandırmasına göre, Sanayi Devrimi sonrasında İngiltere’de işçi sınıfının mücadelesiyle ortaya çıkan ekonomik, sosyal ve kültürel haklara “ikinci kuşak haklar” denir. Buna göre, aşağıdaki haklardan hangisi ikinci kuşak haklar arasında yer alır?
+    A) Eğitim  ✔
+    B) Mülkiyet
+    C) Yaşama
+    D) Özel hayatın gizliliği
+    E) Konut dokunulmazlığı
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 898b6ea8-e3a7-4a93-886d-0109f94648b0
+    Birleşmiş Milletler Ekonomik Sosyal ve Kültürel Haklar Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Komite 18 üyeden oluşur.
+    B) Komite üyelerinin görev süresi 4 yıldır.
+    C) Üyeler ekonomik ve sosyal Konsey tarafından seçilir.
+    D) Yılda en az iki kez Cenevre’de toplanır.
+    E) Kişisel ve Siyasal Haklar Sözleşmesiyle kurulmuştur.  ✔
+  — skor 0.19 | Anayasa Hukuku / T.C. Anayasası | published | id 3cc4c68b-5163-49dc-9c75-0711ac63731a
+    1982 Anayasası'na göre, aşağıdakilerden hangisi “yayımlanma ile yürürlüğe konabilecek” uluslararası andlaşmaların koşullarından biri değildir?
+    A) Ekonomik, ticari veya teknik ilişkileri düzenlemesi
+    B) Süresinin 1 yılı aşmaması
+    C) Kişi hallerine dokunmaması
+    D) Türklerin yabancı memleketlerdeki sosyal ve ekonomik haklarına dokunmaması  ✔
+    E) Devlet Maliyesi bakımından bir yüklenme getirmemesi

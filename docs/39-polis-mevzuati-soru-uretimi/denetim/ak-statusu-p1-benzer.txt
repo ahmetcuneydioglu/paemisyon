@@ -1,0 +1,79 @@
+# ak-statusu-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ak-statusu-p1-01
+ADAY: Avrupa Konseyi Statüsü'ne göre, hukukun üstünlüğü ilkesini ve yetki alanındaki herkesin insan hakları ile temel özgürlüklerden yararlanması ilkesini ciddi biçimde ihlal eden bir üye devlet hakkında aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Bakanlar Komitesi onu çekilmeye davet edebilir; uymazsa Komite, belirleyeceği tarihte üyeliğine son verebilir.
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.20 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 6e2abbc8-60dd-4fb0-844f-a227da3c347e
+    Avrupa Konseyi’ne üye olan devletler tarafından 4 Kasım 1950’de Roma’da imzalanan ve 3 Eylül 1953’te yürürlüğe giren sözleşme aşağıdakilerden hangisidir?
+    A) Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme
+    B) Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi
+    C) Ekonomik, Sosyal ve Kültürel Haklara İlişkin Uluslararası Sözleşme
+    D) Soykırım Suçunun Önlenmesine ve Cezalandırılmasına İlişkin Sözleşme
+    E) İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşme  ✔
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.16 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 8cbc9596-45ac-47fa-b274-fa4886385c45
+    Avrupa Konseyi tarafından, 'Avrupa Konseyi Tâcının Mücevheri' olarak nitelendirilen ve öngördüğü denetim mekanizması ile benzerlerinden ayrılan uluslararası sözleşme aşağıdakilerden hangisidir?
+    A) Medeni ve Siyasi Haklara Dair Uluslararası Sözleşme
+    B) İnsan Haklarının ve Temel Özgürlüklerin Korunmasına İlişkin Avrupa Sözleşmesi  ✔
+    C) Avrupa Sosyal Şartı
+    D) İşkence ve İnsanlık Dışı veya Aşağılayıcı Muamele ve Cezaları Önleme Avrupa Sözleşmesi
+    E) Ulusal Azınlıkları Koruma Çerçeve Sözleşmesi
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 019766c3-f7a5-44de-9591-0dcacad9b0ae
+    Avrupa Konseyi Bakanlar Komitesi üyeleri aşağıdakilerden hangisinden oluşur?
+    A) Üye devletleri temsil eden yargıçlardan
+    B) Üye devletlerin başkanlarından
+    C) Üye devletlerin Dışişleri Bakanlarından  ✔
+    D) Üye devletlerin Belediye Başkanlarından
+    E) Üye Devletler tarafından görevlendirilen en fazla 5 temsilciden
+
+## ak-statusu-p1-02
+ADAY: Avrupa Konseyi Statüsü'ne göre, Konseye üye olmaya davet edilen bir Avrupa devleti üyelik sıfatını aşağıdakilerden hangisiyle kazanır?
+ADAY DOĞRU: Statüye katıldığına dair belgeyi Genel Sekretere tevdi etmesiyle
+  — skor 0.21 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 3136de3b-8cdb-4eec-85f3-b63bb6c50f6a
+    Bir sözleşmeci taraf sözleşmenin kendisi açısından yürüklüğe girdiği tarihten itibaren …. yıllık bir süre sonunda Avrupa Konseyi Genel Sekreterine …. Ay öncesinden verilecek bir ihbarla sözleşmeyi feshedebilir. Avrupa İnsan Hakları Sözleşmesini imzalayan ve onaylayan devlet fesih işlemi için yukarıdaki boşluklara aşağıdakilerden hangisi gelmelidir?
+    A) Bir – beş
+    B) Beş – bir
+    C) Beş – üç
+    D) Beş –altı  ✔
+    E) Bir – altı
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 019766c3-f7a5-44de-9591-0dcacad9b0ae
+    Avrupa Konseyi Bakanlar Komitesi üyeleri aşağıdakilerden hangisinden oluşur?
+    A) Üye devletleri temsil eden yargıçlardan
+    B) Üye devletlerin başkanlarından
+    C) Üye devletlerin Dışişleri Bakanlarından  ✔
+    D) Üye devletlerin Belediye Başkanlarından
+    E) Üye Devletler tarafından görevlendirilen en fazla 5 temsilciden
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id a38a4f0b-8a3d-409f-8ddb-88de8cc671c6
+    Avrupa Konseyi organlarından olan Yerel ve Bölgesel Yönetimler Kongresi aşağıdakilerden hangisinden oluşur?
+    A) Üye devletlerin milletvekillerinden
+    B) Üye devletlerin yerel yönetimlerinden sorumlu bakanlardan
+    C) Üye devletlerin dışişleri bakanlarından
+    D) Üye devletlerin belediye başkanlarından  ✔
+    E) Üye devletlerin vali ve kaymakamlarından
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id ad590de6-6141-4a74-b7ed-8d327e000ed3
+    Avrupa Konseyi Genel Sekreteri için aşağıdakilerden hangisi yanlıştır?
+    A) Genel Sekreterin görev süresi 5 yıldır.
+    B) Genel Sekreterin seçimini Bakanlar Komitesi tavsiye eder.
+    C) Genel Sekreter tavsiye üzerine Parlamenter Meclis tarafından seçilir.
+    D) Genel Sekreter görevlerinden dolayı Parlamenter Meclise karşı sorumludur.  ✔
+    E) Sekretarya; bir Genel Sekreter, bir Genel Sekreter Yardımcısı ve gerekli personelden oluşur.
+  — skor 0.16 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 5a83b55f-d014-442e-a4c3-9d39e86a08fa
+    Avrupa Birliği üyesi devletlerin hükûmetlerinde görev yapan bakanlardan oluşan ve Avrupa Birliği içinde üye devletlerin ulusal çıkarlarının temsil edildiği organ olan kurum aşağıdakilerden hangisidir?
+    A) Avrupa Birliği Konseyi  ✔
+    B) Avrupa Parlamentosu
+    C) Avrupa Komisyonu
+    D) Avrupa Birliği Zirvesi

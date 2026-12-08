@@ -1,0 +1,135 @@
+# bm-andlasmasi-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## bm-andlasmasi-p2-01
+ADAY: Birleşmiş Milletler Andlaşması'na göre, özü itibarıyla bir devletin iç yetki alanına giren işlere Birleşmiş Milletlerin karışamayacağı ilkesinin Andlaşma'da açıkça öngörülen istisnası aşağıdakilerden hangisidir?
+ADAY DOĞRU: Güvenlik Konseyinin, barışın tehdit edildiğini tespit ederek karar verdiği zorlayıcı tedbirlerin uygulanması
+  — skor 0.16 | Anayasa Hukuku / T.C. Anayasası | published | id 803c5d99-b3cc-4a2f-8489-44c9da12b7df
+    Laik devlet anlayışında devlet, vatandaşlarına belli bir dinin kurallarını uygulamaya zorlayamaz veya kamu hukuku alanında vatandaşlarına dini koşullar ileri süremez. Yukarıda verilen ifade laiklik ilkesinin hangi ögesinin bir sonucudur?
+    A) Resmi dinin olmamasının  ✔
+    B) Dini inanç ve kanaat hürriyetinin
+    C) İbadet hürriyetinin
+    D) Yönetim alanında din kurallarına yer verilmemesinin
+    E) İnsan haklarına saygılılık ilkesinin
+  — skor 0.15 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 9dba126b-c695-47b5-8f12-2a2241d44e53
+    24 Ekim 1945 tarihinde dünya barışını, güvenliğini korumak ve devletler arasında ekonomik, toplumsal ve kültürel bir iş birliği oluşturmak için kurulan uluslararası örgüt aşağıdakilerden hangisidir?
+    A) Birleşmiş Milletler (BM)  ✔
+    B) Kuzey Atlantik Paktı (NATO)
+    C) Avrupa Konseyi (EC)
+    D) Avrupa Güvenlik İşbirliği Teşkilatı (AGİT)
+    E) Karadeniz Ekonomik İşbirliği Teşkilatı (KEl)
+
+## bm-andlasmasi-p2-02
+ADAY: Birleşmiş Milletler Andlaşması'na göre, Güvenlik Konseyinin kararlarını yürütmek için alabileceği ve silahlı kuvvet kullanılmasını gerektirmeyen tedbirler arasında aşağıdakilerden hangisi açıkça sayılmamıştır?
+ADAY DOĞRU: Abluka tedbirlerinin uygulanması
+  — skor 0.28 | İnsan Hakları / İnsan Hakları | published | id c04df9e1-3972-4ad3-b834-fc92bc08db47
+    Birleşmiş Milletler sözleşme dışı koruma mekanizmaları arasında yer alan Güvenlik Konseyi için aşağıdakilerden hangisi yanlıştır?
+    A) Uluslararası barışın ve güvenliğin sağlanmasından sorumludur.
+    B) Konsey 15 üyeden oluşur.
+    C) Birleşmiş Milletler antlaşmasında göre Birleşmiş Milletlerin tüm üyeleri Güvenlik Konseyinin almış olduğu kararları kabul edip uygulamak zorundadır.
+    D) 5 daimi üyesi bulunur 10 geçici üyesi vardır.
+    E) Konsey kararlarını en az 10 üyenin oyu ile alır.  ✔
+  — skor 0.25 | Polis Mevzuatı / 3201 Sayılı Emniyet Teşkilat Kanunu | published | id 85db7db1-626c-4dae-a9ec-15e6ff03fd3e
+    3201 sayılı Emniyet Teşkilat Kanunu'nda polis çevik kuvvet birimlerinin görevlendirileceği hâller arasında toplantı ve gösteri yürüyüşleri de açıkça sayılmıştır. Kanun metnine göre bu birimler, hangi nitelikteki toplantı ve gösteri yürüyüşlerinin düzeninin ve güvenliğinin sağlanmasında görevlendirilir?
+    A) Bildirim yükümlülüğü yerine getirilmiş olanların
+    B) Kanuna uygun olanların  ✔
+    C) Açık yerlerde yapılanların
+    D) Kapalı yer toplantısı niteliğinde olanların
+    E) İl sınırları içinde yapılanların
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id 36e19bba-8a30-46da-bceb-e0e4288988d9
+    Birleşmiş Milletlerde barış ve güvenliğin korunmasında asli sorumlu olan veto yetkisine sahip Güvenlik Konseyinin 5 daimî üyesi arasında aşağıdakilerden hangisi yoktur?
+    A) ABD
+    B) Çin
+    C) Rusya
+    D) Almanya  ✔
+    E) İngiltere
+  — skor 0.23 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 510a5210-2e67-4a74-9f24-45cb294edaa4
+    Birleşmiş Milletlerin asli organlarından biri olan ‘‘Güvenlik Konseyi’’ ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Rusya ve Çin daimi üyeler arasında yer alır.  ✔
+    B) Tüm üye devletlerin veto hakkı bulunur.
+    C) Seçimle belirlenen geçici üyelerin üyelik süreleri dört yıldır.
+    D) Beş daimi beş geçici olmak üzere toplam on üye devletten oluşur.
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id 766b5780-67c8-4408-a564-22d3dd357646
+    Aşağıdakilerden hangisi Birleşmiş Milletler Güvenlik Konseyi daimi üyeleri arasında yer almaz?
+    A) Çin
+    B) Birleşik Krallık
+    C) Rusya
+    D) ABD
+    E) Arabistan  ✔
+
+## bm-andlasmasi-p2-03
+ADAY: Bir Birleşmiş Milletler üyesi devlet, silahlı bir saldırıya hedef olmuştur. Birleşmiş Milletler Andlaşması'na göre bu devletin meşru müdafaa hakkına ilişkin aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Hak, Güvenlik Konseyi barış ve güvenliği korumak için gerekli tedbirleri alıncaya kadar kullanılabilir.
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id 36e19bba-8a30-46da-bceb-e0e4288988d9
+    Birleşmiş Milletlerde barış ve güvenliğin korunmasında asli sorumlu olan veto yetkisine sahip Güvenlik Konseyinin 5 daimî üyesi arasında aşağıdakilerden hangisi yoktur?
+    A) ABD
+    B) Çin
+    C) Rusya
+    D) Almanya  ✔
+    E) İngiltere
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id f078ecbf-58dc-4936-9794-72e068e9bf9d
+    Birleşmiş Milletler insan hakları koruma mekanizmalarından olan sözleşmeye dayalı usullerden devletlerarası şikâyet usulü için aşağıdakilerden hangisi yanlıştır?
+    A) Bu şikâyet usulünün gerçekleşmesi için taraf iki devletinde sözleşmeyi onaylayıp kabul etmiş olması lazım
+    B) Şikâyeti alan devlet kendisini şikâyet eden devlete en geç üç ay içinde durumu izah eden bir açıklama veya yazılı cevap göndermek zorunda
+    C) Eğer durum şikâyeti alan devlet tarafından tatmin edici önlem alınmazsa en geç altı ay içinde taraflar durumu bir ihbar ile komiteye götürme hakkına sahiptir.
+    D) Komite ihbar üzerine 12 ay içinde bir rapor hazırlar.
+    E) Hazırlanan rapor Güvenlik Konseyine sunulur.  ✔
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 7964a6e9-b555-4199-bd24-04ac9dfff64a
+    Barış ve güvenliğin korunmasında asıl sorumlu olan ve beşi daimi olmak üzere toplam on beş üyeden oluşan Birleşmiş Milletler bünyesinde bulunan organ aşağıdakilerden hangisidir?
+    A) Uluslararası Adalet Divanı
+    B) Vesayet Konseyi
+    C) Ekonomik ve Sosyal Konsey
+    D) Güvenlik Konseyi  ✔
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 2123557a-8fc0-40e7-81c0-311a2d5bf079
+    Birleşmiş Milletler Güvenlik Konseyi geçici ve daimi üye sayısı yapısıyla alakalı aşağıdakilerden hangisi doğrudur?
+    A) On geçici beş daimi üyesi bulunur.  ✔
+    B) Beş geçici on daimi üyesi vardır.
+    C) Beş daimi beş geçici üyesi vardır.
+    D) Yedi geçici 3 daimi üyesi vardır.
+    E) On daimi on geçici üyeden oluşur.
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 793a3b38-614c-4e10-8c56-765b7e166b99
+    Birleşmiş Milletler Güvenlik Konseyi kaç daimi üyesi vardır?
+    A) 5  ✔
+    B) 10
+    C) 15
+    D) 7
+    E) 3
+
+## bm-andlasmasi-p2-04
+ADAY: Bölgesel bir kuruluş, bölgesel bir anlaşmaya dayanarak zorlayıcı bir eyleme girişmek istemektedir. Birleşmiş Milletler Andlaşması'na göre bu eylem bakımından aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Eyleme girişilebilmesi, Güvenlik Konseyinin bu eylem için izin vermiş olmasına bağlıdır.
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id cd91ad3c-abe7-49df-8226-fea6f9aaa3d4
+    Mondros Ateşkes Antlaşması’nın maddelerine dayanarak Osmanlı ordularının terhis edilmesiyle Anadolu’da askerî boşluk oluşmuş, bu durum halkın işgallere karşı mücadele etme gerekliliğini doğurmuştur. Türk milleti kendiliğinden örgütlenerek yaşadıkları yerdeki işgal ordularına karşı bölgesel direniş güçlerini oluşturmuştur. Kuvayımilliye adı verilen bu güçler, işgal ordularını yıpratarak ve yavaşlat
+    A) Yerel kurtuluşu sağlamak amacıyla kurulmuşlardır.
+    B) Gönüllü katılım yoluyla oluşmuş birliklerdir.
+    C) Türk halkı tarafından desteklenmişlerdir.
+    D) Tek bir merkezden yönetilen düzenli ordu niteliğindeki kuvvetlerdir.  ✔
+    E) Kurulmalarında halkın kendi güvenliğini sağlama ihtiyacı etkili olmuştur.
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id 0266a156-5ba8-42a4-a025-f9d1d7cce232
+    Uluslararası Adalet Divanı yargıçları aşağıdakilerden hangisi tarafından seçilir?
+    A) Parlamenter Meclis
+    B) Birleşmiş Milletler Genel Kurulu ve Güvenlik Konseyi  ✔
+    C) Yalnızca Güvenlik Konseyi
+    D) Taraf Devletler
+    E) Ekonomik ve Sosyal Konsey
+  — skor 0.16 | Anayasa Hukuku / T.C. Anayasası | published | id dfa752c7-06c1-48bc-8672-f2b8616d7ced
+    I. Yoklama veya açık oylamada özürsüz ve izinsiz bulunmayan milletvekili o birleşimde yok sayılır. II. TBMM Başkanı bir milletvekiline on günü aşmamak üzere izin verebilir. III. Bir yasama yılında aralıksız üç ay veya daha fazla izin alan milletvekiline ödenek ve yolluk verilmesi Genel Kurul kararına bağlıdır. TBMM İçtüzüğü'ne göre yukarıdaki ifadelerden hangisi yanlıştır?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III  ✔
+    D) I ve II
+    E) I, II ve III
+  — skor 0.15 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id b4a4d943-8a43-45f1-b6ce-674ca0d97897
+    Aşağıdakilerden hangisi Birleşmiş Milletler Güvenlik Konseyinin veto yetkisine sahip üyelerinden biri değildir?
+    A) Fransa
+    B) Almanya  ✔
+    C) ABD
+    D) Çin
+    E) Rusya
+  — skor 0.15 | İnsan Hakları / İnsan Hakları | published | id 36e19bba-8a30-46da-bceb-e0e4288988d9
+    Birleşmiş Milletlerde barış ve güvenliğin korunmasında asli sorumlu olan veto yetkisine sahip Güvenlik Konseyinin 5 daimî üyesi arasında aşağıdakilerden hangisi yoktur?
+    A) ABD
+    B) Çin
+    C) Rusya
+    D) Almanya  ✔
+    E) İngiltere

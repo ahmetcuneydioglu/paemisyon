@@ -1,0 +1,70 @@
+[
+ {
+  "id": "bm-andlasmasi-p2-01",
+  "articleNo": "2",
+  "kok": "Birleşmiş Milletler Andlaşması'na göre, özü itibarıyla bir devletin iç yetki alanına giren işlere Birleşmiş Milletlerin karışamayacağı ilkesinin Andlaşma'da açıkça öngörülen istisnası aşağıdakilerden hangisidir?",
+  "siklar": {
+   "A": "Güvenlik Konseyinin, barışın tehdit edildiğini tespit ederek karar verdiği zorlayıcı tedbirlerin uygulanması",
+   "B": "Güvenlik Konseyinin, uyuşmazlığın taraflarını görüşme, ara bulma veya tahkim gibi barışçı yollara davet etmesi",
+   "C": "Genel Kurulun, uluslar arasındaki dostça ilişkileri bozabilecek bir durumun barışçı yoldan düzeltilmesini tavsiye etmesi",
+   "D": "Üye devletin, bu nitelikteki bir işi Andlaşma'daki çözüm yollarından birine götürmekle yükümlü tutulması",
+   "E": "Genel Sekreterin, barışı tehlikeye düşürebilecek bir konuya Güvenlik Konseyinin dikkatini çekmesi"
+  },
+  "dogru": "A",
+  "aciklama": "2 nci maddenin yedinci fıkrası iki yasak koyar: Andlaşma'nın hiçbir hükmü, özü itibarıyla bir devletin iç yetki alanına giren işlere Birleşmiş Milletlerin karışmasına izin vermez ve üyeleri bu tür işleri Andlaşma'ya göre bir çözüm yoluna götürmeye zorlamaz. Aynı fıkra tek bir istisna öngörür: bu ilke, VII. bölümde düzenlenen ZORLAYICI TEDBİRLERİN UYGULANMASINA hiçbir şekilde engel olmaz. Doğru cevap A'dır. D istisna değil, fıkranın İKİNCİ YASAĞIDIR: üye devlet iç yetki alanındaki bir işi Andlaşma'daki çözüm yollarına götürmekle yükümlü tutulamaz. B ve C barışçı çözüme yönelik davet ve tavsiye yetkileridir; zorlayıcı tedbir niteliği taşımadıkları için fıkradaki istisnanın kapsamına girmez. E'deki dikkat çekme yetkisi de zorlayıcı bir tedbir değildir. Tuzak, egemenliğe daha az dokunan 'yumuşak' yetkilerin serbest olduğunu düşünmektir; Andlaşma'nın düzeninde açık istisna yalnız zorlayıcı tedbirler için tanınmıştır. (Resmî çeviride 'zorlama tedbirleri' denir.)",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 2/7 (karş. md 33/2, 14, 99, 39)",
+  "zorluk": "medium",
+  "tur": "kavram"
+ },
+ {
+  "id": "bm-andlasmasi-p2-02",
+  "articleNo": "41",
+  "kok": "Birleşmiş Milletler Andlaşması'na göre, Güvenlik Konseyinin kararlarını yürütmek için alabileceği ve silahlı kuvvet kullanılmasını gerektirmeyen tedbirler arasında aşağıdakilerden hangisi açıkça sayılmamıştır?",
+  "siklar": {
+   "A": "Ekonomik ilişkilerin kesilmesi",
+   "B": "Deniz ulaştırmasının durdurulması",
+   "C": "Posta ve telgraf iletişiminin kesilmesi",
+   "D": "Abluka tedbirlerinin uygulanması",
+   "E": "Diplomatik ilişkilerin koparılması"
+  },
+  "dogru": "D",
+  "aciklama": "VII. bölüm Güvenlik Konseyinin tedbirlerini ikiye ayırır. 41 inci madde silahlı kuvvet kullanılmasını GEREKTİRMEYEN tedbirleri düzenler: Konsey bu tedbirleri belirler ve üyeleri bunları uygulamaya davet edebilir; madde örnek olarak ekonomik ilişkilerin ve demiryolu, deniz, hava, posta, telgraf, radyo ve diğer ulaştırma ve iletişim araçlarının tamamen veya kısmen kesilmesini ve diplomatik ilişkilerin kesilmesini sayar. 42 nci madde ise Konseyin bu tedbirlerin yetersiz kalacağına ya da yetersiz kaldığına kanaat getirmesi hâlinde hava, deniz veya kara kuvvetleriyle girişebileceği eylemleri düzenler ve bunlar arasında gösterileri, ABLUKAYI ve üyelerin silahlı kuvvetlerinin diğer harekâtını sayar. Doğru cevap D'dir. En yakın çeldirici B'dir: deniz ulaştırmasının durdurulması ile abluka aynı sonuca, deniz yoluyla bağlantının kesilmesine yönelir; ama Andlaşma ulaştırmanın kesilmesini silahlı kuvvet gerektirmeyen tedbirler arasına, ablukayı silahlı kuvvetle yapılan eylemler arasına koyar. Ayırt edici olan sonuç değil, tedbirin silahlı kuvvetle uygulanıp uygulanmadığıdır. 41 inci maddedeki sayım örnek niteliğindedir ('dahil olabilir'); kök bu yüzden açıkça sayılanları sorar.",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 41 (karş. md 42)",
+  "zorluk": "easy",
+  "tur": "kavram"
+ },
+ {
+  "id": "bm-andlasmasi-p2-03",
+  "articleNo": "51",
+  "kok": "Bir Birleşmiş Milletler üyesi devlet, silahlı bir saldırıya hedef olmuştur.\nBirleşmiş Milletler Andlaşması'na göre bu devletin meşru müdafaa hakkına ilişkin aşağıdakilerden hangisi doğrudur?",
+  "siklar": {
+   "A": "Hakkın kullanılabilmesi, Güvenlik Konseyinin önceden izin vermesine bağlıdır.",
+   "B": "Hak, Güvenlik Konseyi barış ve güvenliği korumak için gerekli tedbirleri alıncaya kadar kullanılabilir.",
+   "C": "Hak kapsamında alınan tedbirler, saldırı sona erdikten sonra Genel Kurula bildirilir.",
+   "D": "Hak saldırıya uğrayan devletle sınırlıdır; başka devletler bu hakka dayanarak ona silahlı yardımda bulunamaz.",
+   "E": "Hakkın kullanılabilmesi, Genel Kurulun saldırının varlığını tespit etmesine bağlıdır."
+  },
+  "dogru": "B",
+  "aciklama": "51 inci madde, kuvvet kullanma yasağının karşısına Andlaşma'nın kendisinin tanıdığı hakkı koyar: bir üye silahlı bir saldırıya hedef olursa, Andlaşma'nın hiçbir hükmü onun doğal bireysel veya kolektif meşru müdafaa hakkını ortadan kaldırmaz. Hak ZAMANLA sınırlıdır: Güvenlik Konseyi uluslararası barış ve güvenliğin korunması için gerekli tedbirleri ALINCAYA KADAR kullanılabilir. Doğru cevap B'dir. Hak önceden izne ya da bir organın tespitine bağlanmamıştır; A ve E bu yüzden yanlıştır. Hak 'bireysel veya kolektif' olarak tanındığından saldırıya uğrayan devlete başka devletlerin bu hakka dayanarak yardım etmesi de mümkündür; D yanlıştır. C bildirimin hem zamanını hem muhatabını değiştirir: meşru müdafaa kapsamında alınan tedbirler DERHAL Güvenlik Konseyine bildirilir. Tuzak, meşru müdafaanın ya Konseyin önceden onayını gerektirdiğini ya da Konseyin rolünü ortadan kaldırdığını düşünmektir: Andlaşma'da hak izinsizdir, ama geçicidir.",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 51",
+  "zorluk": "medium",
+  "tur": "vaka"
+ },
+ {
+  "id": "bm-andlasmasi-p2-04",
+  "articleNo": "53",
+  "kok": "Bölgesel bir kuruluş, bölgesel bir anlaşmaya dayanarak zorlayıcı bir eyleme girişmek istemektedir.\nBirleşmiş Milletler Andlaşması'na göre bu eylem bakımından aşağıdakilerden hangisi doğrudur?",
+  "siklar": {
+   "A": "Eyleme girişilebilir; alınan tedbirler gecikmeksizin Güvenlik Konseyine bildirilir.",
+   "B": "Eyleme girişilebilmesi, uyuşmazlığın önce Güvenlik Konseyinde görüşülüp çözülememiş olmasına bağlıdır.",
+   "C": "Eyleme girişilebilmesi, Güvenlik Konseyinin bu eylem için izin vermiş olmasına bağlıdır.",
+   "D": "Eyleme girişilebilmesi, Uluslararası Adalet Divanının uyuşmazlık hakkında hüküm vermiş olmasına bağlıdır.",
+   "E": "Eyleme, bölgesel kuruluşun üyelerinin oybirliğiyle karar vermesi hâlinde girişilebilir."
+  },
+  "dogru": "C",
+  "aciklama": "53 üncü maddenin birinci fıkrası bölgesel düzenlemelerle Güvenlik Konseyi arasındaki ilişkiyi iki yönlü kurar. Konsey gerektiğinde kendi yetkisi altında alınan zorlayıcı tedbirlerin uygulanması için bölgesel anlaşma ve kuruluşları kullanır; buna karşılık Güvenlik Konseyinin İZNİ OLMAKSIZIN bölgesel anlaşmalar gereğince ya da bölgesel kuruluşlarca hiçbir zorlayıcı eyleme girişilemez. Doğru cevap C'dir. A, izin düzeninin yerine sonradan haber verme düzenini koyar; Andlaşma bölgesel zorlayıcı eylemi önceden izne bağlar. Konseyin bölgesel faaliyetlerden her zaman tam olarak haberdar tutulması ayrı bir yükümlülüktür (md 54) ve izin şartının yerine geçmez. B, 52 nci maddedeki sırayı tersine çevirir: Andlaşma, mahallî uyuşmazlıkların Güvenlik Konseyine götürülmeden ÖNCE bölgesel yollarla barışçı biçimde çözülmesi için çaba gösterilmesini ister; Konseyde çözülememiş olmayı şart koşmaz. D ve E Andlaşma'da yer almayan şartlardır. Tuzak, bölgesel kuruluşun kendi içinde karar birliği sağlamasının yeterli olduğunu düşünmektir; bölgesel zorlayıcı eylemde son söz Konseyindir. (Resmî çeviride bölgesel kuruluş için 'bölge teşkili' denir.)",
+  "dayanak": "Birleşmiş Milletler Andlaşması md 53/1 (ilk iki cümle; karş. md 52/2, 54)",
+  "zorluk": "medium",
+  "tur": "vaka"
+ }
+]

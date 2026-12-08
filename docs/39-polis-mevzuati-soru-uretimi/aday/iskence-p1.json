@@ -1,0 +1,70 @@
+[
+  {
+    "id": "iskence-p1-01",
+    "articleNo": "15",
+    "kok": "Bir şüphelinin ifadesinin işkence yapılarak alındığı tespit edilmiştir. İşkenceye Karşı Sözleşme'ye göre bu ifade aşağıdaki durumların hangisinde delil olarak kullanılabilir?",
+    "siklar": {
+      "A": "İfadeyi veren kişi, ifadesini sonradan hâkim huzurunda serbest iradesiyle doğrularsa",
+      "B": "İfade, ifadeyi veren kişinin lehine olan bir hususun ispatında kullanılacaksa",
+      "C": "İfade, ifadeyi alırken bu fiili işlemekle itham edilen kişi aleyhine kullanılacaksa",
+      "D": "İfadedeki bilgiler, hukuka uygun yolla elde edilen başka delillerle doğrulanırsa",
+      "E": "İfade, ifadeyi verenle aynı suçtan yargılanan başka bir sanık aleyhine kullanılacaksa"
+    },
+    "dogru": "C",
+    "aciklama": "15. madde bir kural ve tek bir istisna koyar. Kural: işkence yapılarak alındığı tespit olunan herhangi bir ifade, HERHANGİ BİR kovuşturmada delil olarak kabul edilmez. İstisna: ifadenin İŞKENCE YAPMAKLA İTHAM OLUNAN KİŞİ ALEYHİNE kullanılması. İstisna kişiye bağlıdır; ifadeyi alırken işkence yaptığı ileri sürülen görevli, itham olunan kişinin tipik örneğidir. Doğru cevap C'dir.\n\nTuzak, iç hukuktaki yasak usul bilgisini 'hiçbir istisnası yoktur' diye Sözleşme'ye taşımak ya da tersine ifadeyi sonradan 'temizleyen' yollar aramaktır. A'daki hâkim huzurunda doğrulama, iç hukukta başka bir ifade türü için bilinen bir kalıptır; işkenceyle alınmış ifadeyi geçerli kılan bir yol değildir ve Sözleşme'de yer almaz. D'de ifadenin içeriği başka delillerle desteklense de yasak ifadenin kendisine bağlanır; doğrulanmış olması onu delil yapmaz. B lehe kullanım ayrımı kurar; Sözleşme lehe ve aleyhe ayrımı yapmaz, istisnayı yalnız itham olunan işkence faili bakımından tanır. E en güçlü çeldiricidir: ifadeyi verenle aynı suçtan yargılanan başka bir sanık da ifadeden etkilenen 'üçüncü kişi'dir, ama Sözleşme'deki istisna yalnız işkence yapmakla itham olunan kişiyi kapsar; öteki her kovuşturma yasağın içindedir.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 15",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "iskence-p1-02",
+    "articleNo": "1",
+    "kok": "İşkenceye Karşı Sözleşme'deki işkence tanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Tanım fiziki acı veren fiillerle sınırlıdır; manevi ızdırap ancak işkence derecesine varmayan muamele sayılabilir.",
+      "B": "Yasal yaptırımların uygulanmasından doğan acı ve ızdırap, ağır olduğu ölçüde tanıma girer ve işkence sayılır.",
+      "C": "Fiilin işkence sayılabilmesi için verilen acının mağdurun bedeninde kalıcı bir iz ya da sağlık sorunu bırakması gerekir.",
+      "D": "Acıyı özel bir kişinin vermesi, kamu görevlisinin teşviki, rızası veya muvafakati varsa fiili tanım dışına çıkarmaz.",
+      "E": "Tanımın uygulanabilmesi için mağdurun fiil sırasında gözaltında, tutuklu veya hükümlü olarak bir yerde tutulması gerekir."
+    },
+    "dogru": "D",
+    "aciklama": "İşkence, Sözleşme'nin 1. maddesinin birinci fıkrasında fiziki veya manevi ağır acı ya da ızdırap veren, tanımda sayılan sebeplerden biriyle ve bir kamu görevlisinin ya da bu sıfatla hareket eden başka bir kişinin TEŞVİKİ, RIZASI VEYA MUVAFAKATİYLE uygulanan fiil olarak tanımlanır. Tanım fail sıfatını değil, kamu görevinin fiille bağını arar: acıyı özel bir kişi verse de görevlinin teşviki, rızası veya muvafakati bulunuyorsa bu durum fiili tanımın dışına çıkarmaz. Doğru cevap D'dir. Tuzak, iç hukuktaki işkence suçunun fail sıfatına ilişkin bilgiyi Sözleşme tanımına aktarmaktır; Sözleşme kendi amaçları bakımından ayrı bir tanım yapar ve 1/2 uyarınca daha geniş uygulama hükmü içeren millî mevzuatı saklı tutar.\n\nA yanlıştır: tanım fiziki ile manevi acıyı birlikte sayar; 16. maddedeki işkence derecesine varmayan muamele ayrımı acının türüne dayanmaz. B, fıkranın son cümlesini tersine çevirir: yalnızca yasal yaptırımların uygulanmasından doğan, onların doğasında olan ya da arızi olarak ortaya çıkan acı ve ızdırap tanıma girmez; ağırlık bu sonucu değiştirmez. C'deki kalıcı iz şartı metinde yoktur; tanım acının ağır olmasını arar, iz bırakmasını aramaz. E'deki statü şartı da metinde yoktur; tutulan kişilere ilişkin düzenlemeler Sözleşme'de önleyici yükümlülükler olarak ayrıca yer alır, tanımın unsuru değildir.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 1/1 (karş. md 1/2, md 16)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "iskence-p1-03",
+    "articleNo": "3",
+    "kok": "İşkenceye Karşı Sözleşme'ye göre yetkili merciler, bir kişinin iade edileceği devlette işkenceye tabi tutulacağı tehlikesine dair esaslı sebepler bulunup bulunmadığını belirlerken tüm ilgili hususları göz önünde tutar. Sözleşme bu değerlendirmede göz önünde tutulacak hususlardan hangisini açıkça anmıştır?",
+    "siklar": {
+      "A": "O devlette sistemli biçimde yaygın, açık veya kitlesel insan hakları ihlalleri bulunup bulunmadığı",
+      "B": "İade talebinin, talep eden devletle aralarındaki bir suçluların iadesi sözleşmesine dayanıp dayanmadığı",
+      "C": "Kişinin iade edileceği devlette ölüm cezasına çarptırılma ihtimalinin bulunup bulunmadığı",
+      "D": "O devletin, kişiye işkence yapılmayacağına dair diplomatik yoldan yazılı güvence verip vermediği",
+      "E": "Kişinin daha önce o devletin görevlilerince işkenceye maruz bırakılıp bırakılmadığı"
+    },
+    "dogru": "A",
+    "aciklama": "3. madde, bir kişinin işkenceye tabi tutulacağı tehlikesinde olduğuna dair ESASLI SEBEPLERİN bulunduğu devlete geri gönderilmesini, sınır dışı edilmesini ve iade edilmesini yasaklar. İkinci fıkraya göre yetkili merciler bu sebeplerin varlığını belirlerken tüm ilgili hususları göz önünde tutar; Sözleşme bunlar arasında, söz konusu devlette sistemli biçimde yaygın, açık veya kitlesel insan hakları ihlallerinin bulunup bulunmadığını ADIYLA anar. Doğru cevap A'dır.\n\nKökteki 'açıkça' kaydı belirleyicidir: 'tüm ilgili hususlar' açık uçlu olduğundan D ve E'deki hususlar somut olayda değerlendirmeye girebilir, ama Sözleşme bunları saymaz. B, 8. maddeyle karıştırılır; orada Sözleşme iade için hukuki temel olabilir, ama antlaşmanın varlığı tehlike değerlendirmesinin ölçütü değildir. C, iç hukuktaki yabancılar mevzuatından gelen bir sezgidir: orada sınır dışı etme kararı alınmayacak hâllerde ölüm cezası tehlikesi de anılır; Sözleşme'nin 3. maddesi ise yalnız işkence tehlikesini düzenler.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 3/2 (karş. md 3/1, md 8/2)",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "iskence-p1-04",
+    "articleNo": "16",
+    "kok": "İşkenceye Karşı Sözleşme'ye göre, işkence derecesine varmayan zalimane, insanlık dışı veya küçültücü muamele veya ceza bakımından da uygulanacağı açıkça belirtilen yükümlülük aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Böyle bir muameleye maruz kalma tehlikesi bulunan devlete kişiyi geri göndermemek, sınır dışı etmemek veya iade etmemek",
+      "B": "Bu fiillerin ve bunlara teşebbüs ile iştirakin ceza kanununda suç olarak tanımlanmasını sağlamak",
+      "C": "Bu yolla alındığı tespit edilen ifadelerin kovuşturmalarda delil olarak kabul edilmemesini sağlamak",
+      "D": "Mağdura, rehabilitasyon imkânları dahil adil ve yeterli bir tazminat hakkı tanınmasını sağlamak",
+      "E": "Böyle bir fiilin işlendiğine inanmak için sebep bulunduğunda derhal ve tarafsız soruşturma yapılmasını sağlamak"
+    },
+    "dogru": "E",
+    "aciklama": "16. madde, 1. maddedeki tanıma göre işkence derecesine varmayan zalimane, insanlık dışı veya küçültücü muamele ya da cezayı önleme yükümlülüğü getirir. İkinci cümlesi, ÖZELLİKLE 10, 11, 12 ve 13. maddelerdeki yükümlülüklerin bu fiillere de uygulanacağını belirtir: eğitim, sorgu ve gözaltı kurallarının gözden geçirilmesi, soruşturma ve şikâyet hakkı. Şıklar arasında bu dörtlüden yalnız 12. maddedeki soruşturma yükümlülüğü vardır. Doğru cevap E'dir.\n\nSoru, iç hukuk bilgisinin ağırlığını ölçer. İç hukuk kötü muameleye de ceza ve usul güvenceleri bağlar, yabancıların geri gönderilmesinde de işkenceyle birlikte insanlık dışı muameleyi engel sayar; bu yüzden A, B ve C sezgiyle doğru görünür. Oysa Sözleşme'de geri göndermeme (md 3), ceza kanununda suç sayma (md 4) ve delil yasağı (md 15) metinde yalnız işkenceye bağlanmıştır ve 16. maddenin uygulama listesinde yer almaz. A için ayrıca dikkat: 16/2, kötü muameleyi yasaklayan ya da iade ve sınır dışı etmeyle ilgili başka uluslararası belge ve millî hukuk hükümlerini SAKLI TUTAR; bu, 3. maddeyi kötü muameleye genişletmez, yalnız başka belgelerdeki daha geniş korumanın önünü kapatmaz. D'deki tazminat yükümlülüğü (md 14) de listede yoktur.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 16/1 (karş. md 3, 4, 12, 14, 15, md 16/2)",
+    "zorluk": "hard",
+    "tur": "kavram"
+  }
+]

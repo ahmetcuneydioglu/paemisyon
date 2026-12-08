@@ -1,0 +1,14 @@
+[
+  {"id":"aihs-p-p1-01",
+   "a":{"sik":"B","guven":88,"tanidik":"evet"},
+   "b":{"sik":"B","guven":35,"kestirme":"Kök yankısı/sağduyu: mahkûmiyet zaten bir üst incelemede (beraate karşı başvuruda) verilmiş, ikinci üst inceleme fazlalık gibi görünür. Güçlü rakip C (suçu kabul = itirazdan feragat sezgisi); D (yenileme) üçüncü aday. A ve E sağduyuyla düşer.","canli":3},
+   "metin":"B — P7-2/2: istisnalar önem derecesi düşük suçlar, ilk derecede en yüksek mahkemede yargılanma ve beraatin temyizi üzerine verilen mahkûmiyettir; A, C, D, E metinde yok. Tek doğru, cevapsızlık şüphesi yok.",
+   "puan":{"sinavDegeri":4,"ayirtEdicilik":4,"dogallik":4},
+   "not":"Hükmü tanıdığım için b güveni tahmindir. C (suçu kabul) ve D (yenileme) hazırlıksız ama sezgili adayı yakalayan iyi çeldiriciler. Bankada P7-2 içeriği sorulmamış (bankadaki protokol soruları 'hangi protokol' kimlik sorusu). Kökteki 'yasayla' metindeki 'yasada düzenlenmiş haliyle' ile uyumlu."},
+  {"id":"aihs-p-p2-01",
+   "a":{"sik":"D","guven":90,"tanidik":"evet"},
+   "b":{"sik":"D","guven":35,"kestirme":"Tek ayrıntılı nitelemeli şık ('tarafların bildirdiği') + kökteki 'uygulanması / ilke sorunları' yargısal başvuruyu çağırıyor. Karşı yönde varsayılan merci kestirmesi A'ya (Bakanlar Komitesi) gider; E en kapsamlı şık olarak canlı.","canli":3},
+   "metin":"D — P16-1/1: danışma görüşünü, Tarafların 10. madde uyarınca bildirimde belirteceği en yüksek mahkeme veya yargı kurumları ister. A, Sözleşme md 47'de danışma görüşü isteyebilir ama 47/2 hak ve özgürlüklerin içeriği/kapsamına ilişkin sorunları dışlar; kök 'Ek 16 No.lu Protokol'e göre' ve hak-özgürlük yorumu dediği için ikinci doğru değildir. C ve E P16-3'te yalnız yazılı görüş/duruşmaya katılma hakkıyla geçer. Tek doğru.",
+   "puan":{"sinavDegeri":4,"ayirtEdicilik":4,"dogallik":4},
+   "not":"A (md 47) ve C/E (P16-3) metin içi güçlü çeldiriciler; md 47'yi bilip P16'yı bilmeyen adayı yakalar. Zayıf ipucu: D tek prosedürel nitelemeli şık ('bildirdiği'); metnin kendi ibaresi olduğu için doğal, ancak b güveni sınırda (≈35). Biçim notu: kök 'yorumlanması veya uygulanması', metin 've'. Türkiye P16'ya taraf değil; sınav değeri buna rağmen 4 (danışma görüşü md 47 ↔ P16 karşılaştırması klasik)."}
+]

@@ -1679,3 +1679,37 @@ mevzuatında türetim fiilen tükendi (23 Kas'taki dört turda 35 aday → 25 KA
 
 Turun dersleri (`09` brifi, "üçüncü bölüm"): tur eki yuva satırında cevabı yazmaz; son turdan sonra şık değişirse tek
 soruluk ek kör kontrol; kör çözücünün yanıldığı soruda kök en dar biçimde değişir; son turda sınır kararı RED'dir.
+
+## Tur 19 — polis mevzuatı dışına genişleme (24 Kas 2026)
+Kullanıcı kararıyla istisna Anayasa, TCK, CMK ve İdare Hukuku kanunlarına genişledi (`CLAUDE.md`, `19-ek`). Sekiz analist
+raporu (22 parti, ~110 yuva). Dalga 1 (CMK + 5442; dört rol, iki tur): 40 yuva → **18 KABUL**. Dalga 2 (TCK; yalın denetim):
+41 yuva → **19 KABUL**. Dalga 3 (Anayasa, 2577, 2576, 5302, 5393; yalın denetim): 25 yuva → **6 KABUL**. Toplam **43 soru in_review**
+(CMK 14, TCK 19, 5442 4, 2577 4, Anayasa 1, 5393 1). 5018 yazılmadı (düşük değer). Ayrıntı, id'ler, yayın notları ve yeniden açılabilecek yuvalar: `19-ek` "Sonuç".
+Tüketim notu: tam düzen soru başına ~0,5 milyon token; yalın düzen (tek gözcü + kör çözücü + betik eşiği) bunun üçte biri.
+Analistlerin bildirdiği banka ve metin kusurları henüz listelenmedi (raporların "Şüpheli metin noktaları" bölümleri).
+
+## Tur 20 — bankaya sonradan alınan polis mevzuatı (3 Ara 2026)
+Kullanıcı kararıyla istisna 4207, 4250, 5199, 7258, 2920 ve üç yönetmeliğe (ÖGH Uyg. Yön., Rütbe Terfi Yön., Terör
+Zararları Yön.) genişledi (`CLAUDE.md`, `20-ek`). Yalın düzen: grup başına analist → üretici → birleşik gözcü + taze kör
+çözücü; rötuşu üretici yaptı, şık/kök değişen üç soru ek kör kontrolden geçti. 63 yuva → 41 aday → **24 KABUL in_review**
+(4207 2, 4250 2, 7258 2, 5199 4, 2920 5, ÖGH Yön. 6, Rütbe Yön. 3), 17 RED (5233 Yön. boş kaldı). Ayrıntı, banka id'leri,
+yayın notları ve banka/metin kusurları: `20-ek` "Partiler ve sonuç". Tüketim ≈ 2,9 milyon token. Commit yok.
+
+## Tur 21 — İnsan Hakları dersinin uluslararası belgeleri (3 Ara 2026)
+Kapsam ve tuzaklar: `21-ek-insan-haklari-belgeleri.md` (İHEB, MSHUS, ESKHUS, İşkenceye Karşı Söz., BM Andlaşması, AK
+Statüsü). Yalın düzen, ultracode ile Workflow. 31 aday → **12 KABUL in_review** (MSHUS 2, İHEB 1, İşkence 3, ESKHUS 1,
+BM 4, AK 1), 19 RED. Ayrıntı, banka id'leri ve metin kusurları ekin "Partiler ve sonuç" bölümünde. Yayın kararı kullanıcıda.
+
+## Tur 22 — CMK, TCK ve Anayasa ikinci tur (3 Ara 2026)
+Beş analist yalnız 9 yeni yuva buldu; 6 aday → **5 KABUL in_review** (CMK 137/1, 247/2; TCK 283/3, 123/A/2-a, 234/3).
+Anayasa 0. Sonuç: bu üç kanun izinli kurallarla doydu. Ayrıntı: `22-ek-cmk-tck-anayasa-ikinci-tur.md`.
+
+## Tur 23 — AİHS ve protokolleri (3 Ara 2026)
+Kullanıcı onayıyla istisna AİHS'e genişledi (Doc 39/23). Üç analist (haklar, Mahkeme, protokoller) 23 yuva → 13 aday →
+**9 KABUL in_review** (md 6 ×2, 8, 26, 39, 47, 52; P7-2, P16-1), 4 RED. Ayrıntı: `23-ek-aihs.md`.
+
+## Tur 24 — İnkılap Tarihi, kaynak pasajından türetim (pilot; 8 Ara 2026)
+Kullanıcı onayıyla yeni istisna (`CLAUDE.md`, 7 Ara 2026; `24-ek`). Yalın düzen: 23 yuva → 20 aday → **5 KABUL in_review**
+(etiket "Kaynak türetimi — İnkılap Tarihi psj <no>"). Verim %22; banka doygun, kaynak güvenilmez, lise bilgisi kestirme
+açıyor. Bu kaynakla ölçek büyütülmesi önerilmez. `doc39-bankaya-yaz.ts`'e KAYNAK kipi eklendi. Ayrıntı: `24-ek` "Sonuç".
+

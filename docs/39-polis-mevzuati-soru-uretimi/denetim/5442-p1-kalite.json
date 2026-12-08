@@ -1,0 +1,39 @@
+[
+  {
+    "id": "5442-p1-01",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: birinci turdaki itiraz karşılandı. Dört bileşim (V–V, K–V, V–K, K–K) tam 2×2 kuruyor; 'Askerî birliğin komutanı' artık ilk konumda üç şıkta geçiyor, doğru şıkka özgü tek değer yok; yer değiştirme çifti (B–C) ızgaranın olağan parçası olduğundan ipucu olmaktan çıktı. Sayım: ilk konum komutan 3, vali 2; ikinci konum vali 2, komutan 2, İçişleri 1. Tek konum bilgisi çözmüyor: yalnız çapı bilen B, D, E arasında; yalnız süreyi bilen A ve B arasında kalır. Bankadaki 2935 sorusundan gelen bilgi (çap) artık tek başına yetmiyor. En sık değer kestirmesi: ilk konumda komutan (3/5) doğru değerle çakışıyor, ikinci konumda eşitlik var; kestirme B ve D'ye indirir (%50), cevabı vermez. Beşinci şık (E) ilk konumda ızgara değeri taşıdığı için 'dışarıda' görünmüyor; ikinci konumdaki İçişleri Bakanlığı tek geçtiği için E bilgisiz de elenebilir, bu kabul edilebilir bir zayıflık. Hangi beşinci şık seçilirse seçilsin bir konumda sıklık dengesizliği doğar (benim önerdiğim Genelkurmay–Vali ikinci konumda doğru değeri öne çıkarırdı); mevcut çözüm bundan kötü değil. Yeni kusur yok: E 11/D birinci cümleye göre kesin yanlış, açıklama yeni şıklarla uyumlu, öbür sorulara sızıntı taşımıyor.",
+    "oneri": "Kayıt notu (uygulanmaz): 'dayanak' alanındaki '(karş. md 11/J)' artık karşılıksız; şıklarda Genelkurmay kalmadı. Sıklığı doğrudan uzaklaştırmak için beşinci şık 'Vali – İçişleri Bakanlığı' da olabilirdi."
+  },
+  {
+    "id": "5442-p1-02",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: yalnız açıklama rötuşu; kök, şıklar ve anahtar aynen. Yeni cümle ('kökteki olay tek ilde geçer ve hüküm komutayı düzenlemez') 11/D'nin birden fazla ili içine alan olaylara ilişkin cümlesiyle uyumlu ve yeni sızıntı doğurmuyor. Birinci turdaki çekinceler (askerî çiftte sezgi doğruya eğilimli; yayındaki 2935 sorusunun D şıkkı aynı kuralı koşut kanunda basıyor, art arda sunulmamalı) kayıt olarak sürüyor."
+  },
+  {
+    "id": "5442-p1-03",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: birinci turdaki itiraz karşılandı. Kökten 'talimat' çıktı, olgu 'belediyenin araçları vermemesi' oldu; kök ile doğru şık arasında ortak sözcük kalmadı, kök yankısı kalktı. Doğru şık kanunun ibaresine çekildi ('Emir ve talimatını kolluk aracılığıyla uygular'); 11/H üçüncü cümleyle birebir. Yeni kusur taraması: kökteki olgu fıkranın ikinci cümlesindeki yükümlülüğün ihlalidir, başka hükme kaymıyor; 'tazmin' şıkkı yok; D aynı fıkranın ikinci paragrafından gelen güçlü çeldirici olarak duruyor. Kalan çekince: polis sınavında 'kolluk' geçen tek şık doğru şık; hükmün özü olduğu için giderilemez, kabul. Partiler arası: 'emir ve talimat' ibaresi şimdi bu sorunun doğru şıkkında ve p2-01'in doğru şıkkında ortak; kökten köke ya da kökten cevaba sızıntı değil, iki soru aynı oturumda art arda sunulmamalı."
+  },
+  {
+    "id": "5442-p1-04",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: yalnız rötuş. Kökteki virgül değişikliği anlamı değiştirmiyor; şıklar ve anahtar aynen. Açıklamadaki 'md 32/D bu yolu öngörmez' cümlesi metne uygun ve önceki olumsuz genellemeden daha dar. p2-01'in A şıkkı değiştiği için partiler arası ayna (tasvip) kalktı. Doğru şıkkın en kısa şık olması kayıt notu olarak sürüyor."
+  },
+  {
+    "id": "5442-p1-05",
+    "karar": "RED",
+    "sinavDegeri": 2,
+    "gerekce": "TUR 2: birinci turda düştü."
+  },
+  {
+    "id": "5442-p1-06",
+    "karar": "RED",
+    "sinavDegeri": 3,
+    "gerekce": "TUR 2: birinci turda düştü (birleşik karar RED; kalite rolünün birinci tur kararı çekinceli ONAY idi)."
+  }
+]

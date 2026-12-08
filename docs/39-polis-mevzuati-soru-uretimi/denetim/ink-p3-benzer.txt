@@ -1,0 +1,311 @@
+# ink-p3 — bankadaki en benzer sorular (bütün banka, 7948 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ink-p3-01
+ADAY: Aşağıdaki gelişmelerden hangisi, Halk Fırkası'nın kurulması ile cumhuriyetin ilanı arasındaki dönemde gerçekleşmiştir?
+ADAY DOĞRU: Ankara'nın başkent oluşu
+  — skor 0.42 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 883d1c6b-0d76-4403-87a6-3600b2a40e5f
+    Aşağıdaki uygulamalardan hangisi Cumhuriyetin ilanı öncesinde gerçekleştirilmiştir?
+    A) Ankara'nın başkent yapılması  ✔
+    B) Tevhid-i Tedrisat Kanunu
+    C) Kabotaj Kanunu'nun kabul edilmesi
+    D) Teşvik-i Sanayi Kanunu çıkarılması
+    E) Medeni Kanunu'nun Kabulü
+  — skor 0.41 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 504e6b27-e1eb-4b30-b676-a38167e9ef02
+    Aşağıdakilerden hangisi cumhuriyetin ilanından sonra meydana gelen gelişmeler arasında değildir?
+    A) Halifelik makamının kaldırılması
+    B) Şeyh Sait Ayaklanması’nın başlaması
+    C) Halk Fırkasının kurulması  ✔
+    D) Tevhidi Tedrisat Kanunu'nun kabul edilmesi
+    E) Türk Medeni Kanunu'nun ilan edilmesi
+  — skor 0.33 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 5d3c5cef-630c-4b27-95c1-f1c61acd0b7c
+    Atatürk döneminde meydana gelen; I. Menemen Olayı'nın çıkması II. Serbest Cumhuriyet Fırkası'nın kurulması III. Mustafa Kemal'e suikast girişiminde bulunulması gelişmelerinin kronolojik olarak doğru sıralanışı aşağıdakilerden hangisidir?
+    A) I-II-III
+    B) II-I-III
+    C) II-III-I
+    D) III-I-II
+    E) III-II-I  ✔
+  — skor 0.29 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id de7a2b5b-2887-4ab6-bb29-38b11a0e5bb5
+    Aşağıdakilerden hangisi 1932 yılında Cumhuriyet Halk Fırkası ilkelerinin halka yayılması amacıyla kurulmuştur?
+    A) Türk ocakları
+    B) Köy enstitüleri
+    C) Halkevleri  ✔
+    D) Vatan cephesi
+    E) Millet mektepleri
+  — skor 0.26 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 540bc280-1ad0-4aa5-a1e3-fd182f64fb66
+    • Fransa ile Ankara Anlaşması’nın imzalanması • İngiltere’yle esir değişiminin gerçekleşmesi • İtilaf Devletleri’nin barış ve ateşkes teklifinde bulunması Yukarıdaki gelişmeler aşağıdaki savaşlardan hangisinin sonuçlarındandır?
+    A) I. İnönü
+    B) II. İnönü
+    C) Eskişehir-Kütahya
+    D) Sakarya  ✔
+    E) Başkomutanlık
+
+## ink-p3-02
+ADAY: 3 Mart 1924'te kabul edilen Tevhid-i Tedrisat Kanunu'na bağlı olarak Millî Eğitim Bakanlığının 11 Mart 1924'te çıkardığı genelgeyle aşağıdakilerden hangisi gerçekleşmiştir?
+ADAY DOĞRU: Medreselerin kapatılmasına karar verilmesi
+  — skor 0.49 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 4c4dd249-2a72-4197-8837-16802c762b33
+    Aşağıdakilerden hangisi 3 Mart 1924 günü kabul edilen Tevhid-i Tedrisat Kanunu'nda alınan kararlardan biri değildir?
+    A) Türkiye'deki bütün bilim kurumlarının Millî Eğitim Bakanlığına bağlanması
+    B) Şer'iye ve Evkâf Vekâleti tarafından yönetilen bütün okulların Millî Eğitim Bakanlığına bağlanması
+    C) Din uzmanı yetiştirmek için üniversitede bir ilahiyat fakültesinin, dinî hizmetler için ayrı okulların açılması
+    D) Millî Savunmaya bağlı askerî okullar ile Sağlık Bakanlığına bağlı eğitim işlerinin Millî Eğitim Bakanlığına bağlanması
+    E) Diğer bakanlıklara bağlı ortaöğretim kurumlarının eğitim programlarının MEB tarafından hazırlanması  ✔
+  — skor 0.39 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 493aa9f4-d00f-4a07-bf5f-2c6476f434b8
+    “Dünya uygarlık ailesinde saygın yer sahibi olmaya layık Türk milleti, evlatlarına vereceği eğitimi okul ve medrese adında birbirinden büsbütün başka iki cins kuruma bölmeye katlanabilir miydi? Eğitim ve öğretimde birlik olmadıkça aynı fikirde, aynı düşünüş biçiminde bireylerden oluşmuş bir millet yapmaya imkân aramak boş şeylerle uğraşmak olmaz mıydı?” Aşağıdakilerden hangisi Atatürk’ün bu düşünc
+    A) Türk Dili Tetkik Cemiyetinin kurulması
+    B) Tevhid-i Tedrisat Kanunu’nun kabul edilmesi  ✔
+    C) Hıfzıssıhha Enstitüsünün açılması
+    D) Erkân-ı Harbiye Vekâletinin kaldırılması
+    E) Türk Medeni Kanunu’nun yürürlüğe girmesi
+  — skor 0.34 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 0acf8294-69c4-4689-b9e4-6a51ed9543a5
+    3 Mart 1924 tarihinde TBMM'de kabul edilen bir kanunlarla Şeriye ve Evkâf Vekâleti kaldırılarak Diyanet İşleri Başkanlığı kurulmuştur. Yapılan bu düzenlemeyle; I. şeyhülislamlık, II. medrese, III. tekke kurumlarından hangileri kapatılmıştır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.33 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id e0de920a-41f7-42fa-b4fb-4c9dc01944c7
+    3 Mart 1924 tarihinde yapılan düzenleme ile; • Halifelik kaldırıldı. • Tevhid-i Tedrisat Kanunu kabul edildi. • Şeriye ve Evkaf Vekâleti kaldırıldı. Aşağıdakilerden hangisi yapılan bu düzenlemelerin ortak amacıdır?
+    A) Eğitimde birliğin sağlanması
+    B) Ulusal egemenlik kavramının yerleştirilmesi
+    C) Millî eğitimin temel amaçlarının belirlenmesi
+    D) Cumhuriyet ile saltanatın birbirinden ayrılması
+    E) Devletin çağdaş ve laik bir yapıya kavuşturulması  ✔
+  — skor 0.32 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id e7a0f838-1d25-481f-b9ff-485817d5a753
+    Türkiye Cumhuriyeti'nin Atatürk Dönemi'nde eğitim ve hukuk alanlarındaki ikilikleri sona erdirmek amacıyla; I. Tevhid-i Tedrisat Kanunu, II. Medeni Kanun, III. 1924 Anayasası inkılaplarından hangilerini gerçekleştirdiği söylenebilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) I ve III
+    E) I, II ve III  ✔
+
+## ink-p3-03
+ADAY: 3 Aralık 1934'te çıkarılan Bazı Kisvelerin Giyilemeyeceğine Dair Kanun ile aşağıdaki düzenlemelerden hangisi getirilmiştir?
+ADAY DOĞRU: Dinî kıyafetlerin ibadet yerleri dışında giyilmesinin yasaklanması
+  — skor 0.21 | Genel Kültür ve Güncel Olaylar / Güncel ve Kültürel Olaylar | published | id 60c20836-4886-4bd0-b6ea-e4dffe44fe23
+    7593 sayılı Kanun'la 5326 sayılı Kabahatler Kanunu'na "Amaç dışı bıçak taşıma" başlıklı 43/C maddesi eklenmiştir. Bu maddenin, bıçakların ruhsatlı yerler dışında satışı ve sergilenmesini yasaklayan (a) bendi hangi tarihte yürürlüğe girer?
+    A) 18 Ağustos 2026
+    B) 1 Ekim 2026
+    C) 1 Aralık 2026  ✔
+    D) 1 Ocak 2027
+    E) 1 Haziran 2027
+  — skor 0.17 | Anayasa Hukuku / T.C. Anayasası | published | id 0a13481a-3f85-413f-91c6-8c834ba2dccd
+    6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'a göre Başkanlık ve üyelik, I. Hâkimlik ve savcılık mesleğinden çıkarılmayı gerektiren bir suçtan dolayı kesin hüküm giyilmesi II. Türk vatandaşlığının kaybedilmesi III. Görevin sağlık bakımından yerine getirilemeyeceğinin sağlık kurulu raporuyla kesin olarak anlaşılması durumlarından hangilerinde kendiliğinden sona ere
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II  ✔
+    E) II ve III
+  — skor 0.17 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 68e904ed-c9fe-4e95-9162-c70407583be5
+    1934’te çıkarılan bir kanunla hacı, molla, paşazade ve ağa gibi unvanların kullanımının yasaklanması Atatürk’ün aşağıdaki ilkelerinden hangisiyle doğrudan ilgilidir?
+    A) Milliyetçilik
+    B) Laiklik
+    C) Halkçılık  ✔
+    D) Devletçilik
+    E) Cumhuriyetçilik
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 209feec7-b52f-4b3c-b794-18ab7d46ae47
+    Sosyal alanda yapılan inkılaplar arasında aşağıdakilerden hangisi bulunmaz?
+    A) Tekke ve zaviyelerin kapatılması
+    B) Kılık Kıyafet Kanunu’nun çıkarılması
+    C) Soyadı Kanunu’nun kabulü
+    D) Takvim, saat ve ölçülerde değişiklikler
+    E) Din adamlarına ibadet yerlerinde şapka takma mecburiyeti getirilmesi  ✔
+  — skor 0.16 | Analitik Düşünme ve Türkçe / Türkçe / Dil Bilgisi | published | id 2072feed-06e1-40e3-873e-de83e8ffa286
+    (I) Tarsus’un görülmeye değer yerlerinden biri olan Gözlükule Höyüğü, kentin güneydoğusunda bulunuyor. (II) Günümüzde, ağaçlandırılıp park olarak kullanılan Gözlükule, 300 m uzunluğunda ve 22 m yüksekliğinde bir höyük. (III) 1934, 1938 ve 1947 yıllarında yapılan arkeolojik kazılardan, bölgeye yerleşimin Yeni Taş Çağı’nda başladığı anlaşılıyor. (IV) Gözlükule’deki kazılarda, ok uçları, küçük mızrak
+    A) I. cümlede, konumundan söz ediliyor.
+    B) II. cümlede, boyutlarına değiniliyor.
+    C) III. cümlede, yerleşimin ne zaman başladığı belirtiliyor.
+    D) IV. cümlede, bulunan eşyaların kimlere ait olduğu açıklanıyor.  ✔
+    E) V. cümlede, çıkarılanların nerelerde görülebileceği belirtiliyor.
+
+## ink-p3-04
+ADAY: Lozan'dan sonra Türkiye ile Yunanistan arasında ortaya çıkan etabli (yerleşik) sorunu aşağıdakilerden hangisiyle sona ermiştir?
+ADAY DOĞRU: Ankara'da imzalanan ikili antlaşmayla; İstanbul Rumları ile Batı Trakya Türklerinin tümü yerleşik sayılmıştır.
+  — skor 0.26 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 5be8de43-f709-41c3-8d06-c42148733e2d
+    Türkiye ile Suriye arasındaki sınır 20 Ekim 1921'de Türkiye ve Fransa arasında imzalanan Ankara İtilafnamesi ile çizilmiş ve Lozan Antlaşması ile onaylanmıştır. Bu antlaşmalara göre sınırlarımız dışında kalmasına rağmen 1930'lu yıllarda ortaya çıkan uluslararası gelişmelerden yararlanılarak 29 Haziran 1939'da anavatana katılan ilimiz aşağıdakilerden hangisidir?
+    A) Mersin
+    B) Gaziantep
+    C) Adana
+    D) Hatay  ✔
+    E) Şanlıurfa
+  — skor 0.20 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 7c3ae751-1d40-4f76-adef-ffe37a6f0e48
+    Osmanlı Devleti Balkan sorunları yüzünden tarihte 93 Harbi diye anılan 1877-78 savaşında Rusya ile savaşmak zorunda kalmıştır. Bu savaş sonrası ilk önce Ruslarla Ayastefanos (Yeşilköy) Antlaşması imzalanmıştır. Aşağıdaki maddelerden hangisi bu Antlaşmada yer almaz?
+    A) Kars, Ardahan, Artvin ve Doğu Beyazıt Rusya’ya verilecek,
+    B) Sırbistan, Karadağ, Romanya ve Bulgaristan bağımsız olacak
+    C) Osmanlı Devleti ağır bir savaş tazminatı ödeyecek
+    D) Batı Trakya Yunanistan’a verilecek  ✔
+    E) Büyük Bulgaristan kurulacak
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id b121bd9d-7349-4ddb-b083-90152927b8d0
+    - Rejim tartışmaları sona ermiştir. - Devlet başkanlığı sorunu çözülmüştür. Yukarıda verilen bilgiler aşağıdaki gelişmelerden hangisinin sonuçları arasında yer almaktadır?
+    A) Halifeliğin kaldırılması
+    B) Saltanatın kaldırılması
+    C) Cumhuriyetin ilanı  ✔
+    D) Medeni Kanunun kabulü
+    E) Halk Fırkasının kurulması
+  — skor 0.17 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id d89e23a7-ee8c-497b-ae48-849ff1d727c4
+    Lozan Konferanası'nda ve ardından İngiltere ve Türkiye arasında yapılan ikili görüşmelerde çözüme kavuşturulamayan Musul Meslesi'nin Lozan Antlaşması'nın 3. maddesi gereğince görüşülmek üzere havale edildiği uluslararası kuruluş aşağıdakilerden hangisidir?
+    A) Avrupa Parlamentosu
+    B) Uluslararası Adalet Divanı
+    C) Milletler Cemiyeti  ✔
+    D) CENTO
+    E) NATO
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 4f0d60d8-b67b-48ec-9749-bcf18b4feb44
+    Aşağıdakilerden hangisi Sakarya Meydan Muharebesi’nden sonra ortaya çıkan gelişmelerden biridir?
+    A) Düzenli ordunun kurulması
+    B) Büyük Millet Meclisi’nin açılması
+    C) Kars Antlaşması’nın imzalanması  ✔
+    D) Maarif Kongresi’nin toplanması
+
+## ink-p3-05
+ADAY: Musul sorununun çözümü için Türkiye'nin önerdiği halk oylaması yöntemine İngiltere aşağıdaki gerekçelerden hangisiyle itiraz etmiştir?
+ADAY DOĞRU: Bölge halkının sınır konusunda karar verecek bilgiden yoksun olduğu
+  — skor 0.22 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 2ec71dce-9dc0-43cd-8066-c3ecb718f10c
+    Musul Sorunu'nda Milletler Cemiyetinin İngiltere'nin çıkarlarına uygun olacak şekilde Türkiye aleyhine bir tutumda olmasından dolayı Türkiye'nin 17 Aralık 1925'te Paris'te tarafsızlık ve saldırmazlık antlaşması imzaladığı devlet aşağıdakilerden hangisidir?
+    A) Sovyet Rusya  ✔
+    B) Fransa
+    C) ABD
+    D) Almanya
+    E) İtalya
+  — skor 0.20 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id f611e913-ca5a-4ede-9cfb-fd6ca50b8b5f
+    Türkiye ile İngiltere’nin katılımıyla 19 Mayıs 1924’te toplanan Haliç Konferansı’nın konusu aşağıdakilerden hangisidir?
+    A) Musul meselesi  ✔
+    B) Hatay’ın statüsü
+    C) Yabancı okullar sorunu
+    D) Osmanlı’dan kalan borçların ödenmesi
+    E) Adana-Mersin demir yolunun millîleştirilmesi
+  — skor 0.19 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 153cf34a-f435-417b-89f7-3fd86aba04c6
+    Aşağıdakilerden hangisi Türkiye - İngiltere arasında yaşanan Musul sorunu ile ilişkiiendirilemez?
+    A) Milne Hattı  ✔
+    B) Haliç Konferansı
+    C) Brüksel Raporu
+    D) Şeyh Sait İsyanı
+    E) 1926 Ankara Antlaşması
+  — skor 0.16 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id d89e23a7-ee8c-497b-ae48-849ff1d727c4
+    Lozan Konferanası'nda ve ardından İngiltere ve Türkiye arasında yapılan ikili görüşmelerde çözüme kavuşturulamayan Musul Meslesi'nin Lozan Antlaşması'nın 3. maddesi gereğince görüşülmek üzere havale edildiği uluslararası kuruluş aşağıdakilerden hangisidir?
+    A) Avrupa Parlamentosu
+    B) Uluslararası Adalet Divanı
+    C) Milletler Cemiyeti  ✔
+    D) CENTO
+    E) NATO
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 9630ae7c-13b3-4a82-ba07-b421c65f7b32
+    Türkiye ile İngiltere arasında 5 Haziran 1926 tarihinde imzalanan Ankara Antlaşması’na göre Irak Hükûmeti’nin Musul petrollerinden alacağı verginin % 10’unu kaç yıl süreyle Türkiye’ye vermesi kararlaştırılmıştır?
+    A) 20
+    B) 25  ✔
+    C) 30
+    D) 40
+
+## ink-p3-06
+ADAY: Türkiye ile Sovyetler Birliği arasında 17 Aralık 1925'te imzalanan ve iki devletin yakınlaşmasını sürdüren antlaşma, aşağıdaki gelişmelerden hangisinin hemen ardından yapılmıştır?
+ADAY DOĞRU: Milletler Cemiyeti'nin Musul'u Irak'a bıraktığını açıklaması
+  — skor 0.45 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 2ec71dce-9dc0-43cd-8066-c3ecb718f10c
+    Musul Sorunu'nda Milletler Cemiyetinin İngiltere'nin çıkarlarına uygun olacak şekilde Türkiye aleyhine bir tutumda olmasından dolayı Türkiye'nin 17 Aralık 1925'te Paris'te tarafsızlık ve saldırmazlık antlaşması imzaladığı devlet aşağıdakilerden hangisidir?
+    A) Sovyet Rusya  ✔
+    B) Fransa
+    C) ABD
+    D) Almanya
+    E) İtalya
+  — skor 0.29 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id d89e23a7-ee8c-497b-ae48-849ff1d727c4
+    Lozan Konferanası'nda ve ardından İngiltere ve Türkiye arasında yapılan ikili görüşmelerde çözüme kavuşturulamayan Musul Meslesi'nin Lozan Antlaşması'nın 3. maddesi gereğince görüşülmek üzere havale edildiği uluslararası kuruluş aşağıdakilerden hangisidir?
+    A) Avrupa Parlamentosu
+    B) Uluslararası Adalet Divanı
+    C) Milletler Cemiyeti  ✔
+    D) CENTO
+    E) NATO
+  — skor 0.27 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 9630ae7c-13b3-4a82-ba07-b421c65f7b32
+    Türkiye ile İngiltere arasında 5 Haziran 1926 tarihinde imzalanan Ankara Antlaşması’na göre Irak Hükûmeti’nin Musul petrollerinden alacağı verginin % 10’unu kaç yıl süreyle Türkiye’ye vermesi kararlaştırılmıştır?
+    A) 20
+    B) 25  ✔
+    C) 30
+    D) 40
+  — skor 0.22 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id efa0889b-22cb-46c9-9c99-d29035efd719
+    Uluslararası ilişkilerde iki kutuplu dünya düzeninin yaşandığı Soğuk Savaş Dönemi aşağıdaki gelişmelerden hangisinin gerçekleşmesiyle sona ermiştir?
+    A) Küba Füze Krizi'nin ortaya çıkmasıyla taraflar arasında diyalog sürecinin başlaması
+    B) Bağlantısızlar Bloku'nun kurulması
+    C) ABD'nin Vietnam Savaşı'nda yenilgiye uğraması
+    D) Stratejik silahların azaltılmasına yönelik antlaşmaların imzalanması
+    E) Sovyet Sosyalist Cumhuriyetler Birliği'nin parçalanması  ✔
+  — skor 0.19 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3bba3b5e-a268-4925-b45c-bdbf67f6c4b0
+    I. Dünya Savaşı’nın sonlarına doğru yayımlanan Wilson İlkelerinin; I. Yenen devletler, yenilen devletlerden toprak almayacaktır. II. Azınlıklara kendini yönetme hakkı tanınacaktır. III. Devletler arasında gizli antlaşmalar imzalanmayacaktır. IV. Boğazların yönetimi uluslararası bir komisyona bırakılacaktır. V. Ülkelerin gelişmelerini kısıtlayan uluslararası ekonomik engellemeler kaldırılacaktır. m
+    A) Yalnız II
+    B) II ve IV  ✔
+    C) IV ve V
+    D) l, II ve III
+    E) II, III ve IV
+
+## ink-p3-07
+ADAY: I. Hatay Cumhuriyeti'nin ilan edilmesi II. Türk ordusunun Hatay'a girmesi III. Milletler Cemiyeti'nin bağımsız Hatay için anayasa hazırlatması IV. Fransa'nın Suriye'deki manda yönetimine son verme kararı alması Hatay sorununa ilişkin bu gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?
+ADAY DOĞRU: IV - III - II - I
+  — skor 0.24 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id ca0643f6-23da-44b3-82be-cf6fb8696650
+    I. Yeni Türk harflerinin kabul edilmesi II. Millet Mektepleri’nin açılması III. Üniversite reformunun hazırlanması Yukarıda verilen inkılapların kronolojik sıralaması aşağıdakilerden hangisinde doğru verilmiştir?
+    A) I-II-III  ✔
+    B) II-I-III
+    C) III-II-I
+    D) III-I-II
+    E) I-III-II
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 7f613131-ddde-4d65-aed2-47bf765e6584
+    I. Balkan Paktı’nın kurulması II. Milletler Cemiyeti’ne üye olma III. Boğazlar Komisyonu’nun kaldırılması IV. Sadabat Paktı’na katılması V. Hatay’ın Anavatana katılması Türkiye Cumhuriyeti’nin dış politikasıyla ilişkili gerçekleştirilen bazı olaylar, yukarıya çıkarılmıştır. Bunlardan hangisi ya da hangileri Atatürk’ün sağlığında gerçekleştirilememiştir?
+    A) III, IV, V
+    B) Yalnız III
+    C) Yalnız V  ✔
+    D) Yalnız I
+    E) II ve V
+  — skor 0.20 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 507abb07-9aef-4b61-bfdc-d6ed2ab0965c
+    Millî varlığa düşman cemiyetlerden bazıları ile ilgili bilgiler verilmiştir. İngiliz Muhipleri Cemiyeti: Osmanlı Devleti’nin ancak İngiltere’nin destek ve koruyuculuğunda varlığını sürdürebileceği düşüncesini savunmuştur. Wilson Prensipleri Cemiyeti: Anadolu’da Wilson İlkeleri’ne dayalı, ABD’nin desteğinde bir yönetim kurulmasının tek kurtuluş yolu olduğunu savunmuştur. Buna göre, bu cemiyetlerin 
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve II
+    D) I ve III
+    E) II ve III
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 5d3c5cef-630c-4b27-95c1-f1c61acd0b7c
+    Atatürk döneminde meydana gelen; I. Menemen Olayı'nın çıkması II. Serbest Cumhuriyet Fırkası'nın kurulması III. Mustafa Kemal'e suikast girişiminde bulunulması gelişmelerinin kronolojik olarak doğru sıralanışı aşağıdakilerden hangisidir?
+    A) I-II-III
+    B) II-I-III
+    C) II-III-I
+    D) III-I-II
+    E) III-II-I  ✔
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id cf64b72a-b9c6-4b5c-bcca-5670ff4e44b8
+    I. Türk ordusunun 1683 Viyana Kuşatmas'ından sonra başlayan geri çekilme süreci son bulmuştur. II. Fransa ile Ankara İtilafnamesi imzalanmıştır. III. İtalyanlar artık Anadolu'da tutunamayacaklarını anladıkları için işgal ettikleri toprakları boşaltmaya başlamışlardır. IV. Azerbaycan, Gürcistan ve Ermenistan Cumhuriyetleri ile Kars Antlaşması imzalanmıştır. Yukarıda verilen maddeler aşağıdaki savaş
+    A) Büyük Taarruz
+    B) Sakarya Savaşı  ✔
+    C) I. İnönü Savaşı
+    D) Başkumandanlık Meydan Muharebesi
+    E) II. İnönü Savaşı
+
+## ink-p3-08
+ADAY: Türkiye'nin 1932'de Milletler Cemiyeti'ne üye olması aşağıdakilerden hangisiyle gerçekleşmiştir?
+ADAY DOĞRU: Yunanistan ile İspanya'nın önerisi üzerine Cemiyet'in Türkiye'yi davet etmesiyle
+  — skor 0.38 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 7f613131-ddde-4d65-aed2-47bf765e6584
+    I. Balkan Paktı’nın kurulması II. Milletler Cemiyeti’ne üye olma III. Boğazlar Komisyonu’nun kaldırılması IV. Sadabat Paktı’na katılması V. Hatay’ın Anavatana katılması Türkiye Cumhuriyeti’nin dış politikasıyla ilişkili gerçekleştirilen bazı olaylar, yukarıya çıkarılmıştır. Bunlardan hangisi ya da hangileri Atatürk’ün sağlığında gerçekleştirilememiştir?
+    A) III, IV, V
+    B) Yalnız III
+    C) Yalnız V  ✔
+    D) Yalnız I
+    E) II ve V
+  — skor 0.28 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 6c129f24-1ce9-4101-ab9c-10b8faaa561d
+    Aşağıdakilerden hangisinin Atatürk’ün “Yurtta Barış Dünyada Barış” ilkesinin bir sonucu olarak gerçekleştiği söylenebilir?
+    A) Halifeliğin kaldırılması
+    B) Milletler Cemiyeti’ne üye olunması  ✔
+    C) Halk Fırkası’nın kurulması
+    D) Miladi Takvim’in kabulü
+    E) Medeni Kanun’un kabul edilmesi
+  — skor 0.27 | Anayasa Hukuku / Anayasa | published | id e2584113-bdfb-47a3-a67d-6765a30b169c
+    1921 Anayasası’nın bazı maddeleri şunlardır: • Yönetim usulü halkın kendi kaderini bizzat ve bilfiil idare etmesi esasına dayanır. • Yürütme gücü ve kanun yapma yetkisi milletin tek ve gerçek temsilcisi olan Büyük Millet Meclisinde toplanır. • Türkiye Devleti, Büyük Millet Meclisince yönetilir. Hükûmeti “Büyük Millet Meclisi Hükûmeti” adını alır. Buna göre, 1921 Anayasası ile ilgili aşağıdakilerde
+    A) Millî egemenlik anlayışını güvence altına aldığı
+    B) Meclis hükûmeti sistemini esas aldığı
+    C) Yargı yetkisini kullanma hakkını BMM’ye verdiği  ✔
+    D) BMM’yi ülke yönetiminde tek güç olarak kabul ettiği
+    E) Ülke yönetimini Kuvvetler Birliği ilkesine dayandırdığı
+  — skor 0.26 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id d89e23a7-ee8c-497b-ae48-849ff1d727c4
+    Lozan Konferanası'nda ve ardından İngiltere ve Türkiye arasında yapılan ikili görüşmelerde çözüme kavuşturulamayan Musul Meslesi'nin Lozan Antlaşması'nın 3. maddesi gereğince görüşülmek üzere havale edildiği uluslararası kuruluş aşağıdakilerden hangisidir?
+    A) Avrupa Parlamentosu
+    B) Uluslararası Adalet Divanı
+    C) Milletler Cemiyeti  ✔
+    D) CENTO
+    E) NATO
+  — skor 0.24 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id e4a8f9dc-a9dc-426b-b13f-8b61e8d3511e
+    Birinci İnönü Savaşı’ndan sonra yaşanan; I. Ethem İsyanı’nın bastırılması, II. SSCB ile Moskova Antlaşması’nın imzalanması, III. 1921 Anayasası’nın kabulü, IV. İtilaf Devletlerinin TBMM’yi Londra Konferansı'na davet etmesi gelişmelerden hangileri TBMM’nin hukuksal varlığının tanındığına kanıt olarak gösterilebilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III
+    D) II ve IV  ✔
+    E) I, III ve IV

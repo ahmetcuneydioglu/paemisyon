@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5271a-p2-01",
+    "articleNo": "76",
+    "kok": "5271 sayılı CMK'ya göre, mağdurun beden muayenesine ve vücudundan örnek alınmasına rıza göstermesine rağmen aşağıdaki hâllerden hangisinde karar alınması gerekir?",
+    "siklar": {
+      "A": "İşlemin gecikmesinde sakınca bulunan bir hâlde yapılması",
+      "B": "Muayenenin cinsel organlar bölgesinde yapılması",
+      "C": "Suçun, üst sınırı iki yıldan az hapis cezasını gerektiren bir suç olması",
+      "D": "Çocuğun soybağının araştırılmasına gerek duyulması",
+      "E": "Mağdurun tanıklıktan çekinebilecek kişilerden olması"
+    },
+    "dogru": "D",
+    "aciklama": "Mağdurun beden muayenesi ve vücudundan örnek alınması kural olarak karara bağlıdır (md 76/1); mağdurun rızası varsa bu karara gerek kalmaz (md 76/2). Üçüncü fıkra rızadan söz etmez; rıza hâlini düzenleyen ikinci fıkranın hemen ardından tek bir hâli ayrıca hükme bağlar: ÇOCUĞUN SOYBAĞININ ARAŞTIRILMASINA gerek duyulursa, araştırmanın yapılabilmesi için birinci fıkraya göre karar alınması gerekir (md 76/3). Öbür şıklar komşu hükümlerden gelir ve rıza varken karar zorunluluğu doğurmaz. Gecikmesinde sakınca bulunması, md 76/1'de kararı kimin vereceğini değiştiren hâldir; rıza varsa karar aranmaz. Cinsel organlar bölgesindeki muayene iç beden muayenesi sayılır (md 75/4), ancak md 76/2 mağdurun iç beden muayenesini de kapsar. Üst sınırı iki yıldan az hapis cezasını gerektiren suçlara ilişkin sınırlama ŞÜPHELİ VEYA SANIK için öngörülmüştür (md 75/5); mağdur için böyle bir eşik yoktur. Tanıklıktan çekinme sebepleri ise mağdura muayeneden kaçınma imkânı verir (md 76/4); bu, karar zorunluluğu değil, kaçınma hakkıdır. Karıştırılan nokta, şüpheli için geçerli olan md 75 rejiminin rıza gösteren mağdura taşınmasıdır.",
+    "dayanak": "5271 sayılı CMK md 76/2, 76/3",
+    "zorluk": "hard",
+    "tur": "kavram"
+  },
+  {
+    "id": "5271a-p2-03",
+    "articleNo": "52",
+    "kok": "5271 sayılı CMK'ya göre, tanıklar kovuşturma evresine kadar, gecikmesinde sakınca bulunan hâller dışında aşağıdakilerden hangisinde şüpheli ile yüzleştirilebilir?",
+    "siklar": {
+      "A": "Tanığın beyanı ile şüphelinin ifadesi arasında çelişki bulunması",
+      "B": "Tanığın duruşmaya getirilmesinin mümkün olmaması",
+      "C": "Kimliğin belirlenmesine ilişkin bir hâlin bulunması",
+      "D": "Suçun bir örgütün faaliyeti çerçevesinde işlenmesi",
+      "E": "Şüphelinin tutuklu olması"
+    },
+    "dogru": "C",
+    "aciklama": "Tanıklar, kovuşturma evresine kadar ANCAK iki hâlde birbirleriyle ve şüpheliyle yüzleştirilebilir: gecikmesinde sakınca bulunan hâller ve KİMLİĞİN BELİRLENMESİNE ilişkin hâller (md 52/2). Hüküm \"ancak\" sözcüğüyle sınırlayıcıdır. Tanığın beyanı ile şüphelinin ifadesi arasındaki çelişki bu iki hâl arasında sayılmamıştır. Duruşmaya getirilmesi mümkün olmayan ve tanıklığı maddî gerçeğin ortaya çıkarılması açısından zorunlu olan kişinin durumu, yüzleştirmenin değil, tanıklık sırasında ses ve görüntü kaydının zorunlu olduğu hâllerden biridir (md 52/3-b). Suçun bir örgütün faaliyeti çerçevesinde işlenmesi, tanığın korunmasına ilişkin özel önlemlerin uygulanma şartıdır (md 58/5). Şüphelinin tutuklu olması da md 52/2'de yer almaz. Md 52'nin fıkralarındaki iki ayrı hâl listesi (yüzleştirme ↔ kayıt zorunluluğu) birbirine karıştırılmamalıdır.",
+    "dayanak": "5271 sayılı CMK md 52/2",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5271a-p2-04",
+    "articleNo": "48",
+    "kok": "Şüphelinin yakını olmayan bir tanığa, cevabı kendi eşini ceza kovuşturmasına uğratabilecek nitelikte bir soru yöneltilmiştir. 5271 sayılı CMK'ya göre bu tanıkla ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Tanıklıktan çekinebilir.",
+      "B": "Bu soruya cevap vermekten çekinebilir.",
+      "C": "Tanıklık eder, ancak yemin etmekten çekinebilir.",
+      "D": "Eşi rıza gösterirse soruyu cevaplamak zorundadır.",
+      "E": "Cevap vermezse hakkında disiplin hapsi verilebilir."
+    },
+    "dogru": "B",
+    "aciklama": "Md 48'e göre tanık, KENDİSİNİ veya md 45/1'de gösterilen derecedeki YAKINLARINI ceza kovuşturmasına uğratabilecek nitelikteki sorulara cevap vermekten çekinebilir; bu hak tanığa önceden bildirilir. Hak, tanıklığın bütününe değil, o nitelikteki SORULARA ilişkindir ve tanığın şüpheliyle yakınlığına bağlı değildir. Tanıklıktan bütünüyle çekinme ise şüpheli veya sanığın nişanlısına, eşine ve sayılan hısımlarına tanınmıştır (md 45/1); olaydaki tanık şüphelinin yakını olmadığından bu hakkı yoktur. Yemin etmekten çekinme de md 45 gereğince tanıklıktan çekinebilecek olup çekinmeyenler içindir (md 51). İlgilinin rızasıyla çekinme hakkının kalkması, meslek ve sürekli uğraşı sebebiyle çekinenlere özgü bir kuraldır (md 46/2); md 48'deki hak eşin rızasıyla ortadan kalkmaz. Disiplin hapsi YASAL BİR SEBEP OLMAKSIZIN tanıklıktan çekinen tanık için öngörülmüştür (md 60/1); burada çekinmenin yasal sebebi vardır. Tuzak, \"şüpheliyle yakınlık yoksa çekinme hakkı da yoktur\" çıkarımıdır: md 45'i bilen ama md 48'i bilmeyen aday tanığı cevap vermeye zorunlu sayar.",
+    "dayanak": "5271 sayılı CMK md 48",
+    "zorluk": "medium",
+    "tur": "vaka"
+  }
+]

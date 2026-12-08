@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5237o-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 5); kör çözücü salt şıkla yanlış şıkka gitti. md 268'in üç unsuru kökte tam (işlenmiş suç, soruşturmayı engelleme amacı, başkasına ait kimlik bilgisi). 206 ile iki doğru doğmuyor: kökte belge düzenlenmesi olgusu yok ve soru kalıbı ('hangi suça ilişkin hükümlere göre cezalandırılır') 268'in kendi ibaresi. Bankada yok. Sahada sık karşılaşılan, sezgiye aykırı cevap."
+  },
+  {
+    "id": "5237o-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%40, 2 canlı şık; sağduyu: suç ortağı zaten asıl suçtan cezalandırılır). Gözcü: ONAY."
+  },
+  {
+    "id": "5237o-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%50, 2 canlı şık; tek farklı tür: imzasız mektup 'direnme' fiiliyle bağdaşmaz). Gözcü: ONAY."
+  }
+]

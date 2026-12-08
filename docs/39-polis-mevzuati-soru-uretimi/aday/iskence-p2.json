@@ -1,0 +1,53 @@
+[
+  {
+    "id": "iskence-p2-01",
+    "articleNo": "14",
+    "kok": "İşkenceye Karşı Sözleşme'ye göre, işkence eylemi sonucunda mağdurun ölmesi hâlinde tazminat almaya yetkili olanlar aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Mağdurun yasal mirasçıları",
+      "B": "Mağdurun eşi ile birinci derece kan hısımları",
+      "C": "Mağdurla aynı hanede yaşayan aile bireyleri",
+      "D": "Mağdurun bakmakla yükümlü olduğu kişiler",
+      "E": "Mağdurun yakınlarından mahkemenin hakkaniyete göre belirleyeceği kişiler"
+    },
+    "dogru": "D",
+    "aciklama": "14. maddenin birinci fıkrası iki cümledir. İlki, her Taraf Devletin kendi hukuk sistemi içinde işkence mağdurunun zararının karşılanmasını ve mümkün olan rehabilitasyon imkânları dahil adil ve yeterli bir tazminat hakkına sahip olmasını sağlamasını ister. İkincisi ölüm hâlini düzenler: mağdur işkence eylemi sonucunda ölürse tazminat almaya, mağdurun BAKMAKLA YÜKÜMLÜ OLDUĞU kişiler yetkilidir (resmî çeviride 'bakmakla yükümlü olduğu muhtaçları'). Doğru cevap D'dir. Ölçüt, mirasçılık ya da akrabalık derecesi değil, mağdurun desteğine bağlılıktır.\n\nA en sık yapılan hatadır: ölümle doğan tazminatı miras hukukunun mantığıyla düşünmek. B ve C akrabalık derecesi ya da birlikte yaşama ölçütü kurar; Sözleşme bunlardan hiçbirini anmaz. E ölçütü mahkemenin takdirine bırakır; oysa Sözleşme kimin yetkili olduğunu kendisi belirlemiştir. Fıkra 2 ayrıca, mağdurun ya da başka kişilerin millî hukuka göre sahip olabileceği tazminat haklarının bu maddeden etkilenmeyeceğini söyler; iç hukuk başka kişilere de hak tanıyabilir, ama Sözleşme'nin ölüm hâlinde kendisinin yetkili kıldığı kişiler bakmakla yükümlü olunanlardır.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 14/1 (karş. md 14/2)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "iskence-p2-02",
+    "articleNo": "6",
+    "kok": "İşkence suçunu işlediği iddia edilen vatansız bir kişi, ülkesinde bulunduğu Taraf Devletçe İşkenceye Karşı Sözleşme uyarınca tutuklanmıştır. Sözleşme'ye göre bu kişinin derhal haberleşmesine yardımcı olunacak temsilci aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Doğduğu devletin temsilcisi",
+      "B": "En son vatandaşı olduğu devletin temsilcisi",
+      "C": "Suçun işlendiği iddia edilen devletin temsilcisi",
+      "D": "Birleşmiş Milletler Mülteciler Yüksek Komiserliğinin temsilcisi",
+      "E": "Mutat olarak ikamet ettiği devletin temsilcisi"
+    },
+    "dogru": "E",
+    "aciklama": "6. madde, 4. maddedeki suçlardan birini işlediği iddia edilen ve ülkesinde bulunan kişiyi, şartlar gerektiriyorsa tutuklayan ya da hazır bulunmasını sağlayacak diğer hukuki tedbirleri alan Taraf Devletin yükümlülüklerini düzenler. Üçüncü fıkraya göre bu madde uyarınca tutuklanan kişinin, uyruğunda olduğu devletin uygun en yakın temsilcisiyle DERHAL haberleşmesine yardımcı olunur; kişi VATANSIZ ise ölçüt uyruk değil, MUTAT OLARAK İKAMET ETTİĞİ devlettir. Doğru cevap E'dir.\n\nA ve B, uyruk ölçütünü vatansıza uyarlamaya çalışan şıklardır; doğum yeri ya da geçmişteki vatandaşlık metinde ölçüt değildir. C, aynı maddenin dördüncü fıkrasıyla karıştırılır: tutuklayan Devlet, tutuklama olgusunu ve gerektiren şartları 5. maddenin birinci fıkrasında sayılan devletlere (suçun ülkesinde işlendiği devlet dahil) derhal bildirir; bu devletlerarası bir bildirimdir, tutulan kişinin haberleşmesine yardım değildir. D'deki kuruluş Sözleşme'de hiç anılmaz. İç hukukta yakalanan yabancının durumunun büyükelçilik ya da konsolosluğuna haber verilmesi ayrı bir yönetmelik hükmüne bağlıdır; bu soru o kuralı değil, Sözleşme'nin vatansız kişi için koyduğu ölçütü ölçer.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 6/3 (karş. md 6/1, 6/4)",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "iskence-p2-03",
+    "articleNo": "13",
+    "kok": "İşkenceye maruz kaldığını ileri süren bir kişi yetkili mercilere şikâyette bulunmuştur. İşkenceye Karşı Sözleşme'ye göre, bu süreç sonucunda uğrayabilecekleri her türlü kötü muamele veya tehdide karşı korunmaları için önlem alınacak kişiler aşağıdakilerin hangisinde birlikte verilmiştir?",
+    "siklar": {
+      "A": "Şikâyetçi ile müdafii",
+      "B": "Tanıklar ile bilirkişiler",
+      "C": "Şikâyetçi ile tanıklar",
+      "D": "Şikâyetçi ile aile üyeleri",
+      "E": "Şikâyetçi, müdafii ve aile üyeleri"
+    },
+    "dogru": "C",
+    "aciklama": "13. madde iki yükümlülük içerir. İlk cümle, işkenceye maruz kaldığını iddia eden kişinin yetkili mercilere şikâyet hakkını ve davasının bu mercilerce hemen ve tarafsızca incelenmesini güvenceye bağlar. İkinci cümle korumayı düzenler: ŞİKÂYETÇİNİN VE TANIKLARIN, şikâyet ya da tanıklıklarının sonucu olarak her türlü kötü muamele veya tehdide karşı korunmalarını sağlamak için önlemler alınır. Doğru cevap C'dir.\n\nTuzak, korumayı mağdurun yakın çevresi üzerinden düşünmektir. Müdafi (A, E) ve aile üyeleri (D, E) metinde anılmaz; korumanın bağlandığı şey kişinin süreçteki yeridir: şikâyette bulunmak ya da tanıklık etmek. E'nin en geniş takımı sunması onu doğru yapmaz; Sözleşme korunacak kişileri sınırlı biçimde sayar. B tanıkları doğru anar, ama metnin ilk sıraya koyduğu şikâyetçiyi dışarıda bırakır ve metinde geçmeyen bilirkişiyi ekler.",
+    "dayanak": "İşkenceye Karşı Sözleşme md 13",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  }
+]

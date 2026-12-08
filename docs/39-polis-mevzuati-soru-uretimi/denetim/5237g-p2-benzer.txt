@@ -1,0 +1,119 @@
+# 5237g-p2 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5237g-p2-01
+ADAY: 5237 sayılı TCK'ya göre, fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış kişinin kasten öldürme suçunu işlemesi hâlinde mahkeme, Kanunda sayılan hususları göz önünde bulundurarak aşağıdakilerden hangisine karar verebilir?
+ADAY DOĞRU: Yaş küçüklüğüne bağlı ceza indiriminin uygulanmamasına
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id fd9147d8-0855-4176-a67c-db2143a50d92
+    5237 sayılı Türk Ceza Kanunu'na göre, fiili işlediği sırada on beş yaşını doldurmuş olup da on sekiz yaşını doldurmamış olan bir kişinin ağırlaştırılmış müebbet hapis cezasını gerektiren bir suç işlemesi durumunda suçun işlenmesinin üzerinden kaç yıl geçmekle kamu davası düşer?
+    A) 8
+    B) 15
+    C) 20  ✔
+    D) 25
+    E) 30
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id 7988cf4f-8571-4b8d-8643-5d0c52a3fd16
+    Sağır ve dilsizlerin ceza sorumluluğu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Eylemi işlediği sırada 15 yaşını doldurmamış olan sağır ve dilsizlerin kusur yeteneği yoktur.
+    B) Eylemi işlediği sırada 15 yaşını doldurmamış olan sağır ve dilsizlerin ceza sorumluluğu yoktur.
+    C) Eylemi işlediği sırada 15 yaşını doldurmamış olan sağır ve dilsizler hakkında, ikinci dönem yaş küçüklüğüne ilişkin hükümler uygulanır.  ✔
+    D) Eylemi işlediği sırada 15 yaşını doldurmuş olup da 18 yaşını doldurmamış olan sağır ve dilsizlerin işlediği eylemin hukuksal anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması durumunda ceza sorumluluğu yoktur.
+    E) Sağır ve dilsizin ceza sorumluluğunun belirlenmesinde, failin suç oluşturan eylemi işlediği sıradaki yaşı ölçüt alınmıştır.
+  — skor 0.24 | Ceza Hukuku / Türk Ceza Kanunu | published | id 0532ce98-3f81-484d-b6d5-f31f2a892fe4
+    I. Kısa süreli hapis cezası ertelenen kişiler II. Denetimli serbestlik uygulanarak cezası infaz edilen kişiler III. Koşullu salıverilen kişiler IV. Fiili işlediği sırada on sekiz yaşını doldurmamış kişiler Hangileri hakkında TCK m.53/1'deki belli hakları kullanmaktan yoksun bırakılma tedbiri uygulanmaz?
+    A) I ve IV  ✔
+    B) II ve III
+    C) II ve IV
+    D) I, II ve IV
+    E) II, III ve IV
+  — skor 0.23 | Ceza Hukuku / Türk Ceza Kanunu | published | id dc4356bc-e830-4fe6-91b6-6372fdb356fd
+    I. Sırf askeri suçlarla diğer suçlar arasında tekerrür hükümleri uygulanmaz. II. Dolandırıcılık suçuyla ilgili yabancı ülke mahkemelerinden verilen hüküm tekerrüre esas olmaz. III. Eylemi işlediği sırada 18 yaşını doldurmamış veya 65 yaşını doldurmuş olan kişilerin işlediği suçlar dolayısıyla tekerrür hükümleri uygulanmaz. IV. Tekerrür durumunda hükmolunan ceza, mükerrirlere özgü infaz rejimine gö
+    A) I ve II
+    B) I ve III
+    C) II ve III  ✔
+    D) I, II ve III
+    E) II, III ve IV
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 8e7c4a7a-ea56-4ff1-8a6c-04927ccdab21
+    Fiili işlediği sırada on beş yaşını doldurmamış bir çocuk şüpheli hakkında, kanunda öngörülen tutukluluk süreleri hangi oranda uygulanır?
+    A) Yarı oranında  ✔
+    B) Dörtte bir oranında
+    C) Tam oranında
+    D) Dörtte üç oranında
+    E) Üçte bir oranında
+
+## 5237g-p2-02
+ADAY: 5237 sayılı TCK'ya göre, fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış kişi hakkında, ağırlaştırılmış müebbet ve müebbet hapis dışındaki cezalarda indirimden sonra her fiil için verilecek hapis cezası en fazla kaç yıldır?
+ADAY DOĞRU: Onbeş
+  — skor 0.46 | Ceza Hukuku / Türk Ceza Kanunu | published | id fd9147d8-0855-4176-a67c-db2143a50d92
+    5237 sayılı Türk Ceza Kanunu'na göre, fiili işlediği sırada on beş yaşını doldurmuş olup da on sekiz yaşını doldurmamış olan bir kişinin ağırlaştırılmış müebbet hapis cezasını gerektiren bir suç işlemesi durumunda suçun işlenmesinin üzerinden kaç yıl geçmekle kamu davası düşer?
+    A) 8
+    B) 15
+    C) 20  ✔
+    D) 25
+    E) 30
+  — skor 0.42 | Genel Kültür ve Güncel Olaylar / Güncel ve Kültürel Olaylar | published | id f5b1d791-0f3b-41d0-b8cc-d3aafa85c6df
+    7593 sayılı Kanun'la Türk Ceza Kanunu'nun 31. maddesinde yapılan değişikliğe göre, fiili işlediği sırada on beş yaşını doldurmuş olup on sekiz yaşını doldurmamış çocuklar bakımından ağırlaştırılmış müebbet hapis cezasını gerektiren suçlarda verilecek ceza aralığı nedir?
+    A) 10 yıldan 18 yıla kadar hapis
+    B) 15 yıldan 18 yıla kadar hapis
+    C) 18 yıldan 24 yıla kadar hapis
+    D) 19 yıldan 27 yıla kadar hapis  ✔
+    E) 20 yıldan 30 yıla kadar hapis
+  — skor 0.34 | Ceza Hukuku / Türk Ceza Kanunu | published | id 0532ce98-3f81-484d-b6d5-f31f2a892fe4
+    I. Kısa süreli hapis cezası ertelenen kişiler II. Denetimli serbestlik uygulanarak cezası infaz edilen kişiler III. Koşullu salıverilen kişiler IV. Fiili işlediği sırada on sekiz yaşını doldurmamış kişiler Hangileri hakkında TCK m.53/1'deki belli hakları kullanmaktan yoksun bırakılma tedbiri uygulanmaz?
+    A) I ve IV  ✔
+    B) II ve III
+    C) II ve IV
+    D) I, II ve IV
+    E) II, III ve IV
+  — skor 0.33 | Ceza Hukuku / Türk Ceza Kanunu | published | id 7671033b-dcb0-466f-890d-d41a160e2a82
+    Fiili işlediği sırada on sekiz yaşını doldurmamış veya altmış beş yaşını bitirmiş bir kişinin hapis cezasının ertelenebilmesi için ceza en fazla ne kadar olmalıdır?
+    A) On ay
+    B) Bir yıl
+    C) İki yıl
+    D) Üç yıl  ✔
+    E) Beş yıl
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id cebcfe1e-7d5e-441f-b85b-c8a8cc81052d
+    5237 sayılı Türk Ceza Kanunu'na göre, ağırlaştırılmış müebbet veya müebbet hapis cezasını gerektirmeyen bir suça yardım eden kişi hakkında verilecek ceza bakımından aşağıdakilerden hangisi doğrudur?
+    A) Cezanın yarısı indirilir; ancak verilecek ceza sekiz yılı geçemez.  ✔
+    B) Cezanın üçte biri indirilir; ancak verilecek ceza beş yılı geçemez.
+    C) Yardım eden, işlenen suçun cezasıyla cezalandırılır.
+    D) Cezanın yarısı indirilir ve verilecek ceza bakımından herhangi bir üst sınır öngörülmemiştir.
+    E) Cezanın üçte ikisi indirilir; ancak verilecek ceza üç yılı geçemez.
+
+## 5237g-p2-03
+ADAY: 5237 sayılı TCK'ya göre, suça teşebbüs hâlinde faile, ağırlaştırılmış müebbet hapis cezası yerine aşağıdaki hapis cezalarından hangisi verilir?
+ADAY DOĞRU: Ondört yıldan yirmibir yıla kadar
+  — skor 0.38 | Ceza Hukuku / Türk Ceza Kanunu | published | id f99da47a-7db6-4dff-b93b-308cc24edc1d
+    I. Ağırlaştırılmış müebbet hapis cezası II. Sürgün cezası III. Süreli hapis cezası IV. Devlet memuriyetinden çıkarma Hangileri 5237 sayılı TCK'ya göre suç karşılığında uygulanan cezalardan değildir?
+    A) I ve III
+    B) Yalnız II
+    C) II ve IV  ✔
+    D) I, II ve IV
+    E) II, III ve IV
+  — skor 0.35 | Genel Kültür ve Güncel Olaylar / Güncel ve Kültürel Olaylar | published | id f5b1d791-0f3b-41d0-b8cc-d3aafa85c6df
+    7593 sayılı Kanun'la Türk Ceza Kanunu'nun 31. maddesinde yapılan değişikliğe göre, fiili işlediği sırada on beş yaşını doldurmuş olup on sekiz yaşını doldurmamış çocuklar bakımından ağırlaştırılmış müebbet hapis cezasını gerektiren suçlarda verilecek ceza aralığı nedir?
+    A) 10 yıldan 18 yıla kadar hapis
+    B) 15 yıldan 18 yıla kadar hapis
+    C) 18 yıldan 24 yıla kadar hapis
+    D) 19 yıldan 27 yıla kadar hapis  ✔
+    E) 20 yıldan 30 yıla kadar hapis
+  — skor 0.33 | Ceza Hukuku / Türk Ceza Kanunu | published | id cebcfe1e-7d5e-441f-b85b-c8a8cc81052d
+    5237 sayılı Türk Ceza Kanunu'na göre, ağırlaştırılmış müebbet veya müebbet hapis cezasını gerektirmeyen bir suça yardım eden kişi hakkında verilecek ceza bakımından aşağıdakilerden hangisi doğrudur?
+    A) Cezanın yarısı indirilir; ancak verilecek ceza sekiz yılı geçemez.  ✔
+    B) Cezanın üçte biri indirilir; ancak verilecek ceza beş yılı geçemez.
+    C) Yardım eden, işlenen suçun cezasıyla cezalandırılır.
+    D) Cezanın yarısı indirilir ve verilecek ceza bakımından herhangi bir üst sınır öngörülmemiştir.
+    E) Cezanın üçte ikisi indirilir; ancak verilecek ceza üç yılı geçemez.
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 701b5777-f8e4-40a6-892f-e7280e15a672
+    5237 sayılı Türk Ceza Kanunu’na göre, suçun işlenmesine yardım eden kişiye, işlenen suçun ağırlaştırılmış müebbet hapis cezasını gerektirmesi hâlinde en fazla kaç yıl hapis cezası verilir?
+    A) On
+    B) On beş
+    C) Yirmi  ✔
+    D) Yirmi beş
+    E) Otuz
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id a7414781-6135-4748-af40-36db63716682
+    5237 sayılı Türk Ceza Kanunu'na göre, işlediği fiille ilgili olarak davranışlarını yönlendirme yeteneği tam olarak kalkmamakla birlikte azalmış olan kişi hakkında, suçun ağırlaştırılmış müebbet hapis cezasını gerektirmesi hâlinde hangi ceza verilir?
+    A) Yirmi yıl hapis
+    B) Yirmi beş yıl hapis  ✔
+    C) Müebbet hapis
+    D) On beş yıldan yirmi yıla kadar hapis
+    E) Ceza verilmez, yalnızca güvenlik tedbirine hükmolunur.

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mshus-p2-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%90), salt şıkla doğru (%40); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%40; varsayılan merci: BM Genel Sekreteri antlaşma depoziteri; antlaşmada muhatap taraf devletler). Gözcü: Mevzuat temiz: 4/3 'Birleşmiş Milletler Genel Sekreteri aracılığıyla, bu Sözleşme'ye Taraf diğer Devletlere'; C=40/2 rapor yolu, E=md 45 Komite yıllık raporu (gerçek değerler); bankada 4/3 ölçümü yok ([118] ve Genel Sekreter geçen 26 soru farklı). Kalite: ızgarada 'varsayılan merci' (Genel Sekreter yalnız B ve C'de) ile 'her iki bileşeni başka şıklarda geçen' kesişim kestirmesi yalnız B'de birleşiyor; analistin uyardığı varsayılan merci kestirmesi bu birleşimle güçleniyor. D'yi Genel Sekreter'i üçüncü kez taşıyan gerçekçi bir yanlış kanalla değiştirmek, varsayılanı üç şıka yayar ve kesişimde B–D eşitliği kurar; anahtar değişmez. Şık değiştiği için tek soruluk ek kör kontrol gerekir."
+  },
+  {
+    "id": "mshus-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%90), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; ikiz şıklar D/E ('rızası olmadan'); A/B/C devlet yükümlülüğü dili (İşkenceye Karşı Sözleşme), birey hakkı dili değil; Nürnberg klasiği); gözcü sınav değeri 2. Gözcü: Anayasa aynası cevabı veriyor: Anayasa md 17'de işkence yasağıyla aynı maddede 'rızası olmadan bilimsel ve tıbbî deneylere tabi tutulamaz' hükmü var ve bankada şık metni olarak duruyor (anayasa-mevcut-sorular satır 6075: 'Rızası olmadan bilimsel ve tıbbi deneylere tabi tutulması' ✔). Ayrıca D ile E 'rızası olmadan ... alınmaması/tabi tutulmaması' ikizidir (üretici de yazdı); cevap ikizden biri ve 'deney' bilinen değer. A, B, C işkence suçuna ilişkin devlet yükümlülüğü teması altında birlikte düşer. Mevzuat temiz (md 7 ikinci cümle); E grubuyla cümle düzeyinde sızıntı yok (iskence-p1-04 B 'ceza kanununda suç olarak tanımlanması' orada da çeldirici)."
+  },
+  {
+    "id": "mshus-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 3}. RED/ROTUS: gözcü RED. Gözcü: Mevzuat: E (15/1 son cümle) İHEB 11/2'de yok; A, B (İHEB 11/2 ↔ MSHUS 15/1) ve C (İHEB 11/1 ↔ MSHUS 14/2) iki belgede ortak. D ise MSHUS tarafında 14/1'e dayanır; 'açık olarak karara bağlanması' 14/1'in kararın aleniyeti cümlesine değer — o cümle çeviri kusurlu (analist 'Metnin durumu'; tur kuralı: 14/1'e dayanan şık RED). Ayrıca MSHUS 14/1 aleniyete istisna tanırken İHEB 10 tanımaz: D'nin 'iki belgede de var' sayılması tartışmaya açık. Kalite: A, B, E kanunilik üçlüsüdür; 'yeni belge eskisine ne ekledi' sorusunda üçlünün son halkası (sonraki hafif kanun, TCK 7/2'den bilinen lehe kural) b-modunda cevaptır; açıklama B–E'nin 'aynı ilkenin iki yüzü' sanıldığını kendisi söylüyor (ikiz itirafı)."
+  },
+  {
+    "id": "mshus-p2-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: 20/2 'Ulusal, ırksal ya da dinsel nefret'; A doğru, ırksal/dinsel şıkta yok (ikinci doğru yok), mezhepsel yok. B ve E 2/1 ayrım sebepleri, C ve D TCK 216 unsurları: gerçek değer havuzu, kolluk adayını iç hukuk alışkanlığıyla yanlış şıkka götürür. Bankada nefret/kışkırtma ölçümü yok. Not: A, öteki dördünün toplum içi ayrım ekseninden ayrılan tek 'uluslararası' değer (zayıf tek farklı kategori) ve E ifade özgürlüğü sağduyusuyla düşebilir; kör çözücü b-modunda A'ya ≥%40 giderse RED. Liste ezberine yakın; kolluk bağı (nefret söylemi) orta."
+  }
+]

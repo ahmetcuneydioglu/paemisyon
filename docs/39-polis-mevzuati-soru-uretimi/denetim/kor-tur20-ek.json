@@ -1,0 +1,26 @@
+[
+  {
+    "id": "4250-p1-01",
+    "a": {"sik": "E", "guven": 35, "tanidik": "hayır"},
+    "b": {"sik": "C", "guven": 30, "kestirme": "en sık geçen öncüllerin kesişimi (III dört şıkta, I üç şıkta)", "canli": 3},
+    "metin": {"sik": "D", "gerekce": "md 7 son fıkrasına göre 6/5 birinci cümlesi (otomatik satış makinesi, bent e) için yetkili TAPDK; 6/5 üçüncü cümlesi (22.00–06.00 perakende, bent f) ve 6/11 (akaryakıt istasyonu mağazası, bent d) için mahallî mülkî amir yetkilidir.", "ikiDogruSuphesi": "yok"},
+    "puan": {"sinavDegeri": 3, "ayirtEdicilik": 4, "dogallik": 4},
+    "not": "Kör çözümde 'üç yasak da mülkî amirde' varsayılanına gittim, yanlıştı; salt şık kestirmesi de yanlış şıkka gitti (soru lehine). Ayırıcı bilgi md 7'nin bent–merci eşlemesi; ince ama kolluğun tutanak düzenlediği 22–06 ve akaryakıt yasağıyla bağlı. Metinde merci hâlâ 'Tütün ve Alkol Piyasası Düzenleme Kurumu' adıyla geçiyor; cevap mülkî amir olduğu için sonucu etkilemez."
+  },
+  {
+    "id": "5199-p1-03",
+    "a": {"sik": "D", "guven": 70, "tanidik": "evet"},
+    "b": {"sik": "D", "guven": 65, "kestirme": "tek farklı üslup: dört şık 'bağlıdır' kalıbında, biri re'sen; suçlarda varsayılan re'sen soruşturma", "canli": 2},
+    "metin": {"sik": "B", "gerekce": "md 28/A sekizinci fıkra: bu maddedeki suçlarda soruşturma, Tarım ve Orman Bakanlığı il veya ilçe müdürlüklerinin Cumhuriyet başsavcılığına yazılı başvurusuna bağlıdır (muhakeme şartı); suçüstü ve sahipli hayvanda sahibin şikâyeti dalları kökte kapatılmış (suçüstü yok, kedi sahipsiz).", "ikiDogruSuphesi": "yok"},
+    "puan": {"sinavDegeri": 4, "ayirtEdicilik": 5, "dogallik": 4},
+    "not": "Hem bilgiyle hem salt şıkla yanlış şıkka gittim: 're'sen' varsayılanı güçlü bir tuzak, kestirme yanlış şıkkı veriyor (soru lehine kanıt). Kökteki 'suçüstü hâli yoktur' ve 'sahipsiz' koşulları istisna dallarını doğru kapatıyor; kökte 'birkaç gün sonra' ile 'suçüstü hâli yoktur' birbirini tekrar ediyor, ufak üslup fazlası. Banka metninde dipnot yok: bu muhakeme şartına sonradan bir AYM iptali ya da değişiklik gelip gelmediğini bilmiyorum, mevzuat gözcüsü teyit etmeli."
+  },
+  {
+    "id": "rutbe-yon-p1-01",
+    "a": {"sik": "E", "guven": 40, "tanidik": "hayır"},
+    "b": {"sik": "A", "guven": 35, "kestirme": "af sağduyusu (affa uğrayan ceza sayılmaz); A ile E af ekseninin iki ucu", "canli": 3},
+    "metin": {"sik": "E", "gerekce": "md 20/1-ç disiplin cezalarını 'bulunduğu rütbede, affa uğramış olsa bile' sınırlar; önceki rütbede (komiser) alınan kınama değerlendirilmez. Affa uğrayan disiplin cezası (ç), ertelenen ve taksirli suçtan verilen hapis (c; md 20'de taksirli istisnası yok) ile rütbe sınırı olmayan devam eden soruşturma (d) dikkate alınır.", "ikiDogruSuphesi": "yok"},
+    "puan": {"sinavDegeri": 3, "ayirtEdicilik": 4, "dogallik": 4},
+    "not": "Bilgiyle tahminim tutsa da tanıdık değildi, güvenim düşüktü. Salt şık sağduyusu yanlış şıkka gidiyor (soru lehine). Taksirli suç çeldiricisi md 11/1-c'deki 'taksirli suçlar hariç' kuralından (değerlendirilmeyecek süre) geliyor; md 20'de böyle bir istisna yok, yani iki doğru riski yok, ancak yarım bilen adayı güçlü biçimde yakalar. Sınav değeri sınırda: kurum içi terfi usulü ama polis amirini doğrudan ilgilendiriyor."
+  }
+]

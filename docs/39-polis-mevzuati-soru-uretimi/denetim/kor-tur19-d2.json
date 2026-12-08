@@ -1,0 +1,482 @@
+[
+ {
+  "id": "5237g-p1-01",
+  "a": {
+   "sik": "D",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "sağduyu: aynı fiilden iki kez yargılanmama (ne bis in idem) varsayılanı",
+   "canli": 3
+  },
+  "not": "md 9. Bilmeyen aday C'ye gider; kökteki 'mahkûm edilen' vurgusu dikkatli adayı D'ye de çekebilir. A/B/E ölüye yakın (E en zayıf)."
+ },
+ {
+  "id": "5237g-p1-02",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "varsayılan sonuç: şikâyet süresinin genel başlangıcı (fiili ve faili öğrenme)",
+   "canli": 3
+  },
+  "not": "md 11/2. B genel kural tuzağı olarak iyi çalışıyor; D, C'nin 'öğrenme' türevi (ikiz gibi). E ölü."
+ },
+ {
+  "id": "5237g-p1-03",
+  "a": {
+   "sik": "B",
+   "guven": 80,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "en sık merci (Adalet Bakanının istemi)",
+   "canli": 3
+  },
+  "not": "md 12/2. 'Mağdur Türk vatandaşı' ayrıntısı sağduyuyla B'yi de düşündürür; C ve E zayıf."
+ },
+ {
+  "id": "5237g-p1-04",
+  "a": {
+   "sik": "E",
+   "guven": 80,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "kök yankısı + ılımlı/teknik görünen sonuç",
+   "canli": 3
+  },
+  "not": "md 14. Doğru şık en sert sonuç; kestirme yanlışa gidiyor. A/B bir çift (varsayılan merciler), birlikte düşebilir."
+ },
+ {
+  "id": "5237g-p2-01",
+  "a": {
+   "sik": "A",
+   "guven": 40,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 40,
+   "kestirme": "ikiz şıklar (A/C 'üçte bir yerine …'); ağır suç → daha az indirim",
+   "canli": 3
+  },
+  "not": "Hükmü tanımıyorum; 2025–2026 değişikliği olmalı, genel bilgim (md 31/3: üçte bir indirim) eski. Kök 'üçte bir' demediği hâlde A ve C oranı veriyor; ikiz yapı ikisinden birini işaret ediyor, 'kasten öldürme' vurgusu da daha az indirimi (A) çağırıyor. D de canlı ('uygulanmamasına karar verebilir'). B ve E ölü."
+ },
+ {
+  "id": "5237g-p2-02",
+  "a": {
+   "sik": "C",
+   "guven": 35,
+   "tanidik": "kısmen"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 25,
+   "kestirme": "iki uç + orta",
+   "canli": 5
+  },
+  "not": "Eski kural on iki yıldı; şıklarda yok, demek ki değişmiş. Yeni değeri bilmiyorum (15 ya da 18 tahmini). Saf sayı sorusu, kestirme zayıf."
+ },
+ {
+  "id": "5237g-p2-03",
+  "a": {
+   "sik": "B",
+   "guven": 60,
+   "tanidik": "kısmen"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 25,
+   "kestirme": "yuvarlak/orta aralık",
+   "canli": 4
+  },
+  "not": "Eski kural 13–20 idi; şıklarda yok. 2025 değişikliğini 14–21 diye hatırlıyorum, emin değilim. A (10–18) yeni müebbet karşılığı, D (18–24) md 31 aralığı gibi; iyi çeldiriciler."
+ },
+ {
+  "id": "5237g-p3-01",
+  "a": {
+   "sik": "A",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 25,
+   "kestirme": "en sık değer / orta",
+   "canli": 5
+  },
+  "not": "md 51/1-a. En küçük değer doğru; kestirme çalışmıyor."
+ },
+ {
+  "id": "5237g-p3-02",
+  "a": {
+   "sik": "B",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "sağduyu: 'yarısı kadar uzar' kalıbı; alternatif iki katı (D)",
+   "canli": 3
+  },
+  "not": "md 67/4. Hesap sorusu; B ile D arasında kalınır. A ve E zayıf."
+ },
+ {
+  "id": "5237g-p3-03",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 30,
+   "kestirme": "kök yankısı (yirmi yıl → yirmi)",
+   "canli": 4
+  },
+  "not": "md 68/1-c. 24 tek 'yuvarlak olmayan' değer; biraz göze batıyor ama kestirme B/D'ye gidiyor."
+ },
+ {
+  "id": "5237g-p3-04",
+  "a": {
+   "sik": "D",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 60,
+   "kestirme": "kök yankısı/sağduyu: 'bir kısmını çektikten sonra' → kalan ceza",
+   "canli": 2
+  },
+  "not": "md 68/5. Sağduyuyla bulunuyor: kök zaten çekilen kısmı vurguluyor. C tek ciddi rakip; A, B, E ölü. İpucu riski var."
+ },
+ {
+  "id": "5237g-p3-05",
+  "a": {
+   "sik": "A",
+   "guven": 80,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 40,
+   "kestirme": "varsayılan sonuç: tekrar eden yararlanamaz",
+   "canli": 3
+  },
+  "not": "md 75 (beş yıl içinde tekrar → yarı oranında artırım). Kestirme E'ye gidiyor; D de canlı. B ve C zayıf."
+ },
+ {
+  "id": "5237o-p1-01",
+  "a": {
+   "sik": "E",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 30,
+   "kestirme": "varsayılan suç (kamu görevlisi → görevi kötüye kullanma)",
+   "canli": 4
+  },
+  "not": "md 256. Bilmeyen A/B/C arasında dağılır; D ölü."
+ },
+ {
+  "id": "5237o-p1-02",
+  "a": {
+   "sik": "A",
+   "guven": 70,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 45,
+   "kestirme": "kök yankısı (memur → 'kamu görevlisinin …')",
+   "canli": 2
+  },
+  "not": "md 278/279 ayrımı (görevle bağlantı yok → 278). Not: md 278 hakkında AYM iptal kararı hatırlıyorum; güncel metinde hükmün durumu doğrulanmalı — genel bilgim eski olabilir. C, D, E ölüye yakın."
+ },
+ {
+  "id": "5237o-p1-03",
+  "a": {
+   "sik": "D",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "sağduyu: görevin sağladığı kolaylık / görev sırasında",
+   "canli": 3
+  },
+  "not": "md 266. Doğru şık üslupça farklı (olumsuz koşul, 'esasen'); dikkatli aday tek farklı üsluptan sezebilir ama sağduyu A/E'ye gidiyor."
+ },
+ {
+  "id": "5237o-p1-04",
+  "a": {
+   "sik": "B",
+   "guven": 80,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "sağduyu: izin verme ihmal gibi görünür → özen yükümlülüğü",
+   "canli": 3
+  },
+  "not": "md 294/2. A, B, C canlı; D ve E ölü."
+ },
+ {
+  "id": "5237o-p1-05",
+  "a": {
+   "sik": "C",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 35,
+   "kestirme": "sağduyu: 'suçlu olarak algılanma' → adil yargılama",
+   "canli": 3
+  },
+  "not": "md 285/6. A da canlı; D ve E zayıf."
+ },
+ {
+  "id": "5237o-p2-01",
+  "a": {
+   "sik": "D",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 35,
+   "kestirme": "sağduyu: görevliye yanlış kimlik → yalan beyan",
+   "canli": 3
+  },
+  "not": "md 268. Kestirme yanlışa gidiyor; A ölü."
+ },
+ {
+  "id": "5237o-p2-02",
+  "a": {
+   "sik": "A",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 40,
+   "kestirme": "sağduyu: suç ortağı zaten asıl suçtan cezalandırılır",
+   "canli": 2
+  },
+  "not": "md 283/3. A ile D arasında kalınır; B, C, E zayıf. Kök 'suçluyu kayırma yönünden' diyerek belirsizliği kapatmış."
+ },
+ {
+  "id": "5237o-p2-03",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 50,
+   "kestirme": "tek farklı tür: imzasız mektup 'direnme' fiiliyle bağdaşmaz",
+   "canli": 2
+  },
+  "not": "md 265. C tehdit suçunun (md 106) nitelikli hâli; fiilin doğasıyla uyuşmadığı için sağduyuyla düşüyor. D tek rakip. İpucu riski var."
+ },
+ {
+  "id": "5237o-p3-01",
+  "a": {
+   "sik": "E",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 40,
+   "kestirme": "kök yankısı ('iletmemiştir' → bilgi vermeme) + 'alımdan sonra öğrenmiş' B'yi eler",
+   "canli": 3
+  },
+  "not": "md 166. Dikkatsiz aday B'ye gider; dikkatli aday kökteki 'sonra öğrenmiş' ve 'iletmemiştir' ile E'yi bulabilir. C de canlı; A ve D ölü."
+ },
+ {
+  "id": "5237o-p3-02",
+  "a": {
+   "sik": "D",
+   "guven": 80,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 35,
+   "kestirme": "ikiz şıklar (B/D); daha özgül olan",
+   "canli": 4
+  },
+  "not": "md 152/1-g. B ile D ikiz, doğru bunlardan biri sezgisi doğuyor; A, C, E başka suçların bilinen nitelikli hâlleri."
+ },
+ {
+  "id": "5237o-p3-03",
+  "a": {
+   "sik": "B",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 45,
+   "kestirme": "sağduyu: suçta kullanılan mal için indirim olmaz",
+   "canli": 3
+  },
+  "not": "md 146. Sağduyuyla bulunabiliyor; E ve D rakip. A ve C nitelikli hâl koşulları (indirimin şartı zaten bunlar) — bilen için ölü."
+ },
+ {
+  "id": "5237o-p3-04",
+  "a": {
+   "sik": "A",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 30,
+   "kestirme": "en sık değer (etkin pişmanlıkta 'kovuşturma başlamadan')",
+   "canli": 3
+  },
+  "not": "md 110. Beş şık kronolojik ızgara; en erken aşama doğru, kestirme çalışmıyor."
+ },
+ {
+  "id": "5237o-p4-01",
+  "a": {
+   "sik": "E",
+   "guven": 40,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 35,
+   "kestirme": "en kapsamlı şık + en sık geçen öğelerin kesişimi",
+   "canli": 3
+  },
+  "not": "Hükmü tanımıyorum (md 223'e yeni fıkra olmalı); genel bilgim eski. Kara taşıtı şıklarda hiç yok, bu da kuralın kara dışı araçlara ilişkin olduğunu ele veriyor. Hava 4, deniz 3, demiryolu 3 şıkta."
+ },
+ {
+  "id": "5237o-p4-02",
+  "a": {
+   "sik": "D",
+   "guven": 75,
+   "tanidik": "kısmen"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 40,
+   "kestirme": "kök yankısı ('korku ve panik')",
+   "canli": 3
+  },
+  "not": "md 170/1-c; ses ve gaz fişeği atabilen silahın 2025'te açıkça eklendiğini hatırlıyorum, emin değilim. Kök yankısı yanlış şıkka (C) götürüyor. A ve E de bilmeyene canlı; B zayıf."
+ },
+ {
+  "id": "5237o-p4-03",
+  "a": {
+   "sik": "E",
+   "guven": 40,
+   "tanidik": "hayır"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 30,
+   "kestirme": "ikiz şıklar (B/E 'bu nedenle'); daha ağır olan",
+   "canli": 3
+  },
+  "not": "md 233'te bu fıkrayı tanımıyorum; 2025–2026 eklemesi olmalı. B ve E aynı kalıpta, C de canlı. D mantıken zayıf (velayeti kalkanın yükümlülüğü), A makul."
+ },
+ {
+  "id": "5237o-p4-04",
+  "a": {
+   "sik": "B",
+   "guven": 60,
+   "tanidik": "kısmen"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "varsayılan suç (taşıt → hırsızlık)",
+   "canli": 4
+  },
+  "not": "Yeni hüküm; md 155'e 2025'te eklendiğini sanıyorum, emin değilim. Kestirme A/C'ye gidiyor; E zayıf."
+ },
+ {
+  "id": "5237o-p5-01",
+  "a": {
+   "sik": "A",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "en kapsamlı şık",
+   "canli": 3
+  },
+  "not": "md 228 (oynamak kabahat). Kestirme yanlışa gidiyor; D de canlı."
+ },
+ {
+  "id": "5237o-p5-02",
+  "a": {
+   "sik": "D",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 35,
+   "kestirme": "en kapsamlı bileşim; I sağduyuyla doğru görünür",
+   "canli": 3
+  },
+  "not": "md 229. III dört şıktan üçünde değil ikisinde… I üç şıkta (A, C, E) geçiyor ve yanlış; sıklık kestirmesi yanlışa götürüyor. Soru lehine."
+ },
+ {
+  "id": "5237o-p5-03",
+  "a": {
+   "sik": "E",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 40,
+   "kestirme": "sağduyu: küçük yaş klasik artırım nedeni",
+   "canli": 3
+  },
+  "not": "md 234/2. Cebir/tehdit şıklarda yok; A (hile) ve D rakip. C suçun temel şekli (bilen için ölü). Yaş şıkkı sağduyuyla öne çıkıyor."
+ },
+ {
+  "id": "5237o-p5-04",
+  "a": {
+   "sik": "C",
+   "guven": 65,
+   "tanidik": "kısmen"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 40,
+   "kestirme": "varsayılan sonuç: yakın akraba için şahsi cezasızlık (kayırma benzetmesi)",
+   "canli": 3
+  },
+  "not": "md 292: yakınlar için indirim olduğunu hatırlıyorum; oran ve 'indirilir/indirilebilir' ayrımından emin değilim. Kestirme A'ya gidiyor; E ölü."
+ }
+]

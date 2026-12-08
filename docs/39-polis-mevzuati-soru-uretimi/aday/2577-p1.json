@@ -1,0 +1,87 @@
+[
+  {
+    "id": "2577-p1-01",
+    "articleNo": "12",
+    "kok": "2577 sayılı İYUK'a göre, haklarını ihlal eden bir idari işleme karşı ilk önce iptal davası açan ve bu davada verilen karara karşı kanun yollarına başvurulmayan ilgilinin, aynı işlem dolayısıyla açacağı tam yargı davasında dava süresi aşağıdakilerden hangisinden itibaren işler?",
+    "siklar": {
+      "A": "İptal davasında verilen kararın tebliği",
+      "B": "İptal davasında verilen kararın kesinleşmesi",
+      "C": "İptal davasına konu işlemin yazılı bildirimi",
+      "D": "İdarenin iptal kararının gereğini yerine getirmesi",
+      "E": "Zararın ilgili tarafından öğrenilmesi"
+    },
+    "dogru": "A",
+    "aciklama": "İlgili, hakkını ihlal eden işlem için üç yoldan birini seçebilir: doğrudan tam yargı davası, iptal ve tam yargı davalarını birlikte açmak ya da ilk önce iptal davası açmak. Üçüncü yolu seçen için Kanun, tam yargı davasının süresini iptal davasının karara bağlanması üzerine “bu husustaki kararın … tebliği”nden başlatır; kanun yollarına başvurulmuşsa ölçü, o başvuru üzerine verilecek kararın tebliğidir. Kökte kanun yoluna gidilmediği belirtildiğinden başlangıç, iptal davasında verilen kararın TEBLİĞİDİR. Kesinleşme (B) akla ilk gelen andır, ama madde kesinleşmeyi değil tebliği anar. C, işlemin kendisine karşı doğrudan açılan davadaki başlangıçtır; iptal davası yolu seçildiğinde süre artık buradan hesaplanmaz. D ve E'nin maddede karşılığı yoktur: madde ne idarenin kararı uygulamasını ne de zararın öğrenilmesini başlangıç sayar. Aynı maddenin ayrı kolu, bir işlemin icrası sebebiyle doğan zararlarda süreyi icra tarihine bağlar; bu kol kökteki durumla ilgili değildir.",
+    "dayanak": "2577 sayılı İYUK md 12",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "2577-p1-02",
+    "articleNo": "13",
+    "kok": "Bir kolluk biriminin yürüttüğü operasyon sırasında, yurt dışında yaşayan (A)'nın boş duran evinin kapı ve pencereleri kırılmıştır. (A), bu idari eylemi eylem tarihinden üç yıl sonra öğrenmiştir. 2577 sayılı İYUK'a göre (A), dava açmadan önce haklarının yerine getirilmesi için ilgili idareye, eylemi öğrendiği tarihten itibaren en geç ne kadar süre içinde başvurmalıdır?",
+    "siklar": {
+      "A": "Altmış gün",
+      "B": "Dört ay",
+      "C": "Bir yıl",
+      "D": "İki yıl",
+      "E": "Beş yıl"
+    },
+    "dogru": "C",
+    "aciklama": "İdari eylemden hakkı ihlal edilen kişi doğrudan dava açamaz; önce ilgili idareye başvurarak hakkının yerine getirilmesini istemesi gerekir. Bu başvuru İKİ sınıra birlikte bağlıdır: eylemin yazılı bildirim üzerine ya da başka suretle öğrenildiği tarihten itibaren BİR YIL ve her hâlde eylem tarihinden itibaren BEŞ YIL. İki sınırdan hangisi önce doluyorsa başvuru hakkı o tarihte sona erer. (A) eylemi üçüncü yılın sonunda öğrendiğine göre öğrenmeden itibaren işleyen bir yıllık süre dördüncü yılın sonunda dolar; beş yıllık üst sınır bundan sonra dolacağı için belirleyici olan bir yıldır. D, üst sınırdan geriye kalan süreyi hesaplayan ve öğrenmeye bağlı süreyi atlayan adayın vardığı sonuçtur. E, eylem tarihinden işleyen üst sınırdır; öğrenme tarihinden başlatılamaz. A ve B Kanun'un başka hükümlerindeki sürelerdir: biri dava açma süresi, öbürü idarenin kesin olmayan cevabı üzerine beklenebilecek azami süredir; ikisi de eylem nedeniyle idareye başvuru süresi değildir.",
+    "dayanak": "2577 sayılı İYUK md 13/1",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "2577-p1-03",
+    "articleNo": "7",
+    "kok": "İlanı gereken bir düzenleyici işlemin ilan tarihini izleyen günden itibaren işleyen dava süresi geçtikten sonra, bu düzenleyici işleme dayanan bir işlem ilgiliye uygulanmıştır. 2577 sayılı İYUK'a göre ilgilinin düzenleyici işlem aleyhine dava açması ile ilgili aşağıdakilerden hangisi söylenebilir?",
+    "siklar": {
+      "A": "İlan üzerine işleyen süre geçtiğinden düzenleyici işlem aleyhine dava açamaz.",
+      "B": "Uygulanan işlemi de birlikte dava etmek şartıyla düzenleyici işlem aleyhine dava açabilir.",
+      "C": "Uygulanan işlemin iptal edilmiş olması şartıyla düzenleyici işlem aleyhine dava açabilir.",
+      "D": "Uygulanan işlemi dava etmeksizin de düzenleyici işlem aleyhine dava açabilir.",
+      "E": "Önce üst makama başvurmuş olmak şartıyla düzenleyici işlem aleyhine dava açabilir."
+    },
+    "dogru": "D",
+    "aciklama": "İlanı gereken düzenleyici işlemlerde dava süresi ilan tarihini izleyen günden başlar; ancak Kanun bu kurala bir kapı bırakır: işlemin uygulanması üzerine ilgililer “düzenleyici işlem veya uygulanan işlem yahut her ikisi aleyhine birden” dava açabilir. Üç seçenek “veya … yahut” bağlaçlarıyla sayıldığından ilgili, uygulanan işlemi dava konusu yapmadan YALNIZ düzenleyici işlemi de dava edebilir. A, ilana bağlı süreyi kesin sayan okumadır; uygulama üzerine doğan hakkı görmez. B, üç seçenekten yalnız sonuncusunu zorunlu kılar. C, sırayı tersine çevirir: Kanun'da düzenleyici işlemin dava edilmesi uygulanan işlemin akıbetine bağlanmamıştır. E'deki üst makama başvuru Kanun'da ilgiliye tanınmış bir imkândır; dava açmanın ön şartı olarak düzenlenmemiştir.",
+    "dayanak": "2577 sayılı İYUK md 7/4",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "2577-p1-04",
+    "articleNo": "15",
+    "kok": "2577 sayılı İYUK'a göre, dava dilekçesi Kanun'da aranan biçim şartlarına uygun olmadığı için yeniden düzenlenmek üzere reddedilen davacının yeniden verdiği dilekçede aynı yanlışlıkların yapıldığı görülürse aşağıdaki kararlardan hangisi verilir?",
+    "siklar": {
+      "A": "Dilekçenin yeniden düzenlenmek üzere bir kez daha reddine",
+      "B": "Davanın açılmamış sayılmasına",
+      "C": "Dosyanın işlemden kaldırılmasına",
+      "D": "Dilekçenin iptaline",
+      "E": "Davanın reddine"
+    },
+    "dogru": "E",
+    "aciklama": "Biçim şartlarına uymayan dilekçe ilk incelemede, belirli süre içinde yeniden düzenlenmek ya da noksanları tamamlanmak üzere reddedilir; bu karar davayı sona erdirmez, davacıya İKİNCİ bir fırsat verir. Kanun üçüncü bir fırsat tanımaz: yeniden verilen dilekçede aynı yanlışlıklar yapılmışsa “dava reddedilir.” A, ilk kararın yinelenebileceğini varsayar; oysa yineleme, harç ve posta ücreti eksikliğinde bildirimin bir daha yapılmasına özgü bir düzendir. B de aynı yerden gelir: davanın açılmamış sayılması, harç ya da posta ücretinin süresinde tamamlanmamasının ve işlemden kaldırılan dosyanın süresinde yeniden işleme konulmasının istenmemesinin sonucudur. C, tebligat yapılamaması ve tarafın kişiliğinde değişiklik gibi hâllerde verilen geçici nitelikte bir karardır. D ise yalnız öleni ilgilendiren davalara özgüdür.",
+    "dayanak": "2577 sayılı İYUK md 15/5",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "2577-p1-05",
+    "articleNo": "18",
+    "kok": "2577 sayılı İYUK'a göre, duruşma yapılmasına karar verilen bir davada duruşma günü taraflardan hiçbiri gelmezse aşağıdakilerden hangisi yapılır?",
+    "siklar": {
+      "A": "Dosyanın işlemden kaldırılmasına karar verilir.",
+      "B": "Duruşma açılmaz, inceleme evrak üzerinde yapılır.",
+      "C": "Davanın açılmamış sayılmasına karar verilir.",
+      "D": "Yeni duruşma günü belirlenerek taraflara davetiye gönderilir.",
+      "E": "Duruşma bir defaya mahsus olmak üzere ertelenir."
+    },
+    "dogru": "B",
+    "aciklama": "Tarafların duruşmaya gelmemesi idari yargıda davanın akıbetini değiştirmez. Kanun iki ihtimali ayırır: taraflardan yalnız biri gelirse onun açıklamaları dinlenir; hiçbiri gelmezse “duruşma açılmaz, inceleme evrak üzerinde yapılır.” Dava, dosyadaki dilekçe ve belgelere göre karara bağlanır. A ve C başka olgulara bağlanmış kararlardır: dosyanın işlemden kaldırılması tebligat yapılamaması ya da tarafın kişiliğinde değişiklik gibi hâllerde, davanın açılmamış sayılması ise harç veya posta ücretinin tamamlanmaması ve işlemden kaldırılan dosyanın süresinde yeniden işleme konulmasının istenmemesi hâlinde verilir; duruşmaya gelmemek bunlar arasında sayılmamıştır. D ve E'nin Kanun'da karşılığı yoktur: gelmeyen taraflar için yeni gün verilmesi ya da duruşmanın ertelenmesi öngörülmemiştir.",
+    "dayanak": "2577 sayılı İYUK md 18/3",
+    "zorluk": "easy",
+    "tur": "dogrudan"
+  }
+]

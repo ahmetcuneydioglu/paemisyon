@@ -1,0 +1,36 @@
+[
+ {
+  "id": "ak-statusu-p1-01",
+  "articleNo": "8",
+  "kok": "Avrupa Konseyi Statüsü'ne göre, hukukun üstünlüğü ilkesini ve yetki alanındaki herkesin insan hakları ile temel özgürlüklerden yararlanması ilkesini ciddi biçimde ihlal eden bir üye devlet hakkında aşağıdakilerden hangisi doğrudur?",
+  "siklar": {
+   "A": "Hakkında yaptırım uygulanabilmesi, ihlalin önce Avrupa İnsan Hakları Mahkemesince saptanmış olmasına bağlıdır.",
+   "B": "Konseyden çıkarılması öngörülmemiştir; ihlal sürdükçe Bakanlar Komitesindeki oy hakkı bir süre için askıya alınır.",
+   "C": "Bakanlar Komitesi onu çekilmeye davet edebilir; uymazsa Komite, belirleyeceği tarihte üyeliğine son verebilir.",
+   "D": "Çekilmeye davet edildiği tarihten başlayarak üç ay içinde Konseyden çekilmezse üyeliği kendiliğinden sona erer.",
+   "E": "Konseyden çıkarılmasına Parlamenter Meclis karar verir; bu karar Bakanlar Komitesinin onayıyla hüküm doğurur."
+  },
+  "dogru": "C",
+  "aciklama": "8 inci madde, 3 üncü maddedeki ilkeleri ciddi biçimde ihlal eden üyeye karşı basamaklı bir düzen kurar. Üye, temsil hakkından bir süre için yoksun bırakılabilir ve Bakanlar Komitesince 7 nci maddedeki şartlar dahilinde Konseyden ÇEKİLMEYE DAVET edilebilir. Davete uyulmazsa Komite, KENDİ BELİRLEYECEĞİ TARİHTEN itibaren o üyenin artık Konseye mensup olmadığına karar verebilir. Doğru cevap C'dir. Üyeliğin sona ermesi kendiliğinden gerçekleşmez, bir Komite kararı gerektirir; D bu yüzden yanlıştır ve içerdiği süre de Statü'de bu yaptırım için öngörülmemiştir. E kararı Parlamenter Meclise verir; Statü bu kararı Bakanlar Komitesine bırakır. B, 8 inci maddeyi mali yükümlülüklerini yerine getirmeyen üyeye ilişkin 9 uncu maddeyle karıştırır: orada Komite üyeyi, yükümlülük yerine getirilmedikçe Komitedeki ve Meclisteki temsil hakkından yoksun bırakabilir ve üyeliğe son verilmesi öngörülmez; ciddi ihlalde ise üyelik sona erdirilebilir. A, Statü'de yer almayan bir şarttır: yaptırım bir mahkeme kararına bağlanmamıştır. (Resmî çeviride Parlamenter Meclis için 'İstişari Assamble' denir.)",
+  "dayanak": "Avrupa Konseyi Statüsü md 8 (karş. md 3, 7, 9)",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ },
+ {
+  "id": "ak-statusu-p1-02",
+  "articleNo": "4",
+  "kok": "Avrupa Konseyi Statüsü'ne göre, Konseye üye olmaya davet edilen bir Avrupa devleti üyelik sıfatını aşağıdakilerden hangisiyle kazanır?",
+  "siklar": {
+   "A": "Davet kararının Genel Sekreterce kendisine bildirilmesiyle",
+   "B": "Daveti kabul ettiğini Bakanlar Komitesine bildirmesiyle",
+   "C": "Avrupa İnsan Hakları Sözleşmesini onaylayıp onay belgesini sunmasıyla",
+   "D": "Katılma belgesinin Bakanlar Komitesince kabul edilmesiyle",
+   "E": "Statüye katıldığına dair belgeyi Genel Sekretere tevdi etmesiyle"
+  },
+  "dogru": "E",
+  "aciklama": "4 üncü madde üyeliği iki adıma bağlar. Önce Bakanlar Komitesi, 3 üncü madde hükümlerine uymaya ehil ve istekli olduğuna kanaat getirdiği bir Avrupa devletini üye olmaya DAVET eder; bu karar 20 nci maddenin (c) fıkrasına göre Komiteye katılma hakkı olan temsilcilerin üçte iki çoğunluğuyla alınır. Ardından davet edilen devlet, Statüye katıldığına dair belgeyi GENEL SEKRETERE TEVDİ ETMEKLE üye sıfatını kazanır. Doğru cevap E'dir. Üyelik davetle ya da davetin bildirilmesiyle doğmaz (A); daveti kabul ettiğini bildirmek de yetmez (B): Statü üyeliği belgenin tevdi edildiği ana bağlar. D, tevdi edilen belgenin ayrıca Bakanlar Komitesince kabul edilmesini arar; Statü'de böyle ikinci bir onay yoktur ve belge Komiteye değil Genel Sekretere tevdi edilir. C, Konsey üyeliği ile Avrupa İnsan Hakları Sözleşmesine taraf olmayı karıştırır; Statü üyelik sıfatının kazanılmasını Sözleşme'nin onaylanmasına bağlamaz. (Resmî çeviride Genel Sekreter için 'Umumi Kâtip' denir.)",
+  "dayanak": "Avrupa Konseyi Statüsü md 4 (karş. md 20/c)",
+  "zorluk": "medium",
+  "tur": "ayrinti"
+ }
+]

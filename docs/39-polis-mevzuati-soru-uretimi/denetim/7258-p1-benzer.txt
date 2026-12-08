@@ -1,0 +1,98 @@
+# 7258-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 7258-p1-01
+ADAY: Kolluğun yaptığı bir denetimde, kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli bahis oynadığı tespit edilen bir kişi hakkında işlem yapılacaktır. 7258 sayılı Kanun'a göre bu kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?
+ADAY DOĞRU: Mahallin en büyük mülkî idare amiri
+  — skor 0.38 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 4ae657e7-36c6-4cd1-bc2c-914507d0cf90
+    7068 sayılı Kanun'a göre aşağıda verilen fiillerden hangileri yirmi ay uzun süreli durdurma cezasını gerektirir? I. İzinsiz veya kurumca kabul edilebilir özrü olmaksızın kesintisiz olarak beş günden fazla ve dokuz güne kadar (dokuzuncu gün dahil) görevine gelmemek II. Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis oyunlarını oynamak III. Hi
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II  ✔
+    D) II ve III
+    E) I, II ve III
+  — skor 0.38 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id bdf24adf-0c9a-4f6d-8879-a27331fc16c8
+    7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun’a göre aşağıdakilerden hangisi yirmi ay uzun süreli durdurma cezasını gerektiren fiillerdendir?
+    A) Amirin izni olmaksızın görev yerini terk etmek
+    B) Görev sırasında kişilere veya herhangi bir nedenle kurum binalarına gelen ya da getirilenlere hakaret etmek
+    C) Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynamak  ✔
+    D) Yetkili olmadığı hâlde basın, haber ajansları, radyo ve televizyon kurumları veya diğer iletişim kanalları vasıtasıyla kamuoyuna bilgi ya da demeç vermek
+    E) İzinsiz veya kurumca kabul edilebilir özrü olmaksızın kesintisiz olarak dört gün görevine gelmemek
+  — skor 0.22 | Polis Mevzuatı / 6222 Sayılı Sporda Şiddetin Önlenmesine Dair Kanun | published | id f92351de-50ea-48ef-a99c-6fbe0aca56e4
+    Spor müsabakalarına seyirci olarak katılmaktan yasaklanmış bir kişi, bileti olmaksızın bir müsabakayı izlemek amacıyla seyir alanına girmiştir. 6222 sayılı Kanun'a göre bu fiil nedeniyle kişiye verilecek adli para cezasının alt sınırı kaç gündür?
+    A) Elli
+    B) Yüz
+    C) İki yüz  ✔
+    D) İki yüz elli
+    E) Beş yüz
+  — skor 0.21 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 0ac08f37-c02d-4991-b6ab-8a3977b49534
+    5326 sayılı Kabahatler Kanunu'na göre, yetkili makamların açık ve yazılı izni olmaksızın kaldırımları işgal eden veya buralarda mal satışa arz eden kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?
+    A) Kolluk veya belediye zabıta görevlileri
+    B) Yalnızca belediye zabıta görevlileri  ✔
+    C) Yalnızca kolluk görevlileri
+    D) Mahallin en büyük mülkî amiri
+    E) Belediye encümeni
+  — skor 0.20 | Polis Mevzuatı / 5395 Sayılı Çocuk Koruma Kanunu | published | id d23968e2-c5d1-4377-bc46-07240fe1bd57
+    5395 sayılı Çocuk Koruma Kanunu’na göre, çalıştırma yasağına aykırı olarak işçi çalıştıran kişiye ilk aşamada hangi makam tarafından ne miktarda idari para cezası verilir?
+    A) Aile mahkemesi tarafından, iş yeri başına brüt asgari ücretin yedi katı tutarında
+    B) Mahallîn mülki idare amiri tarafından, aykırı olarak çalıştırdığı her bir kişi başına brüt asgari ücretin yedi katı tutarında
+    C) Cumhuriyet başsavcılığı tarafından, aykırı olarak çalıştırdığı her bir kişi başına brüt asgari ücretin üç katı tutarında
+    D) Mahallîn mülki idare amiri tarafından, aykırı olarak çalıştırdığı her bir kişi başına brüt asgari ücretin üç katı tutarında  ✔
+    E) Aile ve Sosyal Hizmetler Bakanlığı il müdürlüğü tarafından, iş yeri başına brüt asgari ücretin üç katı tutarında
+
+## 7258-p1-02
+ADAY: Bir iş yerinde, kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli bahis oynatıldığı tespit edilmiştir. 7258 sayılı Kanun'a göre bu iş yeri hakkında aşağıdakilerden hangisi uygulanır?
+ADAY DOĞRU: Önceden ihtarda bulunulmaksızın üç ay süreyle mühürlenerek kapatılır.
+  — skor 0.42 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 4ae657e7-36c6-4cd1-bc2c-914507d0cf90
+    7068 sayılı Kanun'a göre aşağıda verilen fiillerden hangileri yirmi ay uzun süreli durdurma cezasını gerektirir? I. İzinsiz veya kurumca kabul edilebilir özrü olmaksızın kesintisiz olarak beş günden fazla ve dokuz güne kadar (dokuzuncu gün dahil) görevine gelmemek II. Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis oyunlarını oynamak III. Hi
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II  ✔
+    D) II ve III
+    E) I, II ve III
+  — skor 0.42 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id bdf24adf-0c9a-4f6d-8879-a27331fc16c8
+    7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun’a göre aşağıdakilerden hangisi yirmi ay uzun süreli durdurma cezasını gerektiren fiillerdendir?
+    A) Amirin izni olmaksızın görev yerini terk etmek
+    B) Görev sırasında kişilere veya herhangi bir nedenle kurum binalarına gelen ya da getirilenlere hakaret etmek
+    C) Kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynamak  ✔
+    D) Yetkili olmadığı hâlde basın, haber ajansları, radyo ve televizyon kurumları veya diğer iletişim kanalları vasıtasıyla kamuoyuna bilgi ya da demeç vermek
+    E) İzinsiz veya kurumca kabul edilebilir özrü olmaksızın kesintisiz olarak dört gün görevine gelmemek
+
+## 7258-p1-03
+ADAY: 7258 sayılı Kanun'a göre, bu Kanunda tanımlanan bahis ve şans oyunu suçları bakımından uygulanabileceği ayrıca hükme bağlanan Ceza Muhakemesi Kanunu tedbirleri arasında aşağıdakilerden hangisi sayılmamıştır?
+ADAY DOĞRU: Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama, kopyalama ve elkoyma
+  — skor 0.28 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 41954a8a-ea7c-4161-ad18-ed6a1d7ca8af
+    Adli ve Önleme Aramaları Yönetmeliği’ne göre, “bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama, kopyalama ve el koyma” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kopyası alınan verilerin mahiyeti hakkında tutanak tanzim edilir ve ilgililer tarafından imza altına alınır.
+    B) Şifrenin çözümü yapıldıktan ve gerekli kopyalar alındıktan sonra, el konulan cihazlar tedbir amaçlı saklanır.  ✔
+    C) Bilgisayar veya bilgisayar kütüklerine el koyma işlemi sırasında, sistemdeki bütün verilerin yedeklemesi yapılır.
+    D) Bilgisayar veya bilgisayar kütüklerine el koymaksızın da, sistemdeki verilerin tamamının veya bir kısmının kopyası alınabilir.
+    E) Bilgisayar, bilgisayar programları ve bilgisayar kütüklerine şifrenin çözülememesinden dolayı girilememesi veya gizlenmiş bilgilere ulaşılamaması hâlinde çözümün yapılabilmesi ve gerekli kopyaların alınabilmesi için, bu araç ve gereçlere el konulabilir.
+  — skor 0.22 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 14087c14-35c5-4d19-91ba-8fc9f36563fb
+    Ceza Muhakemesi Kanunu'na göre, bilgisayar kütüklerinde arama yapılabilmesi için aranan şartlar bakımından aşağıdakilerden hangisi doğrudur?
+    A) Şüphelinin rızasının alınmış olması
+    B) Bilgisayarın şüpheli dışındaki kişilere ait olması
+    C) Somut delillere dayanan kuvvetli şüphe sebepleri bulunması ve başka surette delil elde etme imkanının bulunmaması  ✔
+    D) Fiilin kabahat niteliğinde olması
+    E) Sadece savcının kararının bulunması
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id aa089e4b-39fd-46ab-91cd-14443bf333e8
+    I. İletişimin denetlenmesi II. Arama III. Elkoyma 5271 sayılı Ceza Muhakemesi Yasası'na göre koruma tedbirleri nedeniyle tazminat istemleri yukarıdaki tedbirlerden hangisi hakkında uygulanamaz?
+    A) Yalnız I  ✔
+    B) Yalnız III
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 82178f10-9473-4a52-b0fd-681bdd978be3
+    Bilgisayarlara, bilgisayar programlarına ve kütüklerine elkoymayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Bilgisayar, bilgisayar programlarına ve bilgisayar kütüklerine şifrenin çözülememesinden dolayı girilememesi veya gizlenmiş bilgilere ulaşılamaması ve gerekli kopyaların alınabilmesi için bu araç ve gereçlere elkonulabilir.
+    B) Şifrenin çözümünün yapılması ve gerekli kopyaların alınması durumunda, elkonulan cihazlar gecikme olmaksızın geri verilir.
+    C) Bilgisayar veya bilgisayar kütüklerine elkoyma işlemi sırasında, sistemdeki bütün verilerin yedeklemesi yapılır.
+    D) Şüpheli veya vekili istemde bulunursa yedekten bir kopya çıkarılarak kendilerine verilir.  ✔
+    E) Bilgisayar veya bilgisayar kütüklerine elkoymaksızın da sistemdeki verilerin tamamının veya bir kısmının kopyası alınabilir.
+  — skor 0.18 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 3ff83dc8-d5a0-4860-91b3-0617b722c2b1
+    Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde aramanın koşullarıyla ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Bir suç dolayısıyla soruşturmaya başlanmalıdır.
+    B) Bilgisayar ve bilgisayar programları ile bilgisayar kütükleri aracılığıyla suç işlendiği yönünde somut kanıtlara dayanan kuvvetli şüphe nedenleri bulunmalıdır.
+    C) Başka surette kanıt elde etme olanağı bulunmamalıdır.
+    D) Bilgisayar ve bilgisayar programları ile bilgisayar kütüklerini şüpheli kullanmalıdır.
+    E) Cumhuriyet savcısının bu tedbire başvurma yetkisi yoktur.  ✔

@@ -1,0 +1,80 @@
+# anayasa-p2 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## anayasa-p2-01
+ADAY: T.C. Anayasası'na göre, kapatılan bir süreli yayının açıkça devamı niteliğini taşıyan yeni bir süreli yayın hakkında aşağıdakilerden hangisi öngörülmüştür?
+ADAY DOĞRU: Toplatılır.
+  — skor 0.32 | Anayasa Hukuku / T.C. Anayasası | published | id 9c50a8cf-24ab-420a-8fa2-57bb7c3e4a95
+    1982 Anayasası'na göre aşağıdakilerden hangisi süreli veya süresiz yayınların toplatılma nedenleri arasında açıkça sayılmamıştır?
+    A) Devletin ülkesi ve milletiyle bölünmez bütünlüğünün korunması
+    B) Millî güvenliğin korunması
+    C) Özel hayatın gizliliğinin korunması  ✔
+    D) Suçların önlenmesi
+    E) Genel ahlakın korunması
+  — skor 0.31 | Anayasa Hukuku / T.C. Anayasası | published | id 45851259-e727-4f24-8410-cac365162119
+    I. Süreli yayın çıkarabilmek için kanunun gösterdiği bilgi ve belgelerin, kanunda belirtilen yetkili mercie verilmesi yeterlidir. Bu bilgi ve belgelerin kanuna aykırılığının tespiti halinde yetkili merci, yayının durdurulması için mahkemeye başvurur. II. Kanun, haber, düşünce ve kanaatlerin serbestçe yayımlanmasını engelleyici veya zorlaştırıcı siyasal, ekonomik, mali ve teknik şartlar koyamaz. II
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III  ✔
+    D) I ve II
+    E) II ve III
+  — skor 0.22 | Ceza Hukuku / Türk Ceza Kanunu | published | id 008be4f4-1df7-46c3-9bbc-f43718958c1e
+    5237 sayılı Türk Ceza Yasası'na göre suçta tekerrür hakkında, I. Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi ve cezanın infaz edilmiş olması durumunda, tekerrür hükümleri uygulanır. II. Tekerrür hükümleri, önceden işlenen suçtan dolayı 5 yıldan fazla süreyle hapis cezasına mahkûmiyet durumunda, bu cezanın infaz edildiği tarihten itibaren 5 yıl, 5 yıl v
+    A) I ve III
+    B) Yalnız IV
+    C) I ve IV  ✔
+    D) I, II ve IV
+    E) I, III ve IV
+  — skor 0.21 | Anayasa Hukuku / T.C. Anayasası | published | id 19d2762a-bd8b-4d9f-acf1-55e2f4e36320
+    Türkiye Cumhuriyeti 1982 Anayasası’na göre, aşağıdakilerden hangisi “Kişinin Hakları ve Ödevleri” başlığı altında sayılmıştır?
+    A) Süreli ve süresiz yayın hakkı  ✔
+    B) Kamu hizmetlerine girme hakkı
+    C) Çalışma şartları ve dinlenme hakkı
+    D) Ailenin korunması ve çocuk hakları
+    E) Seçme, seçilme ve siyasi faaliyette bulunma hakları
+  — skor 0.21 | Anayasa Hukuku / T.C. Anayasası | published | id 8badfd54-0705-4f77-9901-4cf2e1c79b45
+    1982 Anayasası'na göre süreli yayın çıkarmanın ön koşulu aşağıdakilerden hangisidir?
+    A) Gazeteciler Cemiyetinden izin alınması
+    B) Gerekli mali teminatın yatırılması
+    C) İçişleri Bakanlığından izin alınması
+    D) Kanunda gösterilen bilgi ve belgelerin kanunda belirtilen yetkili mercilere verilmesi  ✔
+    E) Kanunda gösterilen bilgi ve belgelerin yetkili mercilere verilmesinden sonra 60 gün içinde olumlu cevap alınamaması
+
+## anayasa-p2-02
+ADAY: T.C. Anayasası'na göre süreli veya süresiz yayınların suç soruşturma veya kovuşturması sebebiyle zapt ve müsaderesinde aşağıdakilerden hangisi uygulanır?
+ADAY DOĞRU: Genel hükümler
+  — skor 0.36 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 3392c6e7-dba7-4312-b04d-2badf3f23016
+    Hükmün açıklanmasının geri bırakılması hakkında, I. Hükmün açıklanmasının geri bırakılması durumunda suç eşyası hakkında müsadere kararı verilemez. II. Hükmün açıklanmasının geri bırakılması kararı, bunlara özgü bir sisteme kaydedilir. Bu kayıtlar ancak bir soruşturma veya kovuşturmayla bağlantılı olarak Cumhuriyet savcısı, yargıç veya mahkeme tarafından istenmesi durumunda, yasada belirtilen amaç
+    A) Yalnız II
+    B) I ve II
+    C) II ve III
+    D) II ve IV  ✔
+    E) II, III ve IV
+  — skor 0.33 | Anayasa Hukuku / T.C. Anayasası | published | id 60a8f010-9a84-4525-bb10-1f02cbc87484
+    1982 Anayasası'na göre yerleşme hürriyetine ilişkin aşağıda verilen ifadelerden hangisi yanlıştır?
+    A) Suç işlenmesini önlemek amacıyla kanunla sınırlanabilir.
+    B) Sosyal ve ekonomik gelişmeyi sağlamak amacıyla kanunla sınırlanabilir.
+    C) Suç soruşturma ve kovuşturması sebebiyle kanunla sınırlanabilir.  ✔
+    D) Sağlıklı ve düzenli kentleşmeyi gerçekleştirmek amacıyla kanunla sınırlanabilir.
+    E) Kamu mallarını korumak amacıyla kanunla sınırlanabilir.
+  — skor 0.33 | Anayasa Hukuku / T.C. Anayasası | published | id 38058416-51e2-4cc0-a4dc-e2360c0d1d75
+    T.C. Anayasası’na göre; görevleri ile ilgili bir suç sebebi ile hakkında soruşturma veya kovuşturma açılan mahalli idare organları veya bu organların üyelerini, geçici bir tedbir olarak kesin hükme kadar aşağıdakilerden hangisi görevlerinden uzaklaştırabilir?
+    A) İçişleri Bakanı  ✔
+    B) Vali
+    C) Adalet Bakanı
+    D) Cumhurbaşkanı
+    E) Cumhuriyet Savcısı
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id d5217916-d711-44eb-b55c-c57afc7bc1c3
+    I. Bileşik suçu oluşturan suçlardan birinin affa uğraması, bileşik suçun da affa uğraması sonucunu doğurmaz. II. Bileşik suçta, cezaların içtimaı hükümleri uygulanır. III. Bileşik suçu oluşturan unsur ya da ağırlaştırıcı neden olan suçun ortadan kalkması, bileşik suçun varlığını etkilemez. IV. Bileşik suçu oluşturan suçlardan birisinin soruşturma ve kovuşturmasının şikâyete bağlı olması, bileşik s
+    A) Yalnız I
+    B) Yalnız IV
+    C) I ve II
+    D) II ve III
+    E) II ve IV  ✔
+  — skor 0.32 | Polis Mevzuatı / 4483 Sayılı Memurların Yargılanması Hakkında Kanun | published | id 37991835-1905-489b-a990-1ac04d1f4642
+    4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Kanunda, memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlara uygulanabilecek cezalar düzenlenmiştir.
+    B) Kanun, özel işletmecilik esaslarına göre yürütülen işleri ifa eden memurlar ve diğer kamu görevlileri hakkında uygulanır.
+    C) Türkiye Büyük Millet Meclisi Genel Sekreteri ve yardımcıları hakkında bu Kanun hükümleri uygulanmaz.
+    D) İşlenen suç, görev sebebiyle olsa dahi ağır cezayı gerektiren bir suçüstü hali varsa genel hükümler uygulanır.  ✔
+    E) Memur veya diğer kamu görevlisi hakkında bu Kanun hükümlerine göre soruşturma izni verilmesi, ilgiliye aynı fiilden ötürü disiplin cezası verilmesini önler.

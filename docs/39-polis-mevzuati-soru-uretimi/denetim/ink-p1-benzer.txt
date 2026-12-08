@@ -1,0 +1,235 @@
+# ink-p1 — bankadaki en benzer sorular (bütün banka, 7948 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## ink-p1-01
+ADAY: Mustafa Kemal Paşa'nın Samsun'a çıkışından birkaç gün sonra İstanbul Hükûmeti'ne gönderdiği raporda aşağıdakilerden hangisi dile getirilmiştir?
+ADAY DOĞRU: Bölgedeki karışıklıkların siyasi emel güden Rumlardan kaynaklandığı
+  — skor 0.19 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id bc11e463-b6f1-433b-8a95-91fa961fb9b7
+    Mustafa Kemal Atatürk, 28 Mayıs 1919’da komutanlara, yöneticilere ve millî kuruluşlara gönderdiği Havza Genelgesi ile; • İzmir’in işgali ve diğer işgallerin mitingler düzenlenerek protesto edilmesini, • Düzenlenen ulusal gösterilerde, Hristiyan halka karşı saldırı, gösteri ve düşmanlık yapılmamasını, • İstanbul Hükûmeti ve büyük devletlerin temsilcilerine protesto telgrafları çekilmesini, • Askerî
+    A) İşgallerin haksızlığını tüm dünyaya duyurmayı
+    B) Halkı işgallere karşı bilinçlendirmeyi
+    C) İstanbul Hükûmetinin otoritesini güçlendirmeyi  ✔
+    D) Millî birlik ve beraberlik ruhu oluşturmayı
+    E) İşgallere karşı silahlı mücadele hazırlığı yapmayı
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id acd88b02-f47a-4724-9502-9e5788915c6e
+    ……………. Mustafa Kemal'in ilk görev yeridir. Mustafa Kemal 1905 yılında atanmış olduğu V. Ordu'ya bağlı olarak kurulan süvari alayları ile bölgedeki ayaklanmaları bastırmıştır. Askerlik görevinin yanı sıra siyasi faaliyetlerini de sürdüren Mustafa Kemal, burada Vatan ve Hürriyet Cemiyetini kurmuştur. Metnin doğru olarak tamamlanabilmesi için boş bırakılan yere aşağıdakilerin hangisi getirilmelidir?
+    A) Sofya
+    B) Selanik
+    C) Şam  ✔
+    D) Trablusgarp
+    E) Manastır
+  — skor 0.18 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 984ddfbc-6343-4305-b163-ab025aaa614e
+    Mudanya Ateşkes Antlaşması'ndan sonra nihai ve kalıcı bir barış yolunun açılmasıyla birlikte TBMM Hükûmeti barış görüşmeleri için hazırlıklarını sürdürürken Mustafa Kemal Paşa İtilaf devletlerine barış konferansının aşağıdaki şehirlerin hangisinde yapılmasını önermiştir?
+    A) İstanbul
+    B) Ankara
+    C) İzmir  ✔
+    D) Bursa
+    E) Edirne
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3226cee9-0be6-4843-85fd-5b209ca7f64a
+    29 Ekim 1923’te cumhuriyetin ilan edilmesinden sonra cumhurbaşkanı seçilen Mustafa Kemal, ilk hükûmeti kurma görevini aşağıdakilerden hangisine vermiştir?
+    A) Fethi Bey
+    B) İsmet Paşa  ✔
+    C) Kazım Karabekir
+    D) Rauf Bey
+    E) Fevzi Çakmak
+  — skor 0.18 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3c138ca9-07d4-43d4-88f0-0d134167df2c
+    Mustafa Kemal Paşa’nın telkinleriyle kurulan; ancak Cumhuriyet’e karşı olanların faaliyetleri nedeniyle kurucuları tarafından kapatılan siyasi parti aşağıdakilerden hangisidir?
+    A) Cumhuriyet Halk Fırkası
+    B) Terakkiperver Cumhuriyet Fırkası
+    C) Serbest Cumhuriyet Fırkası  ✔
+    D) İttihat ve Terakki Fırkası
+    E) Sulh ve Selamet-i Osmaniye Fırkası
+
+## ink-p1-02
+ADAY: Mustafa Kemal Paşa, Nutuk'un başında çeşitli çevrelerin öne sürdüğü kurtuluş çarelerini sayar ve bunları isabetsiz bulduğunu açıklar. İngiliz himayesi ile Amerikan mandasının yanında sayılan üçüncü çare aşağıdakilerden hangisidir?
+ADAY DOĞRU: Bölgesel kurtuluş yolları aramak
+  (eşiği geçen benzer soru yok)
+
+## ink-p1-03
+ADAY: Aşağıdakilerden hangisi, Amasya Genelgesi hazırlanırken Amasya'da bulunmayan ve genelgeye onayı telgrafla alınan kişilerden biridir?
+ADAY DOĞRU: Kâzım Karabekir Paşa
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 856dc0e8-fa63-4404-97e5-b37137f5580e
+    Aşağıdakilerden hangisi Amasya Genelgesi'nde yer alan konulardan biri değildir?
+    A) Damat Ferit Paşa'nın istifasının istenmesi  ✔
+    B) Milli egemenliğin vurgulanması
+    C) Milletin istiklalinin tehlikede olduğunun belirtilmesi
+    D) Yurdun kurtuluşunun milletin kararlılığıyla olacağına vurgu yapılması
+    E) Vatanın bir bütün olarak kurtuluşunun savunulması
+  — skor 0.24 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 0abf6bf3-2325-4beb-a4b7-2be2ababadd2
+    Kurtuluş Savaşı Hazırlık Dönemi’nde “ulusal egemenlik” ilkesinden ilk kez aşağıdaki gelişmelerden hangisinde bahsedilmiştir?
+    A) Amasya Genelgesi  ✔
+    B) Sivas Kongresi
+    C) Erzurum Kongresi
+    D) Amasya Görüşmeleri
+    E) Misakı milli Kararları
+  — skor 0.24 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id f38e5c29-e7c4-4cb8-9825-60f4e54df3f4
+    “Milletin durumunu ve haklarını dile getirip bütün dünyaya duyurmak için her türlü etkiden ve denetimden uzak millî bir kurulun varlığı gereklidir.” Aşağıdakilerden hangisi Amasya Genelgesi’nde alınan bu kararın uygulandığına kanıt gösterilebilir?
+    A) Millî Kongre Cemiyetinin kurulması
+    B) Misak-ı İktisadî’nin yayımlanması
+    C) İstiklal Mahkemelerinin kurulması
+    D) Heyet-i Temsiliyenin oluşturulması  ✔
+    E) Maarif Kongresi’nin toplanması
+  — skor 0.21 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 3c360658-ef8f-43ae-8fb0-9417dc2ac63a
+    Aşağıdakilerden hangisi inkılaplara ve özelliklede Mustafa Kemal Paşa’nın şahsına düşmanlık hisleri besleyen, menfaatleri zedelenmiş bazı kişilerin onu ortadan kaldırmak için tertipledikleri planlardan biridir?
+    A) Süryani Ayaklanması
+    B) 31 Mart Vakası
+    C) Arap Ayaklanması
+    D) İzmir Suikastı  ✔
+    E) Reval Görüşmeleri
+  — skor 0.20 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id bc11e463-b6f1-433b-8a95-91fa961fb9b7
+    Mustafa Kemal Atatürk, 28 Mayıs 1919’da komutanlara, yöneticilere ve millî kuruluşlara gönderdiği Havza Genelgesi ile; • İzmir’in işgali ve diğer işgallerin mitingler düzenlenerek protesto edilmesini, • Düzenlenen ulusal gösterilerde, Hristiyan halka karşı saldırı, gösteri ve düşmanlık yapılmamasını, • İstanbul Hükûmeti ve büyük devletlerin temsilcilerine protesto telgrafları çekilmesini, • Askerî
+    A) İşgallerin haksızlığını tüm dünyaya duyurmayı
+    B) Halkı işgallere karşı bilinçlendirmeyi
+    C) İstanbul Hükûmetinin otoritesini güçlendirmeyi  ✔
+    D) Millî birlik ve beraberlik ruhu oluşturmayı
+    E) İşgallere karşı silahlı mücadele hazırlığı yapmayı
+
+## ink-p1-04
+ADAY: Askerlikten ve müfettişlik görevinden ayrılmış olan Mustafa Kemal'in Erzurum Kongresi'ne üye sıfatıyla katılabilmesi aşağıdakilerden hangisiyle sağlanmıştır?
+ADAY DOĞRU: İstifa eden bir Erzurum delegesinin yerine seçilmesiyle
+  — skor 0.44 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 73f109d9-f6a4-4d9f-9f84-b6a76722d4be
+    Mustafa Kemal Atatürk'ün, askerlik görevinden istifa ettikten sonra sivil bir lider olmasının önünü açan gelişme aşağıdakilerden hangisidir?
+    A) Amasya Mülakatı
+    B) Amasya Genelgesi
+    C) Erzurum Kongresi'nde Heyet-i Temsiliye başkanı seçilmesi  ✔
+    D) İstanbul'dan Samsun'a geçmesi
+    E) Sivas Kongresi
+  — skor 0.38 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id f9170c7a-1398-463a-87c6-dec78556bd57
+    Mustafa Kemal aşağıdaki gelişmelerin hangisinden önce askerlik mesleğinden istifa etmiştir?
+    A) İzmir’in işgali
+    B) Erzurum Kongresi  ✔
+    C) Havza Genelgesi
+    D) Mondros Mütarekesi
+  — skor 0.37 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 9f4f2cdd-3411-466c-8232-aa669a95b55d
+    Mustafa Kemal, aşağıdakilerden hangisinin yayınlanmasından sonra müfettişlik görevinden alınacağını öğrenerek askerlik görevinden istifa etmiştir?
+    A) Amasya Görüşmeleri
+    B) Amasya Genelgesi  ✔
+    C) Erzurum Kongresi
+    D) Sivas Kongresi
+  — skor 0.33 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id c39f114d-3c6f-4795-abfe-4b3f6fc8329a
+    I. Amasya Genelgesi – Millî Mücadele’nin yönteminin belirlenmesi, II. Amasya Görüşmesi – Mebusan Meclisinin açılması kararı, III. Sivas Kongresi – Temsil Heyetinin yürütme gücünü kullanması, IV. Havza Genelgesi – Mustafa Kemal’in askerlikten ayrılması, V. Mebuslar Meclisi – Mustafa Kemal’in Ankara’dan mebus seçilmesi Millî Mücadele Dönemi’nde yaşanan gelişmelerle ilgili verilen eşleştirmelerden ha
+    A) I ve II
+    B) III ve V
+    C) IV ve V  ✔
+    D) II, IV ve V
+    E) III, IV ve V
+  — skor 0.27 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 87fd4069-9cb4-4b0a-acbd-0c2802dd4d9a
+    Mustafa Kemal Temsil Heyeti başkanlığına ilk defa aşağıdakilerden hangisinde seçilmiştir?
+    A) Erzurum Kongresi  ✔
+    B) Amasya Genelgesi
+    C) Alaşehir Kongresi
+    D) Sivas Kongresi
+
+## ink-p1-05
+ADAY: Sivas Kongresi'nin ardından Temsil Heyeti, İstanbul ile her türlü haberleşmenin kesilmesine karar vermiştir. Bu karara göre haberleşme aşağıdakilerden hangisi gerçekleşinceye kadar kesik kalacaktı?
+ADAY DOĞRU: Damat Ferit Paşa Hükûmeti'nin görevden çekilmesi
+  — skor 0.25 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 5fa7ce20-8f77-40a1-807a-5f82d3d08138
+    Mustafa Kemal Paşa, Temsil Heyeti'nin merkezini Ankara'ya taşımasının nedenini şöyle açıklamaktadır: "Yöntem ve kural şudur ki, genel durumu sevk ve idare sorumluluğunu üstlenenler, en önemli hedefe ve yakın tehlikeye, mümkün olduğu kadar yakın bulunur. Ankara, bu şartları bir araya getiren nokta idi." Bu ifadelere göre Ankara'nın Milli Mücadele'nin merkezi seçilmesinde aşağıdakilerden hangisinin 
+    A) Batı ve güney cephelerine yakın olması
+    B) Ankara halkının Millî Mücadele'yi desteklemesi
+    C) 20. Kolordunun bu bölgede olması
+    D) Ulaşım ve haberleşme imkanlarının iyi olması
+    E) Sivas Kongresi'nde oylamanın yapılması  ✔
+  — skor 0.24 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 6ec2f832-4bee-4966-aaa3-e26c45b0cdcb
+    Millî Mücadele Dönemi’nde İstanbul Hükûmeti ile Temsil Heyeti arasında gerçekleşen Amasya Görüşmeleri’ne, İstanbul Hükûmetini temsilen aşağıdakilerden hangisi katılmıştır?
+    A) Tevfik Paşa
+    B) Salih Paşa  ✔
+    C) Ali Rıza Paşa
+    D) Ahmet İzzet Paşa
+    E) Damat Ferit Paşa
+  — skor 0.23 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id c6686dc6-cea9-4ed5-9756-c02fa1b6ae1d
+    28 Ocak 1920'de yapılan gizli oturumda Misak-i Millî'nin kabul edilmesinden ve alınan kararlardan rahatsız olan İtilaf Devletleri 16 Mart 1920'de İstanbul'u resmen işgal etti. Aşağıdakilerden hangisinin bu işgal sürecinde meydana gelen gelişmelerden biri olduğu söylenemez?
+    A) Şehzadebaşı Karakolu'na baskın düzenlenmesi
+    B) Damat Ferit Paşa'nın istifa etmesi  ✔
+    C) Harbiye ve Bahriye Nezareti'nin ele geçirilmesi
+    D) Telgraf ve posta merkezlerinin denetim altına alınması
+    E) Bazı vekillerin tutuklanıp Malta'ya sürgüne gönderilmesi
+  — skor 0.22 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 43030c5c-cdd3-453d-9b5e-098d82dd5302
+    I. İnönü Muharebesi’nde Yunanlıların yenilgiye uğraması üzerine İtilaf Devletleri, Londra’da bir konferans yapılmasına karar vermişlerdir. Konferansa İstanbul Hükûmeti’nin yanında BMM’yi temsilen bir yetkiliyi de davet etmişlerdir. Buna göre aşağıdakilerden hangisine ulaşılabilir?
+    A) İtilaf Devletleri, I. İnönü yenilgisini kabul etmemişlerdir.
+    B) İtilaf Devletleri'nin Anadolu’daki işgalleri sona ermiştir.
+    C) I. İnönü Muharebesi'nden sonra İtilaf Devletleri barış yanlısıdır.
+    D) İtilaf Devletleri, BMM’nin hukuki varlığını kabul etmek istememişlerdir.  ✔
+    E) Londra Konferansı’ndan sonra Yunanlılar geri çekilmiştir.
+  — skor 0.21 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 900db07b-ba33-474f-8fc1-2b6799b7dee7
+    Aşağıdaki İstanbul Hükûmetlerinden hangisi, Temsil Heyetiyle görüşmek amacıyla Amasya’ya bir temsilci göndermiştir?
+    A) Salih Paşa Hükûmeti
+    B) Tevfik Paşa Hükûmeti
+    C) Ali Rıza Paşa Hükûmeti  ✔
+    D) Damat Ferit Paşa Hükûmeti
+
+## ink-p1-06
+ADAY: Mustafa Kemal'in Son Osmanlı Mebusan Meclisinde başkan seçilmek istemesi, Kanun-ı Esasi'nin meclis başkanına tanıdığı aşağıdaki yetkilerden hangisine dayanır?
+ADAY DOĞRU: Meclisi ülkenin güvenli bir yerinde toplantıya çağırmak
+  — skor 0.34 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 12948275-6e43-48df-88d4-b0d8e5c0b949
+    Mustafa Kemal, 19 Mart 1920'de Anadolu'daki tüm ilgili kişi ve kurumlara bir genelge göndererek Ankara'da millî bir meclisin toplanacağını bildirdi. Yapılan seçimlerle belirlenen vekillerin ve Son Osmanlı Mebusan Meclisinden gelen mebusların katılımıyla Büyük Millet Meclisi 23 Nisan 1920'de açıldı. Aşağıdakilerden hangisi bu süreçte etkili olan gelişmelerden biri değildir?
+    A) Misak-ı Millî'nin kabul edilmesi
+    B) Osmanlı Mebusan Meclisi'nin kapatılması
+    C) Osmanlı mebuslarının sürgün edilmesi
+    D) İstanbul'un resmen işgal edilmesi
+    E) Sevr Antlaşması'nın imzalanması  ✔
+  — skor 0.30 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id a384480c-4a99-4e6e-902a-de0ddf8515db
+    Mustafa Kemal’in Son Osmanlı Mebusan Meclisinde kurulmasını istediği Müdafaa-i Hukuk Grubunun yerine aşağıdakilerden hangisi kurulmuştur?
+    A) Tesanüt Grubu
+    B) Islahat Grubu
+    C) İstiklal Grubu
+    D) Felah-ı Vatan Grubu  ✔
+  — skor 0.29 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id c39f114d-3c6f-4795-abfe-4b3f6fc8329a
+    I. Amasya Genelgesi – Millî Mücadele’nin yönteminin belirlenmesi, II. Amasya Görüşmesi – Mebusan Meclisinin açılması kararı, III. Sivas Kongresi – Temsil Heyetinin yürütme gücünü kullanması, IV. Havza Genelgesi – Mustafa Kemal’in askerlikten ayrılması, V. Mebuslar Meclisi – Mustafa Kemal’in Ankara’dan mebus seçilmesi Millî Mücadele Dönemi’nde yaşanan gelişmelerle ilgili verilen eşleştirmelerden ha
+    A) I ve II
+    B) III ve V
+    C) IV ve V  ✔
+    D) II, IV ve V
+    E) III, IV ve V
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id d00b0360-2b26-4183-b11a-7da2a33905ab
+    Rauf Orbay, Son Osmanlı Mebusan Meclisi’ne hangi ilimizden milletvekili olarak seçilmiştir?
+    A) İstanbul
+    B) Sivas  ✔
+    C) Ankara
+    D) Erzurum
+    E) Amasya
+  — skor 0.25 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id ca9ab361-84e0-4793-9297-6dfbf04af2e3
+    Mustafa Kemal Paşa, 7 Kasım 1919 tarihinde ülke çapında yapılan genel seçimlerde hangi ilden milletvekili seçilerek Osmanlı Mebusan Meclisine üye olmuştur?
+    A) Erzurum  ✔
+    B) Samsun
+    C) Amasya
+    D) Sivas
+
+## ink-p1-07
+ADAY: Büyük Millet Meclisinin açılışını izleyen gün kabul ettiği kararlarda padişah ve halifenin durumuna ilişkin olarak aşağıdakilerden hangisi benimsenmiştir?
+ADAY DOĞRU: Baskıdan kurtulunca, Meclisin belirleyeceği yasal esasa göre yerini alacağı
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id 3f850e49-9ae7-4897-95cf-dce7da66f90b
+    255 milletvekili ile toplanan Türkiye Büyük Millet Meclisi, 155 milletvekilinin kabul, 100 milletvekilinin çekimser oyu sonucu Muş ilinin adının değiştirilmesine karar vermiştir. Kanuna karşı 123 milletvekili şekil bakımından Anayasaya aykırılık iddiası ile yayımından 30 gün sonra Anayasa Mahkemesinde iptal davası açmıştır. Bu istem karşısında Anayasa Mahkemesi, aşağıdaki kararlardan hangisini ver
+    A) İllerin isminin kanunla değiştirilemeyeceği gerekçesiyle kanunun iptaline
+    B) Meclisin toplantı yeter sayısı bulunmadığı gerekçesiyle kanunun iptaline
+    C) 60 günlük dava açma süresi geçmediği için başvurunun kabulüne
+    D) Kabul için gerekli karar yeter sayısı sağlanamadığı için kanunun iptaline
+    E) Dava açma süresinin geçirilmesi nedeniyle başvurunun reddine  ✔
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 3f739eca-7b43-4ca6-a4bc-c72db19b2709
+    Yasama dokunulmazlığının kaldırılmasına ilişkin Türkiye Büyük Millet Meclisi kararlarına karşı, ilgili milletvekili, Cumhurbaşkanı Yardımcısı veya bakan ya da bir diğer milletvekili, kararın alındığı günden başlayarak kaç gün içinde kararın Anayasaya, kanuna veya Türkiye Büyük Millet Meclisi İçtüzüğüne aykırılığı iddiasıyla iptali için Mahkemeye başvurabilir?
+    A) Beş
+    B) Yedi  ✔
+    C) On
+    D) On beş
+    E) Altmış
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 237a40ad-603d-4806-93fb-3de46fb53361
+    Milletvekilliğinin düşmesine ilişkin Türkiye Büyük Millet Meclisi kararlarına karşı, ilgili milletvekili, Cumhurbaşkanı Yardımcısı veya bakan ya da bir diğer milletvekili, kararın alındığı günden başlayarak kaç gün içinde kararın Anayasaya, kanuna veya Türkiye Büyük Millet Meclisi İçtüzüğüne aykırılığı iddiasıyla iptali için Mahkemeye başvurabilir?
+    A) Beş
+    B) Yedi  ✔
+    C) On
+    D) On beş
+    E) Altmış
+  — skor 0.18 | Polis Mevzuatı / 4982 Sayılı Bilgi Edinme Hakkı Kanunu | published | id 7d2d22b3-e3e9-4b93-8576-c44499c97e0f
+    4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre, kurumların faaliyetlerini yürütürken elde ettikleri görüş ve tavsiyeler ile uzmanlık görüşlerinin bilgi edinme hakkı karşısındaki durumu hakkında aşağıdakilerden hangisi doğrudur?
+    A) Her türlü görüş ve tavsiye mutlak olarak kapsam dışındadır
+    B) Görüş ve tavsiyeler ancak sahibinin yazılı rızasıyla açıklanabilir
+    C) Kurumun elde ettiği görüş, bilgi notu, teklif ve tavsiyeler aksi kararlaştırılmadıkça kapsam içindedir; yasal görüş verme yükümlülüğü bulunan uzmanların karara esas görüşleri de erişime açıktır  ✔
+    D) Uzmanlık görüşleri yalnız nihai karar verildikten on yıl sonra açıklanabilir
+    E) Kurum içi görüşler ile tavsiye ve mütalaa talepleri Kanunda aynı kurala bağlanmıştır
+  — skor 0.17 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 3ffe4240-e092-4e04-a608-26bad1d0bf94
+    20 Ocak 1921’de kabul edilen Teşkilât-ı Esasiye Kanunu’nun maddelerinden bazıları şunlardır: • Egemenlik, kayıtsız şartsız milletindir. İdare yönetimi, halkın kendi kendini yönetmesi ilkesine dayanır. • Yasama ve yürütme yetkileri, milletin tek ve gerçek temsilcisi olan Büyük Millet Meclisinde toplanır. • Türkiye Büyük Millet Meclisinin seçimi iki yılda bir yapılır. Seçilenlerin üyelik süresi iki 
+    A) TBMM’de meclis hükûmeti sisteminin uygulanacağı belirtilmiştir.
+    B) Milletvekillerinin görev süresi belirlenmiştir.
+    C) Millî egemenliğe dayalı yönetim biçimi benimsenmiştir.
+    D) Devlet yönetiminde güçler birliği ilkesi benimsenmiştir.
+    E) Kişi hak ve özgürlüklerinin kapsamı belirlenmiştir.  ✔

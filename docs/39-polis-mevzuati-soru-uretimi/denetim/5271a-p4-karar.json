@@ -1,0 +1,14 @@
+[
+  {
+    "id": "5271a-p4-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 22): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%45), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 3}. RED/ROTUS: gözcü RED. Gözcü: Mevzuat temiz: 76/4 lafzı resmî metinle aynı (5353, 2005), 82/134/226'ya dayanmıyor; bankada ve tur 19 türetiminde (90c6eecd: rıza/soybağı) aynı ölçüm yok, kökte rıza ve soybağı yok, açıklama 45/2'ye lafızda olmayan sonuç yüklemiyor. RED nedeni dil/kalite: kök 'kanuni temsilcisi yerine hâkimin karar vermesi gereken hâl' diyerek temsilcinin devre dışı kalma nedenini (çatışma) çağırıyor; doğru şık hem 'kanuni temsilci' sözünü yankılıyor hem de bu nedeni çözen TEK nitelemeli şık ('şüpheli veya sanık olmayan'). Yargı mercii şıkları (karar veren hâkim / davayı gören mahkeme) ikiz olarak birlikte düşer; vekil ve çocuk şıklarının yanında nitelemeli şık sırıtır: salt şık + sağduyu ile bulunur (21 Kas 'kökün cevabı çağırması', 117/3 dersi; üretici de yankının giderilemediğini yazmış). Kökten bu kaydı çıkarmak 76/4 hâlini 76/1'deki hâkim kararından ayırmayı bozar; dar rötuşla düzelmez. Ayrıca ölçülen unsur delilin davanın ileri aşamalarında kullanımı (mahkeme içi aşama), kolluk bağı zayıf; değer 3. Sınır kararı RED."
+  },
+  {
+    "id": "5271a-p4-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 22): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%70), salt şıkla doğru (%25); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. Gözcü: Her şık lafızla sınandı: 137/1 istem yerine getirilmezse zor kullanmayı açıkça öngörür; disiplin hapsi yalnız md 60 (tanık) ve md 124 (123'teki eşyanın zilyedi) için, cihaz yerleştirme istemi 124 kapsamına girmez; zorla getirme 146/1 ve 146/7'deki kişiler için; elkoyma 123 eşyası için; tedbire son verme 137/3'ün kapalı iki hâli için. 161/5 ikinci doğru riski kapalı: kök 'kamu görevlisi/memur' demiyor, 'doğrudan soruşturma' ya da 'bildirilir' şıkkı yok. 134'e ve 2559 Ek 7'ye değinmiyor; 137/1 son üç yılda değişmedi (7331 yalnız 137/3'e cümle ekledi). Bankada (5271, 2559, teknik-takip, 7245 çakışma) aynı ölçüm yok; 'zor kullan' 5271 bankasında 0; benzerlik ≤0,27 ilgisiz. Kör çözücüye bırakılan risk: doğru şık en kısa ve tek fiilî işlem, 'kolluk → zor' varsayılanı; buna karşı 'en sert yaptırım' sezgisi disiplin hapsine gider (lehte). 'Tedbire son verilmesi' ve 'Cihazlara elkonulması' zayıf çeldiriciler (canlı şık 3–4). Değer alt sınırda (tek ibarelik hüküm)."
+  }
+]

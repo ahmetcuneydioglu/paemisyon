@@ -1,0 +1,119 @@
+# aihs-m-p1 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-m-p1-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, bir Yüksek Sözleşmeci Taraf aleyhine yapılan bireysel başvuru Daire önünde incelenirken, o Taraf adına seçilmiş yargıcın bu davadaki konumu aşağıdakilerden hangisidir?
+ADAY DOĞRU: Daire'nin doğal üyesi olarak davada görev alır.
+  — skor 0.31 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id 0520afd6-736f-4b5d-805c-a3fd5e90109d
+    Aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesine (AİHM) bireysel başvuru yapılabilmesi için aranan şartlardan biri değildir?
+    A) Başvuru konusu olayla ilgili iç hukuk yollarının tüketilmiş olması
+    B) Nihai iç hukuk kararının tebliğinden itibaren 4 ay içinde başvurunun yapılması
+    C) Başvurunun yalnızca Avrupa İnsan Hakları Sözleşmesi kapsamındaki haklara ilişkin olması
+    D) Başvurunun yalnızca taraf devletlerin kendi vatandaşları tarafından yapılabilmesi  ✔
+    E) Başvurunun sözleşmeye taraf bir devlete karşı yapılması
+  — skor 0.26 | Anayasa Hukuku / T.C. Anayasası | published | id 1e595a14-08ec-41b6-98b9-4636e200634a
+    Aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesine yapılan başvurunun kabul edilebilirlik koşullarından biri değildir?
+    A) Hakkı ihlal edilen kişinin, Sözleşme'ye taraf devletlerin vatandaşı olması gerekir.  ✔
+    B) Başvuru süresi geçirilmemiş olmalıdır.
+    C) Başvuru, açıkça temelden yoksun olmamalıdır.
+    D) Başvuru, Sözleşme ile bağdaşır nitelikte olmalıdır.
+    E) Başvuranın kimliği belirtilmiş olmalıdır.
+  — skor 0.22 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2b15c49e-e022-464f-91bb-92c113b2a955
+    5271 sayılı Ceza Muhakemesi Yasası'na göre ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesi'ne yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi durumunda, yargılamanın yenilenmesi hangi süre içerisinde istenebilir?
+    A) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 3 ay
+    B) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 1 yıl  ✔
+    C) Avrupa İnsan Hakları Mahkemesi kararının verildiği tarihten itibaren 1 yıl
+    D) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 10 yıl
+    E) Süreye tabi değildir.
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id 3cc1a4ca-e73f-4199-a132-68b7bf1965c4
+    Türkiye Avrupa İnsan Hakları Sözleşmesi kapsamında yer alan bireysel başvuru hakkını hangi yıl kabul etmiştir?
+    A) 1990
+    B) 1987  ✔
+    C) 1954
+    D) 1952
+    E) 1966
+
+## aihs-m-p1-02
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, vatandaşı başka bir Taraf aleyhine başvuruda bulunan Yüksek Sözleşmeci Taraf'ın, Daire ve Büyük Daire önündeki bu davada yazılı görüş sunması ve duruşmalara katılması nasıl düzenlenmiştir?
+ADAY DOĞRU: Sözleşme'nin bu Taraf'a tanıdığı bir haktır.
+  — skor 0.38 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 661a390c-3a74-4998-974a-28b84e1e2263
+    Avrupa İnsan Hakları Mahkemesi daire ve büyük dairedeki davalarla alakalı her davada yazılı görüş ve duruşmaya katılma hakkı olan aşağıdakilerden hangisidir?
+    A) Güvenlik Konseyi
+    B) Bakanlar Komitesi üyeleri
+    C) Parlamenter Meclis Bakanı
+    D) Avrupa İnsan Hakları Komiseri  ✔
+    E) Avrupa Konseyi Genel Sekreteri
+  — skor 0.23 | Anayasa Hukuku / T.C. Anayasası | published | id 1e595a14-08ec-41b6-98b9-4636e200634a
+    Aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesine yapılan başvurunun kabul edilebilirlik koşullarından biri değildir?
+    A) Hakkı ihlal edilen kişinin, Sözleşme'ye taraf devletlerin vatandaşı olması gerekir.  ✔
+    B) Başvuru süresi geçirilmemiş olmalıdır.
+    C) Başvuru, açıkça temelden yoksun olmamalıdır.
+    D) Başvuru, Sözleşme ile bağdaşır nitelikte olmalıdır.
+    E) Başvuranın kimliği belirtilmiş olmalıdır.
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id bfc32e4e-4961-477c-aeb7-8cc31d9821dd
+    Türkiye İnsan Hakları Eşitlik Kurumuna yapılan başvuru üzerine kurum ihlal iddiasına muhatap olan taraftan yazılı görüşünü sunmasını ister. Yazılı görüş sunması için ilgiliye yapılan tebliğ tarihinden itibaren ne kadar süre içinde yazılı görüşünü bildirmek zorundadır?
+    A) Beş
+    B) Yedi
+    C) On
+    D) On beş  ✔
+    E) Otuz
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.22 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 3d47399a-0352-48ef-961d-2ab56bc4c69f
+    Bakanlar komitesi istemi üzerine istişari nitelikte görüş bildirmeye yetkili Avrupa İnsan Hakları Mahkemesi organı aşağıdakilerden hangisidir?
+    A) Komite
+    B) Daire
+    C) Tek yargıç
+    D) Büyük Daire  ✔
+    E) Genel Kurul
+
+## aihs-m-p1-03
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, Mahkeme'nin Bakanlar Komitesi'nin istemi üzerine verdiği danışma görüşleriyle ilgili aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Hak ve özgürlüklerin içeriği veya kapsamıyla ilgili sorunlar görüş konusu olamaz.
+  — skor 0.38 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 3d47399a-0352-48ef-961d-2ab56bc4c69f
+    Bakanlar komitesi istemi üzerine istişari nitelikte görüş bildirmeye yetkili Avrupa İnsan Hakları Mahkemesi organı aşağıdakilerden hangisidir?
+    A) Komite
+    B) Daire
+    C) Tek yargıç
+    D) Büyük Daire  ✔
+    E) Genel Kurul
+  — skor 0.33 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.32 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.32 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.32 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id d759614e-302c-437a-a283-6dbde8cc8545
+    Avrupa İnsan Hakları Mahkemesi daire yargıç sayısı Mahkeme genel kurulu istemi üzerine aşağıdaki organlardan hangisinin alacağı oybirliği kararıyla beş’e düşürülür?
+    A) Büyük Daire
+    B) Parlamenter Meclis
+    C) Bakanlar Komitesi  ✔
+    D) Daire
+    E) Güvenlik Konseyi

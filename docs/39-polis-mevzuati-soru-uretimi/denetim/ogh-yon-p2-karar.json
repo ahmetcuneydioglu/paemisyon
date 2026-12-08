@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ogh-yon-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%40), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. Gözcü: Mevzuat: md 25/2 'Bu izin Komisyonca verilen personel ve silah kadrosu içerisinde değerlendirilir' E'yi doğrular. A yanlış (md 27 Ek-8 hariç uygulanır), B yanlış (başvuran korunacak kişi/kuruluş, merci Komisyon), C yanlış ('28 inci madde hükümleri uygulanmaz'), D metinde yok. 'Doğrudur' kökü partide tek. A ve C farklı eksenler (kayıt / belge), eksen ucu sorunu yok. Bankada 5188 md 14 muafiyetleri (fc2e5d4f) var; zati silah kullanımı ölçülmemiş. Emekli kolluk personelini doğrudan ilgilendirir. 'Beş yıl' yalnız açıklamada, köke girmemiş."
+  },
+  {
+    "id": "ogh-yon-p2-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%50), salt şıkla yanlış (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 29/2 'Programlı eğitimleri dışında personeline atış eğitimi yaptıracak kişi ve kuruluşlara talepte bulunmaları halinde fişek almalarına genel kollukça izin verilir' C'yi doğrular. B 29/1 artırım mercii (Komisyon kararı + vali onayı), A 29/3 nakil (valiliğin uygun gördüğü kişi), D 29/3 müteselsil sorumlu, E maddede yok: hepsi yanlış, kök 'programlı eğitimleri dışında' kaydıyla artırım merciinden ayrılmış (analistin iki doğru uyarısı karşılanmış). Kolluk izni: değer 3. Risk: polis adayının 'kolluk' varsayılanı C'ye gidebilir; kör çözüme bırakıldı."
+  },
+  {
+    "id": "ogh-yon-p2-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%30), salt şıkla doğru (%20); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 3}. Gözcü: Mevzuat: md 30/1 'Süresi içerisinde ruhsatlandırılmayan silahlar müsadere edilmek üzere adli makamlara intikal ettirilir' D'yi doğrular. A ve B 30/2'nin yolu ve yalnız 'tüfekler ve tam otomatik tabancalar' için; kök 'yarı otomatik tabancalar' diyerek bu yolu kapatmış, iki doğru yok. MKE adı şıkta yok (eski ad kuralı korunmuş). C ve E metinde yok. Risk: kök 'ruhsatlandırılmamıştır' deyince 'ruhsatsız silah → müsadere' polis sağduyusu D'yi verebilir; A/B 30/2'yi bilen adayı yakalar. Kör çözüme bırakıldı."
+  },
+  {
+    "id": "ogh-yon-p2-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%35), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; gözcü sınav değeri 2. Gözcü: Hukuken doğru (md 45/3: faaliyet izni Bakanlıkça, alarm izleme merkezi yeterlilik belgesi valilikçe iptal) ama ölçülen bilgi 'izni veren iptal eder' genel ilkesi + Kanun bilgisidir: 5188 md 5/1 faaliyet iznini İçişleri Bakanlığına, md 5/son yeterlilik belgesini valiliğe bağlar; açıklama da bunu itiraf ediyor ('belgeyi veren makamın onu iptal ettiği görülür'). Yönetmeliğe özgü ayırt edici unsur kalmıyor (21 Kas kuralı: genel hukuk bilgisinin karşıladığı hüküm). Ayrıca p1-06 ile aynı 'şirket → Bakanlık' kalıbını taşıyor (parti arası örüntü). Denetim sonucu iptal kolluğa dokunmayan idari işlem; değer < 3."
+  }
+]

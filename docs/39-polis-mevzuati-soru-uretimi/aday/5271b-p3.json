@@ -1,0 +1,36 @@
+[
+  {
+    "id": "5271b-p3-02",
+    "articleNo": "236",
+    "kok": "5271 sayılı CMK'ya göre, “mağdur ile şikâyetçinin dinlenmesi” kapsamında mağdurlara yönelik hizmet veren merkezlerde alınan beyan ve görüntü kayıtları ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+    "siklar": {
+      "A": "Kayıtlar dava dosyasında saklanır.",
+      "B": "Kayıtlar şüpheliye izletilemez.",
+      "C": "Kayıtlar kimseye verilmez.",
+      "D": "Kayıtların yazılı tutanağı, talep eden şüpheliye verilir.",
+      "E": "Kayıtların gizliliği için gerekli tedbirler alınır."
+    },
+    "dogru": "B",
+    "aciklama": "Merkezde alınan beyan ve görüntü KAYDI ile bu kaydın yazılı TUTANAĞI ayrı kurallara bağlıdır. Kayıt dava dosyasında saklanır, kimseye verilmez ve gizliliği için gerekli tedbirler alınır (md 236/7). Kayıt ayrıca yazılı tutanağa dönüştürülür; bu tutanak talepte bulunan şüpheli, sanık, müdafi, mağdur, vekil veya kanuni temsilciye VERİLİR (md 236/8). Aynı fıkranın son cümlesine göre kayıtlar bu kişilere, soruşturma ve kovuşturma makamlarının gözetiminde ve gizliliği korunmak suretiyle İZLETİLEBİLİR. Şüpheli bu kişiler arasında sayıldığından kayıtların şüpheliye izletilemeyeceği ifadesi yanlıştır.\n\nKarıştırılan nokta \"verme\" ile \"izletme\" arasındaki farktır: kaydın kimseye verilmemesi, kaydın gösterilmeyeceği anlamına gelmez. İkinci karışıklık, kayda ilişkin \"kimseye verilmez\" kuralını tutanağa taşımaktır; verilmeyen kayıttır, tutanak talep edene verilir.",
+    "dayanak": "5271 sayılı CMK md 236/7, 236/8",
+    "zorluk": "hard",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5271b-p3-03",
+    "articleNo": "332",
+    "kok": "Cumhuriyet savcısının soruşturma sırasında yazılı olarak istediği bilgiye, bir il müdürlüğünde görevli memur yazıdaki uyarıya rağmen süresinde cevap vermemiştir. 5271 sayılı CMK'ya göre, hakkında kamu davası açılması izin alınmasına bağlı olan bu memur için nasıl işlem yapılır?",
+    "siklar": {
+      "A": "Doğrudan soruşturma yapılır.",
+      "B": "Soruşturma izni istenir.",
+      "C": "Zorla getirme kararı verilir.",
+      "D": "Durum disiplin amirine bildirilir.",
+      "E": "Hâkimlerin tabi olduğu usul uygulanır."
+    },
+    "dogru": "A",
+    "aciklama": "Suçların soruşturma ve kovuşturması sırasında Cumhuriyet savcısı, hâkim veya mahkemenin yazılı olarak istediği bilgilere süresinde cevap verilmesi zorunludur (md 332/1). Bilgi istenen yazıya bu yükümlülük ve buna aykırı davranmanın sonucu ayrıca yazılır. Aykırılık hâlinde, haklarında kamu davasının açılması İZİN VEYA KARAR ALINMASINA BAĞLI bulunan kişiler hakkında DOĞRUDAN soruşturma yapılır (md 332/2). Memurlar için alışılmış olan izin usulü bu nedenle burada işlemez.\n\nFıkra yalnız YASAMA DOKUNULMAZLIĞINI saklı tutar; olaydaki memur bu kapsamda değildir.\n\nZorla getirme, çağrıya uymayan kişinin ilgili makam önüne getirilmesine yarayan bir tedbirdir; bilgi istemine cevap vermemenin sonucu değildir. Hâkimlerin tabi olduğu yargılama usulü Kanun'da başka görevliler için öngörülmüştür; md 332 böyle bir usule göndermez. Disiplin amirine bildirim md 332'de yer almaz.",
+    "dayanak": "5271 sayılı CMK md 332/2",
+    "zorluk": "medium",
+    "tur": "vaka"
+  }
+]

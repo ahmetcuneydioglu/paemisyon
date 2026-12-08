@@ -1,0 +1,106 @@
+# 5393 Belediye Kanunu — madde başına banka kapsamı (2026-11-24)
+# Konudaki soru: 54 · madde etiketi OLMAYAN: 8 (bunlar aşağıda sayılamaz; "0" kesin boş değildir)
+# Madde: 101 · dolu (>200 krkt): 84 · sorusuz dolu: 52 · 1–2 sorulu dolu: 29
+# sütunlar: madde | krkt | çıkmış/diğer soru | türetim sorusu | başlık
+
+md 1          |   143 |   0 |  0 | 
+md 2          |    29 |   0 |  0 | Kapsam
+md 3          |   535 |   0 |  0 | Tanımlar
+md 4          |  1462 |   2 |  0 | Kuruluş
+md 5          |   888 |   0 |  0 | Sınırların tespiti
+md 6          |   470 |   2 |  0 | Sınırların kesinleşmesi
+md 7          |   539 |   1 |  0 | Sınır uyuşmazlıklarının çözümü
+md 8          |  1904 |   0 |  0 | Birleşme ve katılma
+md 9          |  1015 |   1 |  0 | Mahalle ve yönetimi
+md 10         |   263 |   1 |  0 | Belde adının değiştirilmesi
+md 11         |  2233 |   1 |  0 | Tüzel kişiliğin sona erdirilmesi
+md 12         |  2410 |   0 |  0 | Kararlarının uygulanması ve nüfus
+md 13         |   834 |   0 |  0 | Hemşehri hukuku
+md 14         |  3404 |   0 |  0 | Belediyenin görev ve sorumlulukları
+md 15         |  8197 |   2 |  0 | Belediyenin yetkileri ve imtiyazları
+md 16         |   251 |   0 |  0 | Belediyeye tanınan muafiyet
+md 17         |   123 |   0 |  0 | Belediye meclisi
+md 18         |  3135 |   3 |  0 | Meclisin görev ve yetkileri
+md 19         |   993 |   0 |  0 | Başkanlık divanı
+md 20         |  1379 |   1 |  0 | Meclis toplantısı
+md 21         |   627 |   0 |  0 | Gündem
+md 22         |  1175 |   1 |  0 | Toplantı ve karar yeter sayısı
+md 23         |   791 |   2 |  0 | Meclis kararlarının kesinleşmesi
+md 24         |  1525 |   2 |  0 | İhtisas komisyonları
+md 25         |  1659 |   1 |  0 | Denetim komisyonu
+md 26         |  1360 |   4 |  0 | Meclisin bilgi edinme ve denetim yolları
+md 27         |   183 |   0 |  0 | Başkan ve meclis üyelerinin görüşmelere katılamayacağı durumlar
+md 28         |   316 |   1 |  0 | Başkan ve meclis üyelerinin yükümlülükleri
+md 29         |   559 |   2 |  0 | Meclis üyeliğinin sona ermesi
+md 30         |   603 |   2 |  0 | Meclisin feshi
+md 31         |   451 |   1 |  0 | Boşalan meclisin görevinin yerine getirilmesi
+md 32         |   649 |   0 |  0 | Huzur ve izin hakkı
+md 33         |   917 |   1 |  0 | Belediye encümeni
+md 34         |   859 |   1 |  0 | Encümenin görev ve yetkileri
+md 35         |  1062 |   1 |  0 | Encümen toplantısı
+md 36         |   435 |   0 |  0 | Encümen üyelerine verilecek ödenek
+md 37         |   348 |   0 |  0 | Belediye başkanı
+md 38         |  1529 |   1 |  0 | Belediye başkanının görev ve yetkileri
+md 39         |  1191 |   0 |  0 | Belediye başkanının özlük hakları
+md 40         |   365 |   0 |  0 | Başkan vekili
+md 41         |   689 |   1 |  0 | Stratejik plân ve performans programı
+md 42         |   140 |   0 |  0 | Yetki devri
+md 43         |   335 |   0 |  0 | İhtilâf hâli
+md 44         |   580 |   1 |  0 | Belediye başkanlığının sona ermesi
+md 45         |  2905 |   1 |  0 | Belediye başkanlığının boşalması hâlinde yapılacak işlemler
+md 46         |   371 |   1 |  0 | Belediye başkanı görevlendirilmesi
+md 47         |   793 |   3 |  0 | Görevden uzaklaştırma
+md 48         |   501 |   0 |  0 | Belediye teşkilâtı
+md 49         |  8051 |   0 |  0 | Norm kadro ve personel istihdamı
+md 50         |  1818 |   0 |  0 | Personel devri
+md 51         |  1388 |   0 |  0 | Zabıtanın görev ve yetkileri
+md 52         |   986 |   0 |  0 | İtfaiye
+md 53         |   764 |   0 |  0 | Acil durum plânlaması
+md 54         |   541 |   0 |  0 | Denetimin amacı
+md 55         |   536 |   0 |  0 | Denetimin kapsamı ve türleri
+md 56         |   689 |   1 |  0 | Faaliyet raporu
+md 57         |  2592 |   0 |  0 | Hizmetlerde aksama
+md 58         |   201 |   0 |  0 | Denetimle ilgili diğer hükümler
+md 59         |   822 |   0 |  0 | Belediyenin gelirleri
+md 60         |  1622 |   0 |  0 | Belediyenin giderleri
+md 61         |   517 |   0 |  0 | Belediye bütçesi
+md 62         |   739 |   1 |  0 | Bütçenin hazırlanması ve kabulü
+md 63         |   106 |   0 |  0 | Harcama yetkilisi
+md 64         |   293 |   0 |  0 | Kesinhesap
+md 65         |   179 |   0 |  0 | Bütçe sistemi
+md 66         |   202 |   0 |  0 | Geçmiş yıl bütçesinin devamı
+md 67         |   845 |   0 |  0 | Gelecek yıllara yaygın hizmet yüklenmeleri
+md 68         |  2972 |   1 |  0 | Borçlanma
+md 69         |  1480 |   0 |  0 | Arsa ve konut üretimi
+md 70         |   115 |   0 |  0 | Şirket kurulması
+md 71         |   132 |   0 |  0 | İşletme tesisi
+md 72         |    30 |   0 |  0 | Borç ve alacakların takas ve mahsubu
+md 73         |  7924 |   1 |  0 | Kentsel dönüşüm ve gelişim alanı
+md 74         |   530 |   1 |  0 | Yurt dışı ilişkileri
+md 75         |  2501 |   0 |  0 | Diğer kuruluşlarla ilişkiler
+md 76         |   893 |   0 |  0 | Kent konseyi
+md 77         |   519 |   0 |  0 | Belediye hizmetlerine gönüllü katılım
+md 78         |    60 |   0 |  0 | Yazışma
+md 79         |   581 |   0 |  0 | Belediye tasarrufundaki yerler
+md 80         |   582 |   0 |  0 | Şehirlerarası özel otobüs terminali işletmesi ve akaryakıt istasyonları
+md 81         |   368 |   0 |  0 | Ad verme, tanıtıcı amblem ve flama kullanımı
+md 82         |   385 |   0 |  0 | Avukatlık ücretinin dağıtımı
+md 83         |   170 |   0 |  0 | Yeniden değerleme oranının uygulanması
+md 84         |  1037 |   0 |  0 | Uygulanmayacak hükümler
+md 85         |  4279 |   0 |  0 | 
+md 86         |    42 |   0 |  0 | Yürürlük
+md 87         |    45 |   0 |  0 | Yürütme
+md Ek 1       |   278 |   0 |  0 | Asansör yıllık kontrol faaliyetlerine ilişkin sorumluluk
+md Ek 2       |  1721 |   0 |  0 | 
+md Ek 3       |   567 |   0 |  0 | 
+md Geçici 1   |   530 |   0 |  0 | 
+md Geçici 2   |   683 |   0 |  0 | 
+md Geçici 3   |   537 |   0 |  0 | 
+md Geçici 4   |   107 |   0 |  0 | 
+md Geçici 6   |    57 |   0 |  0 | 
+md Geçici 7   |   607 |   0 |  0 | 
+md Geçici 8   |   123 |   0 |  0 | 
+md Geçici 9   |   536 |   0 |  0 | 
+md Geçici 10  |   525 |   0 |  0 | 
+md Geçici 11  |   394 |   0 |  0 | 
+md Geçici 12  |  1386 |   0 |  0 | 

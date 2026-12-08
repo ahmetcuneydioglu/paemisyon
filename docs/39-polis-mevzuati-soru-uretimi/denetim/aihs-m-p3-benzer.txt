@@ -1,0 +1,80 @@
+# aihs-m-p3 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-m-p3-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, başvurucu önemli bir zarar görmemiş olsa bile bireysel başvuru hangi durumda bu gerekçeyle kabul edilemez bulunmaz?
+ADAY DOĞRU: İnsan haklarına saygı ilkesi, başvurunun incelenmesini gerektiriyorsa
+  — skor 0.31 | İnsan Hakları / İnsan Hakları | published | id 3cc1a4ca-e73f-4199-a132-68b7bf1965c4
+    Türkiye Avrupa İnsan Hakları Sözleşmesi kapsamında yer alan bireysel başvuru hakkını hangi yıl kabul etmiştir?
+    A) 1990
+    B) 1987  ✔
+    C) 1954
+    D) 1952
+    E) 1966
+  — skor 0.29 | İnsan Hakları / İnsan Hakları | published | id 2506e9d3-9bac-4576-8295-6d484fb4a6a9
+    Aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesi Genel Kurulunun görevleri arasında yer almaz?
+    A) Oy birliği ile bireysel bir başvurunun kabul edilemez olduğuna karar verir.  ✔
+    B) Mahkeme iç tüzüğünü kabul eder.
+    C) Üç yıllık süre için başkanını ve bir veya iki başkan yardımcısını seçer.
+    D) Yazı işleri müdürünü ve bir veya birden fazla müdür yardımcısını seçer.
+    E) Daire başkanlarını seçer.
+  — skor 0.28 | İnsan Hakları / İnsan Hakları | published | id b3a03b01-584e-4d43-8cf3-d8217d3c0e9e
+    Türkiye; Avrupa İnsan Hakları Sözleşmesi’ni 1954’te onaylamış, sözleşme kapsamında ---- bireysel başvuru hakkını kabul etmiş, ---- ise Avrupa İnsan Hakları Mahkemesinin zorunlu yarı yetkisi kabul etmiştir. Türkiye ile ilgili olarak verilen boş yerlere uygun olan tarihler aşağıdakilerin hangisinde doğru verilmiştir?
+    A) 1986, bireysel başvuru hakkı, 1989 zorunlu yargı yetkisi
+    B) 1987, bireysel başvuru hakkı, 1989 zorunlu yargı yetkisi
+    C) 1987, bireysel başvuru hakkı, 1990 zorunlu yargı yetkisi  ✔
+    D) 1986, bireysel başvuru hakkı, 1991 zorunlu yargı yetkisi
+    E) 1987, bireysel başvuru hakkı, 1995 zorunlu yargı yetkisi
+  — skor 0.28 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 3f7a8cff-e8f9-432b-89a7-bc9f046621f1
+    Avrupa İnsan Hakları Mahkemesi bireysel başvuru ile alakalı mahkemenin işleyiş süreci için aşağıdakilerden hangisi yanlıştır?
+    A) Komite tarafından bireysel başvurunun oybirliği ile kabul edilemezliğine karar verdiyse başvurunun daireye gönderilmesi söz konusu değildir verilen karar kesindir.
+    B) Komite tarafından bireysel başvurunun oybirliği olmadan kabul edilemezliğine karar verdiyse başvurunun daireye gönderilmesi söz konusu olup verilen karar kesin değildir.
+    C) Komitenin bireysel başvurularla alakalı dava konusu olayın mahkemenin yerleşik içtihatlarına dayanan konu olması hâlinde esastan ve inceleme ve karar verme yetkisi vardır.
+    D) Tek yargıç ve komitenin herhangi bir karar veya esasa ilişkin bir karar verilmediği durumlarda daire bireysel başvurulara ilişkin esas hakkında veya kabul edilebilirlik konusunda karar verir.
+    E) Devlet başvurularını kabul edilebilirlik ve esasa hakkında ilk inceleme ve karar verme yetkisi büyük dairenin görevleri arasındadır.  ✔
+  — skor 0.28 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id df9d0bb6-ea7b-46b3-9925-e7d832ab9c92
+    Avrupa İnsan Hakları Mahkemesi organları ile alakalı aşağıdakilerden hangisi yanlıştır?
+    A) Komiteler üç yargıçtan oluşur.
+    B) Daireler yedi yargıçtan oluşur.
+    C) Büyük Daire on yedi yargıçtan oluşur.
+    D) Komiteler, yerleşik içtihat konusu bireysel başvuruların esası hakkında karar verebilir; devlet başvurularının esasını daireler inceler.
+    E) Bireysel başvuruların ilk incelemesi (kabul edilebilirlik) komisyonlar tarafından yapılır.  ✔
+
+## aihs-m-p3-02
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, aşağıdakilerden hangisi Yüksek Sözleşmeci Tarafların üstlendiği yükümlülükler arasında yer almaz?
+ADAY DOĞRU: İç hukuktaki uygulamaya dair dönemsel raporları Bakanlar Komitesine sunmak
+  — skor 0.29 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 96a392bb-291c-487b-a6d6-968e9fb6aa62
+    Avrupa İnsan Hakları Mahkemesi'nin kararlarına uyma yükümlülüğünün yerine getirilip getirilmediğini denetleyen organ aşağıdakilerden hangisidir?
+    A) Avrupa Konseyi Bakanlar Komitesi  ✔
+    B) Avrupa Birliği Zirvesi
+    C) Avrupa Birliği Adalet Divanı
+    D) Avrupa Sayıştayı
+    E) Avrupa Parlamentosu
+  — skor 0.27 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id 0f7825cd-3f1a-44ba-be50-5641aa5a130c
+    Avrupa İnsan Hakları Mahkemesi tarafından alınan kararlar uygulanmasını izlemek üzere aşağıdakilerden hangisine gönderilir?
+    A) Parlamenter Meclis
+    B) Güvenlik Konseyi
+    C) Bakanlar Komitesi  ✔
+    D) Mahkeme Genel Kurulu
+    E) Avrupa Konseyi Komiseri
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id 7f74c1b2-5eaa-401e-b483-c3a57869fd65
+    Avrupa İnsan Hakları Mahkemesinin kesinleşen kararlarının infazını denetleme görevi aşağıdakilerden hangisine aittir?
+    A) Tek Yargıç
+    B) Genel Kurul
+    C) Büyük Daire
+    D) Yazı İşleri Müdürlüğü
+    E) Bakanlar Komitesi  ✔
+  — skor 0.23 | İnsan Hakları / İnsan Hakları | published | id a30457af-5ffe-47db-ab22-400c7ab5d34f
+    Avrupa İnsan Hakları Mahkemesi kararlarının yerine getirilmesini denetlemekle görevli Avrupa Konseyi organı aşağıdakilerden hangisidir?
+    A) Avrupa Konseyi Bakanlar Komitesi  ✔
+    B) Avrupa Konseyi Genel Sekreteri
+    C) Avrupa Konseyi İnsan Hakları Yüksek Komiseri
+    D) Avrupa İnsan Hakları Mahkemesi Başkanı
+    E) Avrupa Konseyi Parlamenterler Meclisi
+  — skor 0.23 | İnsan Hakları / Avrupa İnsan Hakları Sözleşmesi (AİHS) | published | id d759614e-302c-437a-a283-6dbde8cc8545
+    Avrupa İnsan Hakları Mahkemesi daire yargıç sayısı Mahkeme genel kurulu istemi üzerine aşağıdaki organlardan hangisinin alacağı oybirliği kararıyla beş’e düşürülür?
+    A) Büyük Daire
+    B) Parlamenter Meclis
+    C) Bakanlar Komitesi  ✔
+    D) Daire
+    E) Güvenlik Konseyi

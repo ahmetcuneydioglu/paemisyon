@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5271b-p2-01",
+    "karar": "ONAY",
+    "korCevap": "A",
+    "metinCevap": "B",
+    "sinavDegeri": 5,
+    "ayirtEdicilik": 4,
+    "dogallik": 5,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: şıklar aynen, kök analizin kilidiyle yazıldı. Taze çözücü hükmü HİÇ tanımadığını beyan etti: bu soruda (b) gerçek kör çözümdür ve A'ya gitti (%35; B %30). Kestirme yanlış şıkka gidiyor; (a) tahmini de B'de yalnız %40. Benim birinci tur kör çözümümle aynı tablo: A gerçek rakip. Çözücünün 'D ve E zayıf' gözlemi doğru ama A ve C iki güçlü çeldirici yetiyor. Çözücünün kök itirazı ('hangisidir' çoğul; başka istisna grubu varsa) metne karşı sınandı: 231/14 bugün yalnız bu fıkradaki iki unsuru sayıyor, B bir unsuru eksiksiz veriyor, öbür şıkların hiçbiri fıkrada yok; tek doğru.",
+    "oneri": "Not (uygulanmaz): '… belirtilen suçlar arasında aşağıdakilerden hangisi yer alır?' kökü fıkranın iki unsurlu oluşuna daha iyi oturur."
+  },
+  {
+    "id": "5271b-p2-02",
+    "karar": "ONAY",
+    "korCevap": "A",
+    "metinCevap": "D",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: yeniden yazım soruyu kolay bir çekirdek sorusundan muhakeme sorusuna çevirdi: ölçülen artık 'kasten' sözcüğü. Canlandırmam A–D çiftine indi, yön belirsiz (A ~%40, D ~%40). Taze çözücü hükmü tanıyor ((a) D %88), (b) tahmini canlandırma: A %45, D %25; 'denetimde suç işledi → hüküm açıklanır' varsayılanı YANLIŞ şıkka götürüyor. Kökteki 'taksirle' vurgusu lehe sonucu sezdirse de çözücüye göre aday D–E arasında kalıyor; E (ceza verilmesine yer olmadığı) birinci turdaki en güçlü çeldiriciydi ve yerinde. B–C aynı cümlenin iki yarısı, birlikte düşüyor: beş şıktan üçü canlı, yeterli. Çözücünün zaman itirazı metne karşı sınandı: kök 'denetim süresi dolduğunda' demiyor, ama şıklardan hiçbiri başka bir zamanlamada doğru olmuyor (A, B, C 231/11'in kasten suç ya da yükümlülüğe aykırılık şartına bağlı; E 223'ün ayrı hâllerine); tek doğru bozulmuyor, kusur biçimsel.",
+    "oneri": "Not (uygulanmaz): kök '… uygun davranmıştır. … denetim süresinin sonunda mahkeme aşağıdakilerden hangisine karar verir?' biçiminde yazılırsa zaman itirazı kapanır."
+  },
+  {
+    "id": "5271b-p2-03",
+    "karar": "ONAY",
+    "korCevap": "E",
+    "metinCevap": "E",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 3,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: birinci turdaki itirazım (B–C kural–istisna gerilimi, ikinci yanlış adayı) karşılandı: B, 231/8-c'nin zararsız önermesiyle değişti; E zamana kilitlendi ve 231/7'ye açıkça aykırı, tek yanlış. Bedeli: eski B'nin bilmeyeni çeken etkisi kalktı. Canlandırmam A, C, E üçlüsüne indi (E ~%35); taze çözücünün (b) tahmini E %35, A %30 ve hükmü tanıdığını beyan ettiği için bu güven tahmindir. Eşiğin (%45) altında; A–E çiftinde sağduyu yön göstermiyor ('zamanaşımı durur' bilmeyene de şüpheli geliyor), yani dar çift var ama doğruyu gösteren sezgi yok. Çözücünün işaret ettiği tek farklı üslup (E'deki 'da çevrilebilir') gerçek ama zayıf bir iz. B ve D'nin birlikte doğru sayılması beklenen durum (aynı fıkranın yükümlülükleri). Ayırt edicilik birinci tura göre 4'ten 3'e indi; değer ve tek cevaplılık sağlam olduğu için kabul edilebilir buluyorum.",
+    "oneri": "Not (uygulanmaz): E'de 'da' eki atılırsa ('… seçenek yaptırımlara çevrilebilir') üslup izi kalkar."
+  },
+  {
+    "id": "5271b-p2-04",
+    "karar": "ONAY",
+    "korCevap": "C",
+    "metinCevap": "C",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 5,
+    "zorluk": "easy",
+    "gerekce": "TUR 2: rötuş ('temel cezadan') 250/4 lafzına uygun, anlamı ve doğru şıkkı değiştirmiyor; zorluk 'easy' önerimle uyumlu. Birinci tur değerlendirmem aynı.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p2-05",
+    "karar": "RED",
+    "korCevap": "A",
+    "metinCevap": "A",
+    "sinavDegeri": 2,
+    "ayirtEdicilik": 3,
+    "dogallik": 4,
+    "zorluk": "easy",
+    "gerekce": "TUR 2: birinci turda düştü; dokunulmadı.",
+    "oneri": ""
+  }
+]

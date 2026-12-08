@@ -1,0 +1,109 @@
+# 5233-yon-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5233-yon-p1-01
+ADAY: Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre, zarar tespit komisyonu aşağıdaki kamu görevlilerinden hangisini bilirkişi olarak görevlendiremez?
+ADAY DOĞRU: Emniyet teşkilatına ait bir kriminal laboratuvarda görevli uzman
+  — skor 0.47 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 662afdab-7f45-49de-82ac-5826c36e4995
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre “başvurunun süresi, şekli, incelenmesi ve sonuçlandırılması” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Komisyon üyeleri bilirkişi olarak görevlendirilebilir.  ✔
+    B) Komisyonun giderleri Bakanlık ve/veya il özel idaresi bütçesinden karşılanır.
+    C) Komisyon, zarar görenlerce yapılacak her başvuru ile ilgili çalışmalarını, başvuru tarihinden itibaren altı ay içinde tamamlamak zorundadır.
+    D) Dava açma süresi içinde yapılan başvuru, nihai işlem sonucunun ilgiliye tebliğine kadar genel hükümlere göre dava açma sürelerini durdurur.
+  — skor 0.47 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 97d3d5f0-be4b-4a20-8b4c-3a3d2bdfc0d4
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre zarar tespit komisyonunun çalışma esas ve usulleri aşağıdakilerden hangisi ile belirlenir?
+    A) Kanun
+    B) Tüzük
+    C) Genelge
+    D) Yönetmelik  ✔
+  — skor 0.33 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 7914e5dd-618f-4dd6-b4f4-77a093b1bd68
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre sulhnamede belirlenen zararlar, sulhnamenin imzalanmasından sonra kaç ay içerisinde karşılanır?
+    A) On iki
+    B) Dokuz
+    C) Altı
+    D) Üç  ✔
+  — skor 0.23 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id b8e0a3d1-df00-4494-aa41-bb3e0e657e71
+    İsim ve kimlik belirterek veya belirtmeyerek kime yönelik olduğunun anlaşılmasını sağlayacak surette kişilere karşı terör örgütleri tarafından suç işleneceğini veya terörle mücadelede görev almış kamu görevlilerinin hüviyetlerini açıklayanlar veya yayınlayanlar veya bu yolla kişileri hedef gösterenler - - - - kadar hapis cezası ile cezalandırılır. 3713 sayılı Terörle Mücadele Kanunu’na göre, bu hü
+    A) bir yıldan üç yıla  ✔
+    B) iki yıldan dört yıla
+    C) üç yıldan beş yıla
+    D) dört yıldan altı yıla
+  — skor 0.23 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 0a233854-2e1c-44a0-ad18-16cf019028df
+    I. Yurt dışındaki görevi sırasında terör eylemine muhatap olarak yaralanan kamu görevlisi II. Terör örgütüne yönelik operasyona giderken trafik kazasında hayatını kaybeden polis memuru III. Emekli olduktan sonra, terörle mücadele görevini yapmış olması nedeniyle terör örgütü mensuplarınca yaralanan eski polis memuru 3713 sayılı Kanun'a göre, verilenlerden hangileri “yardım” başlıklı 21 inci madded
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+
+## 5233-yon-p1-02
+ADAY: Terör eylemi nedeniyle konutu hasar gören bir kişi, zarar başvurusunu ikamet ettiği ilçenin kaymakamlığına yapmıştır. Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre komisyonun bu başvuruya ilişkin çalışmalarını tamamlaması için öngörülen süre hangi tarihten iti
+ADAY DOĞRU: Başvurunun ilgili valiliğe ulaştığı tarihten
+  — skor 0.29 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 97d3d5f0-be4b-4a20-8b4c-3a3d2bdfc0d4
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre zarar tespit komisyonunun çalışma esas ve usulleri aşağıdakilerden hangisi ile belirlenir?
+    A) Kanun
+    B) Tüzük
+    C) Genelge
+    D) Yönetmelik  ✔
+  — skor 0.25 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 662afdab-7f45-49de-82ac-5826c36e4995
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre “başvurunun süresi, şekli, incelenmesi ve sonuçlandırılması” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Komisyon üyeleri bilirkişi olarak görevlendirilebilir.  ✔
+    B) Komisyonun giderleri Bakanlık ve/veya il özel idaresi bütçesinden karşılanır.
+    C) Komisyon, zarar görenlerce yapılacak her başvuru ile ilgili çalışmalarını, başvuru tarihinden itibaren altı ay içinde tamamlamak zorundadır.
+    D) Dava açma süresi içinde yapılan başvuru, nihai işlem sonucunun ilgiliye tebliğine kadar genel hükümlere göre dava açma sürelerini durdurur.
+  — skor 0.21 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 9b72785d-d0b1-427a-aad5-550954e4b9a2
+    Terör eylemi sonucunda iş yeri hasar gören bir esnaf süresinde valiliğe başvurmuştur; esnaf hakkında terör suçundan açılan ceza kovuşturması ise sürmektedir. 5233 sayılı Kanun'a göre bu başvuru hakkında uygulanacak hüküm aşağıdakilerden hangisidir?
+    A) Başvuru reddedilir.
+    B) Zarar belirlenir, ödeme kovuşturmanın sonucuna bırakılır.
+    C) Kovuşturma sonuçlanıncaya kadar işlem yapılmaz.  ✔
+    D) Ödeme yapılır, mahkûmiyet hâlinde geri alınır.
+    E) Başvuru, kovuşturmayı yürüten mahkemeye gönderilir.
+  — skor 0.20 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 7914e5dd-618f-4dd6-b4f4-77a093b1bd68
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre sulhnamede belirlenen zararlar, sulhnamenin imzalanmasından sonra kaç ay içerisinde karşılanır?
+    A) On iki
+    B) Dokuz
+    C) Altı
+    D) Üç  ✔
+  — skor 0.19 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 0a233854-2e1c-44a0-ad18-16cf019028df
+    I. Yurt dışındaki görevi sırasında terör eylemine muhatap olarak yaralanan kamu görevlisi II. Terör örgütüne yönelik operasyona giderken trafik kazasında hayatını kaybeden polis memuru III. Emekli olduktan sonra, terörle mücadele görevini yapmış olması nedeniyle terör örgütü mensuplarınca yaralanan eski polis memuru 3713 sayılı Kanun'a göre, verilenlerden hangileri “yardım” başlıklı 21 inci madded
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+
+## 5233-yon-p1-03
+ADAY: Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'e göre, zarar tespit komisyonunca yapılan keşifte başvuru sahibi ve varsa şahitleri dışında aşağıdakilerden hangilerinin hazır bulunması temin edilir?
+ADAY DOĞRU: Muhtar veya o yer mahallinden iki kişinin
+  — skor 0.37 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 97d3d5f0-be4b-4a20-8b4c-3a3d2bdfc0d4
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre zarar tespit komisyonunun çalışma esas ve usulleri aşağıdakilerden hangisi ile belirlenir?
+    A) Kanun
+    B) Tüzük
+    C) Genelge
+    D) Yönetmelik  ✔
+  — skor 0.33 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 662afdab-7f45-49de-82ac-5826c36e4995
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre “başvurunun süresi, şekli, incelenmesi ve sonuçlandırılması” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Komisyon üyeleri bilirkişi olarak görevlendirilebilir.  ✔
+    B) Komisyonun giderleri Bakanlık ve/veya il özel idaresi bütçesinden karşılanır.
+    C) Komisyon, zarar görenlerce yapılacak her başvuru ile ilgili çalışmalarını, başvuru tarihinden itibaren altı ay içinde tamamlamak zorundadır.
+    D) Dava açma süresi içinde yapılan başvuru, nihai işlem sonucunun ilgiliye tebliğine kadar genel hükümlere göre dava açma sürelerini durdurur.
+  — skor 0.26 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 7914e5dd-618f-4dd6-b4f4-77a093b1bd68
+    5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun’a göre sulhnamede belirlenen zararlar, sulhnamenin imzalanmasından sonra kaç ay içerisinde karşılanır?
+    A) On iki
+    B) Dokuz
+    C) Altı
+    D) Üç  ✔
+  — skor 0.20 | Polis Mevzuatı / 5233 Sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun | published | id 9ef8d6c9-34d1-4e64-b5b2-8d018b34a19f
+    5233 sayılı Kanun'a göre, terörle mücadele kapsamında yürütülen faaliyetler nedeniyle kişinin mal varlığına ulaşamamasından doğan maddî zararın karşılanmasına ilişkin kural aşağıdakilerden hangisidir?
+    A) Gösterge üzerinden nakden ödenir.
+    B) Hak sahibinin tercihi esastır.
+    C) Kamulaştırma bedeli ödenir.
+    D) Aynî ifaya öncelik verilir.  ✔
+    E) Mal varlığına ulaşılıncaya kadar ertelenir.
+  — skor 0.18 | Polis Mevzuatı / 6284 Sayılı Kanuna İlişkin Uygulama Yönetmeliği | published | id 7dc1bfd7-6264-4f29-b17e-54bb11cb0808
+    Geçici maddi yardım yapılan korunan kişinin gerçeğe aykırı beyanda bulunduğu ŞÖNİM tarafından tespit edilmiştir. I. Tutanak tutulur ve sosyal inceleme raporu düzenlenir. II. Yapılan ödemeler korunan kişiden tahsil edilir. III. Korunan kişi hakkında verilen koruyucu tedbir kararı kendiliğinden kalkar. IV. Şiddet uygulayandan daha önce tahsil edilmiş tutar varsa şiddet uygulayana iade edilir. 6284 s
+    A) I ve II
+    B) II ve III
+    C) I, II ve IV  ✔
+    D) I, III ve IV
+    E) II, III ve IV

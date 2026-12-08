@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5237o-p6-01",
+    "articleNo": "283",
+    "kok": "5237 sayılı TCK'ya göre, suç işleyen bir kişinin yakalanmaktan kurtulması için ona imkân sağlayan aşağıdaki kişilerden hangileri hakkında “suçluyu kayırma” suçundan cezaya hükmolunmaz?\nI. O suçu kendisiyle birlikte işlemiş olan kişi\nII. Kendisiyle aynı konutta yaşayan amcası\nIII. Yeğeni",
+    "siklar": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru": "A",
+    "aciklama": "Suç işleyen bir kişiye araştırma, yakalanma, tutuklanma veya hükmün infazından kurtulması için imkân sağlamak, md 283/1'deki suçluyu kayırma suçudur. Md 283/3'e göre bu suçun “üstsoy, altsoy, eş, kardeş veya DİĞER SUÇ ORTAĞI tarafından işlenmesi halinde, cezaya hükmolunmaz.” Sayımın son öğesi bir akraba değil, kayrılan kişinin işlediği suça katılmış olan kişidir; o suçu kayrılan kişiyle birlikte işlemiş olan kişi bu nedenle kayırma fiilinden cezalandırılmaz (I doğru). Fıkradaki akraba sayımı ise DÖRT akrabalık ilişkisiyle sınırlıdır: üstsoy, altsoy, eş ve kardeş. Amca ve yeğen bu sayımda yer almaz; hısımlığın yakınlığı fıkrayı genişletmez (II ve III yanlış). Aynı konutta birlikte yaşama da md 283'te bir ölçü değildir. Bu ölçü, malvarlığına karşı suçlarda md 167'nin akrabalar arasında yaptığı ayrımda geçer; md 167 yalnız “bu bölümde yer alan suçlar” için konulmuştur ve suçluyu kayırmaya taşınamaz. II'deki tuzak bu karışıklıktır. Sonuç olarak “yakın akrabaya ceza verilmez” genellemesiyle II ve III'ü kapsama almak da, “suç ortağı zaten asıl suçtan sorumludur” düşüncesiyle I'i dışarıda bırakmak da fıkranın lafzıyla bağdaşmaz.",
+    "dayanak": "5237 sayılı TCK md 283/1, 283/3",
+    "zorluk": "hard",
+    "tur": "22"
+  },
+  {
+    "id": "5237o-p6-02",
+    "articleNo": "123/A",
+    "kok": "5237 sayılı TCK'ya göre, aşağıdakilerden hangisi “ısrarlı takip” suçunda daha ağır cezayı gerektiren hâllerden biri DEĞİLDİR?",
+    "siklar": {
+      "A": "Suçun çocuğa karşı işlenmesi",
+      "B": "Suçun ayrılık kararı verilen eşe karşı işlenmesi",
+      "C": "Suçun, mağdurun konutunu değiştirmesine neden olması",
+      "D": "Suçun boşandığı eşe karşı işlenmesi",
+      "E": "Suçun kendini savunamayacak kişiye karşı işlenmesi"
+    },
+    "dogru": "E",
+    "aciklama": "Israrlı takip suçunda daha ağır cezayı gerektiren hâller md 123/A/2'de sayılmıştır. Mağdura ve suçun sonucuna ilişkin olanlar şunlardır: suçun ÇOCUĞA ya da AYRILIK KARARI VERİLEN veya BOŞANDIĞI EŞE karşı işlenmesi (2-a) ve suçun, mağdurun okulunu, iş yerini, KONUTUNU DEĞİŞTİRMESİNE ya da okulunu veya işini bırakmasına neden olması (2-b). Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı işleme bu sayımda YOKTUR. Tuzak komşu maddelerin kalıbıdır: kasten öldürmenin nitelikli hâllerinde (md 82/1-e) “çocuğa” sözcüğünü hemen “beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye”, kişiyi hürriyetinden yoksun kılmada (md 109/3-f) ise “beden veya ruh bakımından kendini savunamayacak durumda bulunan kişiye” ibaresi izler. Md 123/A/2-a'da ise çocuğun yanında bu kişi değil, ayrılık kararı verilen veya boşandığı eş yer alır. Çocuk ile kendini savunamayacak kişi bu yüzden birlikte hatırlanır; oysa ısrarlı takipte bu ikisinden yalnız çocuk daha ağır cezayı gerektirir. Bentte boşandığı eşin yanında ayrılık kararı verilen eşin de ayrıca sayıldığına dikkat edilmelidir. Mağdurun konutunu değiştirmesine neden olma ise mağdurun kim olduğuna değil, suçun onun yaşamında doğurduğu sonuca bağlanmış bir hâldir.",
+    "dayanak": "5237 sayılı TCK md 123/A/2-a, 123/A/2-b",
+    "zorluk": "medium",
+    "tur": "22"
+  },
+  {
+    "id": "5237o-p6-03",
+    "articleNo": "234",
+    "kok": "On beş yaşındaki bir çocuk, anne ve babasının bilgisi dışında evden ayrılarak kendi isteğiyle akrabası olmayan bir yetişkinin yanına gitmiştir. Bu kişi, çocuğun ailesine de yetkili makamlara da haber vermeden onu günlerce evinde barındırmıştır. 5237 sayılı TCK'ya göre bu kişinin hukuki durumu aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Şikâyet aranmaksızın cezalandırılır.",
+      "B": "Şikâyet üzerine cezası artırılarak cezalandırılır.",
+      "C": "Çocuğun rızası bulunduğundan cezalandırılmaz.",
+      "D": "Şikâyet üzerine cezalandırılır.",
+      "E": "Şikâyet aranmaksızın cezası artırılarak cezalandırılır."
+    },
+    "dogru": "D",
+    "aciklama": "Md 234/3'e göre “Kanunî temsilcisinin bilgisi veya rızası dışında evi terk eden çocuğu, rızasıyla da olsa, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutan kişi, ŞİKÂYET ÜZERİNE” hapis cezası ile cezalandırılır. Olayda fıkranın bütün unsurları vardır: çocuk anne ve babasının bilgisi dışında evden ayrılmış, kişi onu yanında tutmuş ve durumu ne aileye ne de yetkili makamlara bildirmiştir. Çocuğun kendi isteğiyle gelmiş olması sonucu değiştirmez; fıkra “rızasıyla da olsa” diyerek rızayı açıkça etkisiz kılmıştır. Soruşturma ve kovuşturma ŞİKÂYETE BAĞLIDIR; mağdurun çocuk olması bu şartı kaldırmaz. Şikâyet şartı maddenin birinci fıkrasında yer almaz; ancak o fıkra, velayet yetkisi elinden alınmış ana veya baba ya da üçüncü derece dâhil kan hısmı tarafından işlenen başka bir fiili düzenler ve olaydaki kişi bu faillerden değildir. Cezayı artıran hâller md 234/2'de sayılmıştır: fiilin cebir veya tehdit kullanılarak işlenmesi ya da çocuğun henüz on iki yaşını bitirmemiş olması. Olayda cebir veya tehdit yoktur, çocuk da on beş yaşındadır; bu nedenle artırımlı şıklar da olaya uymaz.",
+    "dayanak": "5237 sayılı TCK md 234/3 (234/1, 234/2)",
+    "zorluk": "medium",
+    "tur": "22"
+  }
+]

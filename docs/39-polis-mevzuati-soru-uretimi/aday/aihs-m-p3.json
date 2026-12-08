@@ -1,0 +1,36 @@
+[
+  {
+    "id": "aihs-m-p3-01",
+    "articleNo": "35",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, başvurucu önemli bir zarar görmemiş olsa bile bireysel başvuru hangi durumda bu gerekçeyle kabul edilemez bulunmaz?",
+    "siklar": {
+      "A": "İnsan haklarına saygı ilkesi, başvurunun incelenmesini gerektiriyorsa",
+      "B": "Başvuru, Sözleşme'nin yorumu veya uygulanması bakımından önem taşıyorsa",
+      "C": "Başvurudaki temel sorun, Mahkeme'nin yerleşik içtihadının konusu değilse",
+      "D": "Başvuru, genel nitelikte ve ciddi bir sorun doğuruyorsa",
+      "E": "Sorunun çözümü, Mahkeme'nin önceki bir kararıyla çelişebilecekse"
+    },
+    "dogru": "A",
+    "aciklama": "Sözleşme, başvurucunun önemli bir zarar görmemiş olmasını bireysel başvurularda kabul edilemezlik sebeplerinden biri sayar, ancak aynı bentte bir istisna öngörür: Sözleşme ve Protokolleri ile güvence altına alınan İNSAN HAKLARINA SAYGI ilkesi başvurunun esastan incelenmesini gerektiriyorsa başvuru bu gerekçeyle kabul edilemez bulunmaz. Ölçüt zararın büyüklüğü değil, hak korumasının gereğidir. B, Anayasa Mahkemesine bireysel başvurudaki düzenin alışkanlığıyla kurulmuştur: orada başvurucunun önemli bir zarara uğramamış olması, başvurunun Anayasa'nın uygulanması ve yorumlanması bakımından önem taşımamasıyla birlikte aranır; AİHS'teki istisna bu dille kurulmamıştır. C, D ve E Sözleşme'de gerçekten geçen, ama başka işlemlere bağlanmış ölçütlerdir. Yerleşik içtihat, komitenin bir başvuruyu kabul edilebilir bulup aynı zamanda esasa ilişkin karar verebilmesinin şartıdır. Genel nitelikte ciddi sorun, Daire kararından sonra davanın Büyük Daire'ye gönderilmesi isteminin kabul ölçütleri arasındadır. Önceki bir kararla çelişme olasılığı ise Daire'nin dosyadan Büyük Daire lehine elçekmesinin sebeplerindendir. Tuzak, önemli zarar istisnasını Sözleşme'deki bu ölçütlerle karıştırmaktır.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 35/3-b",
+    "zorluk": "medium",
+    "tur": "23"
+  },
+  {
+    "id": "aihs-m-p3-02",
+    "articleNo": "52",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, aşağıdakilerden hangisi Yüksek Sözleşmeci Tarafların üstlendiği yükümlülükler arasında yer almaz?",
+    "siklar": {
+      "A": "Bireysel başvuru hakkının etkin biçimde kullanılmasını hiçbir surette engellememek",
+      "B": "Mahkeme'nin yapacağı soruşturmanın etkin yürütülmesi için gerekli kolaylıkları sağlamak",
+      "C": "İç hukuktaki uygulamaya dair dönemsel raporları Bakanlar Komitesine sunmak",
+      "D": "Olağanüstü hâlde aldığı aykırı tedbirleri Avrupa Konseyi Genel Sekreterine bildirmek",
+      "E": "Taraf oldukları davalarda Mahkeme'nin verdiği kesinleşmiş kararlara uymak"
+    },
+    "dogru": "C",
+    "aciklama": "Sözleşme, Tarafların denetim sistemine ilişkin yükümlülüklerini farklı maddelerde düzenler. Taraflar, bireysel başvuru hakkının etkin biçimde kullanılmasına HİÇBİR SURETTE ENGEL OLMAMAYI taahhüt eder (A). Mahkeme gerekirse bir soruşturma yaptığında, ilgili Taraflar bunun etkin yürütülmesi için gerekli tüm kolaylıkları sağlar (B). Olağanüstü hâlde aykırı tedbir alma hakkını kullanan Taraf, alınan tedbirler ve bunları gerektiren nedenler hakkında Avrupa Konseyi Genel Sekreterine tam bilgi verir; tedbirlerin yürürlükten kalktığı tarihi de bildirir (D). Taraflar, taraf oldukları davalarda verilen kesinleşmiş kararlara uymayı taahhüt eder (E). C ise Sözleşme'de yoktur. Sözleşme'nin iç hukuktaki uygulamaya ilişkin bilgi verme hükmü, Avrupa Konseyi Genel Sekreteri'nin TALEBİ ÜZERİNE her Tarafın Sözleşme'nin kendi iç hukukunda etkili uygulanmasına dair açıklama sunmasıdır. Düzenli aralıklarla rapor verme ve raporun Bakanlar Komitesine sunulması öngörülmemiştir. Belirli aralıklarla rapor sunma, Birleşmiş Milletler sözleşmelerindeki devlet raporu sisteminin özelliğidir (örneğin İşkenceye Karşı Sözleşme'de her dört yılda bir tamamlayıcı rapor); bu alışkanlığı AİHS'e taşıyan aday C'yi bir yükümlülük sanar.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 52 (md 34, md 38, md 15/3 ve md 46/1 ile birlikte)",
+    "zorluk": "medium",
+    "tur": "23"
+  }
+]

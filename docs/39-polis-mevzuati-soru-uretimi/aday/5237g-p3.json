@@ -1,0 +1,87 @@
+[
+  {
+    "id": "5237g-p3-01",
+    "articleNo": "51",
+    "kok": "5237 sayılı TCK'ya göre, hapis cezasının ertelenmesine karar verilebilmesi için kişinin, daha önce kasıtlı bir suçtan dolayı aşağıdaki sürelerden hangisinden fazla hapis cezasına mahkûm edilmemiş olması gerekir?",
+    "siklar": {
+      "A": "Üç ay",
+      "B": "Altı ay",
+      "C": "Bir yıl",
+      "D": "İki yıl",
+      "E": "Üç yıl"
+    },
+    "dogru": "A",
+    "aciklama": "Erteleme kararının verilebilmesi için 51 inci maddenin birinci fıkrasının (a) bendi, kişinin “daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması”nı arar. Engel üç unsurun BİRLİKTE bulunmasına bağlıdır: önceki suç kasıtlı olacak, ceza hapis olacak ve süre üç ayı aşacaktır. Buna göre kasıtlı bir suçtan iki ay hapis cezası almış kişinin sonraki cezası ertelenebilir; taksirli suçtan verilmiş hapis cezası ise bu bendin dışındadır. Öteki şıklar aynı maddenin ve komşu hükümlerin başka amaçla kullandığı sürelerdir. İki yıl, ertelenebilecek hapis cezasının üst sınırıdır; üç yıl, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş kişiler için bu üst sınırın aldığı değerdir (51/1). Bir yıl, kısa süreli hapis cezasının ölçüsü (49/2) ve denetim süresinin alt sınırıdır (51/3). Altı ay ise şikâyet süresidir (73/1). Ertelemedeki bu eşik, kısa süreli hapis cezasının seçenek yaptırıma çevrilmesinin zorunlu olduğu hâllerde aranan önceki mahkûmiyet koşuluyla da karıştırılır; o koşul kast ve süre ayrımı yapmaz.",
+    "dayanak": "5237 sayılı TCK md 51/1-a",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5237g-p3-02",
+    "articleNo": "67",
+    "kok": "5237 sayılı TCK'ya göre, Kanunda belirlenen dava zamanaşımı süresi sekiz yıl olan bir suçta bu süre, zamanaşımının kesilmesi hâlinde en fazla kaç yıla kadar uzar?",
+    "siklar": {
+      "A": "On",
+      "B": "On iki",
+      "C": "On beş",
+      "D": "On altı",
+      "E": "Yirmi"
+    },
+    "dogru": "B",
+    "aciklama": "Dava zamanaşımı kesildiğinde süre yeniden işlemeye başlar; kesen birden fazla neden varsa süre son kesme nedeninin gerçekleştiği tarihten itibaren yeniden işler (67/3). Bu yeniden başlama sınırsız değildir: 67 nci maddenin dördüncü fıkrasına göre “Kesilme halinde, zamanaşımı süresi ilgili suça ilişkin olarak Kanunda belirlenen sürenin en fazla yarısına kadar uzar.” Kanunda belirlenen süre sekiz yıl olduğuna göre uzama en çok dört yıldır ve süre en fazla ON İKİ yıla ulaşır; kesen işlem kaç kez yinelenirse yinelensin bu tavan aşılmaz. On altı yıl, sürenin kesilmeyle birlikte baştan ve tam olarak bir kez daha işleyeceği varsayımının sonucudur; dördüncü fıkra tam da bunu önler. On yıl, uzamanın dörtte bir oranında olduğu varsayımına dayanır. On beş ve yirmi yıl ise Kanunun başka ceza basamakları için öngördüğü dava zamanaşımı süreleridir; kesilme bir suçu başka basamağın süresine taşımaz, hesap o suçun kendi süresi üzerinden yapılır. Kesilme, durma ile karıştırılmamalıdır: durma hâlinde (67/1) süre, engel kalkıncaya kadar işlemez; dördüncü fıkradaki sınır kesilme hâli için konulmuştur.",
+    "dayanak": "5237 sayılı TCK md 67/4, 67/3",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5237g-p3-03",
+    "articleNo": "68",
+    "kok": "5237 sayılı TCK'ya göre, hükmedilen yirmi yıl ve daha fazla süreli hapis cezaları, kural olarak kaç yıllık ceza zamanaşımı süresinin geçmesiyle infaz edilmez?",
+    "siklar": {
+      "A": "On",
+      "B": "Yirmi",
+      "C": "Yirmi dört",
+      "D": "Otuz",
+      "E": "Kırk"
+    },
+    "dogru": "C",
+    "aciklama": "68 inci maddenin birinci fıkrası ceza zamanaşımını HÜKMEDİLEN cezaya göre beş basamakta düzenler ve (c) bendine göre “Yirmi yıl ve daha fazla süreli hapis cezalarında yirmidört yıl” geçmesiyle ceza infaz edilmez. Şıklardaki öbür süreler aynı fıkranın diğer basamaklarıdır: ağırlaştırılmış müebbet hapis cezalarında kırk yıl (a), müebbet hapis cezalarında otuz yıl (b), beş yıldan fazla hapis cezalarında yirmi yıl (d), beş yıla kadar hapis ve adlî para cezalarında on yıl (e). En sık yapılan hata, dava zamanaşımı ile ceza zamanaşımının basamaklarını birbirine karıştırmaktır. İki madde aynı ağırlıktaki ceza için FARKLI süre verir: dava zamanaşımı suçun kanunda yazılı cezasına göre belirlenir ve kamu davasını düşürür; ceza zamanaşımı ise hükmedilen cezaya göre belirlenir, daha uzundur ve cezanın infazını engeller. Bu nedenle 66 ncı maddeden akılda kalan süre burada cevap olmaz. Fıkradaki süreler, fiili işlediği sırada onsekiz yaşını doldurmamış olanlar hakkında indirilerek uygulanır (68/2).",
+    "dayanak": "5237 sayılı TCK md 68/1-c",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5237g-p3-04",
+    "articleNo": "68",
+    "kok": "5237 sayılı TCK'ya göre, hapis cezasının bir kısmını çektikten sonra infaz kurumundan kaçan hükümlü hakkında ceza zamanaşımı süresi aşağıdakilerden hangisi esas alınarak hesaplanır?",
+    "siklar": {
+      "A": "Suçun kanundaki cezasının yukarı sınırı",
+      "B": "Mahkemece belirlenen temel ceza",
+      "C": "Hükmolunan cezanın tamamı",
+      "D": "Kalan ceza miktarı",
+      "E": "İnfaz kurumunda çekilen ceza miktarı"
+    },
+    "dogru": "D",
+    "aciklama": "Ceza zamanaşımı iki ayrı günden işlemeye başlayabilir: 68 inci maddenin beşinci fıkrasına göre süre, “hükmün kesinleştiği veya infazın herhangi bir suretle kesintiye uğradığı günden itibaren işlemeye başlar ve kalan ceza miktarı esas alınarak süre hesaplanır.” Hükümlünün infaz kurumundan kaçması infazı kesintiye uğratır; süre o günden işler ve hangi basamağın uygulanacağı cezanın çekilmemiş kısmına bakılarak belirlenir. Cezasının bir bölümünü çekmiş hükümlü bakımından bu, hükmolunan cezanın tamamına göre daha kısa bir basamağın uygulanması sonucunu doğurabilir. A'daki ölçüt dava zamanaşımına aittir: orada süre, suçun kanunda yer alan cezasının yukarı sınırı göz önünde bulundurularak belirlenir (66/4). B'deki temel ceza, hâkimin somut olayda cezanın alt ve üst sınırı arasında belirlediği cezadır (61/1); zamanaşımı hesabında bir işlevi yoktur. C, infazına hiç başlanmamış ceza için geçerlidir; infaz kesintiye uğramışsa çekilen kısım hesaba girmez. E'de ölçü tersine çevrilmiştir. Ceza zamanaşımını KESEN nedenler (71) ayrı bir konudur: infaz için yakalama süreyi keser, sürenin hangi ceza üzerinden hesaplanacağını değiştirmez.",
+    "dayanak": "5237 sayılı TCK md 68/5",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5237g-p3-05",
+    "articleNo": "75",
+    "kok": "5237 sayılı TCK'ya göre, özel işaret ve kıyafetleri usulsüz kullanma suçundan dolayı önödemede bulunan kişinin, ilk suçtan iki yıl sonra aynı suçu yeniden işlemesi hâlinde ikinci suç nedeniyle aşağıdakilerden hangisi geçerlidir?",
+    "siklar": {
+      "A": "Önödeme miktarı yarı oranında artırılır.",
+      "B": "Önödeme, taksit imkânı tanınmadan teklif edilir.",
+      "C": "Önödeme, dava açıldıktan sonra hâkimce teklif edilir.",
+      "D": "Fail hakkında tekerrür hükümleri uygulanır.",
+      "E": "Fail hakkında önödeme hükümleri uygulanmaz."
+    },
+    "dogru": "E",
+    "aciklama": "Önödeme kural olarak yalnız adlî para cezasını gerektiren ya da hapis cezasının yukarı sınırı belirli bir süreyi aşmayan suçlarda uygulanır (75/1). Altıncı fıkra ayrıca bazı suçları ADIYLA sayar ve madde hükümlerinin bunlar bakımından da uygulanacağını belirtir; özel işaret ve kıyafetleri usulsüz kullanma bunlardan biridir (75/6-a-5). Aynı fıkranın son cümlesi bu suçlar için ayrı bir kural koyar: “Bu fıkra kapsamındaki suçların beş yıl içinde tekrar işlenmesi hâlinde fail hakkında aynı suçtan dolayı önödeme hükümleri uygulanmaz.” Olayda aynı suç iki yıl sonra yeniden işlendiğinden ikinci suç için önödeme teklif edilmez. A'daki artırım, birinci fıkranın son cümlesindeki GENEL kuraldır ve önödemenin yeniden uygulanabildiği hâli düzenler; altıncı fıkrada sayılan suçun tekrarında ise önödeme yolunun kendisi kapanır. İki hüküm de aynı uzunlukta bir süre kullandığı için karıştırılır. B'deki gibi bir sınırlama Kanunda yoktur. C, işin doğrudan mahkemeye intikal ettiği ya da önödeme işlemi yapılmadan dava açıldığı hâllere ilişkindir (75/2, 75/3). D yanlıştır: tekerrür, önceden işlenen suçtan dolayı verilmiş ve kesinleşmiş bir hükmü gerektirir (58/1); önödemede bulunan kişi hakkında ise kamu davası açılmaz.",
+    "dayanak": "5237 sayılı TCK md 75/6",
+    "zorluk": "hard",
+    "tur": "vaka"
+  }
+]

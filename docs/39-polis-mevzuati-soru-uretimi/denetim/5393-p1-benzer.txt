@@ -1,0 +1,115 @@
+# 5393-p1 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5393-p1-01
+ADAY: 5393 sayılı Kanun'a göre, görevini yaparken belediye zabıtasına karşı gelenler hakkında aşağıdakilerden hangisi uygulanır?
+ADAY DOĞRU: Kolluk kuvvetlerine karşı gelenler gibi cezalandırılırlar.
+  — skor 0.33 | İdare Hukuku / 5393 Belediye Kanunu | published | id 6667311a-7789-4d6b-b9fe-81bb7420ae1e
+    Belediye başkanı görevi süresince ve görevinin sona ermesinden itibaren - - - - yıl süreyle, meclis üyeleri ise görevleri süresince ve görevlerinin sona ermesinden itibaren - - - - yıl süreyle, belediye ve bağlı kuruluşlarına karşı doğrudan doğruya veya dolaylı olarak taahhüde giremez, komisyonculuk ve temsilcilik yapamaz. 5393 sayılı Belediye Kanunu’na göre verilen hükümde boş bırakılan yerlere s
+    A) bir - bir
+    B) bir - üç
+    C) iki - bir  ✔
+    D) iki - üç
+  — skor 0.32 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 118d40c5-a5be-4ef7-9c6a-a2256b5a0f35
+    Bir seyyar satıcı, yoldan geçenlerin kolundan tutarak ve ısrarla peşlerinden giderek mal satmaya çalışmakta, istemediklerini söyleyenlere de yüksek sesle laf atmaktadır. 5326 sayılı Kabahatler Kanunu'na göre bu kişi hakkında uygulanacak yaptırım ve yetkili makam aşağıdakilerden hangisidir?
+    A) Rahatsız etme kabahatinden idarî para cezası; kolluk veya belediye zabıta görevlileri  ✔
+    B) Dilencilik kabahatinden idarî para cezası ve gelire elkoyma; mülkî amir
+    C) İşgal kabahatinden idarî para cezası; yalnızca belediye encümeni
+    D) Emre aykırı davranış kabahatinden idarî para cezası; sulh ceza hâkimi
+    E) Herhangi bir yaptırım uygulanamaz; ticari faaliyet serbesttir
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id 3f9af622-137c-4050-80c4-80380bb6e462
+    5237 sayılı TCK'ya göre, zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması hâlinde aşağıdaki suçlardan hangisine ilişkin hükümler uygulanır?
+    A) Görevi kötüye kullanma
+    B) İşkence
+    C) Eziyet
+    D) Cebir
+    E) Kasten yaralama  ✔
+  — skor 0.26 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 753f0333-8b80-4df0-b988-3988a6fe34c6
+    I. Kolluk görevlileri II. Zabıta görevlileri III. Mülkî amir IV. Belediye encümeni 5326 sayılı Kabahatler Kanunu’na göre, verilenlerden hangileri dilencilik kabahati dolayısıyla mülkiyetin kamuya geçirilmesine karar verir?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve IV
+    D) II ve III
+    E) III ve IV  ✔
+  — skor 0.26 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 1966e54c-6dda-4962-a8dd-28abdbb83fc2
+    5326 sayılı Kabahatler Kanunu'na göre, dilencilik kabahatinde idarî para cezası ile mülkiyetin kamuya geçirilmesine karar verecek makamlar aşağıdakilerden hangisinde doğru eşleştirilmiştir?
+    A) İdarî para cezası: mülkî amir — Mülkiyetin kamuya geçirilmesi: kolluk
+    B) İdarî para cezası: kolluk veya belediye zabıta görevlileri — Mülkiyetin kamuya geçirilmesi: mülkî amir veya belediye encümeni  ✔
+    C) İdarî para cezası: belediye encümeni — Mülkiyetin kamuya geçirilmesi: sulh ceza hâkimi
+    D) Her iki karar da yalnızca kolluk görevlileri tarafından verilir
+    E) Her iki karar da yalnızca Cumhuriyet savcısı tarafından verilir
+
+## 5393-p1-02
+ADAY: 5393 sayılı Kanun'a göre, belediye hizmetlerinin aksatılmasının terör veya şiddet olaylarıyla mücadeleyi olumsuz etkilediği aşağıdakilerden hangisi tarafından belirlenir?
+ADAY DOĞRU: Valilik
+  — skor 0.43 | İdare Hukuku / 5302 İl Özel İdaresi Kanunu | published | id 7d0d8981-762b-4c1a-8704-d9bb86bed91e
+    I. Mahkeme kararıyla tespit edilen hizmetlerde meydana gelen aksamanın giderilmesini İçişleri Bakanlığı, hizmetin özelliğine göre makul bir süre vererek il özel idaresinden ister. II. Hizmetlerde meydana gelen aksama il özel idaresi tarafından giderilmezse, söz konusu hizmetin yerine getirilmesi o ilin valisinden istenir. III. İl özel idaresinin aksayan hizmetlerinin vali tarafından yerine getiril
+    A) I ve II
+    B) I ve IV
+    C) I, II ve III  ✔
+    D) II, III ve IV
+    E) I, II, III ve IV
+  — skor 0.30 | Analitik Düşünme ve Türkçe / Türkçe / Dil Bilgisi | published | id 41bcb232-d5a0-4233-9c18-95d3f846fb22
+    (I) Yeni açılan şehir kütüphanesi geçen ay hizmet vermeye başlamıştır. (II) Çalışma saatleri hafta içi 09.00-20.00, hafta sonu ise 10.00-18.00 olarak belirlenmiştir. (III) Kütüphanede 2.288 adet kitap ve oldukça kıymetli 50 el yazması eser bulunmaktadır. (IV) Kütüphanede çocuklar için özel okuma alanları da oluşturulmuştur. (V) 750 adet çocuk kitabının bulunduğu bölümde, çocuklar anne ve babalarıy
+    A) I ve VI
+    B) II ve IV
+    C) III ve VI  ✔
+    D) I, III ve VI
+    E) II, IV ve VI
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 5169de7c-66c7-4eaf-947c-084e49a2e124
+    Basında podyumların aranan mankeni olarak gösterilen (A), iş insanı (B) ile olan evlilik dışı birlikteliğinden hamile kalmıştır. Gebeliğin 14. haftasında (A), iş yaşamını olumsuz etkileyeceği düşüncesiyle özel bir klinikte doktor arkadaşı (D) ile anlaşarak gebeliğine son vermiştir. Olayla ilgili olarak aşağıdaki ifadelerden hangisi doğrudur?
+    A) Yalnız (A), çocuk düşürtme suçundan sorumludur.
+    B) Yalnız (D), çocuk düşürtme suçundan sorumludur.
+    C) Hem (A) hem de (D) çocuk düşürtme suçundan sorumludur.  ✔
+    D) Eylem hukuka uygun olduğu için suç oluşmaz.
+    E) Olayda çocuk düşürtme değil, çocuk düşürme suçu oluşmuştur.
+  — skor 0.24 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 15c2fe50-f7b7-4f60-a433-aa647bead0c4
+    3713 sayılı Terörle Mücadele Kanunu’na göre terör örgütünün propagandasına dönüştürülen toplantı ve gösteri yürüyüşlerinde, kimliklerini gizlemek amacıyla yüzünü tamamen veya kısmen kapatma suçunu işleyenlerin cebir ve şiddete başvurmaları ya da her türlü silah, molotof ve benzeri patlayıcı, yakıcı ya da yaralayıcı maddeler bulundurmaları veya kullanmaları hâlinde verilecek cezanın alt sınırı kaç 
+    A) 1
+    B) 2
+    C) 3
+    D) 4  ✔
+  — skor 0.22 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 8287a0e8-f52f-412f-8c31-c0f6daab71e9
+    I. Hükûmete karşı suç işlemek II. Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyan etmek III. Silahlı örgüt kurmak IV. Savaş zamanında emirlere uymama V. Yabancı hizmetine asker yazma, yazılma 3713 sayılı Terörle Mücadele Kanunu hükümlerine göre yukarıdakilerden hangisi terör suçudur?
+    A) I II III IV V
+    B) IV V
+    C) II IV V
+    D) IV
+    E) I II III V  ✔
+
+## 5393-p1-03
+ADAY: 5393 sayılı Kanun'a göre, cadde, sokak, meydan ve parklara ad verilmesine ilişkin belediye meclisi kararları aşağıdakilerden hangisiyle yürürlüğe girer?
+ADAY DOĞRU: Mülki idare amirinin onayı
+  — skor 0.30 | İdare Hukuku / 5393 Belediye Kanunu | published | id 012a75de-6aa7-42cf-bcf8-7db17cec296a
+    Belediye meclisi kararlarının kesinleşmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Belediye başkanı, hukuka aykırı gördüğü meclis kararlarını, gerekçesini de belirterek yeniden görüşülmek üzere 5 gün içinde meclise iade edebilir.
+    B) Yeniden görüşülmesi istenip de belediye meclisi üye tam sayısının salt çoğunluğuyla ısrar edilen kararlar kesinleşir.
+    C) Kararlar kesinleştiği tarihten itibaren en geç 15 gün içinde mahallin en büyük mülki idare amirine gönderilir.  ✔
+    D) Kesinleşen meclis kararlarının özetleri 7 gün içinde uygun araçlarla halka duyurulur.
+    E) Mülki idare amirine gönderilmeyen kararlar yürürlüğe girmez.
+  — skor 0.27 | İdare Hukuku / 5393 Belediye Kanunu | published | id 659bb588-73b3-4677-af8b-59aa64148b12
+    I. Şartlı bağışları kabul etmek II. Belediye personelini atamak III. Belediye adına imtiyaz verilmesine karar vermek IV. Meydan, cadde ve sokaklara ad vermek Yukarıdakilerden hangileri belediye meclisinin görev ve yetkilerindendir?
+    A) I ve II
+    B) II ve IV
+    C) I, III ve IV  ✔
+    D) II, III ve IV
+    E) I, II, III ve IV
+  — skor 0.27 | İdare Hukuku / 5393 Belediye Kanunu | published | id b967c2f0-e5dd-4587-b389-db87dd3dfec5
+    5393 sayılı Belediye Kanunu'na göre belediye sınırları, aşağıdakilerden hangisiyle kesinleşir?
+    A) Belediye başkanının kararı ve belediye meclisinin görüşü üzerine valinin onayı
+    B) Belediye başkanının kararı ile valinin görüşü üzerine Çevre ve Şehircilik Bakanlığının onayı
+    C) Kaymakamın kararı ve valinin görüşü üzerine İçişleri Bakanlığının onayı
+    D) Belediye meclisinin kararı ve kaymakamın görüşü üzerine valinin onayı  ✔
+    E) Belediye meclisinin kararı ve İçişleri Bakanlığının onayı
+  — skor 0.24 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id 8c29aa2c-fc00-48ae-ab3a-b492f166c4be
+    2918 sayılı Karayolları Trafik Kanunu’na göre, “il ve ilçe trafik komisyonları” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Kararlar oy birliği ile alınır.
+    B) İl trafik komisyonu kararları valinin onayı ile yürürlüğe girer.  ✔
+    C) Gündem konuları Türkiye Şoförler ve Otomobilciler Federasyonuna bağlı ilgili odanın temsilcileri tarafından belirlenir.
+    D) Kuruldaki üniversite, vakıf ve kamuya yararlı dernek veya kuruluşların temsilcilerinin toplam sayısı 5’i geçemez.
+  — skor 0.23 | İdare Hukuku / 5393 Belediye Kanunu | published | id 4fe6f83d-aabf-4f09-87fc-e2e2e11367f1
+    5393 sayılı Belediye Kanunu’na göre “sınırların kesinleşmesi” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kesinleşen sınırlar zorunlu nedenler olmadıkça beş yıl süre ile değiştirilemez.
+    B) Belediye sınırları, belediye meclisinin kararı ve valinin görüşü üzerine İçişleri Bakanının onayı ile kesinleşir.  ✔
+    C) Kesinleşen sınırlar, valilikçe yerinde uygulanmak suretiyle taraflara gösterilir ve durum bir tutanakla belirlenir.
+    D) Kesinleşen sınır kararları ile dayanağı olan belgelerin birer örneği; belediyesine, mahallî tapu dairesine, il özel idaresine ve o yerin mülkî idare amirine gönderilir.

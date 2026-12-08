@@ -1,0 +1,291 @@
+[
+ {
+  "id": "5237g-p1-01",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "gerekce": "Bankada aynı hükmün aynası var: 87833813 (yabancı ülkede mahkûm olmasına rağmen yeniden yargılanabilen → görevli polis memuru) md 10'u ölçüyor; md 9 soruları (8a8c5d43, d624d942) ve md 8 vakası aynı 'yeniden yargılanır / mahkûmiyet engel değildir' cevabını üç kez basıyor. Cevap bu kümenin varsayılanı (analist kontrol listesi md 3). C şıkkı doğru şıkkın düz tersi: iki seçenekli soru.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p1-02",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat yönünden temiz (11/2 son cümle; bankada yok). Ama ölçülen şey bir sürenin başlangıç anı ezberi; kolluk işlemine dokunmuyor, muhakeme gerektirmiyor (09 orkestratör kuralı 8: kolluk bağı zayıf salt süre sorusu sınırda, sınır RED). C–D 'Türkiye' ikizi cevabı iki şıkka indiriyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p1-03",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "12/2 lafzıyla doğru; bankadaki 12/1 sorusunun (862b864d, Adalet Bakanı) tamamlayıcısı, tekrarı değil; öğrenilmiş 'yabancı → Adalet Bakanı' kalıbı yanlışa götürüyor. Kök kanunun sözcüğünden sapıyor: fıkra 'Türk vatandaşının zararına işlenmesi' der, 'mağdur' sözcüğü yalnız 12/3'te geçer ve 'suçtan zarar gören' ile aynı kavram değildir; kök ve açıklama kanun ibaresine çekildi. Çeldirici ve açıklama atıfları (12/1, 12/3, 11/2, md 17) metinle doğrulandı.",
+  "rotus": [
+   {
+    "alan": "kok",
+    "eski": "yabancı ülkede mağduru Türk vatandaşı olan ve aşağı sınırı",
+    "yeni": "yabancı ülkede bir Türk vatandaşının zararına, aşağı sınırı"
+   },
+   {
+    "alan": "aciklama",
+    "eski": "Olayda mağdur Türk vatandaşıdır, fail Türkiye'dedir",
+    "yeni": "Olayda suç bir Türk vatandaşının zararına işlenmiştir, fail Türkiye'dedir"
+   },
+   {
+    "alan": "aciklama",
+    "eski": "Mağdurun Türk vatandaşı olması bu iki hâlin dışındadır.",
+    "yeni": "Suçun bir Türk vatandaşının zararına işlenmesi bu iki hâlin dışındadır."
+   }
+  ]
+ },
+ {
+  "id": "5237g-p1-04",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "hard",
+  "gerekce": "md 14 lafzıyla doğru; bankada ölçülmemiş. Kilit: kök md 13 kataloğunu dışlamıyor, ama katalogdaki maddelerde (76–80, 94–95, 152, 181, 188, 190, 197, 200, 202, 223, 227, 299–343) 'hapis veya adli para' seçimlik cezası betik taramasında çıkmadı; B (13/2 talebi) bu yüzden ikinci doğru olmuyor. 'Hapis cezası esas alınır' (66/4, 58/3 alışkanlığı) sezgisi yanlışa götürüyor; kestirme yok. Kolluk bağı orta, değer 3.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p2-01",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "medium",
+  "gerekce": "31/4 mevzuat.gov.tr'den (MevzuatFihristDetayIframe, 24 Kas 2026) kontrol edildi: fıkra '(Ek:8/8/2026-7593/2 md.)' şerhiyle banka metniyle aynı içerikte duruyor, md 31'de AYM iptal şerhi görünmüyor (derdest dava olup olmadığı sayfadan anlaşılamaz). Doğru şık 'üçüncü fıkra hükümleri uygulanmayabilir' lafzının karşılığı; B 58/5, E 31/1–2 ile yanlış. Not: A ve C kasten öldürmede 'üçte bir' indirim varsayıyor (bu suçta 31/3 aralık öngörür); ikisi de yanlış şık olduğundan tek cevaplılığı bozmuyor. Hüküm üç aylık: eskimeye açık, izlenmeli.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p2-02",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "31/3 son cümle (7593 sonrası onbeş yıl) metinle birebir; eski değer (oniki) şıklarda yok. Çeldiriciler gerçek değerler: dokuz (31/2), sekiz (39/1), onsekiz (31/3 aralık ucu), yirmi (49/1). Salt sayı sorusu; dört sayı sorusundan yalnız bu geçiyor: yeni değişiklik ve bankada gerçek karıştırma çifti (31/2 ↔ 31/3) var.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p2-03",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "Metin doğru (35/2: ondört–yirmibir), ama salt ceza aralığı ezberi; dört kurumun (29, 35, 38, 39) aralıklarını ayırt etmek bilgi-yorum değil tablo ezberi, kolluk bağı yok. Bankaya girmese kayıp yok (kural 8).",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p3-01",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "51/1-a 'üç aydan fazla' metinle doğru ve bankada sayı olarak ölçülmemiş, ama salt süre ezberi; erteleme mahkeme işi, kolluk bağı zayıf; md 51 bankada sekiz soruyla zaten yoğun (kural 8: sınır RED).",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p3-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "67/4 hesabı lafızdan tek adımda çıkıyor: süre, Kanunda belirlenen sürenin (66/1-e: sekiz yıl) en fazla yarısı kadar uzar → on iki. Başka okuma (toplamın yarıya inmesi) anlamsız; yorum değil uygulama. 'Uzamış zamanaşımı' terimi ve çocuk hesabı kullanılmamış. On altı (yeniden tam işleme sezgisi) ve 66/1 değerleri (on beş, yirmi) güçlü çeldirici. Bankada 67/4'ü ölçen soru yok (yalnız 67/2 kesen nedenler ve 67/3 öncülü).",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p3-03",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "68/1-c yirmidört yıl doğru; ama basamak ezberi, kolluk bağı yok. Bankadaki md 68 sorusu (on yıl – kırk yıl) iki ucu zaten basıyor; kalan şıklar aynı fıkranın öbür basamakları, soru tablo ezberine iniyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p3-04",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "68/5 metinle doğru. Ama kök ipucu veriyor: 'cezasının bir kısmını çektikten sonra' kaydı cevabı (kalan ceza) çağırıyor; A ve B dava zamanaşımı/ceza belirleme terimleri olarak hemen eleniyor, E anlamsız; geriye C–D ikilisi kalıyor ve sağduyu D'yi seçiyor. İki seçenekli + sağduyu: sınır, RED.",
+  "rotus": []
+ },
+ {
+  "id": "5237g-p3-05",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "hard",
+  "gerekce": "75/6 son cümle metinle birebir; suç 75/6-a-5'te sayılı (264/1; cezası üç ay–bir yıl olduğundan 75/1'e ayrıca girmiyor, A bu yüzden uygulanamaz), aynı suç iki yıl sonra tekrar edilmiş. Bankada 75/1 son cümle (yarı oranında artırım) iki soruda doğru önerme olarak basılı; bu soru o kalıbı yanlışa çeviriyor, bankayla çatışmıyor. Hakaret anılmıyor. B ve C zayıf çeldirici; A ve D güçlü.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p1-01",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "medium",
+  "gerekce": "md 256 lafzıyla birebir; bankada (TCK, PVSK tabanı dâhil benzer taramasında) ölçülmemiş. Soru nitelendirme tartışmasına (256 ↔ 94 ↔ md 27) girmiyor, yalnız maddenin yollamasını soruyor. 'Görevi kötüye kullanma' varsayılanı yanlışa götürüyor. Kolluk amiri için çekirdek hüküm.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p1-02",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "Vaka iki maddeyle tek cevaplı: öğrenme göreviyle bağlantılı değil (tatil, konut) → 279/1 oluşmaz; suç işlenmekte (imalat sürüyor) → 278/1. Suç resen soruşturulan türden; şikâyete bağlı suç olgusu yok. Bankadaki 278 (komşu vakası) ve 280 (doktor) sorularının ailesinden, ama 278 ↔ 279 sınırını ölçen soru yok. Doğru cevabın dayanağı 278/1 olduğundan künye sırası düzeltildi; articleNo da 278 olmalı (etiket 'md 278').",
+  "rotus": [
+   {
+    "alan": "dayanak",
+    "eski": "5237 sayılı TCK md 279/1, md 278/1",
+    "yeni": "5237 sayılı TCK md 278/1, md 279/1"
+   }
+  ]
+ },
+ {
+  "id": "5237o-p1-03",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "md 266 lafzıyla doğru; bankada yok. Çeldiriciler Kanun'un gerçek kalıpları (285/4 kolaylık, 256 'görevini yaptığı sırada'); hiçbiri 266'da geçmiyor. 'Görevin sağladığı kolaylık' varsayılanı yanlışa götürüyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p1-04",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "295/2–3 lafzıyla doğru: geçici uzaklaşmaya izin + kaçma → kaçmaya kasten imkân sağlama hükümleri. A (295/1) genel kural, kökteki olgu 295/3'ün özel hâli; C 294/8'in ibaresi (izin yok). Bankada yok. Nezaret ve nakil görevi için doğrudan kolluk hükmü. Not: banka metninde md 294'ün başlığı boş.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p1-05",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "285/5 lafzıyla doğru; kök fıkrayı aynen verdiği için 134 ile iki doğru doğmuyor. Zayıf yanı: A–C 'gizlilik' ikizi seçenekleri ikiye indiriyor ve soru madde başlığına dayanıyor. Kolluğun basına görüntü vermesiyle doğrudan ilgili ve bankada ölçülmemiş olduğu için alt sınırda geçiyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p2-01",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "medium",
+  "gerekce": "md 268'in üç unsuru kökte tam (işlenmiş suç, soruşturmayı engelleme amacı, başkasına ait kimlik bilgisi). 206 ile iki doğru doğmuyor: kökte belge düzenlenmesi olgusu yok ve soru kalıbı ('hangi suça ilişkin hükümlere göre cezalandırılır') 268'in kendi ibaresi. Bankada yok. Sahada sık karşılaşılan, sezgiye aykırı cevap.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p2-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "283/3 'diğer suç ortağı' lafzıyla doğru; bankada 283 yalnız nitelendirme vakasıyla ölçülmüş. Tek 'cezasızlık' şıkkı A; C (270'in kalıbı) takdire bağlı olduğu için ayrışıyor. 5237o-p5-04 ile aynı şık ızgarasını paylaşıyor (cevaplar farklı, sızıntı yok); art arda sunulmamalı.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p2-03",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "265/2–4 ile dört şık birebir; C (imzasız mektup, özel işaret) 106/2-b ve 119/1-b'nin bendinden, 265'te yok. Bankadaki 265 sorusu yalnız yargı görevi basamağının cezasını soruyor (B'yi doğruluyor, cevabı vermiyor). Olumsuz sözcük büyük harfle. Analistin açık bıraktığı liste istisnası.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p3-01",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "hard",
+  "gerekce": "166 ↔ 165 ayrımı lafızdan çıkıyor: 166'nın üç unsuru (hukuki ilişkiyle elde etme, sonradan öğrenme, vakit geçirmeksizin bildirmeme) kökte tam; 165'in hareketleri (satma, devretme, satın alma, kabul etme) öğrenmeden sonra yok. 284/2 'başkaları tarafından saklanan' delili arar. Bankada 166 yok. İkinci el/hurdacı denetimi için kolluk değeri var.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p3-02",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "Metin doğru (152/1-g), ama soru liste seçimi: dört çeldirici başka suçların bentleri (106, 149), yalnız biri maddeden. B–D 'kamu görevlisinin zararına' ikizi cevabı iki şıkka indiriyor, 'sona ermiş… öç almak' özgül ayrıntısı da D'yi ele veriyor. Analistin açtığı açı koşul → kural idi; kurulan soru bent ezberi.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p3-03",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "146 ikinci cümle doğru ve bankada yok, ama cevap sağduyuyla bulunuyor: bir indirimi kaldıran hâl sorulunca 'malın suç işlemek için kullanılması' ahlaken öne çıkan tek şık (üretici de 'easy' demiş). Kökteki olumsuz ('uygulanmaz') küçük harfle. Hüküm değerli; yuva vaka kurgusuyla yeniden açılabilir.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p3-04",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "md 110 lafzıyla doğru; öbür dört koşul kökte aynen. Çeldiriciler gerçek eşikler (168/1, 168/2, 168/5); 'kovuşturma başlamadan önce' alışkanlığı yanlışa götürüyor. Oran ölçülmüyor (kesir yasağına uygun). Aşama ezberi olduğu için değer 3; rehin/alıkoyma olaylarında kolluk bağı var.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p4-01",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "hard",
+  "gerekce": "223/5 (7571) yalnız birinci ve ikinci fıkra fiillerini istisna eder; hava ulaşım aracı (223/3) kapsam dışı. Resmî sayfada md 223 için AYM şerhi yok. Şık ızgarasında kesişim cevabı vermiyor ('hava' dört şıkta). Bankada 2918'in benzer ibareli sorusu (kabahat oluşmaz) komşu, cevabı vermiyor. Toplumsal olaylar için yüksek değer.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p4-02",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "medium",
+  "gerekce": "170/1-c ve son cümle (7571) ile doğru: ses ve gaz fişeği atabilen silahla ateş suçun içinde, yalnız cezası ayrı. Kök yalnız TCK'yı soruyor; 5729 ve Kabahatler değerle anılmıyor. C (213) alenen tehdit, B (123) belirli kişiye ısrar, A (183) yükümlülük ihlali arar. Bankadaki 170 liste soruları fişek ayrımına girmiyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p4-03",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "233/4 (7593) resmî sayfada aynı, bağlaç 've', AYM şerhi yok. Soru 've' okumasına dayanmıyor: doğru şık suçları saymadan 'kanunda sayılan suçları işlemesi' der; iki okumada da tek cevap E. Parti kontrolünün işareti gerçek ama dar bir sızıntı: A şıkkı 5237o-p5-03'ün doğru şıkkıyla aynı metin ve açıklama bu eşiği çocuğun kaçırılması suçuna bağlayarak p5-03'ün cevabını veriyor; ayrıca 'unsurlarıdır' yanlış (on iki yaş 234/2'de artırım nedeni). Dilencilik cümlesi de 5237o-p5-02'nin I. öncülüne ipucu. İki cümle nötrleştirildi; iki soru art arda sunulmamalı.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "On iki yaş eşiği ve evi terk eden çocuk, çocuğun kaçırılması ve alıkonulması suçunun unsurlarıdır.",
+    "yeni": "Çocuğun yaşı ve evi terk etmesi bu fıkrada yer almaz; bunlar Kanun'un başka bir suçunda geçen kayıtlardır."
+   },
+   {
+    "alan": "aciklama",
+    "eski": "Çocukların dilencilikte araç olarak kullanılması ayrı bir suçtur.",
+    "yeni": "Dilencilikle ilgili hâl de bu fıkrada sayılmamıştır."
+   }
+  ]
+ },
+ {
+  "id": "5237o-p4-04",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "155/3 (7571) lafzıyla doğru; 'taşıt' sözcüğü Kanun'da yalnız bu fıkrada geçiyor (metin taraması), 142/2-c ulaşım aracı içindeki eşyayı konu alır. 'Hırsızlık' varsayılanı yanlışa götürüyor. Bankadaki 155 soruları nitelendirme ölçüyor. Araç kiralama dolandırıcılıkları nedeniyle kolluk değeri var.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p5-01",
+  "karar": "ONAY",
+  "sinavDegeri": 5,
+  "zorluk": "medium",
+  "gerekce": "228/1 yalnız yer ve imkân sağlayanı cezalandırır; kök 'suç' sorduğu için oynayanların kabahati (5326 md 34) cevabı etkilemez, açıklama öbür kanunu değerle yazmıyor. 5326 tabanındaki kumar soruları yaptırım ve makam ölçüyor, bu cevabı vermiyor. Kumar baskını için çekirdek ayrım.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p5-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "229/1–2 ile I yanlış, II ve III doğru; öncüller kısa ve bağımsız. Kapsamdaki tek öncüllü soru. Bankada 229 yok; 5326 md 33 soruları makam ölçüyor.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p5-03",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "234/2 lafzıyla doğru; A, B, D md 109'un hâlleri, C 234/1'de fail tanımı. Bankada 234 yok. 5237o-p4-03'ün A şıkkıyla aynı metin (o sorunun açıklaması rötuşla nötrleştirildi); art arda sunulmamalı.",
+  "rotus": []
+ },
+ {
+  "id": "5237o-p5-04",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "294/6 lafzıyla doğru ('indirilir'; oran ölçülmüyor). 'Akrabaya ceza yok' varsayılanı (283/3, 284/4) yanlışa götürüyor: kör çözümde A seçilir. B (vazgeçilebilir) ve D gerçekçi. Bankada yok.",
+  "rotus": []
+ }
+]

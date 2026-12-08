@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5393-p1-01",
+    "articleNo": "51",
+    "kok": "5393 sayılı Kanun'a göre, görevini yaparken belediye zabıtasına karşı gelenler hakkında aşağıdakilerden hangisi uygulanır?",
+    "siklar": {
+      "A": "Belediye encümenince idarî para cezası verilir.",
+      "B": "Belediye emir ve yasaklarına uymayanlar gibi cezalandırılırlar.",
+      "C": "Devlet malına karşı suç işlemiş sayılırlar.",
+      "D": "Kolluk kuvvetlerine karşı gelenler gibi cezalandırılırlar.",
+      "E": "Devlet memuruna karşı gelenler gibi cezalandırılırlar."
+    },
+    "dogru": "D",
+    "aciklama": "Zabıtanın görev ve yetkilerini düzenleyen madde iki ayrı durumu ayırır. Belediye meclisinin aldığı emir ve yasaklara UYMAYANLAR hakkında zabıta, mevzuatta öngörülen ceza ve diğer yaptırımları uygular. Görevini yaparken zabıtaya KARŞI GELENLER ise ayrı bir cümleyle düzenlenmiştir: bunlar KOLLUK KUVVETLERİNE karşı gelenler gibi cezalandırılır. Kanun'un ölçü aldığı grup memurlar değil, kolluk kuvvetleridir. Emir ve yasağa uymamak ile görevliye karşı gelmek aynı şey değildir; ilki belediyenin yaptırım yetkisine, ikincisi bu özel hükme tabidir. Encümenin kanunlarda öngörülen cezaları verme görevi de karşı gelme fiilini kapsayan bir hüküm değildir. Devlet malına karşı suç işlemiş sayılma, Kanun'un BELEDİYE MALLARINA karşı suç işleyenler için getirdiği başka bir kuraldır.",
+    "dayanak": "5393 sayılı Kanun md 51/2",
+    "zorluk": "easy",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5393-p1-02",
+    "articleNo": "57",
+    "kok": "5393 sayılı Kanun'a göre, belediye hizmetlerinin aksatılmasının terör veya şiddet olaylarıyla mücadeleyi olumsuz etkilediği aşağıdakilerden hangisi tarafından belirlenir?",
+    "siklar": {
+      "A": "Valilik",
+      "B": "İçişleri Bakanlığı",
+      "C": "İl idare kurulu",
+      "D": "Yetkili sulh hukuk hâkimi",
+      "E": "Asliye hukuk mahkemesi"
+    },
+    "dogru": "A",
+    "aciklama": "Hizmetlerde aksama maddesi iki rejim kurar ve belirleyen makam ikisinde farklıdır. Hizmetlerin ciddi biçimde aksatılması halkın SAĞLIK, HUZUR VE ESENLİĞİNİ hayati derecede olumsuz etkiliyorsa bu durum, İçişleri Bakanlığının talebi üzerine yetkili sulh hukuk hâkimi tarafından belirlenir; bu karara karşı belediye asliye hukuk mahkemesine itiraz edebilir. Aksatma TERÖR VEYA ŞİDDET OLAYLARIYLA MÜCADELEYİ olumsuz etkiliyor ya da etkileyecekse Kanun yargı kararı aramaz: durumu VALİLİK belirler ve hizmeti Yatırım İzleme ve Koordinasyon Başkanlığı, il özel idaresi veya kamu kurum ve kuruluşları aracılığıyla yapar veya yaptırır. Genel rejimi bilen aday hâkim kararını buraya da taşır; oysa \"ancak\" ile başlayan fıkra, belirlemeyi doğrudan valiliğe bırakmıştır. İçişleri Bakanlığı genel rejimde talepte bulunan makamdır, belirleyen değil.",
+    "dayanak": "5393 sayılı Kanun md 57/4",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5393-p1-03",
+    "articleNo": "81",
+    "kok": "5393 sayılı Kanun'a göre, cadde, sokak, meydan ve parklara ad verilmesine ilişkin belediye meclisi kararları aşağıdakilerden hangisiyle yürürlüğe girer?",
+    "siklar": {
+      "A": "Belediye başkanının onayı",
+      "B": "Mülki idare amirinin onayı",
+      "C": "Kaymakamın görüşü üzerine valinin onayı",
+      "D": "Valinin görüşü üzerine İçişleri Bakanlığının onayı",
+      "E": "Kararın kesinleşmesi"
+    },
+    "dogru": "B",
+    "aciklama": "Meclis kararları için genel hüküm şudur: karar kesinleşir, mahallin en büyük mülki idare amirine gönderilir ve gönderilmeyen karar yürürlüğe girmez. Ad verme kararları için Kanun ayrıca bir ONAY arar. Cadde, sokak, meydan, park, tesis ve benzerlerine ad verilmesine, beldeyi tanıtıcı amblem ve flamanın tespitine ve bunların değiştirilmesine ilişkin kararlar MÜLKİ İDARE AMİRİNİN ONAYI ile yürürlüğe girer; kesinleşmiş olmaları yetmez. Kanun'da adla ilgili üç ayrı usul vardır ve birbirine karıştırılır. MAHALLE adının tespiti ve değiştirilmesi, meclis kararı ve kaymakamın görüşü üzerine valinin onayıyla olur. BELDENİN adının değiştirilmesi, meclis kararı ve valinin görüşü üzerine İçişleri Bakanlığının onayına bağlıdır. Cadde ve sokak adlarında görüş alma aşaması yazılmamıştır; aranan yalnız mülki idare amirinin onayıdır.",
+    "dayanak": "5393 sayılı Kanun md 81",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  }
+]

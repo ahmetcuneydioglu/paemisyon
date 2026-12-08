@@ -1,0 +1,53 @@
+[
+  {
+    "id": "7258-p1-01",
+    "articleNo": "5",
+    "kok": "Kolluğun yaptığı bir denetimde, kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli bahis oynadığı tespit edilen bir kişi hakkında işlem yapılacaktır. 7258 sayılı Kanun'a göre bu kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Tespiti yapan kolluk birimi yetkilileri",
+      "B": "Belediye encümeni",
+      "C": "Sulh ceza hâkimi",
+      "D": "Spor Toto Teşkilat Başkanlığı",
+      "E": "Mahallin en büyük mülkî idare amiri"
+    },
+    "dogru": "E",
+    "aciklama": "5 inci maddenin birinci fıkrasındaki (a)–(ç) bentleri bahis ve şans oyunlarını yetkisiz OYNATMAYI, oynanmasına yer veya imkân sağlamayı, yurt dışındaki oyunlara internet yoluyla erişim sağlamayı, para nakline aracılık etmeyi ve reklamla teşviki hapis cezası gerektiren SUÇ olarak düzenler. (d) bendi ise OYNAYAN kişiyi ayrı tutar: bu fiil suç değil kabahattir ve idarî para cezası mahallin en büyük mülkî idare amiri tarafından verilir. Doğru cevap E'dir. En güçlü çeldirici A'dır ve 5326 sayılı Kabahatler Kanunu'ndaki kumar kabahatinden gelir: kumar oynayan kişiye idarî para cezasını ve kumar gelirine elkoymayı kolluk görevlileri verir. Yetkisiz bahis oynamak kumara benzese de 7258 sayılı Kanun bu kabahatin merciini ayrıca göstermiştir; tespitin kolluk tarafından yapılması cezayı verme yetkisini kolluğa geçirmez. B, Kabahatler Kanunu'nda bazı kabahatlerde mülkiyetin kamuya geçirilmesine karar verebilen mercidir. C, idarî yaptırım kararlarına karşı başvuruyu inceleyen mercidir; cezayı veren değildir. D, Kanunda bu suçlara ilişkin delil veya emareleri doğrudan Cumhuriyet başsavcılığına bildirebilen kurumdur; idarî para cezası verme yetkisi yoktur.",
+    "dayanak": "7258 sayılı Kanun md 5/1-d (karş. 5326 sayılı Kanun md 34/2)",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "7258-p1-02",
+    "articleNo": "5",
+    "kok": "Bir iş yerinde, kanunun verdiği yetkiye dayalı olmaksızın spor müsabakalarına dayalı sabit ihtimalli bahis oynatıldığı tespit edilmiştir. 7258 sayılı Kanun'a göre bu iş yeri hakkında aşağıdakilerden hangisi uygulanır?",
+    "siklar": {
+      "A": "Otuz günü geçmemek üzere geçici süreyle faaliyetten men edilir.",
+      "B": "Önceden ihtarda bulunulmaksızın üç ay süreyle mühürlenerek kapatılır.",
+      "C": "Yazılı ihtara rağmen aynı fiil tekrarlanırsa faaliyetten men edilir.",
+      "D": "Fiil bir yıllık dönemde üçüncü kez tekrarlanırsa on günden bir aya kadar kapatılır.",
+      "E": "Ceza mahkemesinin mahkûmiyet hükmüyle birlikte vereceği kararla kapatılır."
+    },
+    "dogru": "B",
+    "aciklama": "Olaydaki fiil, yetkisiz bahis oynatmak, birinci fıkranın (a) bendindeki suçtur. Aynı maddenin beşinci fıkrasının birinci cümlesine göre bu madde kapsamına giren suçların işlendiği iş yerleri İHTARDA BULUNULMAKSIZIN, ÜÇ AY süreyle mühürlenerek kapatılır. Süre bir üst sınır değil, sabit bir süredir; kapatma önceki bir uyarıya ya da fiilin tekrarına da bağlanmamıştır. Doğru cevap B'dir. A ve C, 2559 sayılı PVSK'nın 8 inci maddesinin kalıbıdır: kumar oynanan yerler gibi yerler, polisçe kesin delil elde edilmesi hâlinde otuz günü geçmemek üzere geçici süreyle faaliyetten men edilir; yalnız üyelerine açık lokallerde ise birden fazla denetim ve yazılı ihtar aranır. Kumar ile yetkisiz bahsin benzerliği adayı bu düzene götürür; 7258 ise daha uzun ve ihtarsız bir tedbir öngörür. D, 4207 sayılı Kanun'daki tekerrür düzenidir. E, kapatmayı bir yargılamanın sonucuna bağlar; fıkra ise kapatmayı mahkûmiyet şartı aramaksızın, suçun işlendiği iş yerine uygulanacak bir tedbir olarak düzenler. Aynı fıkranın ikinci cümlesi ayrıca iş yeri açma ve çalışma ruhsatına sahip iş yerlerinin ruhsatlarının, ruhsat vermeye yetkili idare tarafından beş iş günü içinde iptal edileceğini öngörür.",
+    "dayanak": "7258 sayılı Kanun md 5/5 birinci cümle (karş. 2559 sayılı PVSK md 8)",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "7258-p1-03",
+    "articleNo": "5",
+    "kok": "7258 sayılı Kanun'a göre, bu Kanunda tanımlanan bahis ve şans oyunu suçları bakımından uygulanabileceği ayrıca hükme bağlanan Ceza Muhakemesi Kanunu tedbirleri arasında aşağıdakilerden hangisi sayılmamıştır?",
+    "siklar": {
+      "A": "Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama, kopyalama ve elkoyma",
+      "B": "Taşınmazlara, hak ve alacaklara elkoyma",
+      "C": "İletişimin tespiti, dinlenmesi ve kayda alınması",
+      "D": "Örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın gizli soruşturmacı görevlendirilmesi",
+      "E": "Teknik araçlarla izleme"
+    },
+    "dogru": "A",
+    "aciklama": "KHK 694 ile eklenip 7078 sayılı Kanun'la aynen kabul edilen 5 inci maddenin altıncı fıkrası, birinci fıkranın (a), (b), (c) ve (ç) bentlerindeki suçlar ile Türk Ceza Kanunu'nun 228 inci maddesinin üçüncü ve dördüncü fıkralarındaki suç bakımından CMK'nın dört tedbirine ilişkin hükümlerin uygulanabileceğini sayar: 128 inci maddedeki taşınmazlara, hak ve alacaklara elkoyma; 135 inci maddedeki iletişimin tespiti, dinlenmesi ve kayda alınması; örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın 139 uncu maddedeki gizli soruşturmacı görevlendirilmesi; 140 ıncı maddedeki teknik araçlarla izleme. Bilgisayarlarda arama, kopyalama ve elkoyma (CMK md 134) bu sayımda YOKTUR. Doğru cevap A'dır. Tuzak, internet üzerinden işlenen bahis suçlarıyla en ilgili görünen tedbirin sayımda da yer aldığını sanmaktır. Sayılan dört tedbirin ortak yanı, CMK'da sınırlı suç kataloglarına bağlı olmalarıdır; 7258 bu tedbirleri katalogda yer almayan bahis suçlarına açar. CMK md 134 ise bir suç dolayısıyla yapılan soruşturmada kendi şartlarıyla uygulanan genel bir tedbirdir; soru yalnız 7258'in özel olarak saydığı tedbirleri ölçer. D'deki kayıt da metindendir: CMK md 139'un kataloğunda bu kayıt yalnız uyuşturucu veya uyarıcı madde imal ve ticareti için kullanılır; 7258 aynı kaydı bahis suçlarına taşır.",
+    "dayanak": "7258 sayılı Kanun md 5/6 (karş. 5271 sayılı CMK md 128, 134, 135, 139, 140)",
+    "zorluk": "hard",
+    "tur": "kavram"
+  }
+]

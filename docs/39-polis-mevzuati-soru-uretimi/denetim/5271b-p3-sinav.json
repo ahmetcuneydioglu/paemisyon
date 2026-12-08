@@ -1,0 +1,38 @@
+[
+  {
+    "id": "5271b-p3-01",
+    "karar": "RED",
+    "korCevap": "D",
+    "metinCevap": "D",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 3,
+    "dogallik": 3,
+    "zorluk": "easy",
+    "gerekce": "TUR 2: birinci turda REVIZYON aldı, üretici çıkardı (dosyada yok). Gerekçesi yerinde: önerdiğim boşluk biçimi her konumda üç gerçek değerle kurulamıyor ('ivedi' eşanlam, 'başsavcının görevlendirmesiyle' uydurma); hüküm iki sözcüğe dayanıyor.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p3-02",
+    "karar": "ONAY",
+    "korCevap": "D",
+    "metinCevap": "B",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "hard",
+    "gerekce": "TUR 2: birinci turdaki iki itirazım karşılandı: kök tek konuya indi ve tırnaklı başlıkla çıkmış soru kalıbına yaklaştı; tema dışı E (devlet üniversiteleri) gitti. Canlandırmam B–D çiftine indi, yön belirsiz. Taze çözücü hükmü büyük ölçüde tanıyor ((a) B %78); (b) tahmini D %40, C %25, B %20: 'tek farklı yön' ve C–D yüzey çelişkisi YANLIŞ şıkka götürüyor. Soru lehine kanıt; kayıt / tutanak / izletme ayrımını bilen çözüyor. Çözücünün 'C mi D mi yanlış' itirazı metne karşı sınandı: C 236/7'nin, D 236/8'in lafzı; kayıt ile tutanağı kanun ayrı rejime bağlıyor, ikisi de doğru, tek yanlış B (236/8 son cümle: izletilebilir). 'Ölü şık A, E' gözlemi doğru (A, C, E aynı cümlenin üç parçası), ama olumsuz kökte zararsız doğru önerme olağandır; ayırt eden B–C–D üçlüsü.",
+    "oneri": "Not (uygulanmaz): kökteki 'kapsamında mağdurlara yönelik hizmet veren merkezlerde' öbeği uzun; ileride 'merkezlerde alınan' ile yetinilebilir."
+  },
+  {
+    "id": "5271b-p3-03",
+    "karar": "ONAY",
+    "korCevap": "B",
+    "metinCevap": "A",
+    "sinavDegeri": 5,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: kök ve şıklar aynen; değişiklik yalnız açıklamada. Birinci tur değerlendirmem değişmedi: kestirme B'ye (yanlış) gidiyor, E komşu hükümden güçlü çeldirici, turun en değerli sorusu.",
+    "oneri": ""
+  }
+]

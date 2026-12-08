@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5199-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%55), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: D = 28/A/2 lafzı (altı aydan dört yıla kadar hapis); 7527 ile değişen '13 üncü maddenin birinci, ikinci ve üçüncü fıkrası' ibaresi açıklamada güncel; AYM E.2024/151 28/A/2'yi oybirliğiyle reddetti. Çeldiricilerin hepsi metindeki gerçek aralık ve hiçbiri kasten öldürmeye bağlı değil: A 28/A/5 (dövüştürme; 'veya adli para' kısmı şıkta yok, sorun değil), B Ek 1/3, C 28/A/3–4, E 28/A/1. Kökte 13. madde/ötanazi anılmıyor (§6'ya uygun). Kalite: yeni suç tipi, kolluğun ihbarını en sık aldığı hüküm; ancak salt aralık ezberi, değer 3. Kestirme sayımı: alt sınır kipi 'altı ay' (B,C,D), üst sınır kipi 'iki yıl' (A,B) → kesişim B'ye gider; orta değer C; doğru D hiçbir sayısal kestirmede değil. Bankada 5199 ölçümü yok; benzerlik yalnız biçim (2911/6136 aralık soruları). Dil: temiz. Not: açıklamadaki 'kök ... esas alır' gibi üretici meta cümleleri biçimsel; ONAY + not."
+  },
+  {
+    "id": "5199-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%40), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. Gözcü: Mevzuat: C = 28/A/7 (veteriner hekim → yarı oranında artırım). Kök tek hayvan ve tek fiil; 28/A/6 üst üste binmiyor. İşkence 28/A/4 (14/1-m) suçu; kedi ev hayvanı. 'Hayvan koruma gönüllüsü' (eski metin) kullanılmamış. Çeldiriciler: B iki kat 28/2 (kabahat; gerçek karıştırma çifti), D üç kat md 30 (tekrar, para cezası), E 28/A/3'ün yaptırım türü; A üçte bir 5199'da yok (doğrulandı: metinde 'üçte' geçmiyor), tek uydurma. Hiçbiri metne göre doğru değil. Kalite: suç–kabahat ölçü ayrımı (28/A/7 ↔ 28/2) iyi bir A açısı. Risk (kör çözücüye): bankada 'yarı oranında artırılır' sık doğru cevap (2911 tertip edenler, 6458 md 102, 5607); TCK alışkanlığıyla 'üçte bir / yarı' ikilisine daralma beklenir; b-güveni ≥ %40 çıkarsa kural işler. Dil: temiz."
+  },
+  {
+    "id": "5199-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle yanlış (%85), salt şıkla yanlış (%70); puan {'sinavDegeri': 5, 'ayirtEdicilik': 5, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: ek kör çözücü (denetim/kor-tur20-ek.json) temiz: metin çözümü anahtarla aynı, salt şık kestirmesi yanlış şıkka, puanlar ≥ 3. Gözcü: Mevzuat: B = 28/A/8 birinci-ikinci cümle (il/ilçe müdürlüğünün başvurusu, muhakeme şartı); AYM E.2021/97 K.2022/36 ret, hüküm yürürlükte. Kök suçüstünü açıkça dışlıyor (üçüncü cümle) ve hayvan sahipsiz (son cümledeki sahip şikâyeti yolu kapalı); sahipsiz kedi 3/f gereği 'evcil hayvan', 28/A/4 kapsamında. A, C, D metne göre yanlış; tek cevaplı. Kalite: hükmün en yüksek değerli açısı (D 're'sen' genel kural tuzağı). Kusur: şık takımında hayvanla ilgili tek RESMÎ makam B; A özel kişi, C valilik izni (fail sıradan kişi, zayıf), E veteriner raporu (zayıf). Kökteki 'suçüstü hâli yoktur' + 'bakımından doğrudur' kalıbı özel bir şart arandığını sezdiriyor; özel şart adayları içinde 'hayvan → Tarım' sezgisi B'yi salt sağduyuyla buldurabilir. Rötuş: zayıf E yerine, sahipsiz hayvanda gerçek ve güçlü bir yerel aktör (belediye: Ek 1/2, 17/3) konur; şık 28/A/8'e göre yanlıştır, partide başka sorunun cevabı değildir (p1-04 'belediye encümeni' çeldiricisiyle ayrı öbek). Anahtar değişmez; şık yapısı değiştiği için tek soruluk ek kör kontrol gerekir."
+  },
+  {
+    "id": "5199-p1-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%35), salt şıkla yanlış (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: E = 11/2 ikinci cümle ('Bakanlığın uygun görüşü alınarak il hayvanları koruma kurullarından izin alınmak suretiyle'). A Bakanlık yalnız uygun görüş verir, izin vermez: hüküm iki işlemi ayırıyor, tek doğru. B 'mahallin en büyük mülki amiri': il kurulu valinin başkanlığında toplanır (md 15/1), ama izin kurulun işlemidir; iç içe sayılmaz, analist önerisiyle uyumlu ('vali' yazılmamış). C, D metinde yok. Kalite: deve güreşi gibi gösterilerde kolluk izin denetimi; 28/A/5 saklı tutma bağı açıklamada doğru. Bankada ölçüm yok. Risk (kör çözücüye): doğru şık Kanunun adını yankılıyor ('hayvanları koruma'); 'kanun kendi kurduğu kurula yetki verir' sezgisi E'ye gidebilir; Bakanlık şıkkı ana rakip. b ≥ %40 ise kural işler. Parti arası not: B (mülki amir) 5199-p2-01'in doğru şıkkıydı; p2-01 RED olduğu için temas kalkıyor."
+  }
+]

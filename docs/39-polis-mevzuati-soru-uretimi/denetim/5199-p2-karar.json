@@ -1,0 +1,8 @@
+[
+  {
+    "id": "5199-p2-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%30), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat: C = 17/1 lafzı, tek doğru; 25 bağı açıklamada doğru. Kusur kestirmede: şıklarda Bakanlığın taşra temsilcisi olabilecek TEK merkezi idare makamı C; A ve B mahalli idare, D kolluk, E yargı. 'Bakanlık yetkisini ildeki temsilcisine devreder' hiyerarşi varsayılanı cevabı salt şıktan verir (22 Kas kural 5'in türü; bankada 2911 ve 5393 sorularında 'mahallin en büyük mülki amiri' sık doğru cevap). Asıl rakip olabilecek Tarım ve Orman il müdürlüğü analist §7 gereği yazılamıyor (iki okumalı + p1-03 sızıntısı); vali/kaymakam iç içe. Kestirmesiz bir takım kurulamıyor; ölçülen bilgi (devir, İPC mercii) de 3'te. Sınır kararı RED."
+  }
+]

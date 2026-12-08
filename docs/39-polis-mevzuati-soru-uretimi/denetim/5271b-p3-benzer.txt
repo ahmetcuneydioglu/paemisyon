@@ -1,0 +1,78 @@
+# 5271b-p3 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271b-p3-02
+ADAY: 5271 sayılı CMK'ya göre, “mağdur ile şikâyetçinin dinlenmesi” kapsamında mağdurlara yönelik hizmet veren merkezlerde alınan beyan ve görüntü kayıtları ile ilgili aşağıdakilerden hangisi YANLIŞTIR?
+ADAY DOĞRU: Kayıtlar şüpheliye izletilemez.
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 98727f60-e1fd-4ced-b9f9-afdb8cc91964
+    5271 sayılı CMK'ya göre aşağıdakilerden hangisi şüpheli veya sanığın adli kontrol kapsamında tabi tutulacağı yükümlülükler arasında yer almaz?
+    A) Yurt dışına çıkamamak
+    B) Her türlü veya bazı taşıtları kullanamamak ve gerektiğinde sürücü belgesini kaleme makbuz karşılığında teslim etmek
+    C) Konutunu terk etmemek
+    D) Hâkim tarafından belirlenen yerlere belirtilen süreler içerisinde düzenli olarak başvurmak
+    E) İletişimin tespiti, dinlenmesi ve kayda alınması  ✔
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 3a05e10e-71ab-4d47-9d27-23a680a8b9a0
+    5271 sayılı Ceza Muhakemesi Yasası'na göre uzlaştırma görüşmeleri ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Uzlaştırma görüşmelerine yasal temsilci katılabilir.
+    B) Şüpheli, mağdur veya suçtan zarar görenin kendisi veya vekilinin müzakerelere katılmaktan kaçınması durumunda, uzlaştırmayı kabul etmemiş sayılır.
+    C) Cumhuriyet savcısı, uzlaştırmacıya talimat verebilir.
+    D) Uzlaştırma teklifinin reddedilmesine rağmen, şüpheli ile mağdur veya suçtan zarar gören uzlaştıklarını gösteren belge ile en geç iddianamenin kabul edildiği tarihe kadar Cumhuriyet savcısına başvurarak uzlaştıklarını beyan edebilirler.  ✔
+    E) Uzlaştırma süreci sonunda soruşturma dosyaları, uzlaştırma bürosunda görevli cumhuriyet savcıları tarafından sonuçlandırılır.
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 11365e10-2f23-49d7-821f-10e3ddd62f94
+    5271 sayılı CMK'ya göre tanıklıkla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Tanıklık için fiilî hizmette bulunan askerler hakkındaki zorla getirme kararı adli makamlar aracılığıyla infaz olunur.
+    B) Soruşturma veya kovuşturma konusu suçlara iştirakten şüpheli veya sanık olanlar yeminsiz dinlenir.  ✔
+    C) Tanıklık konusu bilgilerin devlet sırrı olması hâlinde tanık, sadece mahkeme heyeti ve zabıt kâtibinin bulunduğu kapalı oturumda dinlenir ve anlattıkları daha sonra tutanağa geçirilmez.
+    D) Soruşturma evresinde Cumhuriyet savcısı tanıklara yemin veremez.
+    E) Cinsel saldırı mağdurlarının tanıklığında görüntülü veya sesli kayıt yapmak zorunludur.
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 3618d4ba-1d1d-4a2d-8771-9b3b267e2854
+    5271 sayılı CMK'ya göre tanıklıkla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Soruşturma evresinde Cumhuriyet savcısı da tanıklara yemin verir.
+    B) Tanık yemin ederken hâkim de dâhil olmak üzere herkes ayağa kalkmalıdır.
+    C) Şüphelinin nişanlısının tanık olarak dinlenmesi hâlinde yemin verilmez, bu kişi isterse yemin edebilir.  ✔
+    D) Bir kimsenin tanık sıfatıyla dinlenilmesinin uygun olup olmadığında tereddüt varsa yemin, o kişinin tanıklığından sonraya bırakılabilir.
+    E) Yeminle dinlenen tanığın aynı kovuşturma evresinde tekrar dinlenmesi gerektiğinde yeniden yemin verilmeyip önceki yemini hatırlatılmakla yetinilebilir.
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 45e1522d-3bb3-4d32-bbc4-f211ec1a4dba
+    5271 sayılı CMK'ya göre aşağıdaki tanımlardan hangisi yanlıştır?
+    A) Kovuşturmanın başlamasından itibaren hükmün kesinleşmesine kadar geçen aşamada suç şüphesi altında bulunan kişiye sanık denir.
+    B) Soruşturma evresinde şüphelinin tutuklanma talebi ile sevk edildiği sulh ceza hâkimi tarafından dinlenmesine ifade alma denir.  ✔
+    C) Aralarında iştirak iradesi bulunmasa da üç veya daha fazla kişi tarafından işlenen suça toplu suç denir.
+    D) Fiilin pek az önce işlendiğini gösteren eşya veya delille yakalanan kimsenin işlediği suça suçüstü denir.
+    E) Malen sorumluyu ceza muhakemesinde temsil eden avukata vekil denir.
+
+## 5271b-p3-03
+ADAY: Cumhuriyet savcısının soruşturma sırasında yazılı olarak istediği bilgiye, bir il müdürlüğünde görevli memur yazıdaki uyarıya rağmen süresinde cevap vermemiştir. 5271 sayılı CMK'ya göre, hakkında kamu davası açılması izin alınmasına bağlı olan bu memur için nasıl işlem yapılır?
+ADAY DOĞRU: Doğrudan soruşturma yapılır.
+  — skor 0.27 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id f5ff406a-3fe8-44ff-b3eb-a1806d47263f
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre; suçların soruşturma ve kovuşturması sırasında Cumhuriyet savcısının, hâkimin veya mahkemenin yazılı olarak istediği bilgilere kaç gün içinde cevap verilmesi zorunludur?
+    A) Yedi
+    B) On  ✔
+    C) On beş
+    D) Yirmi
+    E) Otuz
+  — skor 0.25 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b4b5ef85-d0cb-48b8-91b2-606efe0da04d
+    Şüpheli (A) hakkında mağdur (B)'ye karşı 5237 sayılı Türk Ceza Yasası'nda üst sınırı 2 yıl olarak belirlenen tehdit suçunu işlediği iddiasıyla soruşturma başlatılmış ve soruşturma sonucunda kamu davasının açılmasının ertelenmesine karar verilmiştir. Erteleme süresi içinde (A), mağdur (C)'ye karşı kasten yaralama suçunu işlemiştir. 5271 sayılı Ceza Muhakemesi Yasası'na göre (A) hakkında nasıl bir i
+    A) Kamu davası açılması gerekir.  ✔
+    B) Yeniden soruşturma açılması gerekir.
+    C) Mahkûmiyet kararı verilmesi gerekir.
+    D) Ceza verilmesine yer olmadığı kararı verilmesi gerekir.
+    E) İşlem yapılması gerekmez.
+  — skor 0.22 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 03cf1e3d-e816-4e95-8626-58999f59a1f0
+    • Bakanlığa gönderilen kanun teklifleri hakkında görüş bildirmek • Yazılı olmayan hukuk kuralları ile örf ve adetleri ve eski hukuk kaynaklarını araştırmak, toplamak ve yayımlamak • Bakanlığın görev ve yetkisine giren konularla ilgili istatistiki bilgilerin belirlenmesi, toplanması, sınıflandırılması ve değerlendirilmesi ile ilgili hizmetleri yürütmek • Ceza muhakemesinde ön ödeme, uzlaştırma ve k
+    A) Eğitim Dairesi Başkanlığı
+    B) Mevzuat Genel Müdürlüğü
+    C) Ceza İşleri Genel Müdürlüğü
+    D) Bilgi İşlem Genel Müdürlüğü  ✔
+    E) Adli Sicil ve İstatistik Genel Müdürlüğü
+  — skor 0.21 | Polis Mevzuatı / 4483 Sayılı Memurların Yargılanması Hakkında Kanun | published | id 6e9af8ce-f05a-40a0-9dec-de0d0bf5ad2e
+    I. Soruşturma izni; şikâyet, ihbar veya iddia konusu olaylar ile bunlara bağlı olarak ileride soruşturma sırasında ortaya çıkabilecek konuları kapsar. II. Soruşturma sırasında izin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek bir fiilin ortaya çıkması, yeniden izin alınmasını gerektirmez. III. Suçun hukuki niteliği değiştiğinde yeniden izin alınması zorunlud
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+  — skor 0.21 | Polis Mevzuatı / 4483 Sayılı Memurların Yargılanması Hakkında Kanun | published | id e36db6ca-e3c0-4965-8898-6eedff53c2a8
+    I. Soruşturma izni, şikâyet, ihbar veya iddia konusu olaylar ile bunlara bağlı olarak ileride soruşturma sırasında ortaya çıkabilecek konuları kapsar. II. Soruşturma sırasında izin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek bir fiil ortaya çıktığında, yeniden izin alınması zorunludur. III. Suçun hukuki niteliğinin değişmesi, yeniden izin alınmasını gerekti
+    A) Doğru Doğru Doğru  ✔
+    B) Doğru Doğru Yanlış
+    C) Doğru Yanlış Yanlış
+    D) Yanlış Yanlış Yanlış

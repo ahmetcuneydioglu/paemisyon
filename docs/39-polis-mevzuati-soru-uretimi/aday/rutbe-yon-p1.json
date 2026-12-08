@@ -1,0 +1,53 @@
+[
+  {
+    "id": "rutbe-yon-p1-01",
+    "articleNo": "20",
+    "kok": "Bir başkomiserin üst rütbeye terfi için kurulda liyakat değerlendirmesi yapılacaktır. Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik'e göre aşağıdakilerden hangisi, kurulun bu değerlendirmede dikkate alacağı ceza ve soruşturma bilgileri arasında yer almaz?",
+    "siklar": {
+      "A": "Başkomiser rütbesinde aldığı ve sonradan affa uğrayan disiplin cezası",
+      "B": "Başkomiser rütbesinde aldığı ve ertelemeye dair hüküm verilen hapis cezası",
+      "C": "Başkomiser rütbesinde taksirli bir suçtan aldığı hapis cezası",
+      "D": "Komiser rütbesindeyken işlendiği ileri sürülen fiil nedeniyle süren soruşturma",
+      "E": "Komiser rütbesindeyken aldığı ve affa uğramamış kınama cezası"
+    },
+    "dogru": "E",
+    "aciklama": "Liyakat değerlendirmesinde dikkate alınacak bilgileri 20 nci maddenin birinci fıkrası sayar. Merkez ve Yüksek Değerlendirme Kurulları ceza bilgilerini RÜTBEYLE sınırlı olarak değerlendirir: (c) bendine göre BULUNDUĞU RÜTBEDE adli mercilerce verilen cezalar AFFA UĞRAMIŞ VEYA ERTELEMEYE DAİR HÜKÜM VERİLMİŞ OLSA BİLE, (ç) bendine göre BULUNDUĞU RÜTBEDE verilen disiplin cezaları AFFA UĞRAMIŞ OLSA BİLE dikkate alınır. Başkomiserin bir önceki rütbesi olan komiserlikte aldığı kınama cezası, affa uğramamış olsa da bulunduğu rütbede verilmediği için bu bendin kapsamına girmez. Buna karşılık (d) bendi rütbe sınırı koymaz: personel hakkında DEVAM ETMEKTE OLAN soruşturma ve kovuşturma bilgileri, fiil hangi rütbede işlenmiş olursa olsun değerlendirilir (D). İki tuzak vardır. Birincisi affın ve ertelemenin cezayı değerlendirme dışına çıkaracağını sanmaktır (A, B). İkincisi, 3201 sayılı Kanunun 55 inci maddesinde cezanın terfii ne kadar geri bıraktıracağına ilişkin taksirli suç istisnasını bu bende taşımaktır (C); Yönetmelik liyakat değerlendirmesinde adli cezalar için taksirli suç ayrımı yapmaz.",
+    "dayanak": "Rütbe Terfi Yön. md 20/1-c, ç, d (karş. 3201 sayılı Kanun md 55)",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "rutbe-yon-p1-02",
+    "articleNo": "20",
+    "kok": "Emniyet Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği'ne göre kurul, liyakatli olduğunu değerlendirdiği, ancak amirlerince düzenlenecek son değerlendirmesi kurul tarihi itibarıyla henüz doldurulmamış olan personel hakkında hangi kararı verir?",
+    "siklar": {
+      "A": "\"Terfi Eder.\" kararı verir.",
+      "B": "\"Performans Puanına Göre Terfi Eder.\" kararı verir.",
+      "C": "Kararı erteler ve personeli değerlendirme tamamlandıktan sonraki ilk kurulda yeniden görüşür.",
+      "D": "\"Terfi Etmez.\" kararı verir; personel izleyen yıl yeniden gündeme alınır.",
+      "E": "\"Kadrosuzluktan Terfi Etmez.\" kararı verir."
+    },
+    "dogru": "B",
+    "aciklama": "Yönetmeliğin 20 nci maddesinin üçüncü fıkrası kurulların verebileceği beş kararı sayar: 'Terfi Eder.', 'Soruşturma Sonucuna Göre Terfi Eder.', 'Performans Puanına Göre Terfi Eder.', 'Terfi Etmez.' ve 'Kadrosuzluktan Terfi Etmez.' Beşinci fıkra bunlardan birini belirli bir duruma bağlar: SON PERFORMANS PUANI KURUL TARİHİ İTİBARIYLA DOLDURULMAMIŞ olmakla birlikte LİYAKATLİ olduğu değerlendirilen personel hakkında 'Performans Puanına Göre Terfi Eder.' kararı VERİLİR. Kurul ne liyakatli personeli eksik bir bilgi yüzünden terfiden mahrum bırakır (D) ne de eksik bilgiyi yok sayarak koşulsuz terfi kararı verir (A); terfi, eksik puanın sonucuna bağlanır. Hüküm 'verilir' dediği için kurul kararı erteleyip personeli sonraki bir kurula bırakmaz (C). 'Kadrosuzluktan Terfi Etmez.' kararı (E) hizmet ihtiyacına göre belirlenen personel sayısına ilişkindir ve puan eksikliğiyle ilgisi yoktur. Koşullu karar mantığı, devam eden soruşturması bulunan personel için öngörülen koşullu kararla aynı yapıdadır; orada koşul puan değil, soruşturma ve kovuşturmanın sonucudur.",
+    "dayanak": "Rütbe Terfi Yön. md 20/5 (karş. md 20/3, 20/4)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "rutbe-yon-p1-03",
+    "articleNo": "22",
+    "kok": "Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik'e göre, meslekten çıkarmayı gerektiren bir suçtan dolayı hakkında idari soruşturma açılan bir polis amirinin rütbe terfi işlemleri, kurulca terfiine karar verilmiş olsa dahi kimin onayıyla durdurulabilir?",
+    "siklar": {
+      "A": "İçişleri Bakanının",
+      "B": "Emniyet Genel Müdürünün",
+      "C": "Personel işlerinden sorumlu Genel Müdür Yardımcısının",
+      "D": "Personel Dairesi Başkanının",
+      "E": "Teftiş Kurulu Başkanının"
+    },
+    "dogru": "A",
+    "aciklama": "Terfi işlemlerinin durdurulması 22 nci maddede düzenlenir: Devlet memurluğunu sona erdirecek veya meslekten çıkarmayı gerektirecek suçlardan dolayı haklarında adli veya idari soruşturma açılanların rütbe terfi işlemleri, KURULLARCA HAKLARINDA RÜTBE TERFİLERİNE KARAR VERİLMİŞ OLSA DAHİ, BAKAN ONAYI ile durdurulabilir. Durdurma kurul kararından sonra da mümkündür ve takdire bağlıdır: metin 'durdurulur' değil 'durdurulabilir' der. Merci tuzağı şuradan doğar: Merkez Değerlendirme Kurulunun kararları Genel Müdür onayıyla yürürlüğe girdiği için aday, terfi işlemini durduracak makamı da Emniyet Genel Müdürü sanır (B). Oysa durdurma, kararı hangi kurulun verdiğine bakılmaksızın Bakan onayına bağlanmıştır. Genel Müdür Yardımcısı (C), Personel Dairesi Başkanı (D) ve Teftiş Kurulu Başkanı (E) bu maddede merci olarak geçmez.",
+    "dayanak": "Rütbe Terfi Yön. md 22/1 (karş. md 21/3)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  }
+]

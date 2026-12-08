@@ -1,0 +1,20 @@
+[
+  {
+    "id": "eskhus-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%70), salt şıkla doğru (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 8/1-a ve c 'yasalarda belirtilen ve demokratik bir toplumda ulusal güvenlik ve kamu düzeni menfaati ya da başkalarının hak ve özgürlüklerinin korunması bakımından gerekli' sınırlama; A, B, C, D metinde, E (kamu sağlığı/genel ahlak) yok — özgün 8(1)(a),(c) ile aynı. md 16–22 ve 13/3–4'e dokunmuyor. Açıklamadaki MSHUS md 22/2 iddiası mshus.txt ile doğrulandı ('kamu sağlığının, genel ahlakın korunması'). Ayna lehte: MSHUS 22/2, AİHS 11/2 ve Anayasa md 51 bilgisi E'yi 'sayılmış' gösterir; ayırt edici olan ESKHUS'a özgü dar liste. Banka: ih-ders'te 'ahlak/sağlık/sendika' sınırlama sebebi sorusu yok; benzerlik dosyasındaki Anayasa soruları farklı ölçüm. Çapraz: iheb-p1-02 (İHEB 29/2) 'ahlak' öğesini sınırlama amacı olarak taşır — bu da E'yi doğru gibi gösterir (lehte); mshus-p1-05 (22/2 polis) cevabını basmıyor. Partinin tek olumsuz kökü. Not: açıklamadaki 'MSHUS'un dernek kurma (sendika dahil) hakkına ilişkin hükmü' anışı mshus-p1-05'in cevap öbeğine ('dernek kurma') değiyor ama polis kaydını yazmadığı için sızıntı sayılmadı; orkestratör iki soruyu birlikte alırsa bu ibareyi 'Medeni ve Siyasi Haklar Sözleşmesi'nin örgütlenmeye ilişkin hükmü' diye nötrleştirebilir."
+  },
+  {
+    "id": "eskhus-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%75), salt şıkla yanlış (%40); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 3}. RED/ROTUS: gözcü RED. Gözcü: Mevzuat temiz (md 4: 'yalnızca demokratik bir toplumda genel refahın arttırılması amacı ile'). Ancak ayna cevabı veriyor: İHEB md 29/2 ('demokratik bir cemiyette ... genel refahın muhik icaplarını karşılamak için') aynı ibareyi taşır ve grup D'nin iheb-p1-02 sorusu E şıkkında 'Genel refahın haklı gereklerini karşılamak'ı doğru öğe olarak basıyor (partiler arası şık → cevap sızıntısı). Ayrıca 'demokratik bir toplumda' sınırlama klişesi (Anayasa md 13'ün eski metni, İHEB 29/2) yalnız doğru şıkta geçiyor; A kökün 'genel sınırlama' ifadesiyle (askıya alma değil) sağduyuyla düşüyor. B'deki üçlü aynı partideki eskhus-p1-01'in C+D şıklarıyla aynı öbek (parti içi ortak öbek). Ayırt edicilik 2; sınır kararı RED."
+  },
+  {
+    "id": "eskhus-p1-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%40); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 3}. RED/ROTUS: gözcü RED; salt şıkla doğru (%40; kök yankısı ('ekonomik haklar' ↔ 'ulusal ekonomileri'); A karşılıklılık varsayılanı da canlı; C/E uydurma görünümlü). Gözcü: Mevzuat temiz (md 2/3 'Gelişmekte olan ülkeler, insan haklarını ve kendi ulusal ekonomilerini dikkate alarak ... ekonomik hakları hangi ölçüde yabancılara da vereceklerini belirleyebilirler'). Kalite/dil: kök yankısı — kökteki 'ekonomik hakları' doğru şıkta 'ulusal ekonomilerini' ile karşılanıyor; D, takımda 'insan haklarını dikkate alma' dengesini taşıyan tek şık ve tanınmış bir BM kategorisini ('gelişmekte olan ülkeler') anan tek şık. B (olağanüstü hâl) kökteki 'imkân' çerçevesiyle ve ESKHUS'ta askıya alma olmadığı bilgisiyle, A bankadaki AİHS [27] 'karşılıklılık' yanlış önermesinin aynasıyla düşüyor; E (yabancı nüfus yoğunluğu, bulunma süresi) doldurma. Canlı şık C–D; salt şıkla D'ye gidiş güçlü. Kolluk bağı yok (21-ek tuzak 5). Sınır kararı RED."
+  }
+]

@@ -1,0 +1,156 @@
+# bm-andlasmasi-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## bm-andlasmasi-p1-01
+ADAY: Birleşmiş Milletler Andlaşması'na göre, hakkında önleyici veya zorlayıcı bir işleme girişilmiş olan bir üye devletin üyelikten doğan hak ve ayrıcalıkları kullanmasının askıya alınması ile bu hak ve ayrıcalıkların yeniden kullanılmasına izin verilmesi sırasıyla nasıl olur?
+ADAY DOĞRU: Güvenlik Konseyinin tavsiyesi üzerine Genel Kurul kararıyla – Güvenlik Konseyi kararıyla
+  — skor 0.32 | İnsan Hakları / İnsan Hakları | published | id 98c1db33-7faf-448e-aba5-5e1fc7cf52df
+    Birleşmiş Milletler organlarından olan genel sekreter ataması nasıl olur?
+    A) Genel Kurul tarafından doğrudan
+    B) Güvenlik Konseyi tarafından doğrudan
+    C) Genel Kurul tavsiyesi üzerine Güvenlik Konseyi tarafından
+    D) Güvenlik Konseyi tavsiyesi üzerine Genel Kurul tarafından  ✔
+    E) Ekonomik Sosyal Konsey tavsiyesi üzerine Güvenlik Konseyi tarafından
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id 2390c1c0-cdcf-4c70-9f68-f5fbd13b4c8d
+    Birleşmiş Milletlere üye olmak için yapılan başvurular üzerine tavsiye kararı aşağıdakilerden hangisi tarafından verilir?
+    A) Genel Kurulu
+    B) Genel Sekreter
+    C) Güvenlik Konseyi  ✔
+    D) Bakanlar Komitesi
+    E) Vesayet Meclisi
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id 195f6a8c-cee0-402f-a1a4-d55c95a6fa8d
+    Birleşmiş Milletlere üye olmak için yapılan başvurularda tavsiye kararı üzerine aşağıdakilerden hangisi tarafından üyeliğe kabul edilir?
+    A) Genel Kurulu  ✔
+    B) Genel Sekreter
+    C) Güvenlik Konseyi
+    D) Parlamenter Meclis
+    E) Vesayet Meclisi
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id dfa752c7-06c1-48bc-8672-f2b8616d7ced
+    I. Yoklama veya açık oylamada özürsüz ve izinsiz bulunmayan milletvekili o birleşimde yok sayılır. II. TBMM Başkanı bir milletvekiline on günü aşmamak üzere izin verebilir. III. Bir yasama yılında aralıksız üç ay veya daha fazla izin alan milletvekiline ödenek ve yolluk verilmesi Genel Kurul kararına bağlıdır. TBMM İçtüzüğü'ne göre yukarıdaki ifadelerden hangisi yanlıştır?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III  ✔
+    D) I ve II
+    E) I, II ve III
+  — skor 0.17 | İnsan Hakları / İnsan Hakları | published | id 72c03ea9-5971-4825-bc0c-41634d0b340d
+    Birleşmiş Milletler organından olan Genel Kurul için aşağıdakilerden hangisi yanlıştır?
+    A) Bütün üye devletlerin temsilcilerinden oluşur.
+    B) Her üyenin genel kurulda en çok 5 üyesi bulunur.
+    C) Genel kurul önemli sorunlar üzerine alacağı kararlar üye tam sayısının 2/3 oy çokluğuyla karar alır.  ✔
+    D) Genel Kurul yılda bir kez olağan toplanır.
+    E) Olağanüstü toplantılarını Genel Sekreterin çağrısı üzerine yapar.
+
+## bm-andlasmasi-p1-02
+ADAY: Birleşmiş Milletler Andlaşması'na göre, Uluslararası Adalet Divanından istişari görüş istenmesine ilişkin aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Genel Kurul, herhangi bir hukuki mesele hakkında Uluslararası Adalet Divanından istişari görüş isteyebilir.
+  — skor 0.31 | İnsan Hakları / İnsan Hakları | published | id 0266a156-5ba8-42a4-a025-f9d1d7cce232
+    Uluslararası Adalet Divanı yargıçları aşağıdakilerden hangisi tarafından seçilir?
+    A) Parlamenter Meclis
+    B) Birleşmiş Milletler Genel Kurulu ve Güvenlik Konseyi  ✔
+    C) Yalnızca Güvenlik Konseyi
+    D) Taraf Devletler
+    E) Ekonomik ve Sosyal Konsey
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id 1b91a596-f616-4891-a0b2-6f89551abbd6
+    Birleşmiş Milletler Antlaşması’na göre Birleşmiş Milletlerin başlıca yargı organı aşağıdakilerden hangisidir?
+    A) Yugoslavya Ceza Mahkemesi
+    B) Avrupa Birliği Adalet Divanı
+    C) Avrupa İnsan Hakları Mahkemesi
+    D) Uluslararası Ceza Mahkemesi
+    E) Uluslararası Adalet Divanı  ✔
+  — skor 0.27 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 59fa5ee3-2cee-4002-a560-529105802b0f
+    Birleşmiş Milletler örgütünün yargı organı aşağıdakilerden hangisidir?
+    A) Avrupa Birliği
+    B) Avrupa Konseyi
+    C) Uluslararası Adalet Divanı  ✔
+    D) Uluslararası Af Örgütü
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id e977df24-fa3e-48d6-b4af-07804826deb1
+    Birleşmiş Milletlerin adli organı aşağıdakilerden hangisidir?
+    A) Uluslararası Ceza Mahkemesi
+    B) Uluslararası Adalet Divanı  ✔
+    C) Genel Kurul
+    D) İnsan Hakları Mahkemesi
+    E) Avrupa Toplulukları Adalet Divanı
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id 5d8693ba-c5f2-4f6b-a9f9-6626ab556e44
+    Birleşmiş Milletlerin başlıca adli organı aşağıdakilerden hangisidir?
+    A) Uluslararası Ceza Mahkemesi
+    B) Uluslararası Adalet Divanı  ✔
+    C) İnsan Hakları Mahkemesi
+    D) Güvenlik Konseyi
+    E) Genel Kurul
+
+## bm-andlasmasi-p1-03
+ADAY: Birleşmiş Milletler üyesi olmayan bir devlet, taraf olduğu bir uyuşmazlık üzerine Güvenlik Konseyinin dikkatini çekmek istemektedir. Birleşmiş Milletler Andlaşması'na göre bu devletin bunu yapabilmesi için aranan şart aşağıdakilerden hangisidir?
+ADAY DOĞRU: Uyuşmazlık için Andlaşma'daki barışçı çözüm yükümlülüklerini önceden kabul etmesi
+  — skor 0.17 | Genel Kültür ve Güncel Olaylar / Güncel ve Kültürel Olaylar | published | id cc6d7c49-f64d-40ee-87fa-aec99484d677
+    3 Haziran 2026'daki oylamada Birleşmiş Milletler Güvenlik Konseyi'nin 2027-2028 dönemi geçici üyeliğine seçilen Orta Asya ülkesi hangisidir?
+    A) Özbekistan
+    B) Tacikistan
+    C) Türkmenistan
+    D) Kazakistan
+    E) Kırgızistan  ✔
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 36e19bba-8a30-46da-bceb-e0e4288988d9
+    Birleşmiş Milletlerde barış ve güvenliğin korunmasında asli sorumlu olan veto yetkisine sahip Güvenlik Konseyinin 5 daimî üyesi arasında aşağıdakilerden hangisi yoktur?
+    A) ABD
+    B) Çin
+    C) Rusya
+    D) Almanya  ✔
+    E) İngiltere
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 2123557a-8fc0-40e7-81c0-311a2d5bf079
+    Birleşmiş Milletler Güvenlik Konseyi geçici ve daimi üye sayısı yapısıyla alakalı aşağıdakilerden hangisi doğrudur?
+    A) On geçici beş daimi üyesi bulunur.  ✔
+    B) Beş geçici on daimi üyesi vardır.
+    C) Beş daimi beş geçici üyesi vardır.
+    D) Yedi geçici 3 daimi üyesi vardır.
+    E) On daimi on geçici üyeden oluşur.
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 793a3b38-614c-4e10-8c56-765b7e166b99
+    Birleşmiş Milletler Güvenlik Konseyi kaç daimi üyesi vardır?
+    A) 5  ✔
+    B) 10
+    C) 15
+    D) 7
+    E) 3
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id c92847ec-f8fc-45da-94e0-30bd9f4d8cfd
+    Birleşmiş Milletler Güvenlik Konseyi ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Çin, ABD, Fransa, İngiltere ve Rusya Federasyonu daimî üyelerdir.
+    B) Daimî olmayan üyeler üç yıllık bir süre için seçimle belirlenir.  ✔
+    C) Daimî üyelerin, alınan kararları veto etme yetkisi vardır.
+    D) Barış ve güvenliğin korunmasından siyasal alanda sorumlu olan bir yürütme organıdır.
+
+## bm-andlasmasi-p1-04
+ADAY: Bir üye devletin Birleşmiş Milletler Andlaşması'nın yürürlüğe girmesinden sonra yaptığı uluslararası bir antlaşma Sekretaryada tescil edilmemiştir. Birleşmiş Milletler Andlaşması'na göre bu durumun sonucu aşağıdakilerden hangisidir?
+ADAY DOĞRU: Taraflardan hiçbiri antlaşmayı Birleşmiş Milletlerin bir organı önünde ileri süremez.
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 1b91a596-f616-4891-a0b2-6f89551abbd6
+    Birleşmiş Milletler Antlaşması’na göre Birleşmiş Milletlerin başlıca yargı organı aşağıdakilerden hangisidir?
+    A) Yugoslavya Ceza Mahkemesi
+    B) Avrupa Birliği Adalet Divanı
+    C) Avrupa İnsan Hakları Mahkemesi
+    D) Uluslararası Ceza Mahkemesi
+    E) Uluslararası Adalet Divanı  ✔
+  — skor 0.18 | Anayasa Hukuku / T.C. Anayasası | published | id 803c5d99-b3cc-4a2f-8489-44c9da12b7df
+    Laik devlet anlayışında devlet, vatandaşlarına belli bir dinin kurallarını uygulamaya zorlayamaz veya kamu hukuku alanında vatandaşlarına dini koşullar ileri süremez. Yukarıda verilen ifade laiklik ilkesinin hangi ögesinin bir sonucudur?
+    A) Resmi dinin olmamasının  ✔
+    B) Dini inanç ve kanaat hürriyetinin
+    C) İbadet hürriyetinin
+    D) Yönetim alanında din kurallarına yer verilmemesinin
+    E) İnsan haklarına saygılılık ilkesinin
+  — skor 0.18 | Anayasa Hukuku / T.C. Anayasası | published | id cf6f51ee-259b-4678-bb65-a2c10516cb9b
+    I. Milletvekilliğinin, istifanın kabulü üzerine düşürülmesi kararına karşı Anayasa Mahkemesine itiraz edilebilir. II. Meclis çalışmalarına özürsüz veya izinsiz olarak 1 ay içerisinde toplam 5 birleşim günü katılmayan milletvekilinin milletvekilliğinin düşmesine, durumun Meclis Başkanlık Divanınca tespit edilmesi üzerine Genel Kurulca üye tam sayısının salt çoğunluğunun gizli oyuyla karar verilebil
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.17 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id c3ec5dcb-bd3d-4311-9890-d873c21b6833
+    I. Dünya Savaşı'ndan sonra imzalanan Versay Antlaşması'yla Almanya uluslararası iş birliğinden dışlanmış, Avrupa'daki güçler dengesi bozulmuştu. Büyük güvenlik problemlerinin ortaya çıktığı Avrupa'da Almanya'nın yeniden uluslararası iş birliğine dâhil edilmesi gerekiyordu. Bu durum aşağıdaki gelişmelerden hangisiyle sağlanmıştır?
+    A) Almanya'nın Avusturya'yı ilhak etmesi
+    B) Yatıştırma politikasının uygulanmaya başlanması
+    C) Nasyonal Sosyalist Partisi'nin Almanya'da iktidara gelmesi
+    D) Locarno Antlaşması'nın imzalanması  ✔
+    E) SSCB-Almanya saldırmazlık antlaşmasının imzalanması
+  — skor 0.17 | Anayasa Hukuku / T.C. Anayasası | published | id 21774c1e-7d91-437e-8ff4-82ef53f242f6
+    1982 Anayasası'na göre yayımlanma ile yürürlüğe konulan uluslararası andlaşmaların, yayımlarından başlayarak hangi süre içinde Türkiye Büyük Millet Meclisinin bilgisine sunulması gerekir?
+    A) 1 ay
+    B) 2 ay  ✔
+    C) 3 ay
+    D) 1 yıl
+    E) 2 yıl

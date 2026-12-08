@@ -1,0 +1,36 @@
+[
+  {
+    "id": "anayasa-p1-01",
+    "articleNo": "23",
+    "kok": "I. Yerleşme hürriyeti\nII. Seyahat hürriyeti\nIII. Vatandaşın yurt dışına çıkma hürriyeti\nT.C. Anayasası'na göre “suç işlenmesini önlemek” amacı, yukarıdaki hürriyetlerden hangilerinin sınırlanma sebepleri arasında sayılmıştır?",
+    "siklar": {
+      "A": "Yalnız II",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru": "B",
+    "aciklama": "Yerleşme ve seyahat hürriyetini düzenleyen maddede üç ayrı sınırlama rejimi yan yana durur. Yerleşme hürriyetinin sebepleri arasında suç işlenmesini önlemek ilk sırada sayılır. Seyahat hürriyeti, suç soruşturma ve kovuşturması sebebiyle VE suç işlenmesini önlemek amacıyla sınırlanabilir. Vatandaşın yurt dışına çıkma hürriyetinde ise sebep daralır: sınırlama ANCAK suç soruşturması veya kovuşturması sebebiyle mümkündür ve ayrıca bir usul şartına bağlanmıştır; önleme amacı bu fıkrada yer almaz. Sonuç olarak hakkında soruşturma ya da kovuşturma bulunmayan vatandaşın yurt dışına çıkışı, salt suç işlemesini önleme gerekçesiyle sınırlanamaz. Yaygın hata, seyahat hürriyetinin sebebini yurt dışına çıkmaya taşımak ya da önleme amacını üç hürriyetin ortak sebebi saymaktır; bu amacın yerleşme hürriyetinin listesinde bulunduğu da çoğu kez gözden kaçar.",
+    "dayanak": "T.C. Anayasası md 23/2, 23/3, 23/5",
+    "zorluk": "medium",
+    "tur": "onerme"
+  },
+  {
+    "id": "anayasa-p1-02",
+    "articleNo": "39",
+    "kok": "Bir kamu görevlisine, göreviyle ilgisi bulunmayan ve özel yaşamına ilişkin bir davranış isnat edilmiş; açılan hakaret davasında sanık isnadın doğruluğunu ispat etmek istemiş, şikâyetçi ise ispata razı olmamıştır. T.C. Anayasası'na göre sanığın ispat istemi hakkında aşağıdakilerden hangisi geçerlidir?",
+    "siklar": {
+      "A": "Şikâyetçi kamu görevlisi olduğundan sanık, isnadın doğruluğunu ispat hakkına sahiptir.",
+      "B": "Şikâyetçi ispata razı olmadığından sanığın ispat istemi kabul edilemez.",
+      "C": "İstem, fiilin doğru olup olmadığının anlaşılmasında kamu yararı bulunuyorsa kabul edilir.",
+      "D": "İsnat görevin yerine getirilmesiyle ilgili olmadığından ispat istemi kabul edilemez.",
+      "E": "İstemin kabulü, kanunun gösterdiği idari merciin iznine bağlıdır."
+    },
+    "dogru": "C",
+    "aciklama": "İspat hakkı maddesi iki ayrı rejim kurar ve ayrımı şikâyetçinin SIFATI değil, isnadın KONUSU belirler. Kamu görev ve hizmetinde bulunanlara karşı, bu görev ve hizmetin yerine getirilmesiyle ilgili olarak yapılan isnatlardan dolayı açılan hakaret davalarında sanık, isnadın doğruluğunu ispat hakkına sahiptir; bu hâlde ayrıca bir koşul aranmaz. Olayda isnat görevle ilgili olmadığından bu rejim uygulanmaz; şikâyetçinin kamu görevlisi olması tek başına sonucu değiştirmez. “Bunun dışındaki hâllerde” ispat isteminin kabulü iki seçimli koşuldan birine bağlıdır: isnat olunan fiilin doğru olup olmadığının anlaşılmasında kamu yararı bulunması VEYA şikâyetçinin ispata razı olması. Şikâyetçi razı olmadığı için istem kendiliğinden kapanmaz; geriye kamu yararı koşulu kalır. İsnadın görevle ilgili olmaması da ispatı bütünüyle engellemez, yalnızca istemin kabulünü koşula bağlar. İdari merciin izni ise bu maddede yer almaz; kamu görevlilerinin ceza kovuşturmasına ilişkin ayrı bir kuraldır.",
+    "dayanak": "T.C. Anayasası md 39",
+    "zorluk": "hard",
+    "tur": "vaka"
+  }
+]

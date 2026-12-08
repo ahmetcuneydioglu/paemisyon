@@ -1,0 +1,53 @@
+[
+  {
+    "id": "4207-p1-01",
+    "articleNo": "5",
+    "kok": "4207 sayılı Kanun'a göre, tütün ürünlerini on sekiz yaşını doldurmamış bir kişiye satan kişi hakkında uygulanacak yaptırım aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Mahallî mülkî amir tarafından, satış yapılan her bir kişi için idarî para cezası verilir.",
+      "B": "Kabahatler Kanunu'nun tütün mamullerinin tüketilmesine ilişkin hükmüne göre idarî para cezası verilir.",
+      "C": "Mahallî mülkî amirce idarî para cezası verilir; fiil bir yıl içinde tekrarlanırsa Türk Ceza Kanunu'na göre cezalandırılır.",
+      "D": "İdarî para cezası öngörülmeksizin Türk Ceza Kanunu'ndaki suç hükmüne göre cezalandırılır.",
+      "E": "Türk Ceza Kanunu'na göre cezalandırılır; ayrıca satılan ürünlerin mülkiyeti kamuya geçirilir."
+    },
+    "dogru": "D",
+    "aciklama": "Küçüğe satış yasağı 3 üncü maddenin sekizinci fıkrasında, yaptırımı 5 inci maddenin altıncı fıkrasındadır. 3/8, tütün ürünlerinin ve tütün ürünü ihtiva eden ve etmeyen nargilenin on sekiz yaşını doldurmamış kişilere satılmasını ve tüketimlerine sunulmasını yasaklar; 5/6 bu yasaklara aykırı hareket edenlerin DOĞRUDAN 5237 sayılı Türk Ceza Kanunu'nun 194 üncü maddesi hükmüne göre cezalandırılacağını söyler. Bu fiil için 4207 sayılı Kanun'da idarî para cezası öngörülmemiştir; ceza kanunu yaptırımı bir şarta ya da tekrara da bağlanmamıştır. Doğru cevap D'dir. A, aynı maddenin yedinci fıkrasının kalıbıdır: on sekiz yaşını doldurmamış kişileri tütün ürünü işinde ÇALIŞTIRMA yasağının (3/9) yaptırımı, mahallî mülkî amirce her bir kişiyle ilgili olarak verilen idarî para cezasıdır; satış ile istihdam karıştırılmamalıdır. B, 5/1'in ilk cümlesidir: Kabahatler Kanunu'nun 39 uncu maddesine yapılan atıf, yasak alanlarda tütün ürünü TÜKETENLER içindir, satıcı için değil. C, önce idarî para cezası verilip tekrarın suça dönüştüğü bir düzen kurar; Kanunda böyle bir aşama yoktur. E'deki mülkiyetin kamuya geçirilmesi 7 nci maddede yalnız marka taşıyan eşya, promosyon dağıtımı, tütün ürünlerine benzeyen ürünler ve paket yükümlülüklerine aykırı tütün ürünleri için öngörülmüştür; küçüğe satış bu sayımda yer almaz.",
+    "dayanak": "4207 sayılı Kanun md 3/8, md 5/6 (karş. md 5/1, 5/7, md 7)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "4207-p1-02",
+    "articleNo": "2",
+    "kok": "4207 sayılı Kanun'a göre, aşağıdakilerin hangisinde tütün ürünleri tüketilmesine mahsus alan oluşturulabilir?",
+    "siklar": {
+      "A": "Okul öncesi eğitim kurumlarının açık alanları",
+      "B": "Kapalı spor salonlarının tribünleri",
+      "C": "Ruh ve sinir hastalıkları hastaneleri",
+      "D": "Şehir içinde yolcu taşıyan deniz yolu araçlarının güverteleri",
+      "E": "Kahvehane ve kafeterya gibi eğlence hizmeti verilen işletmeler"
+    },
+    "dogru": "C",
+    "aciklama": "2 nci maddenin birinci fıkrası tüketme yasağının yerlerini sayar; ikinci fıkra 'Ancak' diye başlayarak tütün ürünleri tüketilmesine mahsus alan oluşturulabilecek yerleri SINIRLI olarak gösterir: (a) yaşlı bakım evleri, ruh ve sinir hastalıkları hastaneleri, cezaevleri; (b) şehirlerarası veya uluslararası güzergâhlarda yolcu taşıyan deniz yolu araçlarının güverteleri. Bu alanlara on sekiz yaşını doldurmamış kişiler giremez. Doğru cevap C'dir. D, sorunun asıl tuzağıdır: güverte istisnası GÜZERGÂHA bağlıdır. Şehir içinde yolcu taşıyan deniz yolu araçları (c) bendindeki toplu taşıma araçlarıdır; güvertenin açık hava olması onları istisnaya sokmaz. A, (ç) bendindedir: okul öncesi eğitim kurumlarında yasak kapalı alanla sınırlı değildir, AÇIK alanları da kapsar. B, açık hava ile kapalı alan ayrımını karıştırır: dördüncü fıkra yalnız açık havada yapılan spor, kültür, sanat ve eğlence faaliyetlerinin yerlerinde ve bunların seyir yerlerinde mahsus alan oluşturulmasına izin verir; kapalı spor salonu bu fıkraya girmez. E, (d) bendindeki işletmelerdir ve bunlar için istisna öngörülmemiştir.",
+    "dayanak": "4207 sayılı Kanun md 2/2 (karş. md 2/1, 2/3, 2/4)",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "4207-p1-03",
+    "articleNo": "5",
+    "kok": "Bir kişi, özel hukuk kişisine ait ve herkesin girebildiği bir alışveriş merkezinin açık otoparkında içtiği sigaranın izmaritini yere atmıştır. 4207 sayılı Kanun'a göre bu kişiye idarî para cezası vermeye yetkili olan aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Şikâyet üzerine en yakın kolluk birimi yetkilileri",
+      "B": "Mahallî mülkî amir",
+      "C": "İlgili idarî birim amirinin yetkili kıldığı kamu görevlileri",
+      "D": "İlk başvurulan kolluk birim yetkilileri",
+      "E": "Belediye zabıta görevlileri"
+    },
+    "dogru": "E",
+    "aciklama": "3 üncü maddenin on ikinci fıkrası izmarit, paket, ağızlık, kâğıt ve benzeri atıkların çevreye atılmasını yasaklar; 5 inci maddenin birinci fıkrasının ikinci cümlesi bu yasağa aykırılıkta merciyi YERE GÖRE ikiye ayırır: kamu hizmet binalarının kapalı ve açık alanlarında ilgili idarî birim amirinin yetkili kıldığı kamu görevlileri; özel hukuk kişilerine ait ve herkesin girebileceği binaların kapalı ve açık alanları ile sokak veya kamuya ait sair alanlarda belediye zabıta görevlileri. Alışveriş merkezinin otoparkı ikinci gruptadır. Doğru cevap E'dir. A ve D, Kabahatler Kanunu'nun 39 uncu maddesindeki tütün mamulü TÜKETME kabahatinin mercileridir: özel binaların kapalı alanında şikâyet üzerine en yakın kolluk birimi, özel hukuk kişilerince işletilen toplu taşıma araçlarında ilk başvurulan kolluk birimi. Atık atma ayrı bir fiildir ve kolluk bu cümlede yetkili kılınmamıştır. C, aynı cümlenin öbür koludur; yalnız kamu hizmet binalarında uygulanır. B, 4207 sayılı Kanun'da işletme sorumlularının, satış yerine ilişkin yasakların ve küçük çalıştırmanın cezalarında geçen mercidir; atık atan kişi için öngörülmemiştir. Aynı fıkranın son cümlesinde bir takdir kaydı vardır: meydana gelen çevre kirliliği ilgili kişi tarafından derhal giderilirse idarî para cezasına karar verilmeyebilir.",
+    "dayanak": "4207 sayılı Kanun md 5/1 ikinci cümle, md 3/12 (karş. 5326 sayılı Kanun md 39)",
+    "zorluk": "hard",
+    "tur": "vaka"
+  }
+]

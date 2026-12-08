@@ -1,0 +1,158 @@
+# 5271a-p3 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271a-p3-01
+ADAY: 5271 sayılı CMK'ya göre, Cumhuriyet savcısının yürüttüğü soruşturmayla ilgili yazılı emrini yerine getirmekte ihmali görülen polis memuru hakkında soruşturma nasıl yapılır?
+ADAY DOĞRU: Cumhuriyet savcısınca doğrudan doğruya
+  — skor 0.32 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a493c421-3934-40dd-b57b-e7ff630f9fae
+    5271 sayılı Ceza Muhakemesi Yasası'na göre ifadesi alınmak amacıyla düzenlenen yakalama emri üzerine, mesai saatleri dışında yakalanıp taahhüt beyanı vererek serbest kalan ve daha sonra bu taahhüdünü yerine getirmeyen kişiye hangi yaptırım uygulanır?
+    A) Yakalama emrinin düzenlendiği yer Cumhuriyet savcısı tarafından disiplin para cezası verilir.
+    B) Yakalama emrinin düzenlendiği yer Cumhuriyet savcısı tarafından idari para cezası verilir.  ✔
+    C) Yerleşim yerinin bulunduğu yer Cumhuriyet savcısı tarafından idari para cezası verilir.
+    D) Yakalama emrinin düzenlendiği yer sulh ceza yargıçlığınca idari para cezası verilir.
+    E) Yakalama emrinin düzenlendiği yer sulh ceza yargıçlığınca disiplin para cezası verilir.
+  — skor 0.26 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 0e09d0c6-553c-4ada-b13f-0bdb45ddc966
+    I. Yeni ve yeterli delil elde edilmesi II. Kuvvetli suç şüphesinin bulunması III. Cumhuriyet savcısının yazılı emrinin alınması Yukarıdakilerden hangisi ya da hangileri serbest bırakılan kişinin aynı soruşturma kapsamında yeniden yakalanabilmesinin koşulları arasında yer alır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.26 | Polis Mevzuatı / 298 Sayılı Seçimlerin Temel Hükümleri Kanunu | published | id 2d40bdeb-4ac3-49c1-b48b-a64dbf381d0f
+    298 sayılı Kanun'a göre, bu Kanun'da yazılı bir suçu görevi sebebiyle işlediği ileri sürülen polis memuru hakkında soruşturma nasıl yapılır?
+    A) Soruşturma izni alınarak
+    B) Genel hükümlere göre  ✔
+    C) Hâkim ve savcıların tabi olduğu usule göre
+    D) İlçe seçim kurulunun kararı alınarak
+    E) Kaymakamlar için gösterilen usule göre
+  — skor 0.25 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id dedaed14-2ac3-40b2-b37f-4d28e3cf08ce
+    5271 sayılı CMK'ya göre keşifle ilgili; I. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından yapılabilir. II. Tutuklu bulunan sanığın, mahkemece zorunlu sayılan hâllerde keşifte hazır bulundurulmasına karar verilebilir. III. Var olan durum ve olayın özel niteliğine göre varlığı umulup da elde edilemeyen delillerin yokluğu keşif tutanağına yazılır. ifadelerinden hangileri doğrudur
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+  — skor 0.24 | Ceza Hukuku / Türk Ceza Kanunu | published | id dfc35d20-bc38-4c16-bca8-9b37aca81d67
+    Kanunun hükmünü yerine getirme ile yetkili mercinin emrini yerine getirme bakımından aşağıdaki ifadelerden hangileri yanlıştır? I. Kanunun hükmünü yerine getirmede kanuni düzenleme doğrudan yetki verirken, emrin yerine getirilmesinde kanuni düzenleme ile somut emir birlikte bulunur. II. Kanunun hükmünü yerine getirme kusurluluğu, yetkili mercinin emrini yerine getirme ise hukuka aykırılığı kaldırı
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+
+## 5271a-p3-02
+ADAY: Yakalanan şüpheli, ifadesi kollukça alınmadan önce müdafi seçebilecek durumda olmadığını beyan ederek müdafi istemiştir. 5271 sayılı CMK'ya göre bu şüpheliye müdafi görevlendirilmesini barodan aşağıdakilerden hangisi ister?
+ADAY DOĞRU: Kolluk
+  — skor 0.44 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 1820b3cc-b434-463e-9c4e-9f86c86218f4
+    Ceza muhakemesinde müdafi seçimi ve görevlendirilmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Müdafi seçebilecek durumda olmadığını beyan eden 18 yaşından büyük şüpheli veya sanık için istemi aranmaksızın bir müdafi görevlendirilir.  ✔
+    B) Baro tarafından müdafi görevlendirilen hâllerde şüpheli veya sanık sonradan müdafi seçerse baro tarafından görevlendirilen avukatın görevi sona erer.
+    C) Alt sınırı 5 yıldan fazla hapis cezasını gerektiren suçlardan dolayı yapılan soruşturma ve kovuşturmada şüpheli veya sanığın istemi aranmaksızın bir müdafi görevlendirilir.
+    D) Müdafi bulunmayan çocuk şüpheli veya sanık için istemi aranmaksızın bir müdafi görevlendirilir.
+    E) Şüpheli veya sanığın kanuni temsilcisi varsa o da şüpheliye veya sanığa müdafi seçebilir.
+  — skor 0.26 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id c1f8e47f-bf9d-4cfc-84f7-160acc6b6d83
+    5271 sayılı CMK'ya göre soruşturma evresinde I. şüphelinin ifadesini içeren tutanaklar, II. bilirkişi raporları, III. iletişimin tespitine dair tutanaklar belgelerinden hangilerinin müdafi tarafından incelenmesi kısıtlanabilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III  ✔
+    D) I ve II
+    E) II ve III
+  — skor 0.25 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id f80575a0-05d3-44e4-9a00-8c68b0a458ce
+    5271 sayılı CMK'ya göre ifade alma ve sorgu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Şüphelinin ve sanığın özgür iradesini engelleyici nitelikte kötü davranma, işkence, yorma, aldatma gibi bedensel veya ruhsal müdahaleler yapılamaz.
+    B) Yasak usullerle elde edilen ifadeler rızayla verilmiş olsa bile delil olarak değerlendirilemez.
+    C) Müdafi hazır bulunmaksızın kollukça alınan ifade, hâkim veya mahkeme huzurunda şüpheli veya sanık tarafından doğrulanmadıkça hükme esas alınamaz.
+    D) Şüpheli veya sanığa kanuna aykırı bir yarar vaat edilemez.
+    E) Şüphelinin aynı olayla ilgili yeniden ifadesinin alınması ihtiyacı ortaya çıktığında, bu işlem ancak sulh ceza hâkimi tarafından yapılabilir.  ✔
+  — skor 0.24 | Polis Mevzuatı / Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | published | id 208c3643-0fef-4473-9bd1-ad347853b0d7
+    Kollukta ifadesi alınan bir şüphelinin, aynı olayla ilgili olarak yeniden ifadesinin alınması ihtiyacı ortaya çıkmıştır. Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre bu işlem kim tarafından yapılabilir?
+    A) İlk ifadeyi alan görevli dışındaki bir kolluk görevlisi tarafından yapılabilir
+    B) Cumhuriyet savcısının yazılı emri üzerine kolluk görevlilerince yapılabilir
+    C) Bu işlem ancak Cumhuriyet savcısının kendisi tarafından yapılabilir  ✔
+    D) Adlî kolluk âmirinin görevlendireceği bir görevli tarafından yapılabilir
+    E) Görevlendirilecek bir sulh ceza hâkimi eliyle yapılabilir
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a5b0dfb4-e13e-43c4-9c34-5090e1636760
+    5271 sayılı CMK'ya göre yer göstermeyle ilgili; I. Şüpheli, öncesinde susma hakkını kullanmış olsa dahi kendisine yer gösterme işlemi yaptırabilir. II. Soruşturmayı geciktirmemek şartıyla müdafi de yer gösterme işlemi sırasında hazır bulunabilir. III. Cumhuriyet savcısı ve kanunda belirtilen suçlarda adli kolluk amiri tarafından yer gösterme işlemi yaptırılabilir. ifadelerinden hangisi yanlıştır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve III
+    E) I, II ve III
+
+## 5271a-p3-03
+ADAY: 5271 sayılı CMK'ya göre, örgüt faaliyeti çerçevesinde işlenen uyuşturucu madde ticareti suçundan gözaltında bulunan şüphelinin müdafi ile görüşme hakkının hâkim kararıyla kısıtlanmasının sonucu aşağıdakilerden hangisidir?
+ADAY DOĞRU: Kısıtlama süresince şüphelinin ifadesi alınamaz.
+  — skor 0.36 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 7b6d8b3b-d124-4e8e-ae43-24e1d2c1c7ed
+    5271 sayılı CMK'ya göre örgüt faaliyeti çerçevesinde işlenen suçlar bakımından yürütülen kovuşturmalarda, duruşmada hazır bulunabilecek müdafi sayısıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Herhangi bir sınır yoktur.
+    B) En fazla 3 müdafi hazır bulunabilir.  ✔
+    C) En fazla 4 müdafi hazır bulunabilir.
+    D) En fazla 5 müdafi hazır bulunabilir.
+    E) En fazla 7 müdafi hazır bulunabilir.
+  — skor 0.32 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6a117e20-51fe-49bb-8871-cf131c9447e1
+    Gözaltındaki şüphelinin müdafi ile görüşme hakkı, Cumhuriyet savcısının istemi üzerine hâkim kararıyla en fazla ne kadar süreyle kısıtlanabilir?
+    A) 24 saat  ✔
+    B) 3 ay
+    C) 1 yıl
+    D) 1 hafta
+    E) 15 gün
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id c1f8e47f-bf9d-4cfc-84f7-160acc6b6d83
+    5271 sayılı CMK'ya göre soruşturma evresinde I. şüphelinin ifadesini içeren tutanaklar, II. bilirkişi raporları, III. iletişimin tespitine dair tutanaklar belgelerinden hangilerinin müdafi tarafından incelenmesi kısıtlanabilir?
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III  ✔
+    D) I ve II
+    E) II ve III
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 891e6cfd-1ff9-442a-a4f4-0c94cca9d1d0
+    Müdafiden yararlanma hakkına ilişkin aşağıdakilerden hangisi doğrudur?
+    A) İfade ve sorgudan sonra müdafiden yararlanma hakkı kişiye bildirilmelidir.
+    B) Kanun yolu aşamasına kadar müdafi yardımından yararlanılabilir.
+    C) Soruşturma evresinde şüpheli en fazla üç avukat ile kendini savunabilir.
+    D) Kovuşturma evresinde müdafi, örgüt faaliyeti çerçevesinde işlenen suçlar hariç olmak üzere, istediği kadar avukat ile kendini savunabilir.  ✔
+    E) Müdafi seçecek durumda olmayan kimseye talebi aranmaksızın müdafi atanır.
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 1539298e-dafd-4c0a-b47e-9794a1e75d00
+    Aşağıdaki sürelerden hangisi en kısadır?
+    A) Sanığın delil toplama istemini bildirme süresi
+    B) Gözaltındaki şüphelinin müdafi ile görüşmesinin kısıtlanma süresi  ✔
+    C) İddianamenin iade incelemesi süresi
+    D) Kovuşturmaya yer olmadığına dair karara itiraz süresi
+    E) Kamu davasının açılmasının ertelenmesi süresi
+
+## 5271a-p3-04
+ADAY: 5271 sayılı CMK'ya göre, 3713 sayılı Kanun kapsamına giren suçlarla ilgili yürütülen soruşturmalarda kolluk tarafından düzenlenen tutanaklara ilgili görevlilerin kimlikleri nasıl yazılır?
+ADAY DOĞRU: Sadece sicil numaraları yazılır.
+  — skor 0.33 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id 3b4d6ddb-1939-4f22-9243-12c62131bda1
+    2918 sayılı Karayolları Trafik Kanunu'na göre, bu Kanun kapsamında düzenlenen idari para cezası karar tutanakları ile diğer tutanaklara, görevli ve yetkili personelin açık kimliği yerine aşağıdakilerden hangisi yazılır?
+    A) Görevlinin bağlı olduğu birimin kurum kodu
+    B) Tutanağın seri ve sıra numarası
+    C) Görevlinin personel tanıtım numarası  ✔
+    D) Görevliye verilen yetki belgesinin numarası
+    E) Görevlinin emeklilik sicil numarası
+  — skor 0.29 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id 5c40df3c-d8cc-4c10-ae40-243dc70c9254
+    Bir aracın, trafik kural ihlalinin yapıldığı tarihte kiralanmış olduğu, genel kolluk kuvvetlerinin denetimine hazır bulundurulan kimlik bildirme verileri üzerinden tespit edilmiştir. Kiracının tebligata elverişli bir adresi de bulunmaktadır. 2918 sayılı Karayolları Trafik Kanunu'na göre bu ihlalin idari para cezası bakımından nasıl işlem yapılır?
+    A) Tutanak araç sahibi adına düzenlenir, ceza ondan tahsil edilerek kiracıya rücu edilir.
+    B) Tutanak, aracı kiraya veren işletmenin bağlı olduğu yetki belgesi sahibi taşımacı adına düzenlenir.
+    C) Ceza, araç sahibi ile kiracıdan müteselsilen tahsil edilir.
+    D) Tutanak kiracı adına düzenlenerek tebliğ edilir ve ceza kiracıdan tahsil edilir.  ✔
+    E) Tutanak, kiralama sözleşmesi ibraz edilinceye kadar askıya alınarak trafik kaydına şerh edilir.
+  — skor 0.26 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a5b0dfb4-e13e-43c4-9c34-5090e1636760
+    5271 sayılı CMK'ya göre yer göstermeyle ilgili; I. Şüpheli, öncesinde susma hakkını kullanmış olsa dahi kendisine yer gösterme işlemi yaptırabilir. II. Soruşturmayı geciktirmemek şartıyla müdafi de yer gösterme işlemi sırasında hazır bulunabilir. III. Cumhuriyet savcısı ve kanunda belirtilen suçlarda adli kolluk amiri tarafından yer gösterme işlemi yaptırılabilir. ifadelerinden hangisi yanlıştır?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve III
+    E) I, II ve III
+  — skor 0.26 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id 76dd93f8-c01e-4350-b0bc-cb4f4f215e26
+    2918 sayılı Karayolları Trafik Kanunu'na göre, bu Kanunda yazılı trafik suçlarını işleyenler hakkında yetki sınırları içinde tutanak düzenlemekle görevli ve yetkili kılınmış personel ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Ulaştırma ve Altyapı Bakanlığı personeli ancak kolluk görevlileriyle birlikte tutanak düzenleyebilir.
+    B) Karayolları Genel Müdürlüğü personelinin düzenlediği tutanaklar, trafik zabıtasınca onaylandıktan sonra hüküm ifade eder.
+    C) Belediye zabıtası, belediye sınırları içinde bu Kanuna göre trafik suçlarına ilişkin tutanak düzenlemeye yetkilidir.
+    D) Ulaştırma ve Altyapı Bakanlığı personeli bakımından bu yetki, Bakanlığın merkez teşkilatındaki birimlere tanınmıştır.
+    E) Karayolları Genel Müdürlüğünün il ve ilçe kuruluşlarında görevli yetkili personel de tutanak düzenler.  ✔
+  — skor 0.25 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 28a03bd5-2c9e-4b38-9fe0-0eec1e5d91d1
+    5271 sayılı CMK'ya göre gizli soruşturmacı görevlendirilmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Soruşturma konusu suçun işlendiği hususunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması ve başka surette delil elde edilememesi gerekir.
+    B) Yalnızca kamu görevlileri gizli soruşturmacı olarak görevlendirilebilir.
+    C) Soruşturmacının kimliği değiştirilebilir ve bu kimlikle hukuki işlemler yapılabilir.
+    D) Üst sınırı 2 yıl veya daha fazla hapis cezasını gerektiren suçlar açısından başvurulabilir.  ✔
+    E) Soruşturma evresinde ancak hâkim karar verebilir.

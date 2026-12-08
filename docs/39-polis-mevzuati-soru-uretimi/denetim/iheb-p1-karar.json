@@ -1,0 +1,14 @@
+[
+  {
+    "id": "iheb-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%95), salt şıkla doğru (%55); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%55; kökteki 'zulüm karşısında': adi suç kovuşturması zulüm değildir, mantıkla çıkar; B 1951 Sözleşmesi çağrışımı tek rakip). Gözcü: Mevzuat temiz (14/2: 'âdi bir cürme veya BM prensip ve amaçlarına aykırı faaliyetlere gerçekten müstenit kovuşturmalar'; C bugünkü dille doğru, tersi şık yok; 13/1 çeviri kayması kullanılmamış). Kalite: A (yasa dışı giriş), D (devlet dışı fail) ve E (kitlesel göç) kişinin kendi fiili olmayan koşullardır ve 'insani koruma koşula bağlanmaz' sağduyusuyla birlikte düşer; kalan B–C'de 'adi suçlu sığınma hakkının arkasına saklanamaz' ilkesi, adayın suçluların geri verilmesinde siyasi/siyasi olmayan suç ayrımından bildiği mantıkla (bankada TCK geri verme sorusu var) C'yi verir. B tek güçlü çeldirici; b-modu C'ye ≥%40 beklenir. Sınır kararı RED."
+  },
+  {
+    "id": "iheb-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: 29/2 'sırf başkalarının hak ve hürriyetlerinin tanınmasını ve bunlara saygı gösterilmesini sağlamak maksadiyle ve ... ahlâk, nizam ve genel refahın muhik icaplarını karşılamak için'; A, C, D (nizam = kamu düzeni) ve E metinde, ulusal güvenlik yok: tek cevap. 1949 terimleri şıkka girmemiş; 21/2, 13/1, 16/1 ve Başlangıç kullanılmamış. Sağduyu yanlış şıkka (E 'genel refah') götürüyor: lehte. Bankada İHEB sınırlama ölçümü yok; MSHUS 18/3 yedeği yazılmamış. ÇAPRAZ ŞART (E grubu): eskhus-p1-02 aynı ekseni ölçüyor (genel sınırlama hükmünde doğru 'genel refah', yanlış 'ulusal güvenlik ...'); ikisi birlikte bankaya girerse biri ötekinin cevabını verir. İkisinden yalnız biri KABUL alır; eskhus-p1-02 KABUL alırsa bu soru RED sayılmalı (orkestratör seçer). Not: iheb-p1-01'in B çeldiricisiyle kavram yakınlığı var ama 01 RED."
+  }
+]

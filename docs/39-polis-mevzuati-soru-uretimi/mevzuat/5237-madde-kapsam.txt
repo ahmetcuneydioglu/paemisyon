@@ -1,0 +1,354 @@
+# Türk Ceza Kanunu — madde başına banka kapsamı (2026-12-03)
+# Konudaki soru: 931 · madde etiketi OLMAYAN: 116 (bunlar aşağıda sayılamaz; "0" kesin boş değildir)
+# Madde: 349 · dolu (>200 krkt): 295 · sorusuz dolu: 118 · 1–2 sorulu dolu: 92
+# sütunlar: madde | krkt | çıkmış/diğer soru | türetim sorusu | başlık
+
+md 1          |   322 |   0 |  0 | 
+md 2          |   421 |  11 |  0 | Suçta ve cezada kanunîlik ilkesi
+md 3          |   396 |   0 |  0 | Adalet ve kanun önünde eşitlik ilkesi
+md 4          |    84 |   0 |  0 | Kanunun bağlayıcılığı
+md 5          |   109 |   1 |  0 | Özel kanunlarla ilişki
+md 6          |  1617 |  10 |  0 | Tanımlar
+md 7          |   857 |  12 |  0 | Zaman bakımından uygulama
+md 8          |   582 |  12 |  0 | Yer bakımından uygulama
+md 9          |   119 |   5 |  0 | Yabancı ülkede hüküm verilmesi
+md 10         |   228 |   0 |  0 | Görev suçları
+md 11         |   613 |   4 |  0 | Vatandaş tarafından işlenen suç
+md 12         |  1501 |   4 |  1 | Yabancı tarafından işlenen suç
+md 13         |  1362 |   6 |  0 | Diğer suçlar
+md 14         |   216 |   0 |  1 | Seçimlik cezalarda soruşturma
+md 15         |   224 |   0 |  0 | Soruşturma koşulu olan cezanın hesaplanması
+md 16         |   200 |   4 |  0 | Cezadan mahsup
+md 17         |   296 |   0 |  0 | Hak yoksunlukları
+md 18         |    30 |   0 |  0 | Geri verme
+md 19         |   449 |   1 |  0 | Yabancı kanunun göz önünde bulundurulması
+md 20         |   232 |   1 |  0 | Ceza sorumluluğunun şahsiliği
+md 21         |   527 |   8 |  0 | Kast
+md 22         |   950 |  18 |  0 | Taksir
+md 23         |   215 |   7 |  0 | Netice sebebiyle ağırlaşmış suç
+md 24         |   430 |   7 |  0 | Kanunun hükmü ve amirin emri
+md 25         |   618 |  20 |  0 | Meşru savunma ve zorunluluk hali
+md 26         |   210 |   3 |  0 | Hakkın kullanılması ve ilgilinin rızası
+md 27         |   362 |   3 |  0 | Sınırın aşılması
+md 28         |   237 |   2 |  0 | Cebir ve şiddet, korkutma ve tehdit
+md 29         |   342 |  14 |  0 | Haksız tahrik
+md 30         |   608 |  10 |  0 | Hata
+md 31         |  2163 |   6 |  2 | Yaş küçüklüğü
+md 32         |   715 |   1 |  0 | Akıl hastalığı
+md 33         |   525 |   3 |  0 | Sağır ve dilsizlik
+md 34         |   379 |   3 |  0 | Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma
+md 35         |   510 |  21 |  0 | Suça teşebbüs
+md 36         |   276 |  10 |  0 | Gönüllü vazgeçme
+md 37         |   328 |   9 |  0 | Faillik
+md 38         |   728 |  15 |  0 | Azmettirme
+md 39         |   753 |   7 |  0 | Yardım etme
+md 40         |   554 |   9 |  0 | Bağlılık kuralı
+md 41         |   327 |   0 |  0 | İştirak hâlinde işlenen suçlarda gönüllü vazgeçme
+md 42         |   165 |  12 |  0 | Bileşik suç
+md 43         |   629 |  31 |  0 | Zincirleme suç
+md 44         |   150 |  10 |  0 | Fikri içtima
+md 45         |    87 |   3 |  0 | Cezalar
+md 46         |   119 |   2 |  0 | Hapis cezaları
+md 47         |   178 |   0 |  0 | Ağırlaştırılmış müebbet hapis cezası
+md 48         |    63 |   0 |  0 | Müebbet hapis cezası
+md 49         |   187 |   3 |  0 | Süreli hapis cezası
+md 50         |  2407 |  21 |  0 | Kısa süreli hapis cezasına seçenek yaptırımlar
+md 51         |  2679 |  11 |  0 | Hapis cezasının ertelenmesi
+md 52         |  1126 |   6 |  0 | Adlî para cezası
+md 53         |  2763 |   8 |  0 | Belli hakları kullanmaktan yoksun bırakılma
+md 54         |  1358 |  13 |  0 | Eşya müsaderesi
+md 55         |   797 |   2 |  0 | Kazanç müsaderesi
+md 56         |   111 |   0 |  0 | Çocuklara özgü güvenlik tedbirleri
+md 57         |  2087 |   1 |  0 | Akıl hastalarına özgü güvenlik tedbirleri
+md 58         |  1850 |  20 |  0 | Suçta tekerrür ve özel tehlikeli suçlular
+md 59         |   366 |   3 |  0 | Sınır dışı edilme
+md 60         |   621 |   3 |  0 | Tüzel kişiler hakkında güvenlik tedbirleri
+md 61         |  2301 |  12 |  0 | Cezanın belirlenmesi
+md 62         |   702 |   6 |  0 | Takdiri indirim nedenleri
+md 63         |   282 |   3 |  0 | Mahsup
+md 64         |   408 |   5 |  0 | Sanığın veya hükümlünün ölümü
+md 65         |   385 |  11 |  0 | Af
+md 66         |  1935 |   8 |  0 | 
+md 67         |  1065 |   7 |  1 | Dava zamanaşımı süresinin durması veya kesilmesi
+md 68         |  1103 |   1 |  0 | Ceza zamanaşımı
+md 69         |   117 |   2 |  0 | Ceza zamanaşımı ve hak yoksunlukları
+md 70         |    93 |   1 |  0 | Müsaderede zamanaşımı
+md 71         |   318 |   0 |  0 | Ceza zamanaşımının kesilmesi
+md 72         |   253 |   0 |  0 | Zamanaşımının hesabı ve uygulanması
+md 73         |  1293 |   2 |  0 | Soruşturulması ve kovuşturulması şikayete bağlı suçlar
+md 74         |   408 |   1 |  0 | Dava veya cezanın düşmesinin etkisi
+md 75         |  3711 |  12 |  0 | 
+md 76         |   868 |   6 |  0 | Soykırım
+md 77         |   968 |   3 |  0 | İnsanlığa karşı suçlar
+md 78         |   348 |   2 |  0 | Örgüt
+md 79         |  1072 |   3 |  0 | Göçmen kaçakçılığı
+md 80         |  1113 |   4 |  0 | İnsan ticareti
+md 81         |    76 |   5 |  0 | 
+md 82         |   792 |  11 |  0 | Nitelikli haller
+md 83         |   911 |   0 |  0 | Kasten öldürmenin ihmali davranışla işlenmesi
+md 84         |   723 |   8 |  0 | İntihara yönlendirme
+md 85         |   330 |   2 |  0 | Taksirle öldürme
+md 86         |  1025 |   3 |  0 | Kasten yaralama
+md 87         |  1479 |   7 |  0 | Neticesi sebebiyle ağırlaşmış yaralama
+md 88         |   223 |   0 |  0 | Kasten yaralamanın ihmali davranışla işlenmesi
+md 89         |  1307 |   2 |  0 | Taksirle yaralama
+md 90         |  2520 |   1 |  0 | İnsan üzerinde deney
+md 91         |  1270 |   0 |  0 | Organ veya doku ticareti
+md 92         |   200 |   1 |  0 | Zorunluluk hali
+md 93         |   450 |   0 |  0 | Etkin pişmanlık
+md 94         |  1014 |   6 |  0 | İşkence
+md 95         |  1030 |   1 |  0 | Neticesi sebebiyle ağırlaşmış işkence
+md 96         |   582 |   3 |  0 | Eziyet
+md 97         |   380 |   2 |  0 | Terk
+md 98         |   446 |   3 |  0 | Yardım veya bildirim yükümlülüğünün yerine getirilmemesi
+md 99         |  1644 |   3 |  0 | Çocuk düşürtme
+md 100        |   144 |   1 |  0 | Çocuk düşürme
+md 101        |   397 |   1 |  0 | Kısırlaştırma
+md 102        |  1477 |  11 |  0 | Cinsel saldırı
+md 103        |  2531 |   4 |  0 | Çocukların cinsel istismarı
+md 104        |   761 |   4 |  0 | Reşit olmayanla cinsel ilişki
+md 105        |   946 |   2 |  0 | Cinsel taciz
+md 106        |  1035 |   9 |  0 | Tehdit
+md 107        |   565 |   2 |  0 | Şantaj
+md 108        |   220 |   2 |  0 | Cebir
+md 109        |  1150 |   6 |  0 | Kişiyi hürriyetinden yoksun kılma
+md 110        |   238 |   0 |  1 | Etkin pişmanlık
+md 111        |   198 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 112        |   488 |   0 |  0 | 
+md 113        |   540 |   0 |  0 | Kamu hizmetlerinden yararlanma hakkının engellenmesi
+md 114        |   588 |   2 |  0 | Siyasi hakların kullanılmasının engellenmesi
+md 115        |   850 |   0 |  0 | İnanç, düşünce ve kanaat hürriyetinin kullanılmasını engelleme
+md 116        |   980 |   3 |  0 | Konut dokunulmazlığının ihlali
+md 117        |  1057 |   2 |  0 | İş ve çalışma hürriyetinin ihlali
+md 118        |   466 |   0 |  0 | Sendikal hakların kullanılmasının engellenmesi
+md 119        |   874 |   4 |  0 | Ortak hüküm
+md 120        |   128 |   3 |  0 | Haksız arama
+md 121        |   196 |   1 |  0 | Dilekçe hakkının kullanılmasının engellenmesi
+md 122        |   527 |   2 |  0 | Nefret ve ayırımcılık
+md 123        |   255 |   2 |  0 | Kişilerin huzur ve sükununu bozma
+md 123/A      |   849 |   1 |  0 | Israrlı takip
+md 124        |   429 |   3 |  0 | Haberleşmenin engellenmesi
+md 125        |  1270 |   5 |  0 | Hakaret
+md 126        |   265 |   0 |  0 | Mağdurun belirlenmesi
+md 127        |   499 |   0 |  0 | İsnadın ispatı
+md 128        |   351 |   0 |  0 | İddia ve savunma dokunulmazlığı
+md 129        |   461 |   5 |  0 | Haksız fiil nedeniyle veya karşılıklı hakaret
+md 130        |   430 |   3 |  0 | Kişinin hatırasına hakaret
+md 131        |   342 |   1 |  0 | Soruşturma ve kovuşturma koşulu
+md 132        |   723 |   2 |  0 | Haberleşmenin gizliliğini ihlal
+md 133        |   765 |   4 |  0 | Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması
+md 134        |   513 |   3 |  0 | Özel hayatın gizliliğini ihlal
+md 135        |   391 |   3 |  0 | Kişisel verilerin kaydedilmesi
+md 136        |   368 |   0 |  0 | Verileri hukuka aykırı olarak verme veya ele geçirme
+md 137        |   267 |   0 |  0 | Nitelikli haller
+md 138        |   384 |   0 |  0 | Verileri yok etmeme
+md 139        |   199 |   0 |  0 | Şikayet
+md 140        |   137 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 141        |   228 |  10 |  0 | Hırsızlık
+md 142        |  2528 |   2 |  0 | Nitelikli hırsızlık
+md 143        |    91 |   1 |  0 | Suçun gece vakti işlenmesi
+md 144        |   251 |   0 |  0 | Daha az cezayı gerektiren haller
+md 145        |   254 |   0 |  0 | Malın değerinin az olması
+md 146        |   242 |   0 |  0 | Kullanma hırsızlığı
+md 147        |   186 |   3 |  0 | Zorunluluk hâli
+md 148        |   904 |   4 |  0 | Yağma
+md 149        |   757 |   5 |  0 | Nitelikli yağma
+md 150        |   298 |   1 |  0 | Daha az cezayı gerektiren hâl
+md 151        |   279 |   1 |  0 | Mala zarar verme
+md 152        |  1628 |   0 |  0 | Mala zarar vermenin nitelikli halleri
+md 153        |   617 |   0 |  0 | İbadethanelere ve mezarlıklara zarar verme
+md 154        |   812 |   0 |  0 | Hakkı olmayan yere tecavüz
+md 155        |   819 |   4 |  1 | Güveni kötüye kullanma
+md 156        |   126 |   0 |  0 | Bedelsiz senedi kullanma
+md 157        |   213 |   2 |  0 | Dolandırıcılık
+md 158        |  2622 |   1 |  0 | Nitelikli dolandırıcılık
+md 159        |   177 |   1 |  0 | Daha az cezayı gerektiren hal
+md 160        |   301 |   1 |  0 | Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf
+md 161        |   788 |   0 |  0 | Hileli iflâs
+md 162        |   202 |   1 |  0 | Taksirli iflas
+md 163        |   732 |   2 |  0 | Karşılıksız yararlanma
+md 164        |   461 |   0 |  0 | Şirket veya kooperatifler hakkında yanlış bilgi
+md 165        |   290 |   0 |  0 | Suç eşyasının satın alınması veya kabul edilmesi
+md 166        |   295 |   0 |  0 | Bilgi vermeme
+md 167        |   713 |   4 |  0 | Şahsi cezasızlık sebebi veya cezada indirim yapılmasını gerektiren şahsi sebep
+md 168        |  1332 |   2 |  0 | Etkin pişmanlık
+md 169        |   189 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 170        |   879 |   4 |  1 | Genel güvenliğin kasten tehlikeye sokulması
+md 171        |   258 |   2 |  0 | Genel güvenliğin taksirle tehlikeye sokulması
+md 172        |   939 |   0 |  0 | Radyasyon yayma
+md 173        |   350 |   0 |  0 | Atom enerjisi ile patlamaya sebebiyet verme
+md 174        |  1028 |   1 |  0 | alan “üç yıldan” ibaresi “dört yıldan” şeklinde, “maddelerin imalinde, işlenmesinde veya
+md 175        |   224 |   0 |  0 | Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
+md 176        |   196 |   0 |  0 | İnşaat veya yıkımla ilgili emniyet kurallarına uymama
+md 177        |   250 |   0 |  0 | Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+md 178        |   309 |   0 |  0 | İşaret ve engel koymama
+md 179        |   894 |   2 |  0 | 
+md 180        |   182 |   2 |  0 | Trafik güvenliğini taksirle tehlikeye sokma
+md 181        |  1032 |   0 |  0 | Çevrenin kasten kirletilmesi
+md 182        |   647 |   0 |  0 | Çevrenin taksirle kirletilmesi
+md 183        |   230 |   0 |  0 | Gürültüye neden olma
+md 184        |  1053 |   1 |  0 | İmar kirliliğine neden olma
+md 185        |   429 |   1 |  0 | Zehirli madde katma
+md 186        |   413 |   0 |  0 | Bozulmuş veya değiştirilmiş gıda veya ilaçların ticareti
+md 187        |   339 |   0 |  0 | Kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde ilaç yapma veya satma
+md 188        |  2970 |   3 |  0 | Uyuşturucu veya uyarıcı madde imal ve ticareti
+md 189        |   188 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 190        |   836 |   1 |  0 | 
+md 191        |  3481 |   4 |  0 | bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak
+md 192        |  1456 |   2 |  0 | Etkin pişmanlık
+md 193        |   216 |   0 |  0 | Zehirli madde imal ve ticareti
+md 194        |   200 |   0 |  0 | Sağlık için tehlikeli madde temini
+md 195        |   241 |   0 |  0 | Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
+md 196        |   129 |   0 |  0 | Usulsüz ölü gömülmesi
+md 197        |   505 |   0 |  0 | 
+md 198        |   245 |   0 |  0 | Paraya eşit sayılan değerler
+md 199        |   631 |   0 |  0 | Kıymetli damgada sahtecilik
+md 200        |   250 |   0 |  0 | Para ve kıymetli damgaları yapmaya yarayan araçlar
+md 201        |   974 |   0 |  0 | Etkin pişmanlık
+md 202        |   436 |   0 |  0 | Mühürde sahtecilik
+md 203        |   261 |   0 |  0 | Mühür bozma
+md 204        |   667 |   6 |  0 | Resmi belgede sahtecilik
+md 205        |   214 |   0 |  0 | Resmî belgeyi bozmak, yok etmek veya gizlemek
+md 206        |   170 |   1 |  0 | Resmi belgenin düzenlenmesinde yalan beyan
+md 207        |   302 |   2 |  0 | Özel belgede sahtecilik
+md 208        |   121 |   0 |  0 | Özel belgeyi bozmak, yok etmek veya gizlemek
+md 209        |   452 |   1 |  0 | Açığa imzanın kötüye kullanılması
+md 210        |   595 |   1 |  0 | Resmi belge hükmünde belgeler
+md 211        |   182 |   0 |  0 | Daha az cezayı gerektiren hal
+md 212        |   164 |   1 |  0 | İçtima
+md 213        |   345 |   0 |  0 | Halk arasında korku ve panik yaratmak amacıyla tehdit
+md 214        |   390 |   3 |  0 | Suç işlemeye tahrik
+md 215        |   224 |   2 |  0 | Suçu ve suçluyu övme
+md 216        |   692 |   2 |  0 | Halkı kin ve düşmanlığa tahrik veya aşağılama
+md 217        |   184 |   1 |  0 | Kanunlara uymamaya tahrik
+md 217/A      |   468 |   4 |  0 | Halkı yanıltıcı bilgiyi alenen yayma
+md 218        |   272 |   1 |  0 | Ortak hüküm
+md 219        |  1324 |   0 |  0 | Görev sırasında din hizmetlerini kötüye kullanma
+md 220        |  1745 |   4 |  0 | Suç işlemek amacıyla örgüt kurma
+md 221        |  1518 |   1 |  0 | Etkin pişmanlık
+md 222        |    29 |   0 |  0 | Şapka ve Türk harfleri
+md 223        |  1040 |   0 |  1 | Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması
+md 224        |   558 |   0 |  0 | Kıt'a sahanlığında veya münhasır ekonomik bölgedeki sabit platformların işgali
+md 225        |   122 |   0 |  0 | Hayasızca hareketler
+md 226        |  2338 |   0 |  0 | Müstehcenlik
+md 227        |  1874 |   0 |  0 | Fuhuş
+md 228        |   887 |   0 |  1 | Kumar oynanması için yer ve imkan sağlama
+md 229        |   426 |   0 |  1 | Dilencilik
+md 230        |   760 |   0 |  0 | Birden çok evlilik, hileli evlenme, dinsel tören
+md 231        |   282 |   0 |  0 | Çocuğun soybağını değiştirme
+md 232        |   410 |   0 |  0 | Kötü muamele
+md 233        |  1044 |   0 |  1 | Aile hukukundan kaynaklanan yükümlülüğün ihlali
+md 234        |   728 |   0 |  0 | Çocuğun kaçırılması ve alıkonulması
+md 235        |  2547 |   1 |  0 | İhaleye fesat karıştırma
+md 236        |  1253 |   2 |  0 | Edimin ifasına fesat karıştırma
+md 237        |   469 |   0 |  0 | Fiyatları etkileme
+md 238        |   299 |   0 |  0 | Kamuya gerekli şeylerin yokluğuna neden olma
+md 239        |   936 |   1 |  0 | açıklanması
+md 240        |   171 |   0 |  0 | Mal veya hizmet satımından kaçınma
+md 241        |   292 |   2 |  0 | Tefecilik
+md 242        |   155 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 243        |   718 |   1 |  0 | Bilişim sistemine girme
+md 244        |   779 |   4 |  0 | Sistemi engelleme, bozma, verileri yok etme veya değiştirme
+md 245        |  1450 |   2 |  0 | Banka veya kredi kartlarının kötüye kullanılması
+md 245/A      |   526 |   0 |  0 | Yasak cihaz veya programlar
+md 246        |   155 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 247        |   513 |   4 |  0 | Zimmet
+md 248        |   449 |   2 |  0 | Etkin pişmanlık
+md 249        |   122 |   0 |  0 | Daha az cezayı gerektiren hal
+md 250        |  1163 |   6 |  0 | İrtikap
+md 251        |   309 |   1 |  0 | Denetim görevinin ihmali
+md 252        |  4082 |   9 |  0 | Rüşvet
+md 253        |   141 |   0 |  0 | Tüzel kişiler hakkında güvenlik tedbiri uygulanması
+md 254        |  1048 |   1 |  0 | Etkin pişmanlık
+md 255        |  1699 |   2 |  0 | Nüfuz ticareti
+md 256        |   208 |   0 |  1 | Zor kullanma yetkisine ilişkin sınırın aşılması
+md 257        |   612 |   2 |  0 | Görevi kötüye kullanma
+md 258        |   431 |   0 |  0 | Göreve ilişkin sırrın açıklanması
+md 259        |   179 |   1 |  0 | Kamu görevlisinin ticareti
+md 260        |   552 |   0 |  0 | Kamu görevinin terki veya yapılmaması
+md 261        |   318 |   0 |  0 | Kişilerin malları üzerinde usulsüz tasarruf
+md 262        |   206 |   0 |  0 | Kamu görevinin usulsüz olarak üstlenilmesi
+md 263        |    31 |   0 |  0 | Kanuna aykırı eğitim kurumu
+md 264        |   421 |   0 |  0 | Özel işaret ve kıyafetleri usulsüz kullanma
+md 265        |   831 |   2 |  0 | Görevi yaptırmamak için direnme
+md 266        |   255 |   0 |  1 | Kamu görevine ait araç ve gereçleri suçta kullanma
+md 267        |  1717 |   4 |  0 | İftira
+md 268        |   216 |   0 |  1 | Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+md 269        |  1116 |   0 |  0 | Etkin pişmanlık
+md 270        |   302 |   1 |  0 | Suç üstlenme
+md 271        |   222 |   2 |  0 | Suç uydurma
+md 272        |  1815 |   2 |  0 | Yalan tanıklık
+md 273        |   489 |   2 |  0 | Şahsi cezasızlık veya cezanın azaltılmasını gerektiren sebepler
+md 274        |   619 |   0 |  0 | Etkin pişmanlık
+md 275        |   325 |   1 |  0 | Yalan yere yemin
+md 276        |   461 |   0 |  0 | Gerçeğe aykırı bilirkişilik veya tercümanlık
+md 277        |   760 |   0 |  0 | Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs
+md 278        |   848 |   1 |  1 | Suçu bildirmeme
+md 279        |   408 |   0 |  0 | Kamu görevlisinin suçu bildirmemesi
+md 280        |   363 |   1 |  0 | Sağlık mesleği mensuplarının suçu bildirmemesi
+md 281        |   610 |   1 |  0 | Suç delillerini yok etme, gizleme veya değiştirme
+md 282        |  1368 |   0 |  0 | Suçtan kaynaklanan malvarlığı değerlerini aklama
+md 283        |   417 |   1 |  0 | Suçluyu kayırma
+md 284        |   596 |   0 |  0 | Tutuklu, hükümlü veya suç delillerini bildirmeme
+md 285        |  1621 |   0 |  1 | Gizliliğin ihlali
+md 286        |   166 |   0 |  0 | Ses veya görüntülerin kayda alınması
+md 287        |   359 |   1 |  0 | Genital muayene
+md 288        |   404 |   0 |  0 | Adil yargılamayı etkilemeye teşebbüs
+md 289        |   978 |   0 |  0 | Muhafaza görevini kötüye kullanma
+md 290        |   571 |   0 |  0 | Resmen teslim olunan mala elkonulması ve bozulması
+md 291        |   158 |   0 |  0 | Başkası yerine ceza infaz kurumuna veya tutukevine girme
+md 292        |   910 |   0 |  0 | Hükümlü veya tutuklunun kaçması
+md 293        |   340 |   0 |  0 | Etkin pişmanlık
+md 294        |  1472 |   0 |  1 | 
+md 295        |   606 |   0 |  1 | Muhafızın görevini kötüye kullanması
+md 296        |   349 |   0 |  0 | Hükümlü veya tutukluların ayaklanması
+md 297        |  1713 |   1 |  0 | İnfaz kurumuna veya tutukevine yasak eşya sokmak
+md 298        |  1326 |   0 |  0 | Hak kullanımını ve beslenmeyi engelleme
+md 299        |   293 |   1 |  0 | Cumhurbaşkanına hakaret
+md 300        |   578 |   0 |  0 | Devletin egemenlik alametlerini aşağılama
+md 301        |   514 |   0 |  0 | aşağılama
+md 302        |   642 |   0 |  0 | Devletin birliğini ve ülke bütünlüğünü bozmak
+md 303        |   693 |   0 |  0 | Düşmanla işbirliği yapmak
+md 304        |   646 |   0 |  0 | Devlete karşı savaşa tahrik
+md 305        |   823 |   0 |  0 | Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama
+md 306        |   913 |   0 |  0 | Yabancı devlet aleyhine asker toplama
+md 307        |  1779 |   0 |  0 | Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma
+md 308        |  1187 |   0 |  0 | Düşman devlete maddi ve mali yardım
+md 309        |   532 |   2 |  0 | Anayasayı ihlal
+md 310        |   371 |   2 |  0 | Cumhurbaşkanına suikast ve fiilî saldırı
+md 311        |   382 |   1 |  0 | Yasama organına karşı suç
+md 312        |   342 |   1 |  0 | Hükûmete karşı suç
+md 313        |   818 |   1 |  0 | Türkiye Cumhuriyeti Hükûmetine karşı silâhlı isyan
+md 314        |   510 |   1 |  0 | Silâhlı örgüt
+md 315        |   283 |   0 |  0 | Silâh sağlama
+md 316        |   403 |   1 |  0 | Suç için anlaşma
+md 317        |   547 |   0 |  0 | Askerî komutanlıkların gasbı
+md 318        |   326 |   0 |  0 | Halkı askerlikten soğutma
+md 319        |   568 |   0 |  0 | Askerleri itaatsizliğe teşvik
+md 320        |   464 |   0 |  0 | Yabancı hizmetine asker yazma, yazılma
+md 321        |   170 |   0 |  0 | Savaş zamanında emirlere uymama
+md 322        |   898 |   0 |  0 | Savaş zamanında yükümlülükler
+md 323        |  1087 |   0 |  0 | Savaşta yalan haber yayma
+md 324        |   142 |   0 |  0 | Seferberlikle ilgili görevin ihmali
+md 325        |   223 |   0 |  0 | Düşmandan unvan ve benzeri payeler kabulü
+md 326        |   527 |   0 |  0 | Devletin güvenliğine ilişkin belgeler
+md 327        |   358 |   0 |  0 | Devletin güvenliğine ilişkin bilgileri temin etme
+md 328        |   512 |   0 |  0 | Siyasal veya askerî casusluk
+md 329        |   601 |   0 |  0 | Devletin güvenliğine ve siyasal yararlarına ilişkin bilgileri açıklama
+md 330        |   418 |   0 |  0 | Gizli kalması gereken bilgileri açıklama
+md 331        |   326 |   0 |  0 | Uluslararası casusluk
+md 332        |   240 |   0 |  0 | Askerî yasak bölgelere girme
+md 333        |   995 |   0 |  0 | Devlet sırlarından yararlanma, Devlet hizmetlerinde sadakatsizlik
+md 334        |   385 |   0 |  0 | Yasaklanan bilgileri temin
+md 335        |   499 |   0 |  0 | Yasaklanan bilgilerin casusluk maksadıyla temini
+md 336        |   589 |   0 |  0 | Yasaklanan bilgileri açıklama
+md 337        |   450 |   0 |  0 | Yasaklanan bilgileri siyasal veya askerî casusluk maksadıyla açıklama
+md 338        |   455 |   0 |  0 | Taksir sonucu casusluk fiillerinin işlenmesi
+md 339        |   502 |   0 |  0 | Devlet güvenliği ile ilgili belgeleri elinde bulundurma
+md 340        |   358 |   0 |  0 | Yabancı devlet başkanına karşı suç
+md 341        |   250 |   0 |  0 | Yabancı devlet bayrağına karşı hakaret
+md 342        |   518 |   0 |  0 | Yabancı devlet temsilcilerine karşı suç
+md 343        |    78 |   0 |  0 | Karşılıklılık koşulu
+md 344        |   356 |   0 |  0 | Yürürlük
+md 345        |    49 |   0 |  0 | Yürütme
+md Geçici 1   |   178 |   0 |  0 | 

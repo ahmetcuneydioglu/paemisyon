@@ -1,0 +1,70 @@
+[
+ {
+  "id": "5199-p1-01",
+  "articleNo": "28/A",
+  "kok": "5199 sayılı Kanun'a göre, Kanunda izin verilen hâller dışında bir ev hayvanını kasten öldüren kişi hakkında öngörülen ceza aşağıdakilerden hangisidir?",
+  "siklar": {
+   "A": "Üç aydan iki yıla kadar hapis cezası",
+   "B": "Altı aydan iki yıla kadar hapis cezası",
+   "C": "Altı aydan üç yıla kadar hapis cezası",
+   "D": "Altı aydan dört yıla kadar hapis cezası",
+   "E": "Bir yıldan beş yıla kadar hapis cezası"
+  },
+  "dogru": "D",
+  "aciklama": "5199 sayılı Kanun'un 28/A maddesinin ikinci fıkrasına göre, 12 nci madde kapsamındaki hayvan kesimleri ile 13 üncü maddenin birinci, ikinci ve üçüncü fıkralarında belirtilen hâller dışında bir EV HAYVANINI veya EVCİL HAYVANI KASTEN ÖLDÜREN kişi ALTI AYDAN DÖRT YILA KADAR HAPİS cezası ile cezalandırılır. Kesimler ve 13 üncü maddedeki hâller suçun kapsamı dışında bırakıldığından kök, Kanunda izin verilen hâller dışındaki öldürmeyi esas alır. Madde hayvana karşı suçları tek tek ayırıp her birine ayrı bir ceza aralığı bağlamıştır; şıklardaki öbür aralıklar da Kanunun kendi hükümlerinden gelir ve sık karıştırılır. Nesli yok olma tehlikesi altındaki bir hayvanı öldürmek BİR YILDAN BEŞ YILA kadar hapis gerektirir; orada korunan değer türün devamıdır ve bir hayvan neslini yok etmek daha da ağır cezalandırılır. Hayvanları dövüştürme suçunun cezası ÜÇ AYDAN İKİ YILA kadar hapis VEYA adli para cezasıdır, yani seçimliktir. ALTI AYDAN İKİ YILA kadar hapis 28/A maddesinde değil, Ek 1 inci maddede yer alır: bakımevi kaynağını ayırmayan ya da amacı dışında harcayan belediye başkanı ve yetkilileri için öngörülmüştür. Altı aydan üç yıla kadar hapis aralığı da maddede başka fiiller için kullanılmıştır; kasten öldürme bu aralıktan daha yüksek bir üst sınırla karşılanır.",
+  "dayanak": "5199 sayılı Kanun md 28/A/2",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ },
+ {
+  "id": "5199-p1-02",
+  "articleNo": "28/A",
+  "kok": "Bir veteriner hekim, tedavi için kliniğine getirilen bir kediye işkence etmiştir. 5199 sayılı Kanun'a göre failin veteriner hekim olması, bu suç için verilecek cezayı nasıl etkiler?",
+  "siklar": {
+   "A": "Ceza üçte bir oranında artırılır.",
+   "B": "Ceza iki kat artırılır.",
+   "C": "Ceza yarı oranında artırılır.",
+   "D": "Ceza üç kat artırılarak uygulanır.",
+   "E": "Hapis cezasıyla birlikte adli para cezasına da hükmolunur."
+  },
+  "dogru": "C",
+  "aciklama": "Hayvanlara karşı suçlarda failin sıfatı 28/A maddesinin yedinci fıkrasında ayrı bir ağırlaştırıcı sebeptir: suç VETERİNER HEKİM, veteriner sağlık teknisyeni, hayvan koruma derneği ve vakfı üyeleri ya da hayvanlara bakmak yahut onları korumakla görevlendirilen kişilerce işlenirse verilecek ceza YARI ORANINDA ARTIRILIR. Olayda kediye işkence edilmesi, 14 üncü maddenin (m) bendindeki yasağa aykırılık nedeniyle 28/A maddesindeki suçu oluşturur; failin mesleği ise artırımı devreye sokar. Kökte tek hayvan ve tek fiil verilmiştir, çünkü maddenin altıncı fıkrası suçun birden fazla hayvana karşı aynı anda işlenmesini ayrı bir artırım sebebi yapar. Sık karıştırılan hüküm 28 inci maddenin ikinci fıkrasıdır: aynı kişi grubunun işlediği KABAHATLERDE idari para cezası İKİ KAT artırılarak uygulanır; aynı sıfat suçta ve kabahatte farklı ölçüyle ağırlaştırıcı etki doğurur. 30 uncu maddedeki BİR KAT ve ÜÇ KAT ölçüleri fiillerin TEKRARINA bağlıdır ve yalnız PARA CEZALARINA ilişkindir. Hapisle birlikte adli para cezası, maddede belirli bir suç tipinin kendi yaptırım düzenidir. Üçte bir ise bu Kanunda bir artırım ölçüsü olarak geçmez.",
+  "dayanak": "5199 sayılı Kanun md 28/A/7",
+  "zorluk": "hard",
+  "tur": "vaka"
+ },
+ {
+  "id": "5199-p1-03",
+  "articleNo": "28/A",
+  "kok": "Bir mahallede sahipsiz bir kediye işkence edildiği, olaydan birkaç gün sonra bir vatandaşın ihbarıyla kolluğun bilgisine ulaşmıştır; olayda suçüstü hâli yoktur. 5199 sayılı Kanun'a göre bu suç hakkında soruşturma yapılması bakımından aşağıdakilerden hangisi doğrudur?",
+  "siklar": {
+   "A": "Soruşturma, bir hayvan koruma derneğinin şikâyetine bağlıdır.",
+   "B": "Soruşturma, Tarım ve Orman il ya da ilçe müdürlüğünün başvurusuna bağlıdır.",
+   "C": "Soruşturma, valiliğin soruşturma izni vermesine bağlıdır.",
+   "D": "Cumhuriyet savcısı, ihbarı öğrenmesiyle birlikte re'sen soruşturmaya başlar.",
+   "E": "Soruşturma, belediyenin suç duyurusunda bulunmasına bağlıdır."
+  },
+  "dogru": "B",
+  "aciklama": "Bu suçlarda soruşturma özel bir şarta bağlanmıştır. 28/A maddesinin sekizinci fıkrasına göre, sahibi tarafından işlenenler de dahil olmak üzere maddedeki suçlar hakkında soruşturma yapılması, TARIM VE ORMAN BAKANLIĞININ İL VEYA İLÇE MÜDÜRLÜKLERİ tarafından CUMHURİYET BAŞSAVCILIĞINA YAZILI BAŞVURUDA bulunulmasına bağlıdır ve bu başvuru MUHAKEME ŞARTI niteliğindedir. İhbar kolluğa ya da savcılığa ulaşmış olsa bile başvuru yapılmadan soruşturma yürütülemez; suçlarda geçerli olan re'sen soruşturma kuralı burada işlemez. Kökte iki unsur bilinçli olarak verilmiştir. Birincisi SUÇÜSTÜ HÂLİNİN bulunmamasıdır: fıkranın üçüncü cümlesine göre suçüstü hâlinde soruşturma genel hükümlere göre yapılır, yani başvuru beklenmez. İkincisi hayvanın SAHİPSİZ olmasıdır: fıkranın son cümlesi, bazı suçların başka bir kişi tarafından sahipli hayvana karşı işlenmesi hâlinde hayvan sahibinin şikâyeti üzerine de soruşturma yapılacağını öngörür; bu yol sahipsiz hayvanda bulunmaz. Hayvan koruma derneklerine fıkrada şikâyet hakkı tanınmamıştır. Valilik izni memurların yargılanmasındaki izin sistemini çağrıştırır; hayvanlara karşı suçlarda böyle bir izin öngörülmemiştir. Belediyeler sahipsiz hayvanların kaydı ve bakımevine götürülmesiyle yükümlüdür; ancak fıkra soruşturmayı belediyenin suç duyurusuna bağlamaz, başvuru yetkisini yalnız Tarım ve Orman Bakanlığının il veya ilçe müdürlüklerine tanır.",
+  "dayanak": "5199 sayılı Kanun md 28/A/8",
+  "zorluk": "hard",
+  "tur": "vaka"
+ },
+ {
+  "id": "5199-p1-04",
+  "articleNo": "11",
+  "kok": "5199 sayılı Kanun'a göre, hayvanların yer aldığı folklorik amaçlı ve şiddet içermeyen geleneksel bir gösterinin düzenlenebilmesi için aşağıdakilerden hangisinden izin alınması gerekir?",
+  "siklar": {
+   "A": "Tarım ve Orman Bakanlığından",
+   "B": "Mahallin en büyük mülki amirinden",
+   "C": "İl kültür ve turizm müdürlüğünden",
+   "D": "Belediye encümeninden",
+   "E": "İl hayvanları koruma kurulundan"
+  },
+  "dogru": "E",
+  "aciklama": "Hayvanları başka bir canlı hayvanla dövüştürmek 11 inci maddenin ikinci fıkrasına göre yasaktır; ancak FOLKLORİK AMACA yönelik, ŞİDDET İÇERMEYEN geleneksel gösteriler, BAKANLIĞIN UYGUN GÖRÜŞÜ alınarak İL HAYVANLARI KORUMA KURULLARINDAN İZİN alınmak suretiyle düzenlenebilir. Hükümde iki ayrı işlem vardır: 3 üncü maddedeki tanıma göre Bakanlık Tarım ve Orman Bakanlığıdır ve izni VERMEZ, yalnız UYGUN GÖRÜŞ bildirir; izin yetkisi il kuruluna aittir. Bakanlık şıkkı bu yüzden hükmü yarım hatırlayan adayı yakalar. Toplantı ve gösterilerdeki alışkanlık adayı mülki amire, gösterinin folklorik niteliği kültür ve turizm birimlerine, yerel bir etkinlik olması da belediyeye götürebilir; Kanun ise izin yetkisini açıkça il kuruluna bağlamıştır. İznin ceza hukuku bakımından sonucu da vardır: 28/A maddesinin beşinci fıkrası hayvanları dövüştürme suçunu, 11 inci maddenin ikinci fıkrasının ikinci cümlesini SAKLI tutarak düzenler. Usulüne uygun izinle yapılan folklorik gösteri bu suçu oluşturmaz.",
+  "dayanak": "5199 sayılı Kanun md 11/2",
+  "zorluk": "medium",
+  "tur": "dogrudan"
+ }
+]

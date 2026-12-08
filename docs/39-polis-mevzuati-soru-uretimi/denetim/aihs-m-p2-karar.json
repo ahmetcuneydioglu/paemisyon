@@ -1,0 +1,8 @@
+[
+  {
+    "id": "aihs-m-p2-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%70), salt şıkla yanlış (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: A md 40/1 (Mahkeme, istisnai durumda), B md 40/2 (Mahkeme Başkanı), C md 39/3 (analist p2 #1'de doğru önerme olarak izinli; CMK 311 bilgisiyle tutarlı), D md 44/3: dördü lafza uygun. Yanlış önerme: md 39/2 'gizlidir' kayıtsız, E Sözleşme'de olmayan 'Mahkeme aksine karar vermedikçe' istisnasını ekliyor; tek yanlış. İngilizce 'confidential' kayıtsız, örtüşüyor. 40/1'in banka metnindeki kırık sözcük sırası şıkka taşınmamış. Bankada dostane çözümün gizliliği ve Mahkeme önündeki aleniyet ölçülmemiş (CMK 182–185 ayrı yargılama; [503] öğreti); benzer dosyada mükerrer yok. G grubundaki md 6 duruşma kapatma sorusuyla (h-p2-01) temas yok. Risk (kör çözücüye): 'aksine karar' kaydı üç şıkta; sağduyu B'ye (belgeler gizli olmalı) çekiyor, lehte."
+  }
+]

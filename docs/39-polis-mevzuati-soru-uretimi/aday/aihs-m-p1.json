@@ -1,0 +1,53 @@
+[
+  {
+    "id": "aihs-m-p1-01",
+    "articleNo": "26",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, bir Yüksek Sözleşmeci Taraf aleyhine yapılan bireysel başvuru Daire önünde incelenirken, o Taraf adına seçilmiş yargıcın bu davadaki konumu aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Davaya bakamaz; yerine Mahkeme Başkanının seçtiği bir kişi görev alır.",
+      "B": "Daire, gerekli görürse onu bünyesine davet edebilir.",
+      "C": "Daire'nin doğal üyesi olarak davada görev alır.",
+      "D": "Davaya katılabilir, ancak oy kullanamaz.",
+      "E": "Davalı Taraf istemedikçe Daire'de yer alamaz."
+    },
+    "dogru": "C",
+    "aciklama": "Sözleşme, davalı Taraf adına seçilmiş yargıcın konumunu heyete göre FARKLI düzenler. Daire ve Büyük Daire'de bu yargıç DOĞAL ÜYEDİR: davaya kendiliğinden katılır, bunun için davet, seçim ya da istem gerekmez. Yalnız onun yokluğunda veya görev almasının mümkün olmadığı durumlarda, ilgili Taraf'ın önceden sunduğu listeden Mahkeme Başkanınca seçilen bir kişi yargıç sıfatıyla görev alır. A, tek yargıç düzeninin kuralını Daire'ye taşır: tek yargıç düzeninde görev alan yargıç, adına seçildiği Taraf aleyhine yapılmış hiçbir başvuruyu inceleyemez. Başkanın listeden seçimi ise yargıç bakamadığında devreye giren yedek düzendir; Daire'de tarafsızlık gerekçesiyle dışlanma anlamına gelmez. B, komiteye ilişkin hükümdür: uyuşmazlığın tarafı olan Taraf adına seçilmiş yargıç komitenin üyesi değilse, komite usulün her aşamasında onu üyelerinden birinin yerine bünyesine davet edebilir. D'deki oy hakkı sınırlaması ve E'deki davalı Taraf istemi şartı Sözleşme'de yoktur. Tuzak, aynı yargıcın üç ayrı düzendeki konumunu karıştırmaktır: tek yargıç olarak bakamaz, komiteye davetle girebilir, Daire'de ise doğal üyedir.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 26/4 (md 26/3 ve md 28/3 ile birlikte)",
+    "zorluk": "medium",
+    "tur": "23"
+  },
+  {
+    "id": "aihs-m-p1-02",
+    "articleNo": "36",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, vatandaşı başka bir Taraf aleyhine başvuruda bulunan Yüksek Sözleşmeci Taraf'ın, Daire ve Büyük Daire önündeki bu davada yazılı görüş sunması ve duruşmalara katılması nasıl düzenlenmiştir?",
+    "siklar": {
+      "A": "Mahkeme Başkanının davetine bağlıdır.",
+      "B": "Sözleşme'nin bu Taraf'a tanıdığı bir haktır.",
+      "C": "Avrupa Konseyi İnsan Hakları Komiseri aracılığıyla yapılır.",
+      "D": "Davaya bakan Dairenin iznine bağlıdır.",
+      "E": "Davalı Taraf'ın itiraz etmemesine bağlıdır."
+    },
+    "dogru": "B",
+    "aciklama": "Kendi vatandaşlarından biri başvurucu konumunda olan Yüksek Sözleşmeci Taraf, Daire ve Büyük Daire önündeki davalarda yazılı görüş sunma ve duruşmalara katılma HAKKINA sahiptir. Bu katılım kimsenin davetine, iznine ya da rızasına bağlanmamıştır; hakkı doğuran, başvurucuyla Taraf arasındaki vatandaşlık bağıdır. A en güçlü çeldiricidir ve aynı maddenin bir sonraki fıkrasından gelir: Mahkeme Başkanı, adaletin gereği gibi yerine getirilmesi amacıyla davaya taraf olmayan herhangi bir Yüksek Sözleşmeci Taraf'ı ya da başvurucu dışında davayla ilgili her kişiyi yazılı görüş sunmaya veya duruşmalara katılmaya DAVET EDEBİLİR. Davet yolu Başkanın takdirine bağlıdır; vatandaşı başvurucu olan Taraf'ın katılımı ise bu takdire bırakılmamıştır. C, Komiser'e ilişkin ayrı hükmü bir aracılık yolu gibi sunar; Sözleşme bir Taraf'ın görüşünü Komiser aracılığıyla iletmesini öngörmez. D ve E iç hukuktaki davaya müdahale kurumlarının alışkanlığıyla kurulmuştur; Sözleşme bu katılımı ne Dairenin iznine ne de davalı Taraf'ın tutumuna bağlar. Ayrım kısaca şudur: vatandaşlık bağı varsa hak, yoksa Başkanın davetine bağlı bir imkân.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 36/1 (md 36/2 ile birlikte)",
+    "zorluk": "medium",
+    "tur": "23"
+  },
+  {
+    "id": "aihs-m-p1-03",
+    "articleNo": "47",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, Mahkeme'nin Bakanlar Komitesi'nin istemi üzerine verdiği danışma görüşleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "İstemin Mahkeme'nin yetki alanına girip girmediğine Bakanlar Komitesi karar verir.",
+      "B": "Protokollerin yorumlanmasıyla ilgili hukuki meseleler görüş konusu olamaz.",
+      "C": "Yargıçların seçimine ilişkin hükümlerin yorumu görüş konusu olamaz.",
+      "D": "Hak ve özgürlüklerin içeriği veya kapsamıyla ilgili sorunlar görüş konusu olamaz.",
+      "E": "Mahkeme'nin verdiği görüş Parlamenterler Meclisine bildirilir."
+    },
+    "dogru": "D",
+    "aciklama": "Bakanlar Komitesi'nin istemiyle verilen danışma görüşlerinin konusu, Sözleşme ve protokollerinin yorumlanmasıyla ilgili HUKUKİ MESELELERDİR. Sözleşme bu alandan iki grubu dışarıda bırakır: Sözleşme'nin birinci bölümünde ve protokollerde belirlenen hak ve özgürlüklerin İÇERİĞİ VEYA KAPSAMIYLA ilgili sorunlar ile Mahkeme ya da Bakanlar Komitesi'nin Sözleşme'de öngörülen bir başvuru sonucunda karara bağlamak durumunda kalabileceği diğer sorunlar. B yanlıştır: protokollerin yorumu, Sözleşme'nin yorumuyla birlikte görüş konusu olabilecek meseleler arasında açıkça sayılmıştır. C de yanlıştır: yargıçların seçimine ilişkin hükümler Sözleşme'nin birinci bölümündeki hak ve özgürlükler arasında yer almaz ve Sözleşme'de öngörülen bir başvuru sonucunda karara bağlanacak bir sorun da değildir; iki dışlamadan hiçbirine girmediği için Sözleşme'nin yorumuna ilişkin bir hukuki mesele olarak görüş konusu olabilir. A'da varsayılan merci tuzağı vardır: istemin danışma görüşü yetkisinin tanımına uyup uymadığına, yani Mahkeme'nin yetki alanına girip girmediğine Mahkeme'nin KENDİSİ karar verir. E'de görüşün muhatabı değiştirilmiştir: görüş, istemde bulunan Bakanlar Komitesi'ne bildirilir.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 47/2 (md 47/1, md 48 ve md 49/3 ile birlikte)",
+    "zorluk": "hard",
+    "tur": "23"
+  }
+]

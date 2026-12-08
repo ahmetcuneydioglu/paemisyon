@@ -1,0 +1,233 @@
+[
+  {
+    "id": "4207-p1-01",
+    "a": {
+      "sik": "D",
+      "guven": 35,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "C",
+      "guven": 30,
+      "kestirme": "en kapsamlı / iki aşamalı orta yol (İPC + tekrarda TCK); B kök fiiliyle (satma) uyuşmuyor, düşer",
+      "canli": 4
+    },
+    "metin": "D — md 3/8 satış yasağına aykırılık md 5/6 ile doğrudan TCK 194'e bağlanmış; İPC yok, md 7 mülkiyet kamuya geçirme 3/8'i saymıyor. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: 18 yaş altına tütün satışında TCK 194 atfı belirsiz hatırlanıyor; İPC mi doğrudan suç mu ayırt edemedim. Uyarı: 4250-p1-02 kökü alkolde 'İPC yanında ayrıca TCK' kuruluyor; iki soru yan yana okunursa karşıtlık kestirmesi D'yi işaret edebilir. | Metin sonrası: A çeldiricisi md 5/7'den (3/9 istihdam, her bir kişi için mülki amir İPC) alınmış; güçlü. Kör çözümde bilgiyle doğru şıkka düşük güvenle gittim, salt şıkla yanlış şıkka (orta yol). Zorluk: orta-zor."
+  },
+  {
+    "id": "4207-p1-02",
+    "a": {
+      "sik": "C",
+      "guven": 75,
+      "tanidik": "evet"
+    },
+    "b": {
+      "sik": "C",
+      "guven": 35,
+      "kestirme": "A ve B sağduyuyla düşer (çocuk, kapalı spor); C tek özgül/tuhaf kategori; D açık güverte sağduyusu güçlü rakip",
+      "canli": 3
+    },
+    "metin": "C — md 2/2-a ruh ve sinir hastalıkları hastanelerini sayar; D tuzak (2/2-b yalnız şehirlerarası/uluslararası deniz yolu araçları), A ve E 2/1'de yasak, B kapalı alan (2/1-b; 2/4 yalnız açık hava seyir yerleri). Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 3,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: Bilgiyle: md 2'deki istisna listesi (huzurevi, ruh ve sinir hastalıkları hastanesi, cezaevi, şehirlerarası deniz yolu güvertesi…) hatırlanıyor; D'deki 'şehir içi' tuzak gibi. | Metin sonrası: Hükmü tanıdım. Salt şıkla A ve B sağduyuyla düşüyor, E 2009 yasağı genel bilgi; canlı yarış C–D. Doğru şık 'tuhaf özgül kategori' olarak salt şıkla %35 güvenle bulunabildi (40 altı). Ayırt edicilik 3: D'nin 'şehir içi' tuzağı iyi ama üç şık bilmeyene de düşüyor; A ya da E yerine 2/2'de sayılmayan ama sayılmış gibi duran bir yer (ör. 'konaklama tesislerinin ortak kapalı alanları', 'havalimanı terminal binası') daha iyi olurdu. Zorluk: orta."
+  },
+  {
+    "id": "4207-p1-03",
+    "a": {
+      "sik": "D",
+      "guven": 25,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "D",
+      "guven": 25,
+      "kestirme": "A–D ikiz (kolluk); ikizden kanun diline benzeyen 'ilk başvurulan'; E izmarit→zabıta sağduyusu güçlü rakip",
+      "canli": 4
+    },
+    "metin": "E — md 5/1: 3/12 (izmarit) aykırılığında özel hukuk kişisine ait ve herkesin girebileceği binaların kapalı ve açık alanlarında belediye zabıta görevlileri ceza verir; C kamu hizmet binaları içindir. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 3,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: İzmarit atma fiilinin 4207'de olduğunu ve özel alanda merciin kim olduğunu hatırlamıyorum. | Metin sonrası: Kör çözümde bilgiyle de salt şıkla da yanlış şıkka (kolluk ikizi) gittim; E'nin 'izmarit → zabıta' sağduyusu güçlü rakipti ama ikiz kolluk şıkları dikkati dağıttı. 'Açık otopark' binanın açık alanı sayılır mı sorusu düşük risk; 'sokak veya kamuya ait sair alanlar' da zabıtaya gittiği için cevap değişmez. Sınav değeri 3: 50 TL'lik çevre cezası, kolluk bağı zayıf (merci kolluk değil). Zorluk: orta."
+  },
+  {
+    "id": "4250-p1-01",
+    "a": {
+      "sik": "E",
+      "guven": 30,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "E",
+      "guven": 30,
+      "kestirme": "varsayılan merci mülki amir → en kapsamlı öncül bileşimi; öncül sıklıkları eşit (3/3/3), sıklık kestirmesi yok",
+      "canli": 5
+    },
+    "metin": "D — md 6/5 ilk cümle (otomatik makine) md 7/1-e ile TAPDK'nın yetkisinde; 6/5 üçüncü cümle (22.00–06.00) 7/1-f ve 6/11 (akaryakıt istasyonu mağazası) 7/1-d ile mülki amirin yetkisinde. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: Otomatik makine / saat / akaryakıt yasaklarının yaptırım merciini (mülki amir mi Bakanlık/Kurum mu) ayırt edemedim. | Metin sonrası: Öncül sıklıkları eşit (3/3/3); salt şıkla varsayılan merci kestirmesi en kapsamlı bileşime (yanlış) gidiyor — soru lehine kanıt. Kör çözümde bilgiyle de yanlış bileşime gittim. Zorluk: zor."
+  },
+  {
+    "id": "4250-p1-02",
+    "a": {
+      "sik": "E",
+      "guven": 35,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "E",
+      "guven": 35,
+      "kestirme": "suç için ek tehlike unsuru sağduyusu (TCK 194 'sağlığa zararlı madde' çağrışımı); A tekrar ve C yaş rakip",
+      "canli": 3
+    },
+    "metin": "E — md 7/2: 6/3'e aykırılık sonucunda çocuğun sağlığının tehlikeye sokulması hâlinde ayrıca TCK 194. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 3,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: B ve D sağduyuyla düşer. Yaş eşiği (C) mi tehlike (E) mi bilmiyorum. | Metin sonrası: Salt şıkla 'suç için ek tehlike unsuru' sağduyusu doğru şıkka %35 güvenle gidiyor (40'ın altında ama sınıra yakın); B ve D sağduyuyla düşüyor, canlı rakipler A (tekrar) ve C (yaş). Ayırt edicilik 3: kök 'TCK hükmüne göre ayrıca' dedikçe 194'ün 'sağlık' çağrışımı doğru şıkkı yankılıyor. Öneri: A'yı güçlendirmek yerine sağlık temalı ikinci bir çeldirici (ör. 'çocuğun içkiyi satış yerinde tüketmiş olması' ya da 'içkinin sağlığa zararlı katkı içermesi') konarsa tema tekilliği kırılır. Zorluk: orta."
+  },
+  {
+    "id": "4250-p1-03",
+    "a": {
+      "sik": "C",
+      "guven": 30,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "C",
+      "guven": 20,
+      "kestirme": "orta değer",
+      "canli": 5
+    },
+    "metin": "B — md 7/3: beş yıl içinde üçüncü defada Tarım ve Orman Bakanlığı belgeleri iptal eder; iptal edilene iki yıl süreyle yeni belge verilemez. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 2,
+      "ayirtEdicilik": 3,
+      "dogallik": 3
+    },
+    "not": "Kör ön not: Saf süre ezberi; bilmiyorum. | Metin sonrası: Salt süre ezberi; kolluk bağı yok (iptal ve yasak Bakanlık işlemi). 24 Kas dersi 8'e göre sınırda. Kök çok uzun ve koşulları (süre içinde üçüncü kez, tamamı iptal) sırayla sayıyor; gerçek sınav kökleri daha kısa. Kör çözümde yanlış değere gittim (orta değer kestirmesi de yanlış). Zorluk: orta."
+  },
+  {
+    "id": "4250-p1-04",
+    "a": {
+      "sik": "E",
+      "guven": 25,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "C",
+      "guven": 20,
+      "kestirme": "orta değer",
+      "canli": 5
+    },
+    "metin": "C — md 9 (ruhsat): kolluk kuvveti görüşünü yedi gün içinde verir. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 3,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: Saf süre ezberi; bilmiyorum. | Metin sonrası: Kolluğun kendi süresi; sınav değeri yüksek. Salt şıkla 'orta değer' kestirmesi doğru değere düşüyor ama güveni %20 (beş değerin hepsi canlı). Ayırt edicilik 3: sayı sorusu, değerler (3–5–7–10–15) dağınık; 2911/PVSK alışkanlığıyla karışacak bir komşu değer varsa çeldirici olarak eklenebilir. Bilgiyle kör çözümde yanlış değere gittim. Zorluk: orta."
+  },
+  {
+    "id": "4250-p1-05",
+    "a": {
+      "sik": "B",
+      "guven": 30,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "B",
+      "guven": 30,
+      "kestirme": "A ve D 'verildiği tarih' ikizi; başvuru tarihi hukuki güvenlik sağduyusu (en erken an); C zayıf",
+      "canli": 4
+    },
+    "metin": "A — md 9: 'Mesafe şartı, satış belgesinin verildiği tarih itibarıyla aranır.' Tek doğru.",
+    "puan": {
+      "sinavDegeri": 3,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: Mesafe şartının (100 m) zaman ölçütünü hatırlamıyorum. | Metin sonrası: Kör çözümde hem bilgiyle hem salt şıkla başvuru tarihine (yanlış) gittim; A–D 'verildiği tarih' ikizi doğru şıkkı içeriyor ama ruhsat/belge ayrımı tam ölçülen bilgi olduğu için ikiz burada ayırt edici. Sınav değeri 3: kolluk bağı dolaylı (kolluk görüşü ruhsat aşamasında, mesafe şartı belge aşamasında). Zorluk: zor."
+  },
+  {
+    "id": "7258-p1-01",
+    "a": {
+      "sik": "E",
+      "guven": 45,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "E",
+      "guven": 40,
+      "kestirme": "varsayılan merci (mülki amir) + E'nin kanun diline benzeyen uzun ifadesi; A kolluk rakip; B, C, D sağduyuyla zayıf",
+      "canli": 3
+    },
+    "metin": "E — md 5/1-d: oynayanlar mahallin en büyük mülki idare amiri tarafından İPC ile cezalandırılır. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 3,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: 7258'de 'mahallin en büyük mülki idare amiri' ibaresinin geçtiğini belli belirsiz hatırlıyorum ama hangi fıkra için emin değilim. | Metin sonrası: SALT ŞIKLA %40: varsayılan merci (İPC → mülki amir) + şıkkın kanun diline benzeyen uzun ibaresi; B, C, D sağduyuyla zayıf, canlı rakip yalnız A (tespit eden kolluk). Bilgiyle de ibareyi belli belirsiz tanıdım. Polis adayının hiyerarşi/merci varsayılanı cevabı veriyor (22 Kas dersi 5'in türü). Öneri: A–E yerine iki mülki merci (ör. 'il valisi' / 'ilçe kaymakamı' gibi) ya da 'Spor Toto' ile 'Gençlik ve Spor İl Müdürlüğü' gibi aynı kategoride iki rakip konmadıkça varsayılan merci kestirmesi kapanmaz; hüküm tek merciyse yuva bu açıyla zayıf. Zorluk: kolay."
+  },
+  {
+    "id": "7258-p1-02",
+    "a": {
+      "sik": "B",
+      "guven": 30,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "B",
+      "guven": 25,
+      "kestirme": "en sert ve özgül (ihtarsız, mühür); C ve D kademeli ihtar–tekrar ekseni",
+      "canli": 5
+    },
+    "metin": "B — md 5 (5. fıkra): suçların işlendiği iş yerleri mülki amir tarafından ihtarda bulunmaksızın üç ay süreyle mühürlenerek kapatılır. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: İş yeri kapatma süresi ve usulünü bilmiyorum. | Metin sonrası: D çeldiricisi 4207 md 5/16'dan (üçüncü tekerrürde on gün–bir ay kapatma) alınmış komşu kanun alışkanlığı; iyi. Salt şıkla 'en sert/özgül' kestirmesi doğru şıkka %25 güvenle gidiyor (canlı 5). Zorluk: orta."
+  },
+  {
+    "id": "7258-p1-03",
+    "a": {
+      "sik": "A",
+      "guven": 40,
+      "tanidik": "hayır"
+    },
+    "b": {
+      "sik": "D",
+      "guven": 25,
+      "kestirme": "tek farklı üslup (yalnız D niteleme taşıyor); ama niteleme metinden kopyalanmış olabilir, ters yönde de okunur",
+      "canli": 5
+    },
+    "metin": "A — md 5 (6. fıkra) CMK 128, 135, 139 (örgüt şartı aranmaksızın) ve 140'ı sayar; 134 (bilgisayarda arama) sayılmaz. Tek doğru.",
+    "puan": {
+      "sinavDegeri": 3,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kör ön not: Bilgiyle: 128 elkoyma, 135, 139, 140'ın sayıldığını, 134'ün sayılmadığını sanıyorum; düşük güven. | Metin sonrası: Salt şıkla 'tek farklı üslup' kestirmesi niteleme taşıyan D'ye (yanlış) gidiyor — soru lehine. Kökte küçük kayma: fıkra yalnız 5/1-(a)–(ç) suçları ile TCK 228/3-4 için konuşur; 'bu Kanunda tanımlanan bahis ve şans oyunu suçları' ifadesi cevabı değiştirmez. 134'ün genel hükümle zaten uygulanabilir olması 'ayrıca hükme bağlanan' ibaresiyle kapanıyor. Sınav değeri 3: katalog sayımı, kolluk bağı soruşturma tedbiri üzerinden orta. Zorluk: orta-zor."
+  }
+]

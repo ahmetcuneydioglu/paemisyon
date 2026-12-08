@@ -1,0 +1,87 @@
+[
+  {
+    "id": "5237o-p1-01",
+    "articleNo": "256",
+    "kok": "5237 sayılı TCK'ya göre, zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması hâlinde aşağıdaki suçlardan hangisine ilişkin hükümler uygulanır?",
+    "siklar": {
+      "A": "Görevi kötüye kullanma",
+      "B": "İşkence",
+      "C": "Eziyet",
+      "D": "Cebir",
+      "E": "Kasten yaralama"
+    },
+    "dogru": "E",
+    "aciklama": "Zor kullanma yetkisine ilişkin sınırın aşılması başlıklı madde kendi başına bir ceza öngörmez, bir YOLLAMA yapar: zor kullanma yetkisine sahip kamu görevlisi, görevini yaptığı sırada kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanırsa kasten yaralama suçuna ilişkin hükümler uygulanır (md 256). Görevi kötüye kullanma maddesi “kanunda ayrıca suç olarak tanımlanan haller dışında” sözleriyle başlar (md 257); 256'nın andığı suç ise kasten yaralamadır. İşkence ve eziyet, kendi maddelerinde ayrı unsurlarla tanımlanmış suçlardır (md 94, 96); 256 bu maddelere yollama yapmaz. Cebir de ayrı bir suç olarak düzenlenmiştir (md 108) ve 256'da anılmaz; “kuvvet” sözcüğü bu suçla karıştırılmamalıdır.",
+    "dayanak": "5237 sayılı TCK md 256",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5237o-p1-02",
+    "articleNo": "278",
+    "kok": "Nüfus müdürlüğünde görevli bir memur, tatil gününde, oturduğu apartmanın bodrumunda uyuşturucu madde imal edilmekte olduğunu fark etmiş, ancak durumu yetkili makamlara bildirmemiştir. 5237 sayılı TCK'ya göre memurun fiili aşağıdaki suçlardan hangisini oluşturur?",
+    "siklar": {
+      "A": "Suçu bildirmeme",
+      "B": "Kamu görevlisinin suçu bildirmemesi",
+      "C": "Görevi kötüye kullanma",
+      "D": "Suçluyu kayırma",
+      "E": "Yardım veya bildirim yükümlülüğünün yerine getirilmemesi"
+    },
+    "dogru": "A",
+    "aciklama": "Kamu görevlisinin suçu bildirmemesi suçunda fail, suçun işlendiğini GÖREVİYLE BAĞLANTILI OLARAK öğrenen kamu görevlisidir (md 279/1). Memur imalatı tatil gününde ve oturduğu yerde fark etmiştir; öğrenme göreviyle bağlantılı olmadığından B şıkkındaki suç oluşmaz. Buna karşılık md 278/1, failde bir sıfat aramaksızın, İŞLENMEKTE OLAN bir suçu yetkili makamlara bildirmeyen kişiyi cezalandırır; imalat sürdüğü için fiil suçu bildirmeme suçunu oluşturur. Görevi kötüye kullanma, görevin gereklerine aykırı hareketi ya da görevin gereklerini yapmakta ihmal veya gecikmeyi arar (md 257); olayda memurun göreviyle ilgili bir iş yoktur. Suçluyu kayırma, suç işleyen kişiye araştırma, yakalanma, tutuklanma ya da hükmün infazından kurtulması için imkân sağlamayı gerektirir (md 283/1); memur faile böyle bir imkân sağlamamıştır. Md 98 ise kendini idare edemeyecek durumdaki kimseye yardım etmemeye ya da durumu bildirmemeye ilişkindir.",
+    "dayanak": "5237 sayılı TCK md 278/1, md 279/1",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237o-p1-03",
+    "articleNo": "266",
+    "kok": "5237 sayılı TCK'ya göre, görevi gereği elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisine verilecek cezanın artırılması aşağıdaki koşullardan hangisine bağlanmıştır?",
+    "siklar": {
+      "A": "Suçun, görevin sağladığı kolaylıktan yararlanılarak işlenmesi",
+      "B": "Suçun, kamu idaresinin güvenilirliğine ve işleyişine karşı suçlardan olması",
+      "C": "Araç ve gerecin silah niteliği taşıması",
+      "D": "Suçun tanımında kamu görevlisi sıfatının esasen gözetilmemiş olması",
+      "E": "Suçun, görevin yapıldığı sırada işlenmesi"
+    },
+    "dogru": "D",
+    "aciklama": "Kamu görevine ait araç ve gereçleri suçta kullanma hükmü artırımı tek bir koşula bağlar: ilgili suçun tanımında kamu görevlisi sıfatı ESASEN göz önünde bulundurulmamış olmalıdır (md 266). Sıfatın tanımda zaten gözetildiği suçta bu artırım uygulanmaz. Öteki şıklar Kanun'un BAŞKA maddelerinde geçen kalıplardır ve 266'da yer almaz. “Görevinin sağladığı kolaylıktan yararlanma” adliyeye karşı kimi suçlardaki artırımın ölçütüdür; “görevini yaptığı sırada” kaydı zor kullanma yetkisine ilişkin sınırın aşılmasında geçer. 266 suçun türünü de sınırlamaz: madde “bir suçun işlenmesi sırasında” der; kamu idaresine karşı suçlar arasında düzenlenmiş olması, yalnız o suçlarda uygulanacağı anlamına gelmez. Araç ve gerecin silah olması da aranmaz; aranan, görev gereği elde bulundurulmasıdır.",
+    "dayanak": "5237 sayılı TCK md 266",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5237o-p1-04",
+    "articleNo": "295",
+    "kok": "5237 sayılı TCK'ya göre, gözaltına alınan kişinin nakliyle görevli olan kimsenin, görevinin gereklerine aykırı olarak bu kişinin bulunduğu yerden geçici bir süreyle uzaklaşmasına izin vermesi ve kişinin bu fırsattan yararlanarak kaçması hâlinde görevli hakkında aşağıdakilerden hangisine ilişkin hükümler uygulanır?",
+    "siklar": {
+      "A": "Görevi kötüye kullanma",
+      "B": "Kaçmaya kasten imkân sağlama",
+      "C": "Dikkat ve özen yükümlülüğüne aykırı davranma",
+      "D": "Suçluyu kayırma",
+      "E": "Hükümlü veya tutuklunun kaçması"
+    },
+    "dogru": "B",
+    "aciklama": "Muhafızın görevini kötüye kullanması başlıklı madde üç basamaklıdır (md 295). Muhafaza veya nakille görevli kişinin görevinin gereklerine aykırı hareketinde kural, görevi kötüye kullanma suçuna ilişkin hükümlerin uygulanmasıdır (295/1). Görevli, gözaltına alınan, tutuklu ya da hükümlünün bulunduğu yerden GEÇİCİ bir süreyle uzaklaşmasına izin verirse bu fiil ayrıca cezalandırılır (295/2). Kişi bu fırsattan yararlanarak KAÇARSA görevli hakkında kaçmaya kasten imkân sağlama suçuna ilişkin hükümler uygulanır (295/3); izin geçici bir uzaklaşma için verilmiş olsa da Kanun'un andığı suç budur. C şıkkındaki ibare, görevlinin izin vermediği ayrı bir hâle ilişkindir. Suçluyu kayırma, suç işleyen kişiye araştırma, yakalanma, tutuklanma ya da hükmün infazından kurtulması için imkân sağlamayı arar (md 283/1); 295/3'ün yolladığı suç bu değildir. Hükümlü veya tutuklunun kaçması suçu ise görevlinin fiilini düzenlemez.",
+    "dayanak": "5237 sayılı TCK md 295/2, 295/3",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5237o-p1-05",
+    "articleNo": "285",
+    "kok": "5237 sayılı TCK'ya göre, soruşturma ve kovuşturma evresinde kişilerin suçlu olarak algılanmalarına yol açacak şekilde görüntülerinin yayınlanması aşağıdaki suçlardan hangisi kapsamında cezalandırılır?",
+    "siklar": {
+      "A": "Özel hayatın gizliliğini ihlal",
+      "B": "Adil yargılamayı etkilemeye teşebbüs",
+      "C": "Gizliliğin ihlali",
+      "D": "Ses veya görüntülerin kayda alınması",
+      "E": "İftira"
+    },
+    "dogru": "C",
+    "aciklama": "Gizliliğin ihlali maddesi birden çok fiili düzenler. Beşinci fıkrası, soruşturma VE kovuşturma evresinde kişilerin suçlu olarak algılanmalarına yol açacak şekilde görüntülerinin yayınlanmasını cezalandırır (md 285/5); fiil bu suçun kapsamındadır. Aynı maddenin son fıkrasına göre soruşturma ve kovuşturma işlemlerinin haber verme sınırları aşılmaksızın haber konusu yapılması suç oluşturmaz (285/6). Özel hayatın gizliliğini ihlal, kişilerin ÖZEL HAYATINA ilişkin görüntü veya seslerle ilgilidir (md 134). Ses veya görüntülerin kayda alınması suçu, soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri yetkisiz olarak kayda almayı ya da nakletmeyi düzenler (md 286). Adil yargılamayı etkilemeye teşebbüs, yargı görevi yapanı, bilirkişiyi ya da tanığı hukuka aykırı olarak etkilemek amacıyla alenen beyanda bulunmaktır (md 288). İftira, basın ve yayın yoluyla da işlenebilir, ama işlemediğini bildiği hâlde bir kimseye hukuka aykırı fiil isnat etmeyi gerektirir (md 267/1).",
+    "dayanak": "5237 sayılı TCK md 285/5",
+    "zorluk": "easy",
+    "tur": "kavram"
+  }
+]

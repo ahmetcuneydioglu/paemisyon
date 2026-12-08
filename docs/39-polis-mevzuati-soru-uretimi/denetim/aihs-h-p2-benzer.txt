@@ -1,0 +1,117 @@
+# aihs-h-p2 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-h-p2-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, aşağıdakilerden hangisi duruşma salonunun basına ve dinleyicilere kapatılabilmesi için açıkça sayılan sebepler arasında yer almaz?
+ADAY DOĞRU: Kamu güvenliği
+  — skor 0.30 | İnsan Hakları / İnsan Hakları | published | id 17ea54b9-e26b-4026-a527-3cf6b52798e5
+    Anayasa ve Avrupa İnsan Hakları Sözleşmesi kapsamındaki bir hakkın kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapabilecekler arasında aşağıdakilerden hangisi yer almaz?
+    A) Kamu tüzel kişileri  ✔
+    B) Gerçek kişiler
+    C) Özel hukuk tüzel kişileri
+    D) Anayasanın kendilerine tanıdığı haklarla sınırlı olmak üzere Türkiye’de ikamet eden yabancılar
+    E) Tüzel kişi olmayan özel hukuk kişileri
+  — skor 0.27 | İnsan Hakları / İnsan Hakları | published | id a5d7ab88-df70-4e50-afbf-ba344476dee7
+    Avrupa İnsan Hakları Sözleşmesi’ne göre, “adil yargılanma hakkı” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Sanığa, duruşmada kullanılan dili anlamadığı veya konuşmadığı durumda ücretini ödemesi koşuluyla bir tercümandan yardım alabilmesini sağlamak  ✔
+    B) Sanığa yöneltilen suçlamanın niteliği ve nedeniyle ilgili en kısa sürede bilgi vermek
+    C) Sanığa, kendi kendini savunma veya kendi seçeceği bir müdafinin yardımından yararlanma imkânını tanımak
+    D) Sanığa, savunmasını hazırlamak için yeterli zamanı ve kolaylığı tanımak
+  — skor 0.25 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id dc094bbb-1235-4c04-a5eb-e74713584d69
+    Avrupa İnsan Hakları Sözleşmesi ve Avrupa İnsan Hakları Mahkemesi içtihatlarına göre aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesine bireysel başvuruda bulunamaz?
+    A) Özel hukuk tüzel kişileri
+    B) Kamu hukuku tüzel kişileri  ✔
+    C) Taraf devletin vatandaşı olan gerçek kişiler
+    D) Taraf devletin vatandaşı olmayan gerçek kişiler
+    E) Kişi grupları
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id cf4c7147-0429-431c-8c8a-e0dc9c364dcb
+    1982 Anayasası’na göre anayasada yer alan hakların kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapmak için korunan hakkın aynı zamanda hangi sözleşme ile de güvence altında olması zorunludur?
+    A) İnsan Hakları Evrensel Beyannamesi
+    B) Avrupa Sosyal Şartı
+    C) Avrupa İnsan Hakları Sözleşmesi  ✔
+    D) Medeni ve Siyasal Hakları Sözleşmesi
+    E) Irkçılığa Dayalı Her Türlü Ayrımcılığın Yok Edilmesi Sözleşmesi
+
+## aihs-h-p2-02
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, özel ve aile hayatına, konuta ve yazışmaya saygı gösterilmesi hakkına bir kamu makamının müdahalesini haklı kılabilecek amaçlardan biri olarak açıkça sayılan aşağıdakilerden hangisidir?
+ADAY DOĞRU: Ülkenin ekonomik refahının korunması
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id 17ea54b9-e26b-4026-a527-3cf6b52798e5
+    Anayasa ve Avrupa İnsan Hakları Sözleşmesi kapsamındaki bir hakkın kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapabilecekler arasında aşağıdakilerden hangisi yer almaz?
+    A) Kamu tüzel kişileri  ✔
+    B) Gerçek kişiler
+    C) Özel hukuk tüzel kişileri
+    D) Anayasanın kendilerine tanıdığı haklarla sınırlı olmak üzere Türkiye’de ikamet eden yabancılar
+    E) Tüzel kişi olmayan özel hukuk kişileri
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id cf4c7147-0429-431c-8c8a-e0dc9c364dcb
+    1982 Anayasası’na göre anayasada yer alan hakların kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapmak için korunan hakkın aynı zamanda hangi sözleşme ile de güvence altında olması zorunludur?
+    A) İnsan Hakları Evrensel Beyannamesi
+    B) Avrupa Sosyal Şartı
+    C) Avrupa İnsan Hakları Sözleşmesi  ✔
+    D) Medeni ve Siyasal Hakları Sözleşmesi
+    E) Irkçılığa Dayalı Her Türlü Ayrımcılığın Yok Edilmesi Sözleşmesi
+  — skor 0.16 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6388bf4e-5aed-4a9f-85ba-0e3008505678
+    5271 sayılı Ceza Muhakemesi Yasası'na göre kesinleşen ceza hükmünün Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının hangi yargısal makamın kesinleşmiş kararıyla tespit edilmiş olması durumunda, yargılamanın yenilenmesi istenebilir?
+    A) Anayasa Mahkemesi
+    B) Yargıtay
+    C) Avrupa İnsan Hakları Mahkemesi  ✔
+    D) Bölge adliye mahkemesi
+    E) Kararı veren mahkeme
+  — skor 0.15 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 6e2abbc8-60dd-4fb0-844f-a227da3c347e
+    Avrupa Konseyi’ne üye olan devletler tarafından 4 Kasım 1950’de Roma’da imzalanan ve 3 Eylül 1953’te yürürlüğe giren sözleşme aşağıdakilerden hangisidir?
+    A) Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme
+    B) Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi
+    C) Ekonomik, Sosyal ve Kültürel Haklara İlişkin Uluslararası Sözleşme
+    D) Soykırım Suçunun Önlenmesine ve Cezalandırılmasına İlişkin Sözleşme
+    E) İnsan Hakları ve Temel Özgürlüklerin Korunmasına İlişkin Sözleşme  ✔
+
+## aihs-h-p2-03
+ADAY: I. İfade özgürlüğü II. Düşünce, vicdan ve din özgürlüğü III. Toplantı ve dernek kurma özgürlüğü IV. Ayrımcılık yasağı Avrupa İnsan Hakları Sözleşmesi'ne göre, yukarıdakilerden hangilerinin hiçbir hükmünün, Yüksek Sözleşmeci Taraflar'ın yabancıların siyasal etkinliklerine kısıtlama getirmesini yasakl
+ADAY DOĞRU: I, III ve IV
+  — skor 0.21 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.21 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id 020af40c-6214-437b-8b06-323a9d910ebb
+    Avrupa İnsan Hakları Sözleşmesi’ne göre, bir kimsenin özgürlüğünün kısıtlanabileceği hâllerle ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Bir küçüğün gözetim altında ıslahı veya yetkili merci önüne çıkarılması için usulüne uygun verilen bir kararın yerine getirilmesi
+    B) Bir kişinin yetkili mahkeme tarafından mahkûm edilmesi üzerine yasaya uygun olarak yakalanması veya tutulması
+    C) Suçluluğu hakkında geçerli hiçbir şüphe ve delil bulunmayan bir kimsenin yetkili merci önüne çıkarılmak üzere yakalanması  ✔
+    D) Toplum için tehlike teşkil eden bir akıl hastası, uyuşturucu madde veya alkol bağımlısı bir kişinin kanunda belirtilen esaslara uygun olarak tutulması
+  — skor 0.18 | İnsan Hakları / İnsan Hakları | published | id d63d559e-99b8-4cbc-b1f7-920bc2ca9fbc
+    I. İşkence yasağı II. Zorla çalıştırma yasağı III. Kanunsuz ceza olmaz Avrupa İnsan Hakları Sözleşmesi’ne göre yukarıdakilerden hangileri olağanüstü hâllerde dahi askıya alınamaz?
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve II
+    D) I ve III  ✔
+    E) I, II ve III
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id f70d5706-3b4e-47bb-ac04-2b5d02ed9255
+    I. Ekonomik, Sosyal ve Kültürel Haklar Uluslararası Sözleşmesi II. Çocuk Haklarına Dair Sözleşme III. Medeni ve Siyasi Haklar Uluslararası Sözleşmesi IV. Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi Birleşmiş Milletler tarafından kabul edilen ve “İkiz Sözleşmeler” olarak adlandırılan sözleşmeler yukarıdakilerden hangileridir?
+    A) I ve II
+    B) I ve III  ✔
+    C) II ve IV
+    D) III ve IV
+    E) I, II ve III

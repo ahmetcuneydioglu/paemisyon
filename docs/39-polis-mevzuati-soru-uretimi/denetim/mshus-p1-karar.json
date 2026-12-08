@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mshus-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%90), salt şıkla yanlış (%25); puan {'sinavDegeri': 5, 'ayirtEdicilik': 4, 'dogallik': 5}. Gözcü: Mevzuat: 4/2 listesi (6, 7, 8/1-2, 11, 15, 16, 18) lafızla doğrulandı; A=md 11, B=md 16, D=md 18, E=md 8/1-2 listede; C (masumiyet) 14/2'dedir, listede yok: tek cevap. Kök 4/2 lafzına kilitli ('aykırılık getiremeyeceği hükümler arasında'); Komite'nin genel yorumunda masumiyetin fiilen korunduğu okuması bu kökte cevabı değiştirmez, açıklama da 'askıya alınabilir' demiyor. [118] ile aynı liste değil (zorla çalıştırma ve düşünce/ifade şıkkı yok); Anayasa 15/2 bilgisi C'yi korunan sandırır (ayna yanlış şıkka götürüyor: lehte), AİHS 15/2 bilgisi dört şıkkı birden aday bırakır (ayırt etmez). 4/1 çeviri farkına dayanmıyor. Not: C tek usul/yargılama hakkı (tek farklı kategori) — kör çözücü b-modunda C'ye ≥%40 giderse RED."
+  },
+  {
+    "id": "mshus-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%60); puan {'sinavDegeri': 4, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%60; A/B/D aynı usul üçlüsü (birlikte düşer); C mahkeme fazla güçlü; kalan asgari şart = yasaya uygun karar); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat temiz (md 13: karar şartı koşulsuz; A, B, D 'ulusal güvenlik ... aksini gerektirmedikçe' kaydına bağlı; C metinde yok). Kalite: A, B ve D aynı cümlenin 'izin verilecektir' öbeğinden gelen üç kardeş katılım güvencesidir ve tek cevaplı soruda birlikte düşer; kalan C–E'de 'ulusal güvenlik hâlinde dahi aranan = hukuka uygun karar' hukuk devleti varsayılanı ve sınır dışı kararının idari olduğu bilgisi (6458 alışkanlığı) C'yi eler. Doğru şık en genel/en temel güvence; analist ve üretici aynı riski yazmıştı. Ölçülen MSHUS bilgisi değil sağduyu. Anahtar korunarak kestirme kırılamıyor."
+  },
+  {
+    "id": "mshus-p1-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%90), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; 'istisnai durumlar' C ile yankı; çocuk-yetişkin ayrımına istisna olmaz sağduyusu; koruyucu önermeler arasında tek izin veren önerme). Gözcü: Mevzuat temiz (10/1, 10/2-a, 10/2-b, 10/3 lafzı; B yanlış çünkü 10/2-b'de istisna yok; 9/3 çevirisi kullanılmamış). Kalite/dil: B ile C 'istisnai durumlar' ibaresini taşıyan ikiz şıklardır, cevap ikizden biri; B koruyucu önermeler takımındaki TEK izin cümlesi ('tutulabilir': tek farklı üslup) ve 'çocuk yetişkinle birlikte tutulmaz' sağduyusu doğrudan B'yi verir. Analist ve üretici aynı riski yazmıştı; madde bilgisi gerekmiyor."
+  },
+  {
+    "id": "mshus-p1-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%95), salt şıkla doğru (%70); puan {'sinavDegeri': 4, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%70; kök 'itham edildiği suçla ilgili' -> A ve C gözaltı kategorisi, düşer; E saçma; B ana dil fazla güçlü; nemo tenetur genel kültür); gözcü sınav değeri 2; kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Anayasa aynası cevabı veriyor: Anayasa md 38'deki 'kendisini ... suçlayan bir beyanda bulunmaya ... zorlanamaz' bankada şık metni olarak duruyor (anayasa-mevcut-sorular satır 1525, [md 38] sorusu; aynı soruda A çeldiricisinin karşılığı 'yakınlarına derhâl bildirilir' de var). MSHUS'u bilmeyen aday D'yi bilinen anayasal ilkeyle bulur. Ayrıca kategori kestirmesi: A ve C gözaltı aşaması, B ve E aykırı/egzotik; kökteki 'itham edildiği suçla ilgili asgari güvence' kategorisine uyan tek şık D. Mevzuat temiz (14/3-g; çeldiriciler 14/3 a-f'ye okunmuyor)."
+  },
+  {
+    "id": "mshus-p1-05",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%85), salt şıkla doğru (%40); puan {'sinavDegeri': 5, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%40; polis sendika/örgütlenme sınırı genel bilgi; C/D/E sağduyuyla zayıf; A ile B arasında); gözcü sınav değeri 2. Gözcü: Anayasa aynası cevabı veriyor: Anayasa md 33'teki 'Silahlı Kuvvetler ve kolluk kuvvetleri mensuplarına ... kanunla sınırlamalar getirilmesine engel değildir' cümlesi bankada şık metni olarak var (anayasa-mevcut-sorular satır 3111, [md 33] sorusu); kolluk adayı dernek/sendika kısıtlamasını iç hukuktan da bilir. Anayasa bilgisi A'yı doğrudan verir; AİHS 11/2 bilgisi yalnız A–B arasında kararsız bırakır, tek tuzak B'dir. C (polis oy kullanır), D, E sağduyuyla düşer. Mevzuat temiz (22/2 son cümle; md 21'de kayıt yok)."
+  }
+]

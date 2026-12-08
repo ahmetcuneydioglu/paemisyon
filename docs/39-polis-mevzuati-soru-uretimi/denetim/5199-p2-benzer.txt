@@ -1,0 +1,41 @@
+# 5199-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5199-p2-01
+ADAY: 5199 sayılı Kanun'a göre, Kanun hükümlerine uyulup uyulmadığını denetleme yetkisi gerektiğinde Bakanlıkça yetki devri suretiyle aşağıdakilerden hangisine devredilebilir?
+ADAY DOĞRU: Mahallin en büyük mülki amirine
+  — skor 0.27 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id f58dfbf6-2c77-43d9-bd39-5fd89f9c1eb0
+    2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu’na göre, il ve ilçelerde toplantı ve gösteri yürüyüşü yer ve güzergâhlarını belirleme yetkisi aşağıdakilerden hangisine aittir?
+    A) İçişleri Bakanlığına
+    B) Mahallin en büyük mülki amirine  ✔
+    C) Emniyet Genel Müdürlüğüne
+    D) İl Emniyet Müdürü’ne
+    E) Belediye başkanına
+  — skor 0.27 | İdare Hukuku / İdare Hukuku | published | id 694aa004-a1a7-49c5-b073-506cc19b2582
+    Yetki devrinde sorumluluğun kural olarak yetkiyi devralana geçmesi ilkesinin istisnası ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Bu istisna yalnızca yetkinin tamamının devredildiği hâllerde uygulanır.
+    B) Bu istisna yalnızca mahallî idareler için öngörülmüştür.
+    C) Yetki devri, devreden amirin sorumluluğunu ortadan kaldırmaz.  ✔
+    D) İstisna, Danıştay kararıyla oluşturulmuş bir içtihattır.
+    E) Bakanlar yetkilerinin tamamını sınır belirtmeksizin alt kademelere devredebilir.
+  — skor 0.23 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 3824cd55-2774-4c51-a239-9376bee27e0a
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu’na göre; toplantının dağıtılmasına karar veren mahallin en büyük mülki amirinin, mahallin güvenlik amirlerini veya bunlardan birini görevlendirerek olay yerine göndermesine ilişkin aşağıdaki ifadelerden hangisi doğrudur?
+    A) Yazılı emirle; acele hâllerde sonradan yazı ile teyit edilmek üzere sözlü emirle de yapılabilir.  ✔
+    B) Yalnızca yazılı emirle yapılabilir; sözlü emir hiçbir hâlde geçerli sayılmaz.
+    C) Sözlü emirle yapılır; ayrıca yazılı teyit aranmaz, yazılı emir zorunlu değildir.
+    D) Cumhuriyet savcısından yazılı talimat alınmasına bağlıdır; mülki amirin emri tek başına yetmez.
+    E) İl idare kurulunun kararıyla yapılır; mülki amir tek başına görevlendirme yapamaz.
+  — skor 0.23 | İdare Hukuku / 5393 Belediye Kanunu | published | id 012a75de-6aa7-42cf-bcf8-7db17cec296a
+    Belediye meclisi kararlarının kesinleşmesi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Belediye başkanı, hukuka aykırı gördüğü meclis kararlarını, gerekçesini de belirterek yeniden görüşülmek üzere 5 gün içinde meclise iade edebilir.
+    B) Yeniden görüşülmesi istenip de belediye meclisi üye tam sayısının salt çoğunluğuyla ısrar edilen kararlar kesinleşir.
+    C) Kararlar kesinleştiği tarihten itibaren en geç 15 gün içinde mahallin en büyük mülki idare amirine gönderilir.  ✔
+    D) Kesinleşen meclis kararlarının özetleri 7 gün içinde uygun araçlarla halka duyurulur.
+    E) Mülki idare amirine gönderilmeyen kararlar yürürlüğe girmez.
+  — skor 0.23 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 7a6621fb-20c9-4749-8fce-df0c5cf39426
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu’na göre; Kanuna aykırı hâle dönüşen bir toplantıda sona erdirme görevinin yerine getirilmemesi üzerine durum yetkili kolluk amirince mahallin en büyük mülki amirine bildirildiğinde, toplantının sona erdirilip erdirilmeyeceğine dair kararı kim alır?
+    A) Yetkili kolluk amiri
+    B) İçişleri Bakanlığı
+    C) Bölge valisi
+    D) Mahallin en büyük mülki amiri  ✔
+    E) Cumhuriyet savcısı

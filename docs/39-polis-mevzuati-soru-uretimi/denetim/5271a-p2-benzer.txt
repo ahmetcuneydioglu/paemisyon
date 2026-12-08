@@ -1,0 +1,119 @@
+# 5271a-p2 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271a-p2-01
+ADAY: 5271 sayılı CMK'ya göre, mağdurun beden muayenesine ve vücudundan örnek alınmasına rıza göstermesine rağmen aşağıdaki hâllerden hangisinde karar alınması gerekir?
+ADAY DOĞRU: Çocuğun soybağının araştırılmasına gerek duyulması
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id c3e246d7-e891-46db-90b9-741b10c9c8f1
+    Beden muayenesi/örnek alma sonucu kişisel veri niteliğindeki inceleme sonuçları, diğer hâllerde mahkeme kararının kesinleşmesinden itibaren kaç yıl geçmesiyle Cumhuriyet savcısı huzurunda yok edilir?
+    A) 25 yıl
+    B) 5 yıl
+    C) 20 yıl  ✔
+    D) 10 yıl
+    E) 15 yıl
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 41a6d031-3900-4545-99e4-2d6bc6d54d0c
+    5271 sayılı CMK'ya göre mağdur ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Kovuşturma tutanaklarını veya kovuşturma belgelerinin örneklerini ancak vekili aracılığıyla isteyebilir.
+    B) Duruşmada tanık olarak dinlenirken yeminle ilgili tanıklığa ilişkin hükümler uygulanır.
+    C) 18 yaşını doldurmamışsa soruşturma evresinde zorunlu vekil atanmaz.
+    D) Davaya katılmış olma koşulu aranmaksızın davayı sonuçlandıran kararlara karşı kanun yoluna başvurabilir.
+    E) Tebligata esas adresine eksiklik nedeniyle tebligat yapılamaması hâlinde beyanının alınması zorunlu değilse adresinin araştırılması gerekmez.  ✔
+  — skor 0.21 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id def472e0-ccbd-41c0-a6e4-f96bd94ed0f1
+    5271 sayılı CMK'ya göre şüpheli veya sanık üzerinde iç beden muayenesi yapılabilmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Mahkeme, sanık hakkında iç beden muayenesi yapılabilmesine re'sen karar verebilir.
+    B) Cumhuriyet savcısı, gecikmesinde sakınca bulunan hâllerde şüpheli hakkında iç beden muayenesi yapılabilmesine karar verebilir.
+    C) Sanık üzerinde iç beden muayenesi yapılabilmesine ilişkin mahkeme kararına itiraz edilemez.  ✔
+    D) İç beden muayenesi yapılabilmesi için müdahalenin, kişinin sağlığına zarar verme tehlikesinin bulunmaması gerekir.
+    E) Üst sınırı iki yıldan az hapis cezasını gerektiren suçlarda kişi üzerinde iç beden muayenesi yapılamaz.
+  — skor 0.19 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id ac636c6a-9a1c-4c0c-84b0-e015d835bc6a
+    5271 sayılı CMK'ya göre, öldürme suçunu işlediği şüphesiyle yürütülen bir soruşturmada şüpheli Ahmet'ten kan alınması, aşağıdaki işlemlerden hangisine örnektir?
+    A) Fizik kimliğinin tespiti
+    B) Vücuttan örnek alınması  ✔
+    C) Moleküler genetik inceleme
+    D) Gözlem Altına Alma
+    E) Keşif
+  — skor 0.19 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 7c90265d-5a5f-432a-a858-0e5daa8cacea
+    I. Soybağının tespiti için zorunluluk olması II. Olay yerinde bulunan ve kime ait olduğu belli olmayan beden parçalarının şüpheli veya sanığa ya da mağdura ait olup olmadığının tespiti için zorunluluk olması III. Ölüm olaylarıyla ilgili soruşturma ve kovuşturmalarda, olayın meydana geliş şekli ve sebebini tespit edebilmek ve faili meçhul ise ona ait izleri bulabilmek için zorunluluk olması Yukarıd
+    A) Yalnız I
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II  ✔
+    E) II ve III
+
+## 5271a-p2-03
+ADAY: 5271 sayılı CMK'ya göre, tanıklar kovuşturma evresine kadar, gecikmesinde sakınca bulunan hâller dışında aşağıdakilerden hangisinde şüpheli ile yüzleştirilebilir?
+ADAY DOĞRU: Kimliğin belirlenmesine ilişkin bir hâlin bulunması
+  — skor 0.38 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a871d3ad-5af6-4718-9b74-7082bba55a4c
+    Koruma tedbiri olan yakalamayla ilgili I. Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler. II. Kişiye suçu işlerken rastlanması veya suçüstü bir eylemden dolayı izlenen kişinin kaçması olasılığının bulunması v
+    A) Yalnız II  ✔
+    B) Yalnız III
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.34 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id da4ac1ad-a750-429d-8837-e62a3f4016a6
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre; evsafı belirlenen eşyanın kollukça bulunamaması ve zilyedinin de teslimden kaçınması hâlinde, şüpheli veya sanık ya da tanıklıktan çekinebilecekler dışındaki zilyet hakkında aşağıdaki kanunlardan hangisinin ilgili maddesinde yer alan disiplin hapsine ilişkin hükümlerinin uygulanması amacıyla durum Cumhuriyet başsavcılığına bildirilir?
+    A) 5237 sayılı Türk Ceza Kanunu
+    B) 5271 sayılı Ceza Muhakemesi Kanunu  ✔
+    C) 6100 sayılı Hukuk Muhakemeleri Kanunu
+    D) 2577 sayılı İdari Yargılama Usulü Kanunu
+    E) 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun
+  — skor 0.34 | Polis Mevzuatı / 6284 Sayılı Kanuna İlişkin Uygulama Yönetmeliği | published | id b6f61a19-36a9-41eb-b6bf-cd6f968785d1
+    6284 sayılı Kanun'a İlişkin Uygulama Yönetmeliği'ne göre, gecikmesinde sakınca bulunan hâlin varlığı aşağıdakilerden hangisi sonucunda belirlenir?
+    A) Kolluğun yaptığı tahkikat ve risk değerlendirmesi  ✔
+    B) ŞÖNİM'in düzenlediği sosyal araştırma raporu
+    C) Cumhuriyet savcısının talimatıyla yapılan ön inceleme
+    D) Mülki amirin yaptığı ön inceleme
+    E) Bakanlık il müdürlüğünün yaptığı ihbar incelemesi
+  — skor 0.33 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2ac721e1-853d-4c34-a420-f815ba947f8c
+    5271 sayılı CMK'ya göre suçüstü hâli ile gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısına erişilemiyorsa bütün soruşturma işlemlerini yapmaya aşağıdakilerden hangisi yetkilidir?
+    A) O yerin en büyük mülki amiri
+    B) Sulh ceza hâkimi  ✔
+    C) Ağır ceza mahkemesi
+    D) Adalet bakanı
+    E) Kolluk amiri
+  — skor 0.33 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id dedaed14-2ac3-40b2-b37f-4d28e3cf08ce
+    5271 sayılı CMK'ya göre keşifle ilgili; I. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından yapılabilir. II. Tutuklu bulunan sanığın, mahkemece zorunlu sayılan hâllerde keşifte hazır bulundurulmasına karar verilebilir. III. Var olan durum ve olayın özel niteliğine göre varlığı umulup da elde edilemeyen delillerin yokluğu keşif tutanağına yazılır. ifadelerinden hangileri doğrudur
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+
+## 5271a-p2-04
+ADAY: Şüphelinin yakını olmayan bir tanığa, cevabı kendi eşini ceza kovuşturmasına uğratabilecek nitelikte bir soru yöneltilmiştir. 5271 sayılı CMK'ya göre bu tanıkla ilgili aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Bu soruya cevap vermekten çekinebilir.
+  — skor 0.27 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b33aef39-bc39-4a6f-acf0-e4a19abb0fd0
+    5271 sayılı CMK'ya göre aşağıdakilerden hangisi, ağır ceza mahkemesinde bir duruşmada kendisine doğrudan soru yöneltilebilecek kişiler arasında yer alır?
+    A) Cumhuriyet savcısı
+    B) Tanıklar  ✔
+    C) Müdafi veya vekil sıfatıyla duruşmaya katılan avukatlar
+    D) Ağır ceza mahkemesinin başkan dışındaki üyeleri
+    E) Ağır ceza mahkemesi başkanı
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a7c2e8ac-425b-4fae-a9e1-76ab640d1c02
+    I. Kolluk amiri II. Cumhuriyet savcısı III. Sulh ceza hâkimi 5271 sayılı CMK'ya göre soruşturma evresinde, yasal bir sebep olmaksızın tanıklıktan çekinen kişi hakkında disiplin hapsi kararı almaya yukarıdakilerden hangileri yetkilidir?
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 11365e10-2f23-49d7-821f-10e3ddd62f94
+    5271 sayılı CMK'ya göre tanıklıkla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Tanıklık için fiilî hizmette bulunan askerler hakkındaki zorla getirme kararı adli makamlar aracılığıyla infaz olunur.
+    B) Soruşturma veya kovuşturma konusu suçlara iştirakten şüpheli veya sanık olanlar yeminsiz dinlenir.  ✔
+    C) Tanıklık konusu bilgilerin devlet sırrı olması hâlinde tanık, sadece mahkeme heyeti ve zabıt kâtibinin bulunduğu kapalı oturumda dinlenir ve anlattıkları daha sonra tutanağa geçirilmez.
+    D) Soruşturma evresinde Cumhuriyet savcısı tanıklara yemin veremez.
+    E) Cinsel saldırı mağdurlarının tanıklığında görüntülü veya sesli kayıt yapmak zorunludur.
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id e9b653a0-7879-486d-ac82-9efa78e38278
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, aşağıdakilerden hangisi tanıklıktan çekinebilecek kimseler arasında sayılmamıştır?
+    A) Evlilik bağı kalmasa bile şüpheli veya sanığın eşi
+    B) Şüpheli veya sanığın nişanlısı
+    C) Şüpheli veya sanığın üçüncü derece dâhil kan veya ikinci derece dâhil kayın hısımları
+    D) Şüpheli veya sanıkla ticari ortaklığı olanlar  ✔
+    E) Şüpheli veya sanıkla aralarında evlâtlık bağı bulunanlar
+  — skor 0.20 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id da4ac1ad-a750-429d-8837-e62a3f4016a6
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre; evsafı belirlenen eşyanın kollukça bulunamaması ve zilyedinin de teslimden kaçınması hâlinde, şüpheli veya sanık ya da tanıklıktan çekinebilecekler dışındaki zilyet hakkında aşağıdaki kanunlardan hangisinin ilgili maddesinde yer alan disiplin hapsine ilişkin hükümlerinin uygulanması amacıyla durum Cumhuriyet başsavcılığına bildirilir?
+    A) 5237 sayılı Türk Ceza Kanunu
+    B) 5271 sayılı Ceza Muhakemesi Kanunu  ✔
+    C) 6100 sayılı Hukuk Muhakemeleri Kanunu
+    D) 2577 sayılı İdari Yargılama Usulü Kanunu
+    E) 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "2576-p1-01",
+    "articleNo": "7",
+    "kok": "2576 sayılı Kanun'a göre, aşağıdakilerden hangisine karşı açılan dava idare mahkemesi hâkimlerinden biri tarafından çözümlenir?",
+    "siklar": {
+      "A": "Kamu görevlisine verilen kınama cezası",
+      "B": "Ortaöğretim öğrencisine verilen okuldan uzaklaştırma cezası",
+      "C": "Kamu görevlilerinin izin işlemlerine ilişkin düzenleyici işlem",
+      "D": "Kamu görevlisi hakkında tesis edilen geçici görevlendirme işlemi",
+      "E": "Meslek kuruluşunca üyeye verilen, mesleki faaliyeti geçici olarak engelleyen ceza"
+    },
+    "dogru": "D",
+    "aciklama": "İdare mahkemesinde tek hâkimle çözümlenen davalar Kanun'da bentler hâlinde sayılmıştır. Kamu görevlileri bakımından iki bent vardır: haklarında tesis edilen “geçici görevlendirme, yolluk, lojman ve izin işlemlerine” karşı açılan davalar ile kendilerine verilen UYARMA cezasına karşı açılan davalar. D bu sayımın içindedir. A'daki ceza uyarma değildir; bentte disiplin cezalarından yalnız uyarma anılır. B ve E, ilgili bentlerin “hariç” kayıtlarına takılır: öğrenciler hakkındaki disiplin cezalarında uzaklaştırma ve ilişik kesme sonucunu doğuranlar, meslek kuruluşlarının üyelerine verdiği cezalarda ise mesleki faaliyeti geçici veya sürekli olarak engelleyenler tek hâkimli davaların dışında bırakılmıştır. C'yi dışarıda bırakan, fıkranın başındaki genel kayıttır: konusu izin olsa da düzenleyici işlemlere karşı açılan davalar bu sayımın hiçbir bendine girmez.",
+    "dayanak": "2576 sayılı Kanun md 7/1",
+    "zorluk": "medium",
+    "tur": "kavram"
+  }
+]

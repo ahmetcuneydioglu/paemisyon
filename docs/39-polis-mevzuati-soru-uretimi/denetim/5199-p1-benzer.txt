@@ -1,0 +1,122 @@
+# 5199-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5199-p1-01
+ADAY: 5199 sayılı Kanun'a göre, Kanunda izin verilen hâller dışında bir ev hayvanını kasten öldüren kişi hakkında öngörülen ceza aşağıdakilerden hangisidir?
+ADAY DOĞRU: Altı aydan dört yıla kadar hapis cezası
+  — skor 0.40 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 932eb657-f451-4ece-a5fe-3a14691f650c
+    Bir gösteri yürüyüşüne, kimliğini gizlemek amacıyla yüzünü bez ile tamamen örterek ve yanında demir çubuk taşıyarak katılan kişi hakkında, 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre hangi ceza uygulanır?
+    A) Altı aydan üç yıla kadar hapis cezası
+    B) Bir yıl altı aydan üç yıla kadar hapis cezası
+    C) İki yıl altı aydan dört yıla kadar hapis cezası  ✔
+    D) Üç yıldan beş yıla kadar hapis cezası
+    E) İki yıldan beş yıla kadar hapis cezası
+  — skor 0.39 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 84444958-f7fd-481a-a531-1175785ab506
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre, halkı kanuna aykırı toplantı veya yürüyüşe özendirme ve kışkırtma yasağına aykırı hareket edenler hakkında, toplantı veya yürüyüş vuku bulmamış ya da vuku bulmuş olup da ilk emir ve ihtar üzerine dağıtılmış ise verilecek ceza aşağıdakilerden hangisidir?
+    A) Dokuz aydan bir yıl altı aya kadar hapis cezası
+    B) Altı aydan üç yıla kadar hapis cezası
+    C) Bir yıl altı aydan üç yıla kadar hapis cezası
+    D) Bir yıl altı aydan dört yıla kadar hapis cezası  ✔
+    E) Üç yıldan beş yıla kadar hapis cezası
+  — skor 0.35 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 8e1a6a69-35a2-486c-9c8a-40bff1ed31fc
+    Yapılmakta olan bir toplantıda, huzur ve sükûnu bozmak maksadıyla topluluğa hakarette bulunan ve olayda daha ağır bir cezayı gerektiren ayrı bir suç oluşmayan kişi hakkında, 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre hangi ceza uygulanır?
+    A) Üç aydan bir yıla kadar hapis cezası
+    B) Altı aydan iki yıla kadar hapis cezası
+    C) Dokuz aydan bir yıl altı aya kadar hapis cezası
+    D) Bir yıl altı aydan üç yıla kadar hapis cezası  ✔
+    E) İki yıldan beş yıla kadar hapis cezası
+  — skor 0.33 | Polis Mevzuatı / 6136 Sayılı Ateşli Silahlar ve Bıçaklar Hakkında Kanun | published | id 621f8267-8c40-4d0d-8a4f-0ea3b48d7e2f
+    Bir kişi, caddede yapılan üst aramasında belinde taşıdığı ruhsatsız bir tabanca ve şarjöründeki mutat sayıda mermiyle yakalanmıştır; tabanca ve mermiler olağan nitelik ve sayıdadır. 6136 sayılı Kanun'a göre bu kişi hakkında hangi ceza öngörülmüştür?
+    A) Bir yıldan üç yıla kadar hapis ve yüz günden beş yüz güne kadar adlî para cezası
+    B) Beş yıldan sekiz yıla kadar hapis ve beş yüz günden beş bin güne kadar adlî para cezası
+    C) İki yıldan dört yıla kadar hapis ve yüz günden beş yüz güne kadar adlî para cezası  ✔
+    D) Altı aya kadar hapis ve otuz günden beş yüz güne kadar adlî para cezası
+    E) Beş yıldan on iki yıla kadar hapis ve beş yüz günden beş bin güne kadar adlî para cezası
+  — skor 0.32 | Genel Kültür ve Güncel Olaylar / Genel Kültür | published | id 8a282fb7-6b0b-4d80-9411-6003a2c9f256
+    Tebligat yapılması gereken hâllerde bir kimse kendisine veya başkasına ait isim veya adresi yanlış olarak bildirir ise fail hakkında - - - - kadar hapis cezasına hükmolunur. 7201 sayılı Tebligat Kanunu’na göre, bu hükümde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?
+    A) üç aydan bir yıla
+    B) üç aydan iki yıla
+    C) altı aydan bir yıla
+    D) altı aydan iki yıla  ✔
+    E) altı aydan beş yıla
+
+## 5199-p1-02
+ADAY: Bir veteriner hekim, tedavi için kliniğine getirilen bir kediye işkence etmiştir. 5199 sayılı Kanun'a göre failin veteriner hekim olması, bu suç için verilecek cezayı nasıl etkiler?
+ADAY DOĞRU: Ceza yarı oranında artırılır.
+  — skor 0.23 | Polis Mevzuatı / 6458 Sayılı Yabancılar ve Uluslararası Koruma Kanunu | published | id 1eb06eb0-11c8-4ac0-8906-778091424e42
+    6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 102 nci maddesi uygulamasında, maddede sayılan fiillerin bir takvim yılı içinde gerçek kişiler tarafından tekrarı hâlinde idarî para cezaları nasıl uygulanır?
+    A) Ceza değişmez; tekerrür hükmü yoktur
+    B) Ceza yarı oranında artırılır  ✔
+    C) Ceza iki katı olarak uygulanır
+    D) Ceza üç katına çıkarılır ve sınır dışı işlemi zorunlu hâle gelir
+    E) İkinci fiilden itibaren ceza yerine hapis uygulanır
+  — skor 0.23 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 9967c7d6-e010-4dfe-9c08-d520685d0c36
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre, kanuna aykırı toplantı veya gösteri yürüyüşlerine katılıp ihtara ve zor kullanmaya rağmen dağılmamakta ısrar etme suçunun toplantı ve gösteri yürüyüşünü TERTİP EDENLER tarafından işlenmesi hâlinde ceza nasıl belirlenir?
+    A) Ceza üçte bir oranında artırılarak hükmolunur
+    B) Ceza yarı oranında artırılarak hükmolunur  ✔
+    C) Ceza bir kat artırılarak hükmolunur
+    D) Ceza iki kat artırılarak hükmolunur
+    E) Tertip edenler bakımından artırım öngörülmemiştir
+  — skor 0.21 | Polis Mevzuatı / 5607 Sayılı Kaçakçılıkla Mücadele Kanunu | published | id dfe14b96-2abd-41dc-a4c5-deed2ab2c45e
+    5607 sayılı Kaçakçılıkla Mücadele Kanunu’na göre, Kanun’da tanımlanan suçların nitelikli halleriyle ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Bu suçların, örgütün faaliyeti çerçevesinde işlenmesi halinde verilecek ceza artırılır.
+    B) Bu suçların, kaçakçılık fiillerini önlemek, izlemek, araştırmak ve soruşturmakla görevli kişiler tarafından işlenmesi halinde verilecek ceza artırılır.
+    C) Bu suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi halinde verilecek ceza artırılır.
+    D) Bu suçların, belgede sahtecilik yapılarak işlenmesi halinde verilecek ceza yarı oranında artırılır.  ✔
+  — skor 0.20 | Ceza Hukuku / Türk Ceza Kanunu | published | id ca115615-d7de-4bf3-bbd8-32d893984c38
+    I. Israrlı takip oluştuğunda ayrıca kişilerin huzur ve sükûnunu bozma suçundan ceza verilir. II. Uzaklaştırma veya yaklaşmama tedbiri verilen failin işlemesi cezayı artırır. III. Soruşturma ve kovuşturma resen yapılır. Israrlı takip suçu hakkında hangileri yanlıştır?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III  ✔
+    D) I ve II
+    E) II ve III
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id 978ef913-29f2-4ae5-9c6f-922032f48873
+    Uyuşturucu veya uyarıcı madde imal ve ticareti suçuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Hukuksal konuları arasında kamu sağlığı ve yaşam hakkı bulunur
+    B) Satma, satın alma ve kabul etme yönünden çok failli suç niteliğindedir
+    C) Mağduru genel olarak toplumu oluşturan bireylerdir
+    D) Reçeteye bağlı olup uyuşturucu etki doğuran maddeler de kapsamda olabilir
+    E) İki veya daha fazla kişi tarafından birlikte işlenirse ceza yarı oranında artırılır  ✔
+
+## 5199-p1-03
+ADAY: Bir mahallede sahipsiz bir kediye işkence edildiği, olaydan birkaç gün sonra bir vatandaşın ihbarıyla kolluğun bilgisine ulaşmıştır; olayda suçüstü hâli yoktur. 5199 sayılı Kanun'a göre bu suç hakkında soruşturma yapılması bakımından aşağıdakilerden hangisi doğrudur?
+ADAY DOĞRU: Soruşturma, Tarım ve Orman il ya da ilçe müdürlüğünün başvurusuna bağlıdır.
+  (eşiği geçen benzer soru yok)
+
+## 5199-p1-04
+ADAY: 5199 sayılı Kanun'a göre, hayvanların yer aldığı folklorik amaçlı ve şiddet içermeyen geleneksel bir gösterinin düzenlenebilmesi için aşağıdakilerden hangisinden izin alınması gerekir?
+ADAY DOĞRU: İl hayvanları koruma kurulundan
+  — skor 0.24 | İdare Hukuku / 5393 Belediye Kanunu | published | id e7d24f85-eefe-4ebd-97b2-d2251153a04b
+    5393 sayılı Belediye Kanunu'na göre belediye, belediye meclisinin kararına bağlı olarak görev alanıyla ilgili konularda faaliyet gösteren uluslararası organizasyonlara kurucu üye olabilir. Kanun'a göre bu fıkra gereğince yapılacak faaliyetler için aşağıdakilerin hangisinden izin alınması gerekir?
+    A) Cumhurbaşkanı
+    B) İçişleri Bakanlığı
+    C) Dışişleri Bakanlığı
+    D) Çevre, Şehircilik ve İklim Değişikliği Bakanlığı  ✔
+    E) Cumhurbaşkanlığı Yerel Yönetim Politikaları Kurulu
+  — skor 0.21 | Polis Mevzuatı / 6284 Sayılı Ailenin Korunması Kanunu | published | id 42ca66e8-b482-4b5d-ba8f-3b1c8b59a7f3
+    I. Hayati tehlikesinin bulunması hâlinde, ilgilinin talebi üzerine veya resen geçici koruma altına alınması II. Kişinin evli olması hâlinde, müşterek yerleşim yerinden ayrı yerleşim yeri belirlenmesi III. Kendisine ve gerekiyorsa beraberindeki çocuklara, bulunduğu yerde veya başka bir yerde uygun barınma yeri sağlanması IV. İşyerinin değiştirilmesi 6284 sayılı Ailenin Korunması ve Kadına Karşı Şid
+    A) I ve III  ✔
+    B) I ve IV
+    C) II ve III
+    D) I, II ve IV
+    E) II, III ve IV
+  — skor 0.19 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id ef357221-9452-4e6c-a833-fb8b0df70f74
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre toplantı ve gösteri yürüyüşü düzenleme hakkı ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Herkes bu hakka sahiptir.
+    B) Hakkın kullanılması önceden izin alınması şartına bağlıdır.  ✔
+    C) Toplantı ve yürüyüşün silahsız olması gerekir.
+    D) Toplantı ve yürüyüşün saldırısız olması gerekir.
+    E) Amacın kanunların suç saymadığı belirli bir amaç olması gerekir.
+  — skor 0.16 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id bc11e463-b6f1-433b-8a95-91fa961fb9b7
+    Mustafa Kemal Atatürk, 28 Mayıs 1919’da komutanlara, yöneticilere ve millî kuruluşlara gönderdiği Havza Genelgesi ile; • İzmir’in işgali ve diğer işgallerin mitingler düzenlenerek protesto edilmesini, • Düzenlenen ulusal gösterilerde, Hristiyan halka karşı saldırı, gösteri ve düşmanlık yapılmamasını, • İstanbul Hükûmeti ve büyük devletlerin temsilcilerine protesto telgrafları çekilmesini, • Askerî
+    A) İşgallerin haksızlığını tüm dünyaya duyurmayı
+    B) Halkı işgallere karşı bilinçlendirmeyi
+    C) İstanbul Hükûmetinin otoritesini güçlendirmeyi  ✔
+    D) Millî birlik ve beraberlik ruhu oluşturmayı
+    E) İşgallere karşı silahlı mücadele hazırlığı yapmayı
+  — skor 0.16 | Polis Mevzuatı / 6284 Sayılı Ailenin Korunması Kanunu | published | id d00d7ba7-3c39-4016-af5b-f0c1f44c616b
+    6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun’a göre, aşağıdakilerden hangisi “koruyucu ve önleyici tedbirlere ilişkin hükümler” kapsamında mülki amir tarafından verilebilecek koruyucu tedbir kararlarındandır?
+    A) İş yerinin değiştirilmesi
+    B) Kişinin evli olması hâlinde müşterek yerleşim yerinden ayrı yerleşim yeri belirlenmesi
+    C) Hayati tehlikesinin bulunması hâlinde, ilgilinin talebi üzerine veya resen geçici koruma altına alınması  ✔
+    D) 22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanunu’ndaki şartların varlığı hâlinde ve korunan kişinin talebi üzerine tapu kütüğüne aile konutu şerhi konulması

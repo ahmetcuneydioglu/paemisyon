@@ -1,0 +1,38 @@
+[
+  {
+    "id": "5442-p2-01",
+    "karar": "ONAY",
+    "korCevap": "B",
+    "metinCevap": "C",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium/hard",
+    "gerekce": "TUR 2: Yeni A ('Belediye başkanının muvafakatiyle') ve E ('İçişleri Bakanlığının izniyle') ile 2+2+1 düzeni ve p1-04 kesişimi kalktı; beş şık beş ayrı tema. Taze kör çözücü salt şıkla YANLIŞ şıkka gitti (B %35, C %35): 'kaymakam valiye sorar' varsayılanı B'ye çekiyor; bu soru lehine kanıt. Çözücü kaymakam fıkrasını tanımadığını, bilgiyle cevabı kıyasla çıkardığını beyan etti; bu da kanıtı güçlendiriyor. Canlandırmam üç canlı şık buldu (C %40, B %30, A %20). Anahtar 11/I + 11/H'den tek adımda; yeni kök sonu ('aşağıdaki usullerden hangisiyle yararlanır') doğal. Yeni açıklama cümleleri ('belediyenin rızası aranmaz'; 'üst makamın emrine, iznine ya da kurul kararına bağlamamıştır'; 31/G usulü) metne uygun. Zayıflık: D ve E ölü şık (çözücü de işaret etti), soru fiilen üç şıklı. p1-03 ile sızıntı gerçekti; p1-03'e RED verdiğim için bu soru tek başına kalıyor ve sızıntı ortadan kalkıyor. ONAY bu koşula bağlı.",
+    "oneri": "KOŞUL: 5442-p1-03 bankaya girerse bu soruyla birlikte girmez (ikisinden biri). Kayıt notu (uygulanmaz): D/E ölü."
+  },
+  {
+    "id": "5442-p2-02",
+    "karar": "ONAY",
+    "korCevap": "E (birinci tur kör çözümüm; taze çözücüye verilmedi)",
+    "metinCevap": "E",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "hard",
+    "gerekce": "TUR 2: Kök kısaltıldı ('terörle mücadele' ve 'elinden' çıktı); şıklar aynen. Hüküm 'bu fıkra kapsamında icra edilen operasyonlar' dediği ve kök 'Cumhurbaşkanı kararıyla görevlendirilen Türk Silahlı Kuvvetlerinin operasyonu' ile fıkrayı kilitlediği için tek cevaplılık değişmedi; 'güvenlik kuvvetlerinden kaçan' lafızdaki 'elinden kaçmakta olan'ın anlamını koruyor. Kökte 'birlik' sözcüğü yok (kök yankısı yok). Birinci tur değerlendirmem geçerli: kolluğun üç varsayılan mercii yanlışa götürüyor, garnizon komutanı askerî şıkları ikiye bölüyor.",
+    "oneri": ""
+  },
+  {
+    "id": "5442-p2-03",
+    "karar": "RED",
+    "korCevap": "B (birinci tur salt şık tahminim)",
+    "metinCevap": "A",
+    "sinavDegeri": 2,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: birinci turda düştü.",
+    "oneri": ""
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "iheb-p1-01",
+    "articleNo": "14",
+    "kok": "İnsan Hakları Evrensel Beyannamesi'ne göre, zulüm karşısında başka ülkelere sığınma hakkı aşağıdaki hâllerden hangisinde ileri sürülemez?",
+    "siklar": {
+      "A": "Kişinin sığınacağı ülkeye yasa dışı yollarla girmiş olması",
+      "B": "Kişinin, sığınacağı ülkenin toplumu için tehlike oluşturması",
+      "C": "Siyasi nitelik taşımayan bir suçtan doğan kovuşturmanın bulunması",
+      "D": "Zulmün devlet dışındaki bir gruptan kaynaklanmış olması",
+      "E": "Kişinin, kitlesel bir göç hareketinin parçası olarak ülkeye gelmesi"
+    },
+    "dogru": "C",
+    "aciklama": "Sığınma hakkını tanıyan hükümde Beyanname herkese zulüm karşısında başka ülkelere sığınma ve bu ülkelerde mülteci muamelesi görme hakkı tanır, ardından hakkın ileri sürülemeyeceği iki hâli sayar: siyasi nitelik taşımayan (metindeki deyişle 'âdi') bir suçtan gerçekten kaynaklanan kovuşturmalar ve Birleşmiş Milletlerin amaç ve ilkelerine aykırı eylemlerden gerçekten kaynaklanan kovuşturmalar. Şıklarda ilki yer alır. Öteki şıkların hiçbiri Beyanname'de sınır olarak geçmez. B, mülteci hukukunun başka belgelerinden tanıdık gelen bir ölçüttür ve en güçlü çeldiricidir. Yasa dışı giriş (A) ve kitlesel göç (E) iç hukuktaki düzensiz göç tedbirlerini çağrıştırır; D'deki ayrım da metinde yoktur, Beyanname zulmün kaynağını belirlemez.",
+    "dayanak": "İnsan Hakları Evrensel Beyannamesi md 14/1-2",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "iheb-p1-02",
+    "articleNo": "29",
+    "kok": "İnsan Hakları Evrensel Beyannamesi'ne göre, herkesin haklarını kullanırken ve özgürlüklerinden yararlanırken tabi olabileceği, kanunla belirlenen sınırlamaların amaçları arasında aşağıdakilerden hangisi yer almaz?",
+    "siklar": {
+      "A": "Başkalarının hak ve özgürlüklerinin tanınmasını ve bunlara saygı gösterilmesini sağlamak",
+      "B": "Ulusal güvenliğin haklı gereklerini karşılamak",
+      "C": "Ahlakın haklı gereklerini karşılamak",
+      "D": "Kamu düzeninin haklı gereklerini karşılamak",
+      "E": "Genel refahın haklı gereklerini karşılamak"
+    },
+    "dogru": "B",
+    "aciklama": "Genel sınırlama hükmüne göre herkes, haklarını kullanırken ve özgürlüklerinden yararlanırken ancak kanunla belirlenmiş sınırlamalara tabidir. Bu sınırlamalar yalnız iki amaçla konabilir: başkalarının hak ve özgürlüklerinin tanınmasını ve bunlara saygı gösterilmesini sağlamak ile demokratik bir toplumda ahlakın, kamu düzeninin (metindeki deyişle 'nizam') ve genel refahın haklı gereklerini karşılamak. Ulusal güvenlik bu sayımda YOKTUR. Soru sezgiye ters işler. Ulusal güvenlik, Anayasa'nın ve Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'nin birçok sınırlama hükmünde açıkça sayıldığı için aday onu her belgenin olağan sınırlama sebebi sanar ve eler. Genel refah ise bugünkü sınırlama listelerinde pek görülmediği için yabancı durur; Beyanname'yi bilmeyen aday E'yi işaretler. Oysa genel refah Beyanname'de açıkça sayılan amaçtır. Aynı maddenin son fıkrası hak ve özgürlüklerin Birleşmiş Milletlerin amaç ve ilkelerine aykırı kullanılamayacağını ayrıca belirtir; bu bir kullanım yasağıdır ve kanunla getirilecek sınırlamaların amaç listesine yeni bir öğe eklemez. Sınırlamanın kanunla konması şartı da amaçlardan ayrı, biçimsel bir şarttır.",
+    "dayanak": "İnsan Hakları Evrensel Beyannamesi md 29/2",
+    "zorluk": "medium",
+    "tur": "kavram"
+  }
+]

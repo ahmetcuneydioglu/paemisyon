@@ -1,0 +1,143 @@
+# 2575 Danıştay Kanunu — madde başına banka kapsamı (2026-11-24)
+# Konudaki soru: 25 · madde etiketi OLMAYAN: 2 (bunlar aşağıda sayılamaz; "0" kesin boş değildir)
+# Madde: 138 · dolu (>200 krkt): 96 · sorusuz dolu: 80 · 1–2 sorulu dolu: 15
+# sütunlar: madde | krkt | çıkmış/diğer soru | türetim sorusu | başlık
+
+md 1          |   115 |   0 |  0 | 
+md 2          |   153 |   0 |  0 | Bağımsızlık ve yönetim
+md 3          |   120 |   1 |  0 | Danıştay meslek mensupları
+md 4          |   201 |   0 |  0 | Teminat
+md 5          |   623 |   0 |  0 | Karar organları
+md 6          |   312 |   0 |  0 | Genel sekreterlik
+md 7          |   198 |   0 |  0 | İdari hizmetler
+md 8          |  1517 |   0 |  0 | Danıştay üyelerinin nitelikleri
+md 9          |  1769 |   0 |  0 | Üye seçimi
+md 10         |  1415 |   2 |  0 | seçimleri ve görev süreleri
+md 11         |   547 |   0 |  0 | Danıştay Tetkik Hakimi ve Savcılarının atanmaları ve dairelere verilmeleri
+md 12         |  1140 |   0 |  0 | Memurların nitelikleri, atanmaları, istihdamı, nakilleri ve görevlendirilmeleri
+md 13         |   645 |   3 |  0 | Daireler
+md 14         |   389 |   0 |  0 | Başkan ve üyelerin dairelere ayrılmaları
+md 15         |   412 |   1 |  0 | Danıştay genel kurulu
+md 16         |   980 |   1 |  0 | İdari işler kurulu
+md 17         |  1921 |   1 |  0 | İdari ve vergi dava daireleri kurulları
+md 18         |   583 |   1 |  0 | İçtihadları birleştirme kurulu
+md 19         |   391 |   0 |  0 | Başkanlar Kurulu
+md 19/A       |   364 |   1 |  0 | Başkanlık Kurulu
+md 19/B       |  1348 |   0 |  0 | Başkanlık Kurulu üyelerinin seçimleri
+md 20         |   632 |   0 |  0 | Yüksek disiplin kurulu
+md 21         |   320 |   1 |  0 | Disiplin kurulu
+md 22         |   324 |   1 |  0 | Başkanlara ve Başsavcıya vekalet
+md 23         |   797 |   0 |  0 | Danıştayın görevleri
+md 24         |  1085 |   1 |  0 | İlk derece mahkemesi olarak Danıştay'da görülecek davalar
+md 25         |   237 |   0 |  0 | Temyiz yoluyla Danıştay'da görülecek davalar
+md 26         |  1159 |   0 |  0 | İdari uyuşmazlık ve davalarda görev
+md 26/A       |    56 |   0 |  0 | İkinci dairenin görevleri
+md 27         |  2365 |   0 |  0 | Dava dairelerinin görevleri
+md 28         |    29 |   0 |  0 | Dördüncü dairenin görevleri
+md 29         |    29 |   0 |  0 | Beşinci dairenin görevleri
+md 30         |    29 |   0 |  0 | Altıncı dairenin görevleri
+md 31         |    29 |   0 |  0 | Yedinci dairenin görevleri
+md 32         |    29 |   0 |  0 | Sekizinci dairenin görevleri
+md 33         |    29 |   0 |  0 | Dokuzuncu dairenin görevleri
+md 34         |    29 |   0 |  0 | Onuncu dairenin görevleri
+md 34/A       |    57 |   0 |  0 | Onbirinci dairenin görevleri
+md 34/B       |    56 |   0 |  0 | Onikinci dairenin görevleri
+md 34/C       |    56 |   0 |  0 | Onüçüncü dairenin görevleri
+md 35         |   172 |   0 |  0 | Amme alacaklarına ilişkin davalar
+md 36         |   190 |   0 |  0 | Yeni vergilerle ilgili uyuşmazlıkların çözümü
+md 37         |    29 |   0 |  0 | Bir kısım işlerin diğer dairelere verilmesi
+md 38         |   387 |   0 |  0 | İdari ve vergi dava daireleri kurullarının görevleri
+md 39         |   449 |   0 |  0 | İçtihatları birleştirme kurulunun görevleri
+md 40         |   568 |   2 |  0 | İçtihatların birleştirilmesini istemeye yetkili olanlar
+md 41         |   133 |   1 |  0 | İdari işlerde görev
+md 42         |   934 |   1 |  0 | Birinci dairenin görevleri
+md 43         |    31 |   0 |  0 | İkinci dairenin görevleri
+md 44         |    31 |   0 |  0 | Bir kısım işlerin diğer idari daireye verilmesi
+md 45         |   175 |   1 |  0 | Danıştay genel kurulunun görevleri
+md 46         |  1319 |   0 |  0 | İdari işler kurulunun görevleri
+md 47         |   250 |   0 |  0 | İdari işlerin görüşülmesi
+md 48         |   209 |   1 |  0 | (…)38 kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinin görüşülmesi
+md 49         |   521 |   0 |  0 | Evrak getirilmesi ve yetkililerin dinlenmesi
+md 50         |   173 |   0 |  0 | Görüşmelerin idaresi
+md 51         |   224 |   0 |  0 | Kararlar
+md 52         |   748 |   0 |  0 | Başkanlar Kurulunun görevleri
+md 52/A       |  1211 |   1 |  0 | Başkanlık Kurulunun görevleri
+md 53         |   266 |   0 |  0 | Yüksek disiplin kurulunun görevleri
+md 54         |   364 |   0 |  0 | Disiplin kurulunun görevleri
+md 55         |   483 |   0 |  0 | Danıştay Başkanının görevleri
+md 56         |   227 |   0 |  0 | Danıştay Başkanvekillerinin görevleri
+md 57         |   581 |   0 |  0 | Daire Başkanlarının görevleri
+md 58         |   428 |   0 |  0 | Üyelerin görevleri
+md 59         |   258 |   0 |  0 | Genel Sekreterin görevleri
+md 60         |   928 |   0 |  0 | Danıştay Başsavcısının görevleri
+md 61         |   831 |   0 |  0 | Savcıların görevleri
+md 62         |   781 |   0 |  0 | Tetkik Hakimlerinin görevleri
+md 63         |   360 |   0 |  0 | Görevlerin uygulanma şekli
+md 64         |   660 |   0 |  0 | Başkan, Başsavcı ve üyelerin aylıkları ve ödenekleri ile diğer mali hakları
+md 65         |   507 |   0 |  0 | Yurt dışına gönderilme
+md 66         |   696 |   0 |  0 | Başka iş ve görev kabul etme
+md 67         |   272 |   0 |  0 | Disiplin kovuşturması
+md 68         |   283 |   0 |  0 | Konunun yüksek disiplin kuruluna intikal ettirilmesi
+md 69         |   498 |   0 |  0 | Disiplin kovuşturması kararı
+md 70         |   406 |   0 |  0 | Soruşturmanın şekli
+md 71         |   244 |   0 |  0 | Rapor verilmesi
+md 72         |   550 |   0 |  0 | Rapor üzerine yapılacak işlem
+md 73         |   466 |   0 |  0 | Disiplin cezaları
+md 74         |   182 |   0 |  0 | Kararların yerine getirilmesi
+md 75         |   497 |   0 |  0 | Disiplin kararı aleyhine dava açılması
+md 76         |  1179 |   0 |  0 | Soruşturma
+md 77         |   151 |   0 |  0 | 
+md 78         |   345 |   0 |  0 | Görevli kurullarda inceleme
+md 79         |   265 |   0 |  0 | Soruşturma dosyasının yargı yerlerine gönderilmesi
+md 80         |   101 |   0 |  0 | Karara katılamayacak olanlar
+md 81         |   263 |   0 |  0 | Ceza Muhakemeleri Usulü Kanununun uygulanacağı haller
+md 82         |   409 |   0 |  0 | Şahsi suçların kovuşturma usulü
+md 83         |   485 |   0 |  0 | Hüküm giyme hali
+md 84         |   249 |   0 |  0 | Sağlık bakımından görevin yerine getirilememesi
+md 85         |   167 |   0 |  0 | Dava hakkı
+md 86         |  1419 |   1 |  0 | Çalışmaya ara verme
+md 87         |   323 |   1 |  0 | Nöbetçi dairenin göreceği işler
+md 88         |   335 |   0 |  0 | Tasnif ve yayın bürosu
+md 89         |   164 |   0 |  0 | Gizli bilgileri açıklama
+md 90         |   341 |   0 |  0 | İsnat ve iftiralara karşı korunma
+md 91         |   194 |   0 |  0 | Çalışma saatleri ve izinler
+md 92         |   166 |   0 |  0 | Dosyaların ve diğer evrakın saklanması
+md 93         |   291 |   0 |  0 | Bütçe
+md 94         |   174 |   0 |  0 | Kıyafet
+md 95         |   159 |   0 |  0 | Basına bilgi verme
+md 96         |    80 |   0 |  0 | Kaldırılan hükümler
+md 97         |    42 |   0 |  0 | Yürürlük
+md 98         |   104 |   0 |  0 | Yürütme
+md Ek 1       |   389 |   0 |  0 | 
+md Ek 2       |   287 |   0 |  0 | 
+md Ek 3       |   201 |   0 |  0 | 
+md Geçici 1   |   346 |   0 |  0 | 
+md Geçici 2   |   301 |   0 |  0 | 
+md Geçici 3   |   256 |   0 |  0 | 
+md Geçici 4   |   139 |   0 |  0 | 
+md Geçici 5   |   115 |   0 |  0 | 
+md Geçici 6   |   318 |   0 |  0 | 
+md Geçici 7   |   197 |   0 |  0 | 
+md Geçici 8   |   308 |   0 |  0 | 
+md Geçici 9   |   148 |   0 |  0 | 
+md Geçici 10  |   192 |   0 |  0 | 
+md Geçici 11  |   252 |   0 |  0 | 
+md Geçici 12  |   414 |   0 |  0 | 
+md Geçici 14  |  1703 |   0 |  0 | 
+md Geçici 15  |   217 |   0 |  0 | 
+md Geçici 16  |   219 |   0 |  0 | 
+md Geçici 17  |   108 |   0 |  0 | 
+md Geçici 18  |   151 |   0 |  0 | 
+md Geçici 19  |   290 |   0 |  0 | 
+md Geçici 20  |   282 |   0 |  0 | 
+md Geçici 21  |   242 |   0 |  0 | 
+md Geçici 22  |   221 |   0 |  0 | 
+md Geçici 23  |   213 |   0 |  0 | 
+md Geçici 24  |   743 |   0 |  0 | 
+md Geçici 25  |   530 |   0 |  0 | 
+md Geçici 26  |  1545 |   0 |  0 | 
+md Geçici 27  |  5589 |   0 |  0 | 
+md Geçici 28  |   394 |   0 |  0 | 
+md Geçici 29  |   481 |   0 |  0 | 
+md Geçici 30  |   507 |   0 |  0 | 
+md Geçici 31  |   212 |   0 |  0 | 

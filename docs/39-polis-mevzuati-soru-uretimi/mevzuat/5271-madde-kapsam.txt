@@ -1,0 +1,354 @@
+# 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) — madde başına banka kapsamı (2026-12-03)
+# Konudaki soru: 712 · madde etiketi OLMAYAN: 107 (bunlar aşağıda sayılamaz; "0" kesin boş değildir)
+# Madde: 349 · dolu (>200 krkt): 288 · sorusuz dolu: 104 · 1–2 sorulu dolu: 111
+# sütunlar: madde | krkt | çıkmış/diğer soru | türetim sorusu | başlık
+
+md 1          |   143 |   0 |  0 | 
+md 2          |  1761 |  24 |  0 | Tanımlar
+md 3          |   112 |   0 |  0 | Görev
+md 4          |   257 |   2 |  0 | Re'sen görev kararı ve görevde uyuşmazlık
+md 5          |   281 |   6 |  0 | Görevsizlik kararı verilmesi gereken hâl ve sonucu
+md 6          |   167 |   2 |  0 | Görevsizlik kararı verilemeyecek hâl
+md 7          |   109 |   2 |  0 | Görevli olmayan hâkim veya mahkemenin işlemleri
+md 8          |   271 |   1 |  0 | Bağlantı kavramı
+md 9          |   157 |   1 |  0 | Davaların birleştirilerek açılması
+md 10         |   323 |   2 |  0 | Görülmekte olan davaların birleştirilmesi ve ayrılması
+md 11         |   217 |   0 |  0 | Geniş bağlantı sebebiyle birleştirme
+md 12         |  1218 |   7 |  0 | Yetkili mahkeme
+md 13         |   359 |   5 |  0 | Özel yetki
+md 14         |   733 |   3 |  0 | Yabancı ülkede işlenen suçlarda yetki
+md 15         |   713 |   2 |  0 | Deniz, hava ve demiryolu taşıtlarında veya bu taşıtlarla işlenen suçlarda yetki
+md 16         |   698 |   0 |  0 | Bağlantılı suçlarda yetki
+md 17         |   154 |   0 |  0 | Yetkide olumlu veya olumsuz uyuşmazlık
+md 18         |   609 |   5 |  0 | Yetkisizlik iddiası
+md 19         |   571 |   3 |  0 | Davanın nakli ve duruşmanın başka yerde yapılması
+md 20         |   106 |   1 |  0 | Yetkili olmayan hâkim veya mahkemenin işlemleri
+md 21         |   137 |   0 |  0 | Gecikmesinde sakınca bulunan hâllerde yapılan işlemler
+md 22         |   743 |   4 |  0 | Hâkimin davaya bakamayacağı hâller
+md 23         |   325 |   1 |  0 | Yargılamaya katılamayacak hâkim
+md 24         |   386 |   1 |  0 | Hâkimin reddi sebepleri ve ret isteminde bulunabilecekler
+md 25         |   600 |   5 |  0 | Tarafsızlığını şüpheye düşürecek sebeplerden dolayı hâkimin reddi isteminin süresi
+md 26         |   391 |   0 |  0 | Ret isteminin usulü
+md 27         |  1086 |   2 |  0 | Hâkimin reddi istemine karar verecek mahkeme
+md 28         |   185 |   0 |  0 | Ret istemi üzerine verilecek kararlar ve başvurulacak kanun yolları
+md 29         |   624 |   1 |  0 | Reddi istenen hâkimin yapabileceği işlemler
+md 30         |   466 |   0 |  0 | Hâkimin çekinmesi ve inceleme mercii
+md 31         |   495 |   1 |  0 | Ret isteminin geri çevrilmesi
+md 32         |   393 |   0 |  0 | Zabıt kâtibinin reddi veya çekinmesi
+md 33         |   225 |   0 |  0 | Kararların verilmesi usulü
+md 34         |   282 |   0 |  0 | Kararların gerekçeli olması
+md 35         |   375 |   0 |  0 | Kararların açıklanması ve tebliği
+md 36         |   219 |   1 |  0 | Tebligat ve yazışma usulü
+md 37         |   365 |   0 |  0 | Tebligat usulleri
+md 38         |   219 |   0 |  0 | Cumhuriyet Başsavcılığına yapılan tebligat
+md 38/A       |  2116 |   4 |  0 | Elektronik işlemler
+md 39         |   555 |   9 |  0 | Sürelerin hesaplanması
+md 40         |   184 |   0 |  0 | Eski hâle getirme
+md 41         |   349 |   5 |  0 | Eski hâle getirme dilekçesi
+md 42         |   384 |   0 |  0 | Eski hâle getirme dilekçesi üzerine verilecek karar
+md 43         |   920 |   1 |  0 | Tanıkların çağrılması
+md 44         |   655 |   1 |  0 | Çağrıya uymayan tanıklar
+md 45         |   831 |   3 |  0 | Tanıklıktan çekinme
+md 46         |   749 |   2 |  0 | Meslek ve sürekli uğraşıları sebebiyle tanıklıktan çekinme
+md 47         |   853 |   2 |  0 | Devlet sırrı niteliğindeki bilgilerle ilgili tanıklık
+md 48         |   226 |   0 |  0 | Kendisi veya yakınları aleyhine tanıklıktan çekinme
+md 49         |   261 |   0 |  0 | Tanıklıktan çekinme sebebinin bildirilmesi
+md 50         |   388 |   2 |  0 | Yemin verilmeyen tanıklar
+md 51         |   207 |   2 |  0 | Tanıklıktan çekinebilecek kimsenin çekinmemesi
+md 52         |   633 |   0 |  1 | Tanıkların dinlenmesi
+md 53         |   295 |   0 |  0 | Tanığa görevinin önemini anlatma
+md 54         |   275 |   1 |  0 | Tanıklara yemin verilmesi
+md 55         |   313 |   0 |  0 | Yeminin biçimi
+md 56         |   290 |   0 |  0 | Yeminin yerine getirilmesi, sağır veya dilsizin yemini
+md 57         |   174 |   0 |  0 | Tanığın tekrar dinlenmesi
+md 58         |  1437 |   1 |  0 | Tanığa ilk önce sorulacak hususlar ve tanığın korunması
+md 59         |   483 |   0 |  0 | Tanığa söylenecek şeyler ve sorulacak sorular
+md 60         |   712 |   5 |  0 | Tanıklıktan ve yeminden sebepsiz çekinme
+md 61         |   457 |   0 |  0 | Tanığa verilecek tazminat ve giderler
+md 62         |   107 |   0 |  0 | Bilirkişilere uygulanacak hükümler
+md 63         |   923 |   1 |  0 | Bilirkişinin atanması
+md 64         |  1931 |   1 |  0 | Bilirkişi olarak atanabilecekler
+md 65         |   366 |   1 |  0 | Bilirkişiliği kabul yükümlülüğü
+md 66         |  2597 |   1 |  0 | Atama kararı ve incelemelerin yürütülmesi
+md 67         |  1683 |   0 |  0 | Bilirkişi raporu, uzman mütalaası
+md 68         |   632 |   0 |  0 | Duruşmada bilirkişinin açıklaması
+md 69         |   581 |   3 |  0 | Bilirkişinin reddi
+md 70         |   155 |   0 |  0 | Bilirkişilikten çekinme, bilirkişi olarak dinlenemeyenler
+md 71         |   215 |   0 |  0 | Görevini yapmayan bilirkişi hakkındaki işlem
+md 72         |   253 |   1 |  0 | Bilirkişi gider ve ücreti
+md 73         |   371 |   2 |  0 | Sahte para ve değerler üzerinde yapılacak incelemeler
+md 74         |  1043 |   5 |  0 | Gözlem altına alınma
+md 75         |  1441 |   4 |  0 | Şüpheli veya sanığın beden muayenesi ve vücudundan örnek alınması
+md 76         |  1594 |   0 |  1 | Diğer kişilerin beden muayenesi ve vücuttan örnek alınması
+md 77         |    99 |   0 |  0 | Kadının muayenesi
+md 78         |   536 |   1 |  0 | Moleküler genetik incelemeler
+md 79         |   781 |   0 |  0 | Hâkimin kararı ve inceleme yapılması
+md 80         |  1783 |   1 |  0 | Genetik inceleme sonuçlarının gizliliği
+md 81         |   702 |   1 |  0 | Fizik kimliğin tespiti
+md 82         |   104 |   0 |  0 | Yönetmelik
+md 83         |   301 |   2 |  0 | Keşif
+md 84         |   790 |   0 |  0 | Keşifte, tanık veya bilirkişinin dinlenmesinde bulunabilecekler
+md 85         |   474 |   3 |  0 | Yer gösterme
+md 86         |   455 |   1 |  0 | Ölünün kimliğini belirleme ve adlî muayene
+md 87         |  1117 |   2 |  0 | Otopsi
+md 88         |   300 |   1 |  0 | Yeni doğanın cesedinin adlî muayenesi veya otopsi
+md 89         |   351 |   0 |  0 | Zehirlenme şüphesi üzerine yapılacak işlem
+md 90         |  1417 |   4 |  0 | Yakalama ve yakalanan kişi hakkında yapılacak işlemler
+md 91         |  3981 |  19 |  1 | Gözaltı
+md 92         |   379 |   0 |  0 | Gözaltı işlemlerinin denetimi
+md 93         |   245 |   0 |  0 | Yakalanan veya tutuklanan kişilerin nakli
+md 94         |  1030 |   5 |  0 | Yakalanan kişinin mahkemeye götürülmesi
+md 95         |   344 |   1 |  0 | Yakalanan veya gözaltına alınanın durumunun yakınlarına bildirilmesi
+md 96         |   241 |   0 |  0 | Yakalamanın ilgililere bildirilmesi
+md 97         |   260 |   0 |  0 | Yakalama tutanağı
+md 98         |   847 |   3 |  0 | Yakalama emri ve nedenleri
+md 99         |   513 |   0 |  0 | Yönetmelik
+md 100        |  3777 |   9 |  0 | Tutuklama nedenleri
+md 101        |  1220 |   4 |  0 | Tutuklama kararı
+md 102        |  1510 |   9 |  0 | Tutuklulukta geçecek süre
+md 103        |   476 |   2 |  0 | Cumhuriyet savcısının tutuklama kararının geri alınmasını istemesi
+md 104        |   514 |   1 |  0 | Şüpheli veya sanığın salıverilme istemleri
+md 105        |   657 |   1 |  0 | Usul
+md 106        |   648 |   0 |  0 | Salıverilenin yükümlülükleri
+md 107        |   484 |   1 |  0 | Tutuklananın durumunun yakınlarına bildirilmesi
+md 108        |   697 |   2 |  0 | Tutukluluğun incelenmesi
+md 109        |  3400 |   6 |  0 | Adlî kontrol
+md 110        |   988 |   2 |  0 | Adlî kontrol kararı ve hükmedecek merciler
+md 110/A      |   661 |   3 |  0 | Adli kontrol altında geçecek süre
+md 111        |   232 |   1 |  0 | Adlî kontrol kararının kaldırılması
+md 112        |   751 |   1 |  0 | Tedbirlere uymama
+md 113        |   669 |   0 |  0 | Güvence
+md 114        |   458 |   0 |  0 | Önceden ödetme
+md 115        |   680 |   0 |  0 | Güvencenin geri verilmesi
+md 116        |   181 |   1 |  0 | Şüpheli veya sanıkla ilgili arama
+md 117        |   481 |   0 |  0 | Diğer kişilerle ilgili arama
+md 118        |   304 |   2 |  0 | Gece yapılacak arama
+md 119        |  1372 |   6 |  0 | Arama kararı
+md 120        |   471 |   0 |  0 | Aramada hazır bulunabilecekler
+md 121        |   706 |   0 |  0 | Arama sonunda verilecek belge
+md 122        |   580 |   1 |  0 | Belge veya kâğıtları inceleme yetkisi
+md 123        |   354 |   0 |  0 | Eşya veya kazancın muhafaza altına alınması ve bunlara elkonulması
+md 124        |   360 |   1 |  0 | İstenen eşyayı vermeyenler hakkında yapılacak işlem
+md 125        |   495 |   0 |  0 | İçeriği Devlet sırrı niteliğindeki belgelerin mahkemece incelenmesi
+md 126        |   172 |   0 |  0 | Elkonulamayacak mektuplar, belgeler
+md 127        |  1183 |   4 |  0 | Elkoyma kararını verme yetkisi
+md 128        |  4400 |   4 |  0 | Taşınmazlara, hak ve alacaklara elkoyma
+md 128/A      |  2772 |   1 |  0 | askıya alınması ve elkoyma
+md 129        |  1776 |   1 |  1 | Postada elkoyma
+md 130        |  1099 |   1 |  0 | Avukat bürolarında arama, elkoyma ve postada elkoyma
+md 131        |   546 |   0 |  0 | Elkonulan eşyanın iadesi
+md 132        |  1059 |   2 |  0 | Elkonulan eşyanın muhafazası veya elden çıkarılması
+md 133        |  2589 |   2 |  0 | Şirket yönetimi için kayyım tayini
+md 134        |  1705 |   2 |  0 | ve elkoyma
+md 135        |  4870 |  14 |  0 | İletişimin tespiti, dinlenmesi ve kayda alınması
+md 136        |   164 |   0 |  0 | Müdafiin bürosu ve yerleşim yeri
+md 137        |  1618 |   2 |  0 | Kararların yerine getirilmesi, iletişim içeriklerinin yok edilmesi
+md 138        |   644 |   1 |  0 | Tesadüfen elde edilen deliller
+md 139        |  2629 |   8 |  0 | Gizli soruşturmacı görevlendirilmesi
+md 140        |  2963 |   6 |  0 | Teknik araçlarla izleme
+md 140/A      |   207 |   0 |  0 | Yönetmelik
+md 141        |  2636 |   3 |  0 | Tazminat istemi
+md 142        |  3458 |   8 |  0 | Tazminat isteminin koşulları
+md 143        |   650 |   0 |  0 | Tazminatın geri alınması
+md 144        |   838 |   1 |  0 | Tazminat isteyemeyecek kişiler
+md 145        |   143 |   0 |  0 | İfade veya sorgu için çağrı
+md 146        |  1281 |   3 |  0 | Zorla getirme
+md 147        |  1755 |   2 |  0 | İfade ve sorgunun tarzı
+md 148        |   689 |   6 |  0 | İfade alma ve sorguda yasak usuller
+md 149        |   670 |   5 |  0 | Şüphelinin veya sanığın müdafi seçimi
+md 150        |   643 |   3 |  0 | Müdafiin görevlendirilmesi
+md 151        |  1974 |   2 |  0 | yasaklanma
+md 152        |   104 |   0 |  0 | Şüpheli veya sanığın birden fazla olması hâlinde savunma
+md 153        |  1876 |   2 |  0 | Müdafiin dosyayı inceleme yetkisi
+md 154        |   716 |   2 |  1 | Müdafi ile görüşme
+md 155        |   202 |   0 |  0 | Kanunî temsilci veya eşin duruşmada hazır bulunması
+md 156        |   465 |   0 |  1 | Müdafiin görevlendirilmesinde usul
+md 157        |   145 |   1 |  0 | Soruşturmanın gizliliği
+md 158        |  1666 |   3 |  0 | İhbar ve şikâyet
+md 159        |   415 |   0 |  0 | Şüpheli ölümün ihbarı
+md 160        |   487 |   1 |  0 | Bir suçun işlendiğini öğrenen Cumhuriyet savcısının görevi
+md 161        |  3573 |   4 |  0 | Cumhuriyet savcısının görev ve yetkileri
+md 162        |   297 |   1 |  0 | Soruşturmada Cumhuriyet savcısının hâkim kararı istemi
+md 163        |   348 |   2 |  0 | Soruşturmanın sulh ceza hâkimi tarafından yapılması
+md 164        |   786 |   0 |  0 | Adlî kolluk ve görevi
+md 165        |   234 |   0 |  0 | Diğer kolluk birimlerinin adlî kolluk görevi
+md 166        |   162 |   0 |  0 | Değerlendirme raporu yetkisi
+md 167        |   388 |   0 |  0 | Yönetmelik
+md 168        |   245 |   0 |  0 | Adlî kolluğun olay yerinde aldığı tedbirlere uyulmaması halinde yetkisi
+md 169        |  1661 |   0 |  0 | Soruşturma evresinde yapılan işlemlerin tutanağa bağlanması
+md 170        |  1467 |   3 |  0 | Kamu davasını açma görevi
+md 171        |  2211 |  11 |  0 | Kamu davasını açmada takdir yetkisi
+md 172        |  1137 |   4 |  0 | Kovuşturmaya yer olmadığına dair karar
+md 173        |  1291 |   6 |  0 | Cumhuriyet savcısının kararına itiraz
+md 174        |  1588 |  10 |  0 | İddianamenin iadesi
+md 175        |   203 |   1 |  0 | İddianamenin kabulü ve duruşma hazırlığı
+md 176        |  1012 |   5 |  0 | İddianamenin sanığa tebliği ve sanığın çağrılması
+md 177        |   387 |   0 |  0 | Sanığın savunma delillerinin toplanması istemi
+md 178        |   352 |   0 |  0 | Çağrılması reddedilen tanığın ve uzman kişinin doğrudan mahkemeye getirilmesi
+md 179        |   457 |   0 |  0 | Çağrılan tanıkların ad ve adreslerinin sanığa ve Cumhuriyet savcısına bildirilmesi
+md 180        |  1244 |   0 |  0 | Tanık ve bilirkişinin naiple veya istinabe yoluyla dinlenmeleri
+md 181        |   597 |   0 |  0 | Tanık ve bilirkişinin dinleneceği günün bildirilmesi
+md 182        |   291 |   0 |  0 | Duruşmanın açıklığı
+md 183        |   354 |   0 |  0 | Ses ve görüntü alıcı aletlerin kullanılması yasağı
+md 184        |   167 |   1 |  0 | Açıklığın kaldırılması hakkında karar
+md 185        |   102 |   3 |  0 | Zorunlu kapalılık
+md 186        |    76 |   0 |  0 | Kapalılık kararının ve nedenlerinin yazılması
+md 187        |   605 |   2 |  0 | Kapalı duruşmada bulunabilme
+md 188        |   527 |   2 |  0 | Duruşmada hazır bulunacaklar
+md 189        |   137 |   0 |  0 | Birden çok Cumhuriyet savcısı ve avukatın duruşmaya katılması
+md 190        |   300 |   0 |  0 | Ara verme
+md 191        |   867 |   2 |  0 | Duruşmanın başlaması
+md 192        |   313 |   0 |  0 | Başkan veya hâkimin görevi
+md 193        |   436 |   1 |  0 | Sanığın duruşmada hazır bulunmaması
+md 194        |   319 |   1 |  0 | Sanığın mahkemeden uzaklaşması
+md 195        |   213 |   0 |  0 | Sanığın yokluğunda duruşma
+md 196        |  1386 |   4 |  0 | Sanığın duruşmadan bağışık tutulması
+md 197        |    89 |   0 |  0 | Sanığın müdafi gönderebilmesi
+md 198        |   484 |   3 |  0 | Sanık hazır bulunmaksızın yapılan duruşmada eski hâle getirme koşulu
+md 199        |   125 |   1 |  0 | Sanığın zorla getirilebilmesi
+md 200        |   292 |   1 |  0 | Sorgu sırasında sanığın mahkeme salonundan çıkarılabilmesi
+md 201        |   586 |   2 |  0 | Doğrudan soru yöneltme
+md 202        |  1402 |   1 |  0 | Tercüman bulundurulacak hâller
+md 203        |   498 |   2 |  0 | Hâkim veya başkanın yetkisi
+md 204        |   476 |   0 |  0 | Sanığın dışarı çıkarılması
+md 205        |   193 |   1 |  0 | Duruşma sırasında işlenen suç hakkında işlem
+md 206        |   769 |   3 |  0 | Delillerin ortaya konulması ve reddi
+md 207        |   123 |   1 |  0 | Delil ve olayın geç bildirilmesi
+md 208        |   107 |   0 |  0 | Tanığın duruşma salonundan ayrılması
+md 209        |   505 |   1 |  0 | Duruşmada anlatılması zorunlu belge ve tutanaklar
+md 210        |   335 |   2 |  0 | Duruşmada okunmayacak belgeler
+md 211        |   697 |   0 |  0 | Duruşmada okunmasıyla yetinilebilecek belgeler
+md 212        |   283 |   0 |  0 | Tanığın önceki ifadesinin okunması
+md 213        |   230 |   0 |  0 | Sanığın önceki ifadesinin okunması
+md 214        |   500 |   0 |  0 | Rapor, belge ve diğer yazıların okunması
+md 215        |   222 |   0 |  0 | Dinleme ve okumadan sonra diyeceğin sorulması
+md 216        |   614 |   1 |  0 | Delillerin tartışılması
+md 217        |   253 |   2 |  0 | Delilleri takdir yetkisi
+md 218        |   568 |   2 |  0 | Ceza mahkemelerinin ek yetkisi
+md 219        |   404 |   2 |  0 | Duruşma tutanağı
+md 220        |   176 |   0 |  0 | Duruşma tutanağının başlığı
+md 221        |   515 |   0 |  0 | Duruşma tutanağının içeriği
+md 222        |   192 |   1 |  0 | Duruşma tutanağının ispat gücü
+md 223        |  2395 |  20 |  0 | Duruşmanın sona ermesi ve hüküm
+md 224        |   140 |   1 |  0 | Karar ve hükümlerde gerekli oy sayısı
+md 225        |   172 |   0 |  0 | Hükmün konusu ve suçu değerlendirmede mahkemenin yetkisi
+md 226        |   838 |   3 |  0 | Suçun niteliğinin değişmesi
+md 227        |   223 |   1 |  0 | Müzakereye katılacak hâkimler
+md 228        |    39 |   0 |  0 | Müzakerenin yönetimi
+md 229        |   373 |   1 |  0 | Oyların toplanması
+md 230        |  1403 |   0 |  0 | 
+md 231        |  5197 |  10 |  3 | Hükmün açıklanması ve hükmün açıklanmasının geri bırakılması76
+md 232        |  1626 |   2 |  0 | Hükmün gerekçesi ve hüküm fıkrasının içereceği hususlar
+md 233        |   526 |   0 |  0 | Suçun mağduru ile şikâyetçinin çağırılması
+md 234        |  2019 |   5 |  0 | Mağdur ile şikâyetçinin hakları
+md 235        |   480 |   1 |  0 | Mağdur ile şikâyetçinin davete uymamaları
+md 236        |  2580 |   2 |  1 | Mağdur ile şikâyetçinin dinlenmesi
+md 237        |   468 |   4 |  0 | Kamu davasına katılma
+md 238        |   462 |   0 |  0 | Katılma usulü
+md 239        |   536 |   1 |  0 | Katılanın hakları
+md 240        |   234 |   0 |  0 | Katılmanın davaya etkisi
+md 241        |   213 |   1 |  0 | Katılmadan önceki kararlara itiraz
+md 242        |   173 |   0 |  0 | Katılanın kanun yoluna başvurması
+md 243        |   132 |   0 |  0 | 
+md 244        |   515 |   2 |  0 | Gaibin tanımı ve yapılabilecek işlemler
+md 245        |   127 |   0 |  0 | Gaibe ihtar
+md 246        |   309 |   0 |  0 | Sanığa verilecek güvence belgesi
+md 247        |  1595 |   1 |  0 | 
+md 248        |  2686 |   3 |  0 | Zorlama amaçlı elkoyma ve teminat belgesi
+md 249        |   456 |   0 |  0 | Tüzel kişinin temsili
+md 250        |  5751 |   7 |  1 | Seri muhakeme usulü
+md 251        |  1967 |   4 |  0 | Basit yargılama usulü
+md 252        |  2360 |   2 |  0 | Basit yargılama usulünde itiraz
+md 253        |  8764 |  13 |  2 | 
+md 254        |   734 |   1 |  0 | Mahkeme tarafından uzlaştırma
+md 255        |   137 |   0 |  0 | Birden çok fail bulunması hâlinde uzlaşma
+md 256        |   483 |   1 |  0 | Başvuru
+md 257        |   349 |   0 |  0 | Duruşma ve karar
+md 258        |   143 |   0 |  0 | Kanun yolu
+md 259        |   139 |   1 |  0 | Suç konusu olmayan eşyanın müsaderesi
+md 260        |   647 |   2 |  0 | Kanun yollarına başvurma hakkı
+md 261        |   131 |   1 |  0 | Avukatın başvurma hakkı
+md 262        |   277 |   0 |  0 | Yasal temsilcinin ve eşin başvurma hakkı
+md 263        |   772 |   0 |  0 | Tutuklunun kanun yollarına başvurması
+md 264        |   225 |   2 |  0 | Kanun yolunun belirlenmesinde yanılma
+md 265        |   274 |   1 |  0 | Cumhuriyet savcısının başvuru sonucunun kapsamı
+md 266        |   605 |   2 |  0 | Başvurudan vazgeçilmesi ve etkisi
+md 267        |   105 |   4 |  0 | İtiraz olunabilecek kararlar
+md 268        |  2868 |   8 |  0 | İtiraz usulü ve inceleme mercileri
+md 269        |   184 |   0 |  0 | İtirazın kararın yerine getirilmesinde etkisi
+md 270        |   477 |   0 |  0 | yapılması
+md 271        |   472 |   3 |  0 | Karar
+md 272        |   834 |   2 |  0 | İstinaf
+md 273        |  1178 |   5 |  0 | İstinaf istemi ve süresi
+md 274        |   365 |   0 |  0 | 
+md 275        |   109 |   0 |  0 | İstinaf başvurusunun etkisi
+md 276        |   533 |   1 |  0 | İstinaf isteminin hükmü veren mahkemece reddi
+md 277        |   514 |   0 |  0 | İstinaf isteminin tebliği ve cevabı
+md 278        |   234 |   0 |  0 | Dosyanın bölge adliye mahkemesinde tevzii
+md 279        |   503 |   0 |  0 | Dosya üzerinde ön inceleme
+md 280        |  2850 |   0 |  0 | Bölge adliye mahkemesinde inceleme ve kovuşturma
+md 281        |   338 |   0 |  0 | Duruşma hazırlığı
+md 282        |  1188 |   0 |  0 | İstisnalar
+md 283        |   134 |   4 |  0 | Sanık lehine başvurma hâlinde verilecek hüküm
+md 284        |   166 |   0 |  0 | Direnme yasağı
+md 285        |   393 |   1 |  0 | Özel kanunların temyize ilişkin hükümleri
+md 286        |  3371 |   6 |  0 | Temyiz
+md 287        |   146 |   0 |  0 | Hükümden önceki kararların temyizi
+md 288        |   146 |   1 |  0 | Temyiz nedeni
+md 289        |   957 |   3 |  0 | 
+md 290        |   131 |   1 |  0 | Sanığın yararına olan kurallara aykırılık
+md 291        |   359 |   3 |  0 | Temyiz istemi ve süresi
+md 292        |   129 |   0 |  0 | Eski hâle getirme süresi içinde temyiz süresinin işlemesi
+md 293        |   108 |   0 |  0 | Temyiz başvurusunun etkisi
+md 294        |   311 |   2 |  0 | Temyiz başvurusunun içeriği
+md 295        |    28 |   0 |  0 | Temyiz gerekçesi
+md 296        |   474 |   1 |  0 | mahkemece reddi
+md 297        |   889 |   1 |  0 | Temyiz dilekçesinin tebliği ve cevabı, Yargıtay Cumhuriyet Başsavcılığının görevi
+md 298        |   227 |   0 |  0 | Temyiz isteminin reddi
+md 299        |   357 |   1 |  0 | Duruşmalı inceleme
+md 300        |   441 |   0 |  0 | Duruşmada usul
+md 301        |   191 |   0 |  0 | Temyizde incelenecek hususlar
+md 302        |   672 |   0 |  0 | Temyiz isteminin esastan reddi veya hükmün bozulması
+md 303        |  1478 |   0 |  0 | Yargıtayca davanın esasına hükmedilecek hâller, hukuka aykırılığın düzeltilmesi
+md 304        |  1428 |   0 |  0 | Yargıtay kararının gönderileceği merci
+md 305        |   141 |   0 |  0 | Yargıtayda hükmün açıklanması
+md 306        |   213 |   2 |  0 | Hükmün bozulmasının diğer sanıklara etkisi
+md 307        |  1450 |   2 |  0 | Davaya yeniden bakacak mahkemenin işlemleri
+md 308        |   859 |   2 |  0 | Yargıtay Cumhuriyet Başsavcısının itiraz yetkisi
+md 308/A      |  1578 |   3 |  0 | Bölge adliye mahkemesi Cumhuriyet başsavcılığının itiraz yetkisi
+md 309        |  1479 |   1 |  0 | Kanun yararına bozma
+md 310        |   350 |   0 |  0 | Yargıtay Cumhuriyet Başsavcısının kanun yararına başvurması
+md 311        |  1806 |   4 |  0 | Hükümlü lehine yargılamanın yenilenmesi nedenleri
+md 312        |   141 |   0 |  0 | İnfazın geri bırakılması veya durdurulması
+md 313        |   316 |   1 |  0 | Yargılamanın yenilenmesine engel olmayan hâller
+md 314        |   582 |   1 |  0 | Sanık veya hükümlünün aleyhine yargılamanın yenilenmesi nedenleri
+md 315        |   240 |   0 |  0 | Yargılamanın yenilenmesinin kabul edilmeyeceği hâl
+md 316        |   362 |   0 |  0 | Bir suça dayanan yenileme istemlerinin kabulü koşulları
+md 317        |   201 |   0 |  0 | Yenileme istemi hakkında uygulanacak hükümler
+md 318        |   360 |   1 |  0 | Yenileme isteminin kabule değer olup olmadığı kararı ve mercii
+md 319        |   460 |   0 |  0 | yapılacak işlem
+md 320        |   517 |   3 |  0 | Delillerin toplanması
+md 321        |   568 |   0 |  0 | Yenileme isteminin esassız olmasından dolayı reddi, aksi takdirde kabulü
+md 322        |   686 |   0 |  0 | Duruşma yapılmaksızın yenileme isteminin incelenmesi
+md 323        |   592 |   1 |  0 | Yeniden duruşma sonucunda verilecek hüküm
+md 324        |  1135 |   1 |  0 | Yargılama giderleri
+md 325        |   644 |   2 |  0 | Sanığın yükümlülüğü
+md 326        |   332 |   0 |  0 | Bağlantılı davalarda giderler
+md 327        |   232 |   3 |  0 | Beraat veya ceza verilmesine yer olmadığı kararı verilmesi hâlinde gider
+md 328        |   216 |   0 |  0 | Karşılıklı hakaret hâllerinde gider
+md 329        |   105 |   0 |  0 | Suç uydurma ve iftira gibi hâllerde gider
+md 330        |   676 |   0 |  0 | Kanun yollarına başvuru sonucunda gider
+md 331        |   806 |   3 |  0 | Adlî tatil
+md 332        |   650 |   2 |  1 | Bilgi isteme
+md 333        |   142 |   0 |  0 | Yönetmelik
+md 334        |    55 |   0 |  0 | Yürürlük
+md 335        |    49 |   0 |  0 | Yürütme
+md Ek 1       |   481 |   0 |  0 | Kolluk görevlilerine yönelik özel hükümler
+md Geçici 1   |   430 |   1 |  0 | 
+md Geçici 2   |   536 |   1 |  0 | 
+md Geçici 3   |   666 |   0 |  0 | 
+md Geçici 4   |   224 |   0 |  0 | 
+md Geçici 5   |  1787 |   0 |  0 | 
+md Geçici 6   |  3687 |   0 |  0 | 
+md Geçici 7   |  1047 |   0 |  0 | 
+md Geçici 8   |   452 |   0 |  0 | 

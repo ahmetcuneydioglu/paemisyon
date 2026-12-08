@@ -521,5 +521,88 @@
     }
    }
   }
+ },
+ {
+  "sinif": "eskime",
+  "gerekce": "5018 cetvelleri (soru bd87e943, 26 Temmuz 2020 Misyon Koruma): 'özel bütçeye tabi idare' sorusunun cevabı Yükseköğrenim Kredi ve Yurtlar Kurumu bugünkü (I)–(IV) sayılı cetvellerin hiçbirinde yok; öteki üç şık (Sahil Güvenlik Komutanlığı, Emniyet Genel Müdürlüğü, AFAD) (I) sayılı cetvelde, yani genel bütçeli. Bugün doğru şık kalmadı; kök 'bugün'ü soruyor, tarih notuyla kurtarılamaz. Resmî anahtar korunur, soru eskidiği için arşivlenir. Dört şıklı. Dayanak: rapor/banka-kusur-tur19-a-denetim.md.",
+  "arsivlenen": {
+   "id": "e271a02c-d9f8-4b0b-b3c0-5f96dd01e5a7",
+   "questionId": "bd87e943-f99d-44ca-861f-af8222381711",
+   "stem": "Aşağıdakilerden hangisi özel bütçeye tabi idarelerdendir?",
+   "explanation": null,
+   "sourceLabel": "26 TEMMUZ 2020 MİSYON KORUMA SINAVI",
+   "options": [
+    {
+     "label": "A",
+     "text": "Emniyet Genel Müdürlüğü",
+     "isCorrect": false
+    },
+    {
+     "label": "B",
+     "text": "Sahil Güvenlik Komutanlığı",
+     "isCorrect": false
+    },
+    {
+     "label": "C",
+     "text": "Afet ve Acil Durum Yönetimi Başkanlığı",
+     "isCorrect": false
+    },
+    {
+     "label": "D",
+     "text": "Yükseköğrenim Kredi ve Yurtlar Kurumu",
+     "isCorrect": true
+    }
+   ],
+   "question": {
+    "articleNo": null,
+    "topic": {
+     "name": "İdare Hukuku"
+    }
+   }
+  }
+ },
+ {
+  "sinif": "bozuk",
+  "gerekce": "İnkılap Tarihi (soru 0ffacc9e, 'yanlış eşleştirme'): iki yanlış eşleştirme var. İşaretli D'nin yanında B ('Sakarya Savaşı – Başkomutanlık Kanunu'nun süresiz hâle getirilmesi') de yanlış: Kanun'un süresi 20 Temmuz 1922'de süresiz uzatıldı, Sakarya'dan (Ağustos–Eylül 1921) yaklaşık on ay sonra. Şık değişmeden kurtarılamaz. Bir denemede kullanılmış; geçmiş sonuçlar bozulmaz. Dayanak: docs/39-polis-mevzuati-soru-uretimi/rapor/banka-kusur-inkilap-denetim.md.",
+  "arsivlenen": {
+   "id": "d5f94bdd-4f10-42ce-8ba6-408ba6df4df8",
+   "questionId": "0ffacc9e-88d5-49d7-8927-a11806eb881b",
+   "stem": "Kurtuluş Savaşı’nda yaşanan aşağıdaki savaş ve sonuç eşleştirmelerinden hangisi yanlıştır?",
+   "explanation": "Fransa ile 1921’de imzalanan Ankara Antlaşması. Sakarya Meydan Muharebesi’nin sonucu olarak kabul edilmelidir.",
+   "sourceLabel": null,
+   "options": [
+    {
+     "label": "A",
+     "text": "Kütahya-Eskişehir Savaşı-Tekalifi Milliye Emirleri",
+     "isCorrect": false
+    },
+    {
+     "label": "B",
+     "text": "Sakarya Savaşı - Başkomutanlık Kanunu’nun süresiz hale getirilmesi",
+     "isCorrect": false
+    },
+    {
+     "label": "C",
+     "text": "I. İnönü Savaşı - Afganistan ile Dostluk Antlaşması",
+     "isCorrect": false
+    },
+    {
+     "label": "D",
+     "text": "Doğu cephesi savaşları - 1921 Ankara Antlaşması",
+     "isCorrect": true
+    },
+    {
+     "label": "E",
+     "text": "Büyük Taarruz - Mudanya Ateşkesi",
+     "isCorrect": false
+    }
+   ],
+   "question": {
+    "articleNo": null,
+    "topic": {
+     "name": "Atatürk İlkeleri ve İnkılap Tarihi"
+    }
+   }
+  }
  }
 ]

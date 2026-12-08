@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ink-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 3, p9: temiz); kör çözücü bilgiyle anahtarı buldu, salt şıkla doğruya %30 gitti. Doğru şık 2.1.5-02'de açık; dört çeldirici gerçek başka belgelere ait (2.1.6-01, 2.1.8-02, 2.1.7-01) ve rapor için yanlış. 22 Mayıs 1919 ve muhatap genel bilgiyle örtüşüyor. Bankada rapor içeriği ölçülmemiş. Rötuş: açıklamanın son cümlesi pasajda yazmayan üretici yorumu, ayrıca kestirmeyi (rapor = tespit cümlesi) itiraf ediyor. Kestirme notu: C ve D dışındaki şıklar buyurucu kipte; görev gerekçesini bilen aday sağduyuyla C'ye yaklaşabilir, kör çözücü sonucuna bakılmalı."
+  },
+  {
+    "id": "ink-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3, p9: temiz); kör çözücü bilgiyle anahtarı buldu, salt şıkla yanlış şıkka gitti. Üç çare 2.1.5-01'de açık ve Nutuk'un bilinen içeriğiyle örtüşüyor. Çeldiriciler pasajlardaki gerçek görüşler (2.1.4-02 ve devamı), üçlü sayımda yok. Bankada ölçülmemiş. Liste bilgisi olduğundan değer orta; tek cevap kesin."
+  },
+  {
+    "id": "ink-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3, p9: temiz); kör çözücü bilgiyle anahtarı buldu, salt şıkla doğruya %30 gitti. P9-komşu sınandı: Rauf için 'paşa' unvanı ve 14 Haziran tarihi hiçbir alanda yok; unvanlar (Ali Fuat Paşa, Refet Bey, Rauf Bey, Kâzım Karabekir Paşa) genel bilgiyle uyumlu. Telgrafla onay 2.1.7-01'de açık ve genel kabulle örtüşüyor. Bekir Sami Bey Amasya'da değildi ama onayı da alınmadı; kökün iki koşulu birlikte tek cevap veriyor. Bankada bu açı yok. Ad bilgisi olduğundan değer orta."
+  },
+  {
+    "id": "ink-p1-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%55, 2 canlı şık; kronolojik mantık + kök yankısı ile eleme: kök 'askerlikten ayrılmış' dediği için D düşer, C anakronik (Temsil Heyeti kongrede kuruldu), E döngüsel (üye olmadan başkan seçilemez), A'da mebus seçimi sonraki olay). Gözcü: ROTUS."
+  },
+  {
+    "id": "ink-p1-05",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3, p9: temiz); kör çözücü bilgiyle anahtarı buldu, salt şıkla doğruya %35 gitti. P9-komşu sınandı: istifa günü hiçbir alanda yok. Bitiş koşulu 2.1.9-02'de açık ve Nutuk'taki 'meşru hükûmet iş başına gelinceye kadar' anlatımıyla örtüşüyor. Padişahla görüşme şıkkı kararın nedeni, bitiş koşulu değil; savunulabilir ikinci doğru yok. Bankada haberleşmenin kesilmesi yalnız 16 Mart 1920 tedbiri olarak şıkta geçiyor (#149, #474), çatışma yok. Kestirme notu: hükûmetin istifası çok bilinen sonuç olduğundan kör çözücü sonucuna bakılmalı."
+  },
+  {
+    "id": "ink-p1-06",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Kök, kuşkulu hukuki atfı olgu olarak taşıyor ve beş şıkkı da 'Kanun-ı Esasi'nin tanıdığı yetki' diye sunuyor (dördü öyle değil). Kestirme: padişah onaysız yürürlük, yürütme kuruluna başkanlık ve barış temsilcisi belirleme o anayasada olamayacağından mantıkla düşüyor; geriye toplantıya çağırma kalıyor. Olgu lise düzeyinde herkesin bildiği bilgi. Kökün kurgusu değişmeden kabul edilemez."
+  },
+  {
+    "id": "ink-p1-07",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%45, 2 canlı şık; ikiz şıklar (A ve E 'geçici' temalı, birlikte düşer) + kronolojik mantık (B 1922'ye ait) + sağduyu (D: tutsak padişahın onayı anlamsız)). Gözcü: ROTUS."
+  }
+]

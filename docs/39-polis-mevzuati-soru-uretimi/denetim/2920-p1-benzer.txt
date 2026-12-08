@@ -1,0 +1,175 @@
+# 2920-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 2920-p1-01
+ADAY: 2920 sayılı Kanun'a göre sorumlu kaptan pilot, hava aracında işlenen bir suç nedeniyle kişileri ne zamana kadar gözaltında tutmaya yetkilidir?
+ADAY DOĞRU: Kolluk görevlileri olaya el koyuncaya kadar
+  — skor 0.18 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id 737f4681-25fa-44f9-a16f-c3a661608b87
+    2918 sayılı Karayolları Trafik Kanunu'na göre, araçlarda kış lastiği kullanımını illerin hava ve iklim şartlarına göre araç cinslerine göre yılın belirli dönemi için zorunlu tutmaya hangi makam yetkilidir?
+    A) Ulaştırma ve Altyapı Bakanlığı  ✔
+    B) İçişleri Bakanlığı
+    C) Valilikler
+    D) Karayolları Genel Müdürlüğü
+    E) Cumhurbaşkanı
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id 55c156bc-aa06-487f-b2ee-d65f87b1d568
+    Köy muhtarı Ahmet, öldürmek istediği kişiye zehir sanarak pudra şekeri içirmiştir. Olay nasıl nitelendirilir?
+    A) Kasten öldürmeye teşebbüs
+    B) Fiilî yanılmaya dayanan sözde suç
+    C) Aracın elverişsizliği nedeniyle işlenemez suç  ✔
+    D) Maddi konunun yokluğu nedeniyle işlenemez suç
+    E) Hukuksal yanılmaya dayanan sözde suç
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 24787c10-6481-4926-861e-8960371476cc
+    Son adresi İzmir'de bulunan Ahmet, Burak'ı Denizli'de kaçırmış ve zorla aracına bindirmiştir. Ahmet ve Burak, Ankara ve Antalya'da çeşitli otellerde konaklamış, Adana'ya geldiklerinde ihbar üzerine Ahmet yakalanmıştır. Burak'ın yerleşim yeri İstanbul'dur. İşlenen suç bakımından yürütülecek yargılamada yetkili mahkeme aşağıdakilerden hangisinde doğru verilmiştir?
+    A) Adana  ✔
+    B) Ankara
+    C) Antalya
+    D) İzmir
+    E) İstanbul
+  — skor 0.17 | Polis Mevzuatı / 5395 Sayılı Çocuk Koruma Kanunu | published | id 2a50fae9-b9a2-4e56-8a11-a3acf34c1f3c
+    Bir ilçede kolluğun çocuk birimi kurulmamıştır. Bu ilçede işlenen bir suç nedeniyle bir çocuk gözaltına alınmıştır. 5395 sayılı Çocuk Koruma Kanunu’na göre bu çocuk nerede tutulur?
+    A) En yakın ildeki kolluğun çocuk birimine derhâl sevk edilerek orada tutulur.
+    B) Adli destek ve mağdur hizmetleri müdürlüğünce belirlenen mekânda tutulur.
+    C) Çocuk hâkimince karar verilinceye kadar Cumhuriyet başsavcılığında muhafaza edilir.
+    D) Yanında sosyal çalışma görevlisi bulundurulması şartıyla yetişkinlerle aynı yerde tutulabilir.
+    E) Bulunulan yerde, gözaltına alınan yetişkinlerden ayrı bir yerde tutulur.  ✔
+  — skor 0.16 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 76139db4-ddfe-4bb5-a301-7c31ff2f1e33
+    I. Yasaya uygun olarak yakalandıktan sonra haklarında kovuşturmaya yer olmadığına karar verilenler II. Eşyası veya diğer mal varlığı değerleri zamanında geri verilmeyenler III. Yasal gözaltı süresi içinde yargıç önüne çıkarılmayanlar IV. Konutunu terk etmemek şeklindeki adli kontrol yükümlülükleri uygulandıktan sonra haklarında kovuşturmaya yer olmadığına karar verilenler Yukarıdaki kişilerden han
+    A) I ve III
+    B) I ve IV  ✔
+    C) II ve IV
+    D) I, II ve IV
+    E) I, III ve IV
+
+## 2920-p1-02
+ADAY: 2920 sayılı Kanun'a göre özel güvenlik görevlilerinin havacılık tesislerine girişte kişilerin üstünü ve eşyasını teknik cihazlarla ve gerektiğinde el ile arayabilmesinin dayanağı ve gözetimi aşağıdakilerin hangisinde doğru olarak verilmiştir?
+ADAY DOĞRU: Havaalanı mülki idare amirinin yazılı emrine istinaden, genel kolluk gözetiminde
+  — skor 0.17 | İdare Hukuku / 5302 İl Özel İdaresi Kanunu | published | id 51d94415-2f02-4230-87c0-60cc31140ad5
+    Yozgat'ın belediye sınırları dışında sivil hava ulaşımına açık bir havaalanı hizmete açılıyor. Murat, bu havaalanı içerisinde bir kafeterya açmak istiyor. 5302 sayılı İl Özel İdaresi Kanunu'na göre Murat'ın açmak istediği kafeterya için iş yeri açma ve çalışma ruhsatı, aşağıdakilerin hangisi tarafından verilir?
+    A) Yozgat Valiliği
+    B) Yozgat İl Özel İdaresi
+    C) Yozgat Belediyesi
+    D) İçişleri Bakanlığı
+    E) Sivil Havacılık Genel Müdürlüğü  ✔
+  — skor 0.17 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 5139b039-093e-4b99-98eb-4b08663c222a
+    Adlî ve Önleme Aramaları Yönetmeliği’ne göre; spor alanlarının çevresinde, stadyum veya spor salonu girişleri ile turnike girişlerinde, müsabakayla ilgili olarak hâkim kararı veya gecikmesinde sakınca olan hâllerde aşağıdakilerden hangisinin yazılı izni ile kolluk tarafından veya kolluğun denetiminde, özel güvenlik görevlilerince üst araması yapılır?
+    A) Mülki amir  ✔
+    B) Kolluk amiri
+    C) Belediye başkanı
+    D) İçişleri Bakan Yardımcısı
+    E) Gençlik ve Spor Bakan Yardımcısı
+  — skor 0.17 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 5fb41a6c-1654-4357-85ed-c1c66bd46217
+    Aşağıda 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun'un kapsamına ilişkin üç önerme verilmiştir. I. Jandarma Genel Komutanlığında görev yapan sözleşmeli er hakkında 7068 sayılı Kanun uygulanır. II. Jandarma Genel Komutanlığında görev yapan uzman jandarma hakkında 7068 sayılı Kanun uygulanır. III. Askerlik hizmetini yerine getirmek üzere Sahil Güvenlik Komutanlığı emrine verilen yüküm
+    A) I ve II  ✔
+    B) I, II ve III
+    C) Yalnız II
+    D) I ve III
+    E) Yalnız III
+  — skor 0.17 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id d475a4b7-7fc8-4dda-bc3d-4f0bf7304e86
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu'na göre, polisin güvenliğini sağladığı bina ve tesislere gelenlerin üstünü, aracını ve eşyasını kontrol etme ve arama yetkisi bakımından aşağıdakilerden hangisi doğrudur?
+    A) Herhangi bir emir veya karar olmasına bakılmaksızın bu yetki kullanılabilir.  ✔
+    B) Her hâlde sulh ceza hâkiminin kararı gerekir.
+    C) Her hâlde mülki amirin yazılı emri gerekir.
+    D) Yalnızca kişinin rızası varsa bu yetki kullanılabilir.
+    E) Bu yetki yalnızca olağanüstü hâl ilan edilen yerlerde kullanılabilir.
+  — skor 0.15 | Polis Mevzuatı / 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun | published | id cf2114ad-3a47-4ce0-86f7-a1152d3ad3c1
+    I. Görev alanında, hakkında mahkûmiyet kararı bulunan kişiyi yakalayıp arayabilir. II. Bir kişiyi, vücudu veya sağlığı için mevcut bir tehlikeden korumak amacıyla yakalayabilir. III. Özel güvenlik görevlisine karşı görevi dolayısıyla işlenen suçların failleri, genel hükümlere göre cezalandırılır. 5188 sayılı Kanun'a göre, özel güvenlik görevlisi ile ilgili verilenlerden hangileri doğrudur?
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve II  ✔
+    D) I ve III
+    E) II ve III
+
+## 2920-p1-03
+ADAY: Yurt dışından gelen bir sivil hava aracı, zorunluluk nedeniyle gümrüklü olmayan bir havaalanına iniş yapmıştır. Havaalanında bir yönetici, bir hava trafik kontrol birimi ve kolluk görevlileri bulunmaktadır. 2920 sayılı Kanun'a göre hava aracının sorumlu pilotu bu durumu derhal kime duyurmakla yüküml
+ADAY DOĞRU: İniş yapılan havaalanının yöneticisine
+  — skor 0.19 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id fa8fec6c-3fcf-4562-8b47-8625e619b04c
+    Uçuş izni almadan ve belirlenen alanlar dışında insansız hava aracı (drone) uçuran kişi hakkında, 2026 idarî para cezası uygulamasına göre aşağıdakilerden hangisi doğrudur?
+    A) 2920 sayılı Türk Sivil Havacılık Kanunu uyarınca mülkî amir tarafından idarî para cezası verilir  ✔
+    B) Kabahatler Kanunu m.32 uyarınca kolluk tarafından ceza verilir
+    C) Drone uçurmak yalnızca askerî yasak bölgelerde yaptırıma tâbidir
+    D) Ceza Sivil Havacılık Genel Müdürü tarafından verilir ve drone müsadere edilir
+    E) Fiil doğrudan casusluk suçu kapsamında değerlendirilir
+  — skor 0.16 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 0a233854-2e1c-44a0-ad18-16cf019028df
+    I. Yurt dışındaki görevi sırasında terör eylemine muhatap olarak yaralanan kamu görevlisi II. Terör örgütüne yönelik operasyona giderken trafik kazasında hayatını kaybeden polis memuru III. Emekli olduktan sonra, terörle mücadele görevini yapmış olması nedeniyle terör örgütü mensuplarınca yaralanan eski polis memuru 3713 sayılı Kanun'a göre, verilenlerden hangileri “yardım” başlıklı 21 inci madded
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+
+## 2920-p1-04
+ADAY: 2920 sayılı Kanun'a göre, uçuş sırasında izin almaksızın fotoğraf çekme yasağı olan yerlerin fotoğrafını çeken kişi hakkında öngörülen yaptırım aşağıdakilerden hangisidir?
+ADAY DOĞRU: İki aydan iki yıla kadar hapis cezası
+  — skor 0.32 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id ad32eb12-3186-4036-9741-9953dbb91049
+    2918 sayılı Karayolları Trafik Kanunu'na göre, karayolu üzeri park yerlerinde yetkisi olmadığı hâlde park ücreti alan veya almaya teşebbüs edenler hakkında, fiilleri daha ağır bir ceza gerektiren bir suç oluşturmadığı takdirde hangi yaptırım uygulanır?
+    A) 46.000 Türk lirası idari para cezası
+    B) 86.900 Türk lirası idari para cezası
+    C) Altı aydan iki yıla kadar hapis ve beş bin güne kadar adli para cezası  ✔
+    D) Bir yıldan üç yıla kadar hapis cezası
+    E) İki yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezası
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id 438f79bd-f73c-41b6-9d44-e98608a9a1a6
+    Fail tarafından işlendiği sırada 1 yıldan 5 yıla kadar hapis cezası öngörülen bir suçun yaptırımı, yargılama sırasında gerçekleşen değişiklikle 2 yıldan 4 yıla kadar hapis cezası veya beş yüz günlük adli para cezası olarak belirleniyor. Buna göre ceza kanunlarının uygulanmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Alt sınırın az olması dolayısıyla failin lehine olduğu için eski hüküm uygulanır.
+    B) Üst sınırın az olması dolayısıyla failin lehine olduğu için yeni hüküm uygulanır.
+    C) Hapis cezasının yanında adli para cezasını seçenek olarak öngördüğü için lehe olduğundan yeni hüküm uygulanır.
+    D) Her iki kanunun da ilgili bütün hükümleri olaya uygulanır ve ortaya çıkan sonuçlar birbiriyle karşılaştırılarak lehe olan hüküm belirlenir.  ✔
+    E) Alt sınır bakımından eski hüküm, üst sınır bakımından yeni hüküm olaya ayrı ayrı uygulanarak failin lehine olan hüküm belirlenir.
+  — skor 0.29 | Polis Mevzuatı / 5607 Sayılı Kaçakçılıkla Mücadele Kanunu | published | id ada842ea-4eb4-4ec4-a276-e86b52820c0c
+    Eşyayı, aldatıcı işlem ve davranışlarla gümrük vergileri kısmen veya tamamen ödenmeksizin ülkeye sokan kişi, - - - - yıldan - - - - yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. 5607 sayılı Kaçakçılıkla Mücadele Kanunu’na göre yukarıdaki hükümde boş bırakılan yerlere sırasıyla hangileri getirilmelidir?
+    A) bir - üç
+    B) bir - beş
+    C) iki - beş  ✔
+    D) iki - dört
+  — skor 0.26 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 932eb657-f451-4ece-a5fe-3a14691f650c
+    Bir gösteri yürüyüşüne, kimliğini gizlemek amacıyla yüzünü bez ile tamamen örterek ve yanında demir çubuk taşıyarak katılan kişi hakkında, 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre hangi ceza uygulanır?
+    A) Altı aydan üç yıla kadar hapis cezası
+    B) Bir yıl altı aydan üç yıla kadar hapis cezası
+    C) İki yıl altı aydan dört yıla kadar hapis cezası  ✔
+    D) Üç yıldan beş yıla kadar hapis cezası
+    E) İki yıldan beş yıla kadar hapis cezası
+  — skor 0.25 | Polis Mevzuatı / 6136 Sayılı Ateşli Silahlar ve Bıçaklar Hakkında Kanun | published | id 621f8267-8c40-4d0d-8a4f-0ea3b48d7e2f
+    Bir kişi, caddede yapılan üst aramasında belinde taşıdığı ruhsatsız bir tabanca ve şarjöründeki mutat sayıda mermiyle yakalanmıştır; tabanca ve mermiler olağan nitelik ve sayıdadır. 6136 sayılı Kanun'a göre bu kişi hakkında hangi ceza öngörülmüştür?
+    A) Bir yıldan üç yıla kadar hapis ve yüz günden beş yüz güne kadar adlî para cezası
+    B) Beş yıldan sekiz yıla kadar hapis ve beş yüz günden beş bin güne kadar adlî para cezası
+    C) İki yıldan dört yıla kadar hapis ve yüz günden beş yüz güne kadar adlî para cezası  ✔
+    D) Altı aya kadar hapis ve otuz günden beş yüz güne kadar adlî para cezası
+    E) Beş yıldan on iki yıla kadar hapis ve beş yüz günden beş bin güne kadar adlî para cezası
+
+## 2920-p1-05
+ADAY: 2920 sayılı Kanun'a göre, yurt dışından bireysel olarak getirdiği ya da yurt içinde devraldığı insansız hava aracını Sivil Havacılık Genel Müdürlüğünün kayıt sistemine kaydettirmesi gereken kişi, bu kaydı en geç ne kadar süre içinde yaptırmalıdır?
+ADAY DOĞRU: Üç gün içinde
+  — skor 0.33 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id fa8fec6c-3fcf-4562-8b47-8625e619b04c
+    Uçuş izni almadan ve belirlenen alanlar dışında insansız hava aracı (drone) uçuran kişi hakkında, 2026 idarî para cezası uygulamasına göre aşağıdakilerden hangisi doğrudur?
+    A) 2920 sayılı Türk Sivil Havacılık Kanunu uyarınca mülkî amir tarafından idarî para cezası verilir  ✔
+    B) Kabahatler Kanunu m.32 uyarınca kolluk tarafından ceza verilir
+    C) Drone uçurmak yalnızca askerî yasak bölgelerde yaptırıma tâbidir
+    D) Ceza Sivil Havacılık Genel Müdürü tarafından verilir ve drone müsadere edilir
+    E) Fiil doğrudan casusluk suçu kapsamında değerlendirilir
+  — skor 0.24 | İdare Hukuku / 5302 İl Özel İdaresi Kanunu | published | id 51d94415-2f02-4230-87c0-60cc31140ad5
+    Yozgat'ın belediye sınırları dışında sivil hava ulaşımına açık bir havaalanı hizmete açılıyor. Murat, bu havaalanı içerisinde bir kafeterya açmak istiyor. 5302 sayılı İl Özel İdaresi Kanunu'na göre Murat'ın açmak istediği kafeterya için iş yeri açma ve çalışma ruhsatı, aşağıdakilerin hangisi tarafından verilir?
+    A) Yozgat Valiliği
+    B) Yozgat İl Özel İdaresi
+    C) Yozgat Belediyesi
+    D) İçişleri Bakanlığı
+    E) Sivil Havacılık Genel Müdürlüğü  ✔
+  — skor 0.21 | Genel Kültür ve Güncel Olaylar / Güncel ve Kültürel Olaylar | published | id ef6bde01-b19c-4502-906c-1c117cf1ee9b
+    Türkiye'de milli imkânlarla üretilen ve Nisan 2026'da Türk Havacılık ve Uzay Sanayii tarafından Emniyet Genel Müdürlüğü (EGM) Havacılık Daire Başkanlığına teslim edilen insansız hava aracı (İHA) aşağıdakilerden hangisidir?
+    A) ANKA
+    B) AKINCI
+    C) AKSUNGUR  ✔
+    D) ARI – T38
+    E) ATAK
+  — skor 0.17 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 52461d93-cd1b-4d1c-a81b-f69a102f1b2a
+    Yeni kayıt yaptırdığı bir devlet üniversitesinde yabancı dil muafiyet sınavına alınan kişi, bu sınavdan 40 puan alarak başarısız sayılıyor. Bu olaya göre başarısız sayılma işlemine karşı en geç kaç gün içerisinde iptal davası açılabilir?
+    A) 7
+    B) 10
+    C) 15
+    D) 30
+    E) 60  ✔
+  — skor 0.16 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 9ada802e-8a22-401e-b809-a717e5efeb05
+    Bir kolluk biriminin yürüttüğü operasyon sırasında, yurt dışında yaşayan (A)'nın boş duran evinin kapı ve pencereleri kırılmıştır. (A), bu idari eylemi eylem tarihinden üç yıl sonra öğrenmiştir. 2577 sayılı İYUK'a göre (A), dava açmadan önce haklarının yerine getirilmesi için ilgili idareye, eylemi öğrendiği tarihten itibaren en geç ne kadar süre içinde başvurmalıdır?
+    A) Altmış gün
+    B) Dört ay
+    C) Bir yıl  ✔
+    D) İki yıl
+    E) Beş yıl

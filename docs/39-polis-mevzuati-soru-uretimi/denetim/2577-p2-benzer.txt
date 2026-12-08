@@ -1,0 +1,41 @@
+# 2577-p2 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 2577-p2-01
+ADAY: İdare mahkemesi, bir kamu görevlisinin naklen atanmasına ilişkin işleme karşı açtığı davayı esastan reddetmiştir. İstinaf incelemesini yapan bölge idare mahkemesi, usule ilişkin bir eksiklik görmemiş, ancak kararı hukuka uygun bulmayarak istinaf başvurusunun kabulüne ve kararın kaldırılmasına karar 
+ADAY DOĞRU: İşin esası hakkında yeniden karar verir.
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 9290116f-ee55-4036-a020-b58004e75b73
+    (A), Bakırköy 3. Asliye Ceza Mahkemesi'nde görülen yargılamada, kasten yaralama suçunu işlediği sabit bulunduğundan 1 yıl hapis cezasına mahkûm edilmiş ve mahkemece hükmün açıklanmasının geri bırakılmasına karar verilmiştir. Yapılan istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi; tanık beyanlarının yanlış değerlendirildiğini, hukuka aykırı kanıtların hükme esas alındığını ve bu nedenle 
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.19 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 6ce58eb3-2eab-446b-ac9a-fb70ec6689b1
+    Bir taşınmaz hakkında alınan yıkım kararına karşı açılan iptal davası devam ederken taşınmazın maliki taşınmazı başka bir kişiye satıyor. 2577 sayılı İYUK'a göre bu durumda mahkemenin vermesi gereken kararla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Dava doğrudan yeni malikle görülmeye devam eder
+    B) Davayı takip hakkı kendisine geçen yeni malikin başvurusuna kadar dosyanın işlemden kaldırılmasına karar verilir  ✔
+    C) Husumet yokluğu nedeniyle davanın reddine karar verilir
+    D) Dava konusuz kaldığından karar verilmesine yer olmadığına karar verilir
+    E) Yeni malike davaya devam edip etmeyeceğini bildirmesi için süre verilir
+  — skor 0.19 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.19 | İdare Hukuku / İdare Hukuku | published | id dd7bef03-cb2f-4080-add7-5ef3f5193523
+    Belediyece çıkarılan çöp toplama yönetmeliğine karşı açılan iptal davası sonucunda verilen karara karşı istinaf başvurusunda bulunulmuştur. İstinaf incelemesi sonucunda Bölge İdare Mahkemesi tarafından çöp toplama yönetmeliği iptal edilmiştir. Mahkemece verilen iptal kararına karşı 2577 sayılı İdari Yargılama Usul Kanunu'na göre temyiz başvurusunun son günü aşağıdakilerden hangisidir?
+    A) Mahkeme kararından itibaren 15. gün
+    B) Mahkeme kararından itibaren 30. gün
+    C) Mahkeme kararının tebliğinden itibaren 15. gün
+    D) Mahkeme kararının tebliğinden itibaren 30. gün  ✔
+    E) Mahkeme kararının öğrenilmesinden itibaren 30. gün
+  — skor 0.19 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 8fbf51d5-d0b1-4b79-aae3-e8258e6a15ea
+    İdare mahkemesince verilen bir karara karşı istinaf yoluna başvuruluyor. İstinaf sonucu verilen ve temyiz edilebilir nitelikte olan karara karşı da temyiz yoluna başvurulması üzerine Danıştay bozma kararı veriyor. Ancak bölge idare mahkemesi bozmaya uymayarak kararında ısrar ediliyor. Bu kez ısrar kararına karşı temyiz yoluna başvuruluyor. 2577 sayılı İdari Yargılama Usulü Kanunu'na göre bu durumd
+    A) Danıştay'ın ilgili idari dava dairesi
+    B) Danıştay İdari Dava Daireleri Kurulu  ✔
+    C) Danıştay İdari İşler Kurulu
+    D) Danıştay İçtihatları Birleştirme Kurulu
+    E) Danıştay İdari Dairesi

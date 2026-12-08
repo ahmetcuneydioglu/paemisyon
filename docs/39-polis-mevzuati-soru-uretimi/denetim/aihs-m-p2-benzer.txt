@@ -1,0 +1,41 @@
+# aihs-m-p2 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-m-p2-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, Mahkeme önündeki yargılamanın açıklığı ve gizliliğiyle ilgili aşağıdakilerden hangisi yanlıştır?
+ADAY DOĞRU: Dostane çözüm amacıyla yürütülen işlemler, Mahkeme aksine karar vermedikçe gizlidir.
+  — skor 0.34 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2b15c49e-e022-464f-91bb-92c113b2a955
+    5271 sayılı Ceza Muhakemesi Yasası'na göre ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesi'ne yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi durumunda, yargılamanın yenilenmesi hangi süre içerisinde istenebilir?
+    A) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 3 ay
+    B) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 1 yıl  ✔
+    C) Avrupa İnsan Hakları Mahkemesi kararının verildiği tarihten itibaren 1 yıl
+    D) Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 10 yıl
+    E) Süreye tabi değildir.
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6388bf4e-5aed-4a9f-85ba-0e3008505678
+    5271 sayılı Ceza Muhakemesi Yasası'na göre kesinleşen ceza hükmünün Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının hangi yargısal makamın kesinleşmiş kararıyla tespit edilmiş olması durumunda, yargılamanın yenilenmesi istenebilir?
+    A) Anayasa Mahkemesi
+    B) Yargıtay
+    C) Avrupa İnsan Hakları Mahkemesi  ✔
+    D) Bölge adliye mahkemesi
+    E) Kararı veren mahkeme
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 7006b693-fd36-44c9-b577-1adb65d02f23
+    5271 sayılı CMK'ya göre kesinleşen ceza hükmünün İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşme'nin veya eki protokollerin ihlali suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının aşağıdakilerden hangisinin kesinleşmiş kararıyla tespit edilmiş olması hâlinde kararın kesinleştiği tarihten itibaren bir yıl içinde yargılamanın yenilenmesi istenebilir?
+    A) Avrupa İnsan Hakları Mahkemesi  ✔
+    B) Anayasa Mahkemesi
+    C) Yargıtay
+    D) Birleşmiş Milletler Mahkemesi
+    E) Uluslararası Adalet Divanı
+  — skor 0.23 | Anayasa Hukuku / T.C. Anayasası | published | id 938b8011-8836-48ff-804c-d55076c3a6fe
+    I. Yalnızca Yüce Divan sıfatıyla verilen kararlara karşı istenebilir. II. 5271 sayılı Ceza Muhakemesi Kanunu hükümlerine göre istenebilir. III. Kararın, Avrupa İnsan Hakları Sözleşmesinin ihlali suretiyle verildiğine hükmedilmesi halinde, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren 1 yıl içinde Anayasa Mahkemesinden yargılamanın yenilenmesi isteminde bulunulabilir. Türk
+    A) Yalnız I  ✔
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV

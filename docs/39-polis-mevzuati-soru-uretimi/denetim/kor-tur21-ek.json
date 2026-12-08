@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bm-andlasmasi-p1-01",
+    "a": {
+      "sik": "D",
+      "guven": 88,
+      "tanidik": "evet"
+    },
+    "b": {
+      "sik": "D",
+      "guven": 35,
+      "kestirme": "'sırasıyla' + iki işlem vurgusu iki yarısı farklı şıkları (B, C, D) canlı bırakır; A ve E (simetrik) düşer. C tek farklı kategori (tavsiyesiz Genel Kurul). B/D arasında sağduyu: zorlayıcı işlemi başlatan Konsey bitişine de karar verir → ikinci yarı 'Konsey kararı' (D). Izgara deseni tam 2x2 + bir sapma, ızgaradan tek başına cevap çıkmıyor.",
+      "canli": 3
+    },
+    "metin": "D — md 5: hak ve imtiyazlardan menetme Güvenlik Meclisinin tavsiyesi üzerine Genel Kurulca, yeniden kullanmaya müsaade ise Güvenlik Meclisince; iki doğru ya da cevapsızlık şüphesi yok.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Kök md 5'in iki cümlesine birebir oturuyor ('Meclis' → 'Konsey' güncel adlandırma uygun). Şıklar tam 2x2 ızgara + C sapması; ızgara tek başına cevabı ele vermiyor. b'deki D eğilimi 'tedbiri alan organ kaldırır' sağduyusundan geliyor, güven 40'ın altında."
+  },
+  {
+    "id": "bm-andlasmasi-p1-02",
+    "a": {
+      "sik": "C",
+      "guven": 90,
+      "tanidik": "evet"
+    },
+    "b": {
+      "sik": "C",
+      "guven": 25,
+      "kestirme": "Yapısal kestirme zayıf: C koşulsuz tek şık, ancak 'herhangi bir' mutlak ifadesi sınav sağduyusuyla şüphe uyandırır (ters yönde kestirme). B ve D 'başka organın yetkilendirmesi' kalıbında eşleşen çift; kök yankısı yok. Genel Kurulun genel organ olması C'yi hafifçe öne çıkarıyor; A, B, D, E de makul görünüyor.",
+      "canli": 4
+    },
+    "metin": "C — md 96/1: Genel Kurul veya Güvenlik Meclisi hukuki herhangi bir mesele hakkında istişari rey isteyebilir; A (devletler yok), B (Konsey doğrudan ister), D (yetkiyi Genel Kurul verir), E (Genel Sekretere doğrudan yetki yok) yanlış; iki doğru şüphesi yok.",
+    "puan": {
+      "sinavDegeri": 4,
+      "ayirtEdicilik": 4,
+      "dogallik": 4
+    },
+    "not": "Küçük çekince: E'de Genel Sekreter md 96/2'deki 'diğer uzuvlar'dan sayılıp Genel Kurulca yetkilendirilebilir; ancak şık koşulsuz yetki iddia ettiği için yanlış kalıyor. D'nin 'Konsey yetkilendirmesi' sapması iyi bir çeldirici. C'deki 'herhangi bir' mutlak ifadesi kestirmeyi ters yöne çekiyor, sızıntı yok."
+  }
+]

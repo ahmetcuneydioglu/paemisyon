@@ -1,0 +1,46 @@
+[
+  {
+    "id": "iskence-p1-01",
+    "kok": "Bir şüphelinin ifadesinin işkence yapılarak alındığı tespit edilmiştir. İşkenceye Karşı Sözleşme'ye göre bu ifade aşağıdaki durumların hangisinde delil olarak kullanılabilir?",
+    "siklar": {
+      "A": "İfadeyi veren kişi, ifadesini sonradan hâkim huzurunda serbest iradesiyle doğrularsa",
+      "B": "İfade, ifadeyi veren kişinin lehine olan bir hususun ispatında kullanılacaksa",
+      "C": "İfade, ifadeyi alırken bu fiili işlemekle itham edilen kişi aleyhine kullanılacaksa",
+      "D": "İfadedeki bilgiler, hukuka uygun yolla elde edilen başka delillerle doğrulanırsa",
+      "E": "İfade, ifadeyi verenle aynı suçtan yargılanan başka bir sanık aleyhine kullanılacaksa"
+    }
+  },
+  {
+    "id": "iskence-p1-02",
+    "kok": "İşkenceye Karşı Sözleşme'deki işkence tanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "siklar": {
+      "A": "Tanım fiziki acı veren fiillerle sınırlıdır; manevi ızdırap ancak işkence derecesine varmayan muamele sayılabilir.",
+      "B": "Yasal yaptırımların uygulanmasından doğan acı ve ızdırap, ağır olduğu ölçüde tanıma girer ve işkence sayılır.",
+      "C": "Fiilin işkence sayılabilmesi için verilen acının mağdurun bedeninde kalıcı bir iz ya da sağlık sorunu bırakması gerekir.",
+      "D": "Acıyı özel bir kişinin vermesi, kamu görevlisinin teşviki, rızası veya muvafakati varsa fiili tanım dışına çıkarmaz.",
+      "E": "Tanımın uygulanabilmesi için mağdurun fiil sırasında gözaltında, tutuklu veya hükümlü olarak bir yerde tutulması gerekir."
+    }
+  },
+  {
+    "id": "iskence-p1-03",
+    "kok": "İşkenceye Karşı Sözleşme'ye göre yetkili merciler, bir kişinin iade edileceği devlette işkenceye tabi tutulacağı tehlikesine dair esaslı sebepler bulunup bulunmadığını belirlerken tüm ilgili hususları göz önünde tutar. Sözleşme bu değerlendirmede göz önünde tutulacak hususlardan hangisini açıkça anmıştır?",
+    "siklar": {
+      "A": "O devlette sistemli biçimde yaygın, açık veya kitlesel insan hakları ihlalleri bulunup bulunmadığı",
+      "B": "İade talebinin, talep eden devletle aralarındaki bir suçluların iadesi sözleşmesine dayanıp dayanmadığı",
+      "C": "Kişinin iade edileceği devlette ölüm cezasına çarptırılma ihtimalinin bulunup bulunmadığı",
+      "D": "O devletin, kişiye işkence yapılmayacağına dair diplomatik yoldan yazılı güvence verip vermediği",
+      "E": "Kişinin daha önce o devletin görevlilerince işkenceye maruz bırakılıp bırakılmadığı"
+    }
+  },
+  {
+    "id": "iskence-p1-04",
+    "kok": "İşkenceye Karşı Sözleşme'ye göre, işkence derecesine varmayan zalimane, insanlık dışı veya küçültücü muamele veya ceza bakımından da uygulanacağı açıkça belirtilen yükümlülük aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Böyle bir muameleye maruz kalma tehlikesi bulunan devlete kişiyi geri göndermemek, sınır dışı etmemek veya iade etmemek",
+      "B": "Bu fiillerin ve bunlara teşebbüs ile iştirakin ceza kanununda suç olarak tanımlanmasını sağlamak",
+      "C": "Bu yolla alındığı tespit edilen ifadelerin kovuşturmalarda delil olarak kabul edilmemesini sağlamak",
+      "D": "Mağdura, rehabilitasyon imkânları dahil adil ve yeterli bir tazminat hakkı tanınmasını sağlamak",
+      "E": "Böyle bir fiilin işlendiğine inanmak için sebep bulunduğunda derhal ve tarafsız soruşturma yapılmasını sağlamak"
+    }
+  }
+]

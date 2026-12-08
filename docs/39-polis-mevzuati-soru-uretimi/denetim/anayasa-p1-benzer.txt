@@ -1,0 +1,66 @@
+# anayasa-p1 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## anayasa-p1-01
+ADAY: I. Yerleşme hürriyeti II. Seyahat hürriyeti III. Vatandaşın yurt dışına çıkma hürriyeti T.C. Anayasası'na göre “suç işlenmesini önlemek” amacı, yukarıdaki hürriyetlerden hangilerinin sınırlanma sebepleri arasında sayılmıştır?
+ADAY DOĞRU: I ve II
+  — skor 0.49 | Anayasa Hukuku / T.C. Anayasası | published | id 15b9f2d1-2a91-41fe-8c00-8e9ac042ef3f
+    I. Suç soruşturması II. Suç işlenmesini önlemek III. Genel sağlık 1982 Anayasası'nda yukarıda sayılanlardan hangileri seyahat hürriyetinin sınırlama nedenleri arasında sayılmıştır?
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve II  ✔
+    D) I ve III
+    E) I, II ve III
+  — skor 0.42 | Anayasa Hukuku / T.C. Anayasası | published | id 6543bf11-daae-4767-b003-4ea30ba9281b
+    I. Yurt dışına çıkma hürriyeti II. Miras hakkı III. Eğitim hakkı Yukarıda sayılan temel hak ve hürriyetlerden hangileri 1982 Anayasası'nda kişinin hak ve ödevleri arasında sayılmıştır?
+    A) Yalnız II
+    B) I ve II  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.40 | İnsan Hakları / İnsan Hakları | published | id 8deac0d9-9fca-465b-bc23-b7da027a2d70
+    I. Konut dokunulmazlığı II. Seyahat hürriyeti III. Kitle haberleşme araçlarından yararlanma hakkı IV. Mülkiyet hakkı V. Düşünce ve kanaat hürriyeti 1982 Anayasası'nda yer alan yukarıdaki temel hak ve hürriyetlerden hangileri suç işlenmesini önlemek amacıyla kanunla ya da hâkim kararıyla sınırlandırılabilir?
+    A) I ve II  ✔
+    B) I ve V
+    C) II ve IV
+    D) III ve IV
+    E) III ve V
+  — skor 0.35 | Anayasa Hukuku / T.C. Anayasası | published | id c8c709d2-0845-4b50-b27f-bcb50a6c6f2a
+    I. Hak arama hürriyeti II. Miras hakkı III. Eğitim hakkı IV. Yerleşme ve seyahat hürriyeti V. Çalışma hakkı Yukarıda sayılanlardan hangileri 1982 Anayasası'nda kişinin hakları ve ödevleri arasında sayılmamıştır?
+    A) Yalnız I
+    B) Yalnız III
+    C) II ve IV
+    D) III ve V  ✔
+    E) II, III ve V
+  — skor 0.32 | Anayasa Hukuku / T.C. Anayasası | published | id 7ba6f087-dd37-41d1-9846-6cd6c908b61b
+    I. Kamu yararı II. Milli güvenlik III. Kamu düzeni IV. Suç işlenmesini önlemek V. Genel sağlık 1982 Anayasası'na göre mülkiyet hakkı yukarıda sayılanlardan hangileriyle sınırlanabilir?
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve II
+    D) IV ve V
+    E) I, II ve III
+
+## anayasa-p1-02
+ADAY: Bir kamu görevlisine, göreviyle ilgisi bulunmayan ve özel yaşamına ilişkin bir davranış isnat edilmiş; açılan hakaret davasında sanık isnadın doğruluğunu ispat etmek istemiş, şikâyetçi ise ispata razı olmamıştır. T.C. Anayasası'na göre sanığın ispat istemi hakkında aşağıdakilerden hangisi geçerlidir
+ADAY DOĞRU: İstem, fiilin doğru olup olmadığının anlaşılmasında kamu yararı bulunuyorsa kabul edilir.
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a831cdbd-afcb-4de4-b54b-c36510e75e53
+    Kasten öldürme suçunu işledikleri ileri sürülen (A) ve (B) hakkında bir iddianame düzenleyen Cumhuriyet savcısı (C), mahkemenin iddianameyi kabul kararı vermesinden sonra (A) ve (B)'nin tutuklanmasını istemiştir. Yapılan yargılama sonucunda (A) ve (B) takdiri indirim nedenlerinden de yararlanarak ayrı ayrı 25 yıl hapis cezasına mahkûm edilmiştir. (C), sonradan sanıkların suçsuz olduğunu anladığı i
+    A) Yalnız I
+    B) Yalnız III
+    C) I ve II
+    D) I ve III
+    E) II ve III  ✔
+  — skor 0.16 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id f20dfce8-0bf8-4c90-ba71-7f1d71d925ae
+    Devriye görevindeki polis, bir kadına sözle sarkıntılık etmeyi sürdüren bir kişiyle karşılaşmıştır. Fiilin şikâyete bağlı bir suç oluşturduğu ve mağdurun henüz şikâyette ya da müracaatta bulunmadığı anlaşılmıştır. 2559 sayılı PVSK'nın 11 inci maddesine göre polisin izleyeceği yol aşağıdakilerden hangisidir?
+    A) Şikâyet bulunmadığından davranışa müdahale etmez, olayı tutanakla tespit etmekle yetinir.
+    B) Davranışı engelleyip yasaklar; evrakı, şikâyet veya müracaat vuku bulursa adliyeye tevdi eder.  ✔
+    C) Davranışı engelleyip yasaklar; düzenlediği evrakı şikâyet beklemeksizin derhal adliyeye tevdi eder.
+    D) Davranışı engelleyip yasaklar; düzenlediği evrakı mahallin en büyük mülkî amirine gönderir.
+    E) Mağdura şikâyetçi olup olmadığını sorar; şikâyet olmadıkça kişinin davranışına müdahale etmez.
+  — skor 0.15 | Polis Mevzuatı / 657 Sayılı Devlet Memurları Kanunu | published | id 09b702f4-1cb1-47bd-836b-f7a1c44e771c
+    Görevi sebebiyle, silah kullanmayla ilgisi bulunmayan bir eylemden dolayı hakkında kamu davası açılan bir polis memuru yargılama sonunda beraat etmiştir. Polis memuru, davada vekâlet verdiği avukata Avukatlık Asgari Ücret Tarifesine göre ücret ödemiş; dava ile ilgili yaptığı masrafların bir kısmını belgelendirebilmiş, bir kısmını belgelendirememiştir. 657 sayılı Kanun'a göre bu memurun ödediği ücr
+    A) Avukata ödenen ücret ile belgelendirilen masraflar, İçişleri Bakanlığınca uygun görülmesi şartıyla kurum bütçesinden karşılanır.
+    B) Avukata ödenen ücret kurumunun bütçesine konulan ödenekten karşılanır; dava ile ilgili masraflar memurun kendisine ait olur.
+    C) Avukata ödenen ücret ile belgelendirilen masraflar kurumunun bütçesine konulan ödenekten karşılanır; belgesiz masraflar karşılanmaz.  ✔
+    D) Avukata ödenen ücret ile belgelendirilen masraflar Hazinece karşılanır; belgelendirilemeyen dava masrafları memurun kendisine ait olur.
+    E) Belgelendirilen dava masrafları Hazinece karşılanır; avukata ödenen ücret ise memurun kendisine ait olur.

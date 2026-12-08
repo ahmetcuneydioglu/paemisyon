@@ -17,6 +17,7 @@ const YEDEK = `${__dirname}/../../../docs/32-yayin-denetimi/articleno-yedek.json
 // [soru id oneki, konu adi parcasi, articleNo]
 const B: Array<[string, string, string]> = [
   // [soru id oneki, konu adi parcasi, articleNo] — her kosuda doldurulur.
+  ['81655a49', 'Ceza Muhakemesi', '268'], // tur 19 A4: sulh ceza hâkimliği kararlarına itiraz mercii (soru 3a630c31), etiketsizdi
 ];
 
 (async () => {

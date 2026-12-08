@@ -1,0 +1,14 @@
+[
+  {
+    "id": "aihs-h-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%92), salt şıkla doğru (%50); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%50; kök yankısı ('yasaya uygun olarak tutulmaktadır' ↔ 'tutulmanın yasaya uygunluğu') + sağduyu: B ve E yargılama/teminat güvencesi, sınır dışı işleminde yargılama yok; D iç hukuk (CMK) kokusu; C her tutulmaya uyan en genel güvence). Gözcü: Mevzuat: doğru şık 5/4 lafzı ('yakalama veya tutulma yoluyla özgürlüğünden yoksun kılınan herkes'), A/B 5/3 (yalnız 1.c), E 5/3 son cümle (şart, istem hakkı değil; iki okumada da bu kişi için yanlış), D Sözleşme'de yok; 5/2 ve 5/5 şıkta yok, P7-1/P4-4 yok, içtihat yok. İngilizce özgünle örtüşüyor ('paragraph 1 (c)', 'speedily'). Banka: ih-ders/aihs'te 5/3–5/4 ölçümü 0; Anayasa bankasında md 19 öncüllü soru 'yakınlarına derhal bildirilir'i doğru öğretiyor ve 19/8 'her ne sebeple olursa olsun' C'yi destekliyor, ama Anayasa bilgisi A, C, D'yi birlikte canlı bırakır (tek başına doğruyu vermez). Kolluk bağı yüksek (6458 idari gözaltı). Rötuş yalnız açıklamada: (1) 5/4 tutulma nedenine göre ayrım yapmaz, 'Sözleşme'nin saydığı hâllerden birine dayanılarak' gerekçesi lafızda olmayan bir şart ima ediyordu; (2) 1.c yalnız 'suç şüphesi' değil, suç işlemesini/kaçmasını önleme hâlini de kapsar, 'yalnız suç şüphesiyle' iki yerde daraltıcıydı; (3) Anayasa 19 için 'tutulma nedenine bakmadan' bir yorum iddiası, 'lafzında ayırmadan' diye sınırlandı. Anahtar ve şıklar değişmez."
+  },
+  {
+    "id": "aihs-h-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: 6/3-c iki koşulu 've' ile birikimli bağlar ('if he has not sufficient means … when the interests of justice so require'); doğru şık ikisini birlikte taşır, istem ve beş yıl alt sınırı Sözleşme'de yok (CMK 150/1 ve 150/3 lafzıyla doğrulandı). 'Resen atanma' çeviri eki şıkta yok. Kök çoğul ('koşullara') tam kümeyi istiyor; tek-eksik şıklar tartışmasız yanlış. Banka: [533] 6/3-c'nin yalnız ilk yarısını ölçüyor; 'ücretsiz/adaletin/maddi olanak' ih-ders ve aihs'te 0; CMK bankasındaki soru maddi yoksunluğu zorunlu müdafilik hâli DIŞINDA öğretiyor (ayna yanlış şıkka çeker, lehte). Izgara dengeli, kesişim C'ye gider. Kör çözücüye risk notu: 'uluslararası sözleşmede ülkeye özgü ceza eşiği olmaz' sezgisi A ve E'yi düşürebilir, ardından 'ücretsiz = yoksulluk' C/D'ye indirir; b-modu %40 sınırına yakın olabilir, ölçüm kör çözücüde."
+  }
+]

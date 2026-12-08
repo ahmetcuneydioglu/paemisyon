@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5393-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%40, 2 canlı şık; ikiz şıklar (D/E aynı '… karşı gelenler gibi cezalandırılırlar' kalıbı) + zabıta=kolluk çağrışımı). Gözcü: ONAY."
+  },
+  {
+    "id": "5393-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör çözücü salt şıkla yanlış şıkka gitti. md 57/4 lafzı: 'valilik tarafından belirlenmesi halinde'. D ve B genel rejimin (57/1) makamları, E 57/3 itiraz mercii; bankadaki 5302 md 40 aynası (7d0d8981) genel rejimi bildiği için D gerçek tuzak. Yalnız lafza dayanıyor; açıklamadaki YİKOB, il özel idaresi cümlesi metinde. Hüküm KHK 674 → 6758 ile kanunlaşmış, rapora göre şerhsiz; AYM denetimi bu oturumda ayrıca doğrulanamadı (yayın incelemesine not)."
+  },
+  {
+    "id": "5393-p1-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü: Lafız doğru (md 81) ama kolluğa dokunmayan kurum içi işleyiş (dalga 1–2'de RED örüntüsü). İç içe merci: C'deki vali de mülki idare amiridir; 'valinin onayı' ile 'mülki idare amirinin onayı' ayrımı merci değil usul ezberine dayanıyor. Ad verme yetkisi bankada iki kez basılı (md 18); onay ezberi bankaya değer katmıyor."
+  }
+]

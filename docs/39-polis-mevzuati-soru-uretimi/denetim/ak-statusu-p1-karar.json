@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ak-statusu-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla doğru (%35); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 8 1949 metni ve ETS 001 konsolide kopyası (lagen/coe) aynı; C lafza uygun (çekilmeye davet; uyulmazsa Komitenin belirleyeceği tarihten itibaren üyeliğin sona erdiğine karar). A (AİHM tespiti), B (çıkarma yok; md 9 ile karıştırma), D (kendiliğinden sona erme), E (Meclis karar verir) hem 1949 metnine hem bugüne göre yanlış. E 1951 statü niteliğindeki karara (Meclise danışma) dokunmuyor: 'karar verir' önermesi danışma kuralı altında da yanlış (§6/6 ihlali yok). Askıya alma mercii sorulmuyor (§6/7). D'deki 'üç ay' md 7'den (değişmemiş, izinli sayı) ve yanlış şıkta. Kökte md 3 içeriği yazılı, md 3 sorusu partide yok, sızıntı yok. Banka boş. Risk: C 'basamaklı orta yol' (B ve D iki uç); kör çözücüye bırakıldı."
+  },
+  {
+    "id": "ak-statusu-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 21): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%85), salt şıkla doğru (%45); puan {'sinavDegeri': 3, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%45; D/E 'katılma belgesi' ikizi; andlaşma hukukunda üyelik belgenin depoziterliğe tevdiiyle doğar (genel kalıp); kök yankısı 'Statü'). Gözcü: Mevzuat: md 4 1949 metni ve ETS 001 konsolide kopyasında aynı ('shall become a member on the deposit ... with the Secretary General of an instrument of accession'); E doğru. A, B, D Statü'de yok; C bugünkü siyasi teamüle (AİHS'i imza taahhüdü) de rağmen Statü'ye ve uygulamaya göre yanlış (üyelik onaydan önce kazanılır). Açıklamadaki 20/c 'üçte iki' değişmemiş ve izinli; 1951 'Meclise danışma' kararı ne şıkta ne açıklamada önerme olarak geçmiyor (§6/6 temiz). BM 4/2 'tavsiye + karar' kalıbı şıkta yok (§6/14 temiz). Banka boş (AK üyelik usulü ölçülmemiş). Risk: D/E ikizi ve 'belgenin tevdii' genel antlaşma hukuku sezgisi; sınav değeri sınırda ama BM üyeliğe kabul sorularının bankada sorulduğu göz önüne alınınca 3. Kör çözücüye bırakıldı."
+  }
+]

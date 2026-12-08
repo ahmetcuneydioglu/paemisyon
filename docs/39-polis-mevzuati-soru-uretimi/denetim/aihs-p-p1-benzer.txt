@@ -1,0 +1,41 @@
+# aihs-p-p1 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-p-p1-01
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne Ek 7 No.lu Protokol'e göre, cezai bir suçtan mahkûm edilen kişinin mahkûmiyet ya da ceza hükmünü daha yüksek bir mahkemeye yeniden inceletme hakkına yasayla istisna getirilebilecek hâllerden biri aşağıdakilerden hangisidir?
+ADAY DOĞRU: Beraat kararına karşı yapılan başvuru üzerine verilen mahkûmiyet
+  — skor 0.35 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 9290116f-ee55-4036-a020-b58004e75b73
+    (A), Bakırköy 3. Asliye Ceza Mahkemesi'nde görülen yargılamada, kasten yaralama suçunu işlediği sabit bulunduğundan 1 yıl hapis cezasına mahkûm edilmiş ve mahkemece hükmün açıklanmasının geri bırakılmasına karar verilmiştir. Yapılan istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi; tanık beyanlarının yanlış değerlendirildiğini, hukuka aykırı kanıtların hükme esas alındığını ve bu nedenle 
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.33 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 0bc6a0c5-361a-408e-aa0d-f1fe225dbcf6
+    (A), doğrudan kastla insan öldürme suçundan mahkûm olup verilen karara karşı istinaf yasa yoluna başvurur. Bölge adliye mahkemesi, kararı yerinde bularak istinaf başvurusunu esastan reddeder. Bu kararın temyizi üzerine Yargıtay olayda bilinçli taksirin bulunduğu gerekçesiyle kararı sanık lehine bozar. Mahkeme, bozma kararına uyar. Yeniden yapılan duruşma sonunda eylemin olası kastla insan öldürme 
+    A) Mahkeme ilk nitelendirmesine göre yargılama yapmak zorundadır.
+    B) Mahkeme, Yargıtay'ın aksi görüşünde olsa bile direnme kararı veremezdi.
+    C) Mahkeme ilk nitelendirmeye göre yargılama yapmak zorundadır. Ancak bozmaya uymuş olmasına rağmen daha ağır bir ceza vermek yetkisine sahiptir.
+    D) Bozmaya uyan mahkemenin, mahkûmiyet kararı vermesi yerindedir ancak mahkeme eski cezadan daha ağır bir ceza veremez.  ✔
+    E) Mahkeme bozmaya uymuş olmasına rağmen "bozmadan sonra serbestlik kuralı" gereği, yeni nitelendirmeye göre eskisinden daha ağır bir ceza da verebilir.
+  — skor 0.32 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6388bf4e-5aed-4a9f-85ba-0e3008505678
+    5271 sayılı Ceza Muhakemesi Yasası'na göre kesinleşen ceza hükmünün Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının hangi yargısal makamın kesinleşmiş kararıyla tespit edilmiş olması durumunda, yargılamanın yenilenmesi istenebilir?
+    A) Anayasa Mahkemesi
+    B) Yargıtay
+    C) Avrupa İnsan Hakları Mahkemesi  ✔
+    D) Bölge adliye mahkemesi
+    E) Kararı veren mahkeme
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 7006b693-fd36-44c9-b577-1adb65d02f23
+    5271 sayılı CMK'ya göre kesinleşen ceza hükmünün İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşme'nin veya eki protokollerin ihlali suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının aşağıdakilerden hangisinin kesinleşmiş kararıyla tespit edilmiş olması hâlinde kararın kesinleştiği tarihten itibaren bir yıl içinde yargılamanın yenilenmesi istenebilir?
+    A) Avrupa İnsan Hakları Mahkemesi  ✔
+    B) Anayasa Mahkemesi
+    C) Yargıtay
+    D) Birleşmiş Milletler Mahkemesi
+    E) Uluslararası Adalet Divanı

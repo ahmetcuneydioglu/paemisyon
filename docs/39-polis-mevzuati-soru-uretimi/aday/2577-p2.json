@@ -1,0 +1,19 @@
+[
+  {
+    "id": "2577-p2-01",
+    "articleNo": "45",
+    "kok": "İdare mahkemesi, bir kamu görevlisinin naklen atanmasına ilişkin işleme karşı açtığı davayı esastan reddetmiştir. İstinaf incelemesini yapan bölge idare mahkemesi, usule ilişkin bir eksiklik görmemiş, ancak kararı hukuka uygun bulmayarak istinaf başvurusunun kabulüne ve kararın kaldırılmasına karar vermiştir. 2577 sayılı İYUK'a göre bölge idare mahkemesi bu hâlde aşağıdakilerden hangisini yapar?",
+    "siklar": {
+      "A": "İşin esası hakkında yeniden karar verir.",
+      "B": "Dosyayı yeniden karar verilmek üzere kararı veren mahkemeye gönderir.",
+      "C": "Dosyayı yeniden karar verilmek üzere başka bir yer idare mahkemesine gönderir.",
+      "D": "Kararı veren mahkemeyi istinabe eder ve esas hakkındaki kararı bu mahkeme verir.",
+      "E": "Tarafların istemi üzerine işin esası hakkında yeniden karar verir."
+    },
+    "dogru": "A",
+    "aciklama": "İstinafta bölge idare mahkemesi, hukuka uygun bulmadığı ilk derece kararını kaldırmakla yetinmez: “Bu hâlde bölge idare mahkemesi işin esası hakkında yeniden bir karar verir.” Uyuşmazlık böylece ikinci kez ve bu mahkemece çözülür; dosya geri dönmez. B, Kanun'un ayrı bir fıkrasında TEK TEK sayılan hâllere özgü sonuçtur; aynı fıkra, sayılan hâller dışında kararın kaldırılarak dosyanın kararı veren mahkemeye gönderilmesine karar verilemeyeceğini de açıkça yazar. Kökte usule ilişkin bir eksiklik bulunmadığı belirtildiğinden bu yol kapalıdır. C ve D, istinabeye ilişkin cümlenin yanlış okunmasıdır: kararı veren mahkeme ya da başka bir yer idare veya vergi mahkemesi, yalnız inceleme sırasında ihtiyaç duyulan işlemler için istinabe olunabilir; esas hakkındaki kararı yine bölge idare mahkemesi verir. E'deki tarafların istemi, kanun yolu incelemesinde duruşma yapılmasına ilişkin bir ölçüdür; esas hakkında karar verilmesi isteme bağlanmamıştır.",
+    "dayanak": "2577 sayılı İYUK md 45/4",
+    "zorluk": "medium",
+    "tur": "vaka"
+  }
+]

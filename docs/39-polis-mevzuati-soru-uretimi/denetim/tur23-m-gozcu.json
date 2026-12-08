@@ -1,0 +1,57 @@
+[
+  {
+    "id": "aihs-m-p1-01",
+    "karar": "ONAY",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: doğru şık md 26/4 lafzı ('Daire ve Büyük Daire'nin doğal üyesi'); A md 26/3 (yalnız tek yargıç) ve 26/4 ikinci cümle (yalnız yokluk/olanaksızlık hâlinde Başkanın listeden seçimi), B md 28/3 (yalnız komite), D ve E metinde yok. İçtihat, eski hâl, sayı yok; İngilizce 'ex officio member' ile örtüşüyor. Bankada ulusal yargıcın konumu hiç ölçülmemiş ([37]-D yalnız 21/3); benzer dosyada mükerrer yok. Dil temiz. Risk (kör çözücüye): şık düzeni dışlanma (A, E) / sınırlı katılım (B, D) / tam üyelik (C) biçiminde 2+2+1 okunabilir; 'doğal üye' terimi tanıdık gelebilir. Tarafsızlık sezgisi A'ya, orta yol D'ye çekiyor (lehte). Kendi salt şık tahminim ≈ %30.",
+    "rotus": null
+  },
+  {
+    "id": "aihs-m-p1-02",
+    "karar": "ROTUS",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat temiz: doğru şık md 36/1 'hakkına sahiptir'; A md 36/2'nin daveti (vatandaşlık bağı olan Taraf için hak varken 'davetine bağlıdır' yanlış; üretici iki okumayı doğru kapatmış), C md 36/3 Komiser hükmünün çarpıtılması, D ve E metinde yok. Oluşum kökte iki oluşumla kilitli (§6/5 uyuldu). Bankada yalnız [72] (Komiser) var; ölçüm farklı, [72]'nin 'yazılı görüş ve duruşmaya katılma hakkı' kalıbı C'ye çekiyor (lehte). Sorun kestirme: A ('Başkan davetine bağlı') ve D ('Daire iznine bağlı') aynı 'mahkeme kapı tutar' sezgisinde ikiz; ikizler birlikte düşünce E (davalı vetosu) ve C (Komiser aracılığı) sağduyuyla elenir ve tek farklı kategori olan 'hak' kalır (kendi salt şık tahminim ≈ %50). Dar rötuş: D, analistin önerdiği çeldirici kaynağıyla değiştirilir; mahkeme ikizi bozulur, A en güçlü tek merci çeldiricisi olarak kalır. Anahtar değişmez, ancak şık değiştiği için tek soruluk ek kör kontrol gerekir.",
+    "rotus": {
+      "siklar.D": "Başvurucunun rızasına bağlıdır.",
+      "aciklama": "Kendi vatandaşlarından biri başvurucu konumunda olan Yüksek Sözleşmeci Taraf, Daire ve Büyük Daire önündeki davalarda yazılı görüş sunma ve duruşmalara katılma HAKKINA sahiptir. Bu katılım kimsenin davetine, iznine ya da rızasına bağlanmamıştır; hakkı doğuran, başvurucuyla Taraf arasındaki vatandaşlık bağıdır. A en güçlü çeldiricidir ve aynı maddenin bir sonraki fıkrasından gelir: Mahkeme Başkanı, adaletin gereği gibi yerine getirilmesi amacıyla davaya taraf olmayan herhangi bir Yüksek Sözleşmeci Taraf'ı ya da başvurucu dışında davayla ilgili her kişiyi yazılı görüş sunmaya veya duruşmalara katılmaya DAVET EDEBİLİR. Davet yolu Başkanın takdirine bağlıdır; vatandaşı başvurucu olan Taraf'ın katılımı ise bu takdire bırakılmamıştır. C, Komiser'e ilişkin ayrı hükmü bir aracılık yolu gibi sunar; Sözleşme bir Taraf'ın görüşünü Komiser aracılığıyla iletmesini öngörmez. D ve E katılımı davanın taraflarından birinin tutumuna bağlar; Sözleşme bu katılımı ne başvurucunun rızasına ne de davalı Taraf'ın tutumuna bağlar. Ayrım kısaca şudur: vatandaşlık bağı varsa hak, yoksa Başkanın davetine bağlı bir imkân."
+    }
+  },
+  {
+    "id": "aihs-m-p1-03",
+    "karar": "ROTUS",
+    "sinavDegeri": 3,
+    "zorluk": "hard",
+    "gerekce": "Mevzuat: doğru şık md 47/2 birinci dışlama lafzı; A md 48 (Mahkeme karar verir), B md 47/1 (protokollerin yorumu açıkça görüş konusu), C iki dışlamaya da girmediği için 47/1'e göre konu olabilir (tek adımlık çıkarım, kabul edilebilir), E md 49/3 (Bakanlar Komitesi). 16. Protokol şıkta ve açıklamada yok; orkestratör kararına uygun (P16-1 sorusuyla aynı denemede çıkmamalı: D, oradaki 'Bakanlar Komitesi' çeldiricisini eletir). Not: B, analist §6/5'te 47/2 sorusu için yasaklanan 'protokollerin yorumu' çeldiricisidir; ancak yasak 'konusu olamaz' kökü için konmuştu, 'doğrudur' biçiminde B 47/1 lafzıyla doğrudan yanlış, ikinci doğru doğurmuyor. 'Hangisi doğrudur' dağılım kuralından sapma üreticinin gerekçesiyle kabul. Bankada yalnız [65] (oluşum); mükerrer yok. Rötuş yalnız açıklamada: 'Bu sınır, bir danışma görüşünün ileride bir başvuruda verilecek kararı önceden belirlemesini engeller' cümlesi maddede olmayan amaç yorumudur (öğreti), çıkarılır; C'nin yanlışlık gerekçesi lafza bağlanır. Şık değişmez, ek kör gerekmez.",
+    "rotus": {
+      "aciklama": "Bakanlar Komitesi'nin istemiyle verilen danışma görüşlerinin konusu, Sözleşme ve protokollerinin yorumlanmasıyla ilgili HUKUKİ MESELELERDİR. Sözleşme bu alandan iki grubu dışarıda bırakır: Sözleşme'nin birinci bölümünde ve protokollerde belirlenen hak ve özgürlüklerin İÇERİĞİ VEYA KAPSAMIYLA ilgili sorunlar ile Mahkeme ya da Bakanlar Komitesi'nin Sözleşme'de öngörülen bir başvuru sonucunda karara bağlamak durumunda kalabileceği diğer sorunlar. B yanlıştır: protokollerin yorumu, Sözleşme'nin yorumuyla birlikte görüş konusu olabilecek meseleler arasında açıkça sayılmıştır. C de yanlıştır: yargıçların seçimine ilişkin hükümler Sözleşme'nin birinci bölümündeki hak ve özgürlükler arasında yer almaz ve Sözleşme'de öngörülen bir başvuru sonucunda karara bağlanacak bir sorun da değildir; iki dışlamadan hiçbirine girmediği için Sözleşme'nin yorumuna ilişkin bir hukuki mesele olarak görüş konusu olabilir. A'da varsayılan merci tuzağı vardır: istemin danışma görüşü yetkisinin tanımına uyup uymadığına, yani Mahkeme'nin yetki alanına girip girmediğine Mahkeme'nin KENDİSİ karar verir. E'de görüşün muhatabı değiştirilmiştir: görüş, istemde bulunan Bakanlar Komitesi'ne bildirilir."
+    }
+  },
+  {
+    "id": "aihs-m-p2-01",
+    "karar": "ONAY",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: A md 40/1 (Mahkeme, istisnai durumda), B md 40/2 (Mahkeme Başkanı), C md 39/3 (analist p2 #1'de doğru önerme olarak izinli; CMK 311 bilgisiyle tutarlı), D md 44/3: dördü lafza uygun. Yanlış önerme: md 39/2 'gizlidir' kayıtsız, E Sözleşme'de olmayan 'Mahkeme aksine karar vermedikçe' istisnasını ekliyor; tek yanlış. İngilizce 'confidential' kayıtsız, örtüşüyor. 40/1'in banka metnindeki kırık sözcük sırası şıkka taşınmamış. Bankada dostane çözümün gizliliği ve Mahkeme önündeki aleniyet ölçülmemiş (CMK 182–185 ayrı yargılama; [503] öğreti); benzer dosyada mükerrer yok. G grubundaki md 6 duruşma kapatma sorusuyla (h-p2-01) temas yok. Risk (kör çözücüye): 'aksine karar' kaydı üç şıkta; sağduyu B'ye (belgeler gizli olmalı) çekiyor, lehte.",
+    "rotus": null
+  },
+  {
+    "id": "aihs-m-p3-01",
+    "karar": "RED",
+    "sinavDegeri": 4,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat temiz (A md 35/3-b istisnası; B AYM 6216 md 48/2 aynası, bankada [286]-A; C md 28/1-b, D md 43/2, E md 30 başka işlemlerin ölçütleri; eski iç mahkeme güvencesi yok). Ancak kestirme ağır: B ('yorum/uygulama bakımından önem') ile D ('genel nitelikte ciddi sorun') aynı 'sorunun önemi' sezgisinde, C ('yerleşik içtihat konusu değil') ile E ('önceki kararla çelişme') aynı 'içtihat' sezgisinde ikiz; 2+2+1 düzeninde çiftler düşünce tek kalan A, üstelik kökteki 'Avrupa İnsan Hakları Sözleşmesi' adını 'insan haklarına saygı' ile yankılayan tek değer yüklü ('en yüce') şık. Kendi salt şık tahminim ≥ %45; analist kontrol listesi 5 bu durumda RED diyor. Dar rötuşla kurtarılamaz (çeldiricilerin en az ikisi değer yüklü yeni kaynaktan yeniden yazılmalı).",
+    "rotus": null
+  },
+  {
+    "id": "aihs-m-p3-02",
+    "karar": "ROTUS",
+    "sinavDegeri": 4,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: A md 34 ikinci cümle ('hiçbir surette engel olmamayı taahhüt'), B md 38 ('gerekli tüm kolaylıkları sağlayacakları'), D md 15/3 (Genel Sekretere tam bilgi; başlık 'Olağanüstü hallerde'), E md 46/1 lafza uygun. Yanlış önerme C: md 52 yalnız Genel Sekreterin talebi üzerine açıklama öngörür; dönemsellik ve Bakanlar Komitesi metinde yok; 52'nin 'tüm hükümler' çeviri kayması kullanılmamış. 15/3 yalnız doğru önerme (orkestratör kararına uygun); G grubunda md 15 sorusu yok, sızıntı yok. Bankada 46/1 yalnız öğreti şıklarıyla ([149]); 34/2, 38, 52 ölçülmemiş; benzer dosyadaki BK infaz soruları farklı ölçüm. Kestirme: A'daki mutlak ifade ve C'deki BK varsayılanı adayı yanlış yöne çekiyor (lehte). Rötuş yalnız açıklamada: 'dönemsel rapor sistemi MSHUS'un denetim yoludur' cümlesi MSHUS md 40 lafzına uymuyor (ilk rapor bir yıl içinde, sonra Komite istedikçe; dönemsellik lafızda yok); lafızda dönemsel olan İşkenceye Karşı Sözleşme md 19 (dört yılda bir tamamlayıcı rapor) örneğiyle değiştirilir. Şık değişmez, ek kör gerekmez.",
+    "rotus": {
+      "aciklama": "Sözleşme, Tarafların denetim sistemine ilişkin yükümlülüklerini farklı maddelerde düzenler. Taraflar, bireysel başvuru hakkının etkin biçimde kullanılmasına HİÇBİR SURETTE ENGEL OLMAMAYI taahhüt eder (A). Mahkeme gerekirse bir soruşturma yaptığında, ilgili Taraflar bunun etkin yürütülmesi için gerekli tüm kolaylıkları sağlar (B). Olağanüstü hâlde aykırı tedbir alma hakkını kullanan Taraf, alınan tedbirler ve bunları gerektiren nedenler hakkında Avrupa Konseyi Genel Sekreterine tam bilgi verir; tedbirlerin yürürlükten kalktığı tarihi de bildirir (D). Taraflar, taraf oldukları davalarda verilen kesinleşmiş kararlara uymayı taahhüt eder (E). C ise Sözleşme'de yoktur. Sözleşme'nin iç hukuktaki uygulamaya ilişkin bilgi verme hükmü, Avrupa Konseyi Genel Sekreteri'nin TALEBİ ÜZERİNE her Tarafın Sözleşme'nin kendi iç hukukunda etkili uygulanmasına dair açıklama sunmasıdır. Düzenli aralıklarla rapor verme ve raporun Bakanlar Komitesine sunulması öngörülmemiştir. Belirli aralıklarla rapor sunma, Birleşmiş Milletler sözleşmelerindeki devlet raporu sisteminin özelliğidir (örneğin İşkenceye Karşı Sözleşme'de her dört yılda bir tamamlayıcı rapor); bu alışkanlığı AİHS'e taşıyan aday C'yi bir yükümlülük sanar."
+    }
+  }
+]

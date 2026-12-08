@@ -1,0 +1,41 @@
+# 2576-p1 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 2576-p1-01
+ADAY: 2576 sayılı Kanun'a göre, aşağıdakilerden hangisine karşı açılan dava idare mahkemesi hâkimlerinden biri tarafından çözümlenir?
+ADAY DOĞRU: Kamu görevlisi hakkında tesis edilen geçici görevlendirme işlemi
+  — skor 0.40 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 310f27af-53be-47b2-91a0-5c92ffe99948
+    Sinop İl Özel İdaresi tarafından tesis edilen ruhsat talebinin reddi işlemine karşı Samsun İdare Mahkemesinde iptal davası açılıyor. Yargılama sonucunda Mahkeme, dava konusu işlemin iptaline hükmediyor. Samsun İdare Mahkemesi tarafından verilen iptal kararının, davacıya ruhsat verilmiş olduğu anlamına gelmemesi 2577 sayılı İdari Yargılama Usulü Kanunu'nun aşağıdaki hükümlerinden hangisinin sonucud
+    A) İdari mahkemeler, idari eylem ve işlem niteliğinde yargı kararı veremez.  ✔
+    B) Düzenleyici işlemin iptal edilmemiş olması bu düzenlemeye dayalı işlemin iptaline engel olmaz.
+    C) İlgililer, haklarında idari davaya konu olabilecek bir işlem veya eylemin yapılması için idari makamlara başvurabilirler.
+    D) Temyiz incelemesi sonucunda verilen bozma kararı üzerine ilgili merci, dosyayı öncelikle inceler ve yeniden karar verir.
+    E) İdari mahkemelerde dava açılması dava edilen idari işlemin yürütülmesini durdurmaz.
+  — skor 0.34 | İdare Hukuku / 2576 Bölge İdare Mahkemeleri Kanunu | published | id c647997e-55b8-45c9-90a3-8bd8740b2ee1
+    2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkında Kanun’a göre, bölge idare mahkemesi başkan ve üyeliklerine aşağıdakilerden hangisi tarafından atama yapılır?
+    A) Bölge İdare Mahkemesi Başkanlar Kurulu
+    B) Hâkimler ve Savcılar Kurulu  ✔
+    C) Adalet Bakanlığı
+    D) Danıştay
+    E) Yargıtay
+  — skor 0.32 | İdare Hukuku / 2576 Bölge İdare Mahkemeleri Kanunu | published | id 5dee9ea6-eb37-4ce0-a863-cde9cb238b96
+    I. İdare mahkemeleri tarafından verilen yürütmenin durdurulması kararlarına karşı istinaf başvurularını incelemek ve karara bağlamak II. Yargı çevresindeki idare ve vergi mahkemeleri arasında çıkan görev uyuşmazlığını kesin karara bağlamak III. Yargı çevresindeki idare ve vergi mahkemeleri arasında çıkan yetki uyuşmazlığını kesin karara bağlamak 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemele
+    A) Yalnız II
+    B) Yalnız III
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.32 | İdare Hukuku / 2576 Bölge İdare Mahkemeleri Kanunu | published | id ee42ca56-ad37-4921-9237-00fef905144c
+    I. İhtisaslaşmayı sağlamak amacıyla daireler arasında iş bölümünü belirlemek II. Daireler arasında çıkan iş bölümü uyuşmazlıklarını karara bağlamak III. İlk derece mahkemelerince verilen kararlara karşı yapılan istinaf başvurularını karara bağlamak 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkında Kanun'a göre yukarıda verilenlerden hangi
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.30 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 5938e61d-b8dd-4ac0-998c-e20b01ece7bf
+    İzmir İdare Mahkemesinde açılan bir iptal davasında Mahkeme, görevsizlik kararı vererek dosyayı İzmir Vergi Mahkemesine gönderiyor. İzmir Vergi Mahkemesinin de kendisini görevsiz görmesiyle mahkemeler arasında görev uyuşmazlığı çıkıyor. 2577 sayılı İdari Yargılama Usulü Kanunu'na göre bu uyuşmazlık, aşağıdaki mercilerin hangisinde çözümlenmelidir?
+    A) İzmir Bölge İdare Mahkemesi  ✔
+    B) İzmir Bölge Adliye Mahkemesi
+    C) Danıştay
+    D) Uyuşmazlık Mahkemesi
+    E) Hâkimler ve Savcılar Kurulu

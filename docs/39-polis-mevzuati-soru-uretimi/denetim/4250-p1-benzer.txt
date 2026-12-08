@@ -1,0 +1,153 @@
+# 4250-p1 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 4250-p1-01
+ADAY: 4250 sayılı Kanun'a göre, aşağıdaki fiillerden hangilerine idarî para cezası vermeye mahallî mülkî amir yetkilidir? I. Alkollü içkinin otomatik satış makinesiyle satılması II. Alkollü içkinin saat 22.00 ile 06.00 arasında perakende olarak satılması III. Akaryakıt istasyonunun mağazasında alkollü içk
+ADAY DOĞRU: II ve III
+  — skor 0.37 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 9234e990-82d2-43a9-bea5-036fed1ed73f
+    Bir market işletmecisinin 18 yaşını doldurmamış bir müşteriye alkollü içki sattığı tespit edilmiştir. 2026 idarî para cezası uygulamasına göre bu olayda aşağıdakilerden hangisi doğrudur?
+    A) 4250 sayılı Kanun uyarınca mülkî amir tarafından yüksek miktarda idarî para cezası verilir; fiilin 5 yıl içinde üçüncü defa işlenmesi hâlinde satış belgesi iptal edilir  ✔
+    B) Kabahatler Kanunu m.34 uyarınca kolluk tarafından ceza verilir
+    C) Yalnızca uyarı yapılır; ceza ilk tekrarda verilir
+    D) Ceza sulh ceza hâkimi tarafından verilir ve işyeri süresiz kapatılır
+    E) İçkiyi satın alan küçüğe de ayrıca idarî para cezası verilir
+  — skor 0.20 | Polis Mevzuatı / 1774 Sayılı Kimlik Bildirme Kanunu | published | id a9edc0ef-2cde-40b3-921b-66046bfc77a0
+    1774 sayılı Kimlik Bildirme Kanunu uygulamasında, bir otelin sorumlu işletici değişikliğinin kolluğa bildirilmesiyle ilgili aşağıdakilerden hangisi doğrudur?
+    A) Değişiklik 24 saat içinde kolluğa bildirilir; bildirilmemesi hâlinde mülkî amir tarafından idarî para cezası verilir  ✔
+    B) Değişiklik 3 gün içinde bildirilir; bildirilmemesi hâlinde kolluk tarafından ceza verilir
+    C) Değişiklik 7 gün içinde bildirilir; bildirilmemesi hâlinde vali tarafından ceza verilir
+    D) Değişiklik bir ay içinde bildirilir; bildirilmemesi hâlinde tesis derhal kapatılır
+    E) Bildirim yükümlülüğü yalnızca tesisin ilk açılışında geçerlidir; değişiklikte bildirim gerekmez
+  — skor 0.19 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 3dea855a-d785-46b8-b1d8-f28236ac4f4d
+    Kolluk uygulamasında idarî para cezasını vermeye yetkili makamlarla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?
+    A) Kumar oynamak – kolluk
+    B) 112 Acil Çağrı Merkezine asılsız ihbarda bulunmak – vali
+    C) Sarhoş olarak kişilerin huzurunu bozmak – kolluk
+    D) Konaklama tesisi kimlik bildirim yükümlülüklerine aykırılık (1774 sayılı Kanun) – mülkî amir
+    E) Mülkî amirin emrine aykırı davranmak (m.32) – kolluk  ✔
+  — skor 0.16 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id fa8fec6c-3fcf-4562-8b47-8625e619b04c
+    Uçuş izni almadan ve belirlenen alanlar dışında insansız hava aracı (drone) uçuran kişi hakkında, 2026 idarî para cezası uygulamasına göre aşağıdakilerden hangisi doğrudur?
+    A) 2920 sayılı Türk Sivil Havacılık Kanunu uyarınca mülkî amir tarafından idarî para cezası verilir  ✔
+    B) Kabahatler Kanunu m.32 uyarınca kolluk tarafından ceza verilir
+    C) Drone uçurmak yalnızca askerî yasak bölgelerde yaptırıma tâbidir
+    D) Ceza Sivil Havacılık Genel Müdürü tarafından verilir ve drone müsadere edilir
+    E) Fiil doğrudan casusluk suçu kapsamında değerlendirilir
+  — skor 0.16 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 1966e54c-6dda-4962-a8dd-28abdbb83fc2
+    5326 sayılı Kabahatler Kanunu'na göre, dilencilik kabahatinde idarî para cezası ile mülkiyetin kamuya geçirilmesine karar verecek makamlar aşağıdakilerden hangisinde doğru eşleştirilmiştir?
+    A) İdarî para cezası: mülkî amir — Mülkiyetin kamuya geçirilmesi: kolluk
+    B) İdarî para cezası: kolluk veya belediye zabıta görevlileri — Mülkiyetin kamuya geçirilmesi: mülkî amir veya belediye encümeni  ✔
+    C) İdarî para cezası: belediye encümeni — Mülkiyetin kamuya geçirilmesi: sulh ceza hâkimi
+    D) Her iki karar da yalnızca kolluk görevlileri tarafından verilir
+    E) Her iki karar da yalnızca Cumhuriyet savcısı tarafından verilir
+
+## 4250-p1-02
+ADAY: 4250 sayılı Kanun'a göre, on sekiz yaşını doldurmamış bir kişiye alkollü içki satan fail hakkında, idarî para cezasının yanında Türk Ceza Kanunu hükmüne göre de ayrıca cezaya hükmolunabilmesi için aşağıdakilerden hangisi gerekir?
+ADAY DOĞRU: Fiil sonucunda çocuğun sağlığının tehlikeye sokulmuş olması
+  — skor 0.33 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 9234e990-82d2-43a9-bea5-036fed1ed73f
+    Bir market işletmecisinin 18 yaşını doldurmamış bir müşteriye alkollü içki sattığı tespit edilmiştir. 2026 idarî para cezası uygulamasına göre bu olayda aşağıdakilerden hangisi doğrudur?
+    A) 4250 sayılı Kanun uyarınca mülkî amir tarafından yüksek miktarda idarî para cezası verilir; fiilin 5 yıl içinde üçüncü defa işlenmesi hâlinde satış belgesi iptal edilir  ✔
+    B) Kabahatler Kanunu m.34 uyarınca kolluk tarafından ceza verilir
+    C) Yalnızca uyarı yapılır; ceza ilk tekrarda verilir
+    D) Ceza sulh ceza hâkimi tarafından verilir ve işyeri süresiz kapatılır
+    E) İçkiyi satın alan küçüğe de ayrıca idarî para cezası verilir
+  — skor 0.22 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 38acc1e6-5738-4513-accc-486b90464768
+    Kolluk görevlisince hakkında idarî para cezası düzenlenen bir kişiye tebliğ edilen ceza tutanağında ödeme süresi ayrıca belirtilmemiştir ve cezanın dayandığı kanunda da özel bir ödeme süresi yoktur. 2026 uygulamasına göre bu kişinin cezayı ödeme süresi ve süresinde ödemenin sonucu aşağıdakilerden hangisidir?
+    A) Tebliğden itibaren 15 gün içinde ödenir; süresinde ödemede yarısı alınır
+    B) Tebliğden itibaren 1 ay içinde ödenir; süresinde ödemede cezadan %25 indirim yapılır  ✔
+    C) Tebliğden itibaren 7 gün içinde ödenir; indirim uygulanmaz
+    D) Tebliğden itibaren 3 ay içinde ödenir; süresinde ödemede %50 indirim yapılır
+    E) Ödeme süresi ancak sulh ceza hâkimince belirlenir
+  — skor 0.20 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id f11f8de4-4ddb-4986-ad2f-5549d109312a
+    5326 sayılı Kabahatler Kanunu’na göre kabahatten dolayı sorumluluğun esasları ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kabahate iştirak için kasten ve hukuka aykırı işlenmiş bir fiilin varlığı yeterlidir.
+    B) İhmali davranışla işlenmiş kabahatin varlığı için kişi açısından belli bir icraî davranışta bulunma hususunda hukukî yükümlülüğün varlığı gereklidir.
+    C) Kabahatler, kanunda açıkça hüküm bulunmayan hâllerde, hem kasten hem de taksirle işlenebilir.
+    D) Fiili işlediği sırada on sekiz yaşını doldurmamış çocuk hakkında idarî para cezası uygulanamaz.  ✔
+  — skor 0.18 | Polis Mevzuatı / 2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu | published | id 0869e35d-c335-4cc8-b3b3-c701fe626c57
+    2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'na göre, silahlı veya yasak araç ve sembollerle katılma suçunun işlendiği toplantı ve gösteri yürüyüşünün kanuna aykırı olması ve dağılmamak için direnilmesi hâlinde nasıl hareket edilir?
+    A) Yalnızca silahlı katılma suçundan ceza verilir; direnme bu suçun içinde erir
+    B) Yalnızca direnme suçundan ceza verilir; silahlı katılmaya ayrıca ceza verilmez
+    C) Silahlı katılma cezası yarı oranında artırılarak tek bir ceza verilir
+    D) Silahlı katılma cezası yanında ayrıca direnmeye ilişkin madde hükümlerine göre de cezaya hükmolunur  ✔
+    E) Fail hakkında yalnızca en ağır cezayı gerektiren suçtan hüküm kurulur
+  — skor 0.18 | Ceza Hukuku / Türk Ceza Kanunu | published | id 025c44cf-0b37-473e-af46-18c1759bf8a3
+    5237 sayılı Türk Ceza Kanunu'na göre; I. takibi şikâyete bağlı, 6 aydan 2 yıla kadar hapis cezasını gerektiren konut dokunulmazlığının ihlali, II. 3 aydan 1 yıla kadar hapis cezasını gerektiren genel güvenliğin taksirle tehlikeye sokulması, III. 1 yıldan 3 yıla kadar hapis veya adli para cezasını gerektiren gizliliğin ihlali suçlarından hangileri bakımından ön ödeme hükümleri uygulanabilir?
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+
+## 4250-p1-03
+ADAY: 4250 sayılı Kanun'a göre, alkollü içkileri saat 22.00 ile 06.00 arasında perakende olarak satma kabahatini kanunda öngörülen süre içinde üçüncü kez işlediği için perakende ve açık alkollü içki satış belgelerinin tamamı iptal edilen satıcıya, yeni satış belgesi verilmesi yasağı kaç yıl sürer?
+ADAY DOĞRU: İki
+  — skor 0.32 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 9234e990-82d2-43a9-bea5-036fed1ed73f
+    Bir market işletmecisinin 18 yaşını doldurmamış bir müşteriye alkollü içki sattığı tespit edilmiştir. 2026 idarî para cezası uygulamasına göre bu olayda aşağıdakilerden hangisi doğrudur?
+    A) 4250 sayılı Kanun uyarınca mülkî amir tarafından yüksek miktarda idarî para cezası verilir; fiilin 5 yıl içinde üçüncü defa işlenmesi hâlinde satış belgesi iptal edilir  ✔
+    B) Kabahatler Kanunu m.34 uyarınca kolluk tarafından ceza verilir
+    C) Yalnızca uyarı yapılır; ceza ilk tekrarda verilir
+    D) Ceza sulh ceza hâkimi tarafından verilir ve işyeri süresiz kapatılır
+    E) İçkiyi satın alan küçüğe de ayrıca idarî para cezası verilir
+  — skor 0.17 | Polis Mevzuatı / Emniyet Atama ve Yer Değiştirme Yönetmeliği | published | id 03e80405-4ac3-40fe-a846-6b8ff86d0418
+    İkinci bölgeye ilk kez atanan bir komiser, hizmet süresi iki yıl olan ilde bir yıl çalışıp aynı bölgede hizmet süresi altı yıl olan bir ile atanmıştır. Atama ve Yer Değiştirme Yönetmeliği'ne göre komiserin bölge hizmeti yeni ilde kaç yıl daha sürer?
+    A) İki
+    B) Üç  ✔
+    C) Dört
+    D) Beş
+    E) Altı
+  — skor 0.17 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 7e4ed7d1-c4f6-4843-b6eb-bef94b6e14a6
+    Bir kişi, tek bir fiille hem gürültü kabahatini hem de başka bir kanunda yalnızca idarî para cezası öngörülen bir kabahati işlemiştir. Ayrıca aynı gün, iki ayrı yerde iki kez daha gürültü kabahati işlediği tespit edilmiştir. 5326 sayılı Kabahatler Kanunu'na göre bu kişi hakkında aşağıdakilerden hangisi doğrudur?
+    A) Tek fiille işlenen iki kabahat için en ağır idarî para cezası; ayrı fiillerle işlenen her gürültü kabahati için ayrı ayrı idarî para cezası verilir  ✔
+    B) Tüm kabahatler için tek bir idarî para cezası verilir
+    C) Tek fiille işlenen iki kabahatin cezaları toplanır; tekrarlanan gürültü fiilleri tek sayılır
+    D) En hafif idarî para cezası esas alınarak fiil sayısıyla çarpılır
+    E) Tekerrür hükümleri uygulanarak en ağır ceza iki katına çıkarılır
+
+## 4250-p1-04
+ADAY: 4250 sayılı Kanun'a göre, belediye veya il özel idaresi, alkollü içki satışı yapılacak iş yerine ruhsat vermeden önce yetkili kolluk kuvvetinin görüşünü alır. Kolluk kuvveti bu görüşü kaç gün içinde verir?
+ADAY DOĞRU: Yedi
+  — skor 0.35 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id a8319b6e-6179-4e98-a455-c4c681b4d0c8
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu'na göre, umuma açık istirahat ve eğlence yerlerinin ruhsatlandırılmasıyla ilgili; I. Ruhsat, bağlı olduğu kolluk kuvvetinin görüşü alındıktan sonra verilir. II. Kolluk kuvveti görüşünü yedi gün içinde verir. III. Ruhsat talepleri bir ay içinde sonuçlandırılır. IV. İzin alınmadan açılan yerler kapatılır. ifadelerinden hangileri doğrudur?
+    A) Yalnız I ve IV
+    B) I, II ve III
+    C) II, III ve IV
+    D) I, III ve IV
+    E) I, II, III ve IV  ✔
+  — skor 0.28 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id bedf1a7e-2b52-43ec-b91f-e0a4e2efeccd
+    Sema, belediye sınırları dışında gayrisıhhi müessese açmak için Yozgat İl Özel İdaresine ruhsat talebiyle başvuruyor. 2577 sayılı İYUK'a göre Yozgat İl Özel İdaresi tarafından kural olarak kaç gün içinde bir cevap verilmezse Sema'nın bu talebi reddedilmiş sayılır?
+    A) 10
+    B) 15
+    C) 30  ✔
+    D) 60
+    E) 90
+  — skor 0.26 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id 877be98b-8795-4bef-a689-eeb4197b6fd1
+    2559 Sayılı Polis vazife ve Salahiyet Kanunu hükümlerine göre umuma açık istirahat ve eğlence yerlerinin ruhsatı bağlı olduğu kolluk kuvvetinin görüşü alındıktan sonra belediye ve mücavir alan sınırları içinde aşağıdakilerden hangisi tarafından verilir?
+    A) Zabıta
+    B) Mülki amir
+    C) Belediye Encümeni
+    D) Belediye  ✔
+    E) İl Özel İdaresi
+  — skor 0.25 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 9234e990-82d2-43a9-bea5-036fed1ed73f
+    Bir market işletmecisinin 18 yaşını doldurmamış bir müşteriye alkollü içki sattığı tespit edilmiştir. 2026 idarî para cezası uygulamasına göre bu olayda aşağıdakilerden hangisi doğrudur?
+    A) 4250 sayılı Kanun uyarınca mülkî amir tarafından yüksek miktarda idarî para cezası verilir; fiilin 5 yıl içinde üçüncü defa işlenmesi hâlinde satış belgesi iptal edilir  ✔
+    B) Kabahatler Kanunu m.34 uyarınca kolluk tarafından ceza verilir
+    C) Yalnızca uyarı yapılır; ceza ilk tekrarda verilir
+    D) Ceza sulh ceza hâkimi tarafından verilir ve işyeri süresiz kapatılır
+    E) İçkiyi satın alan küçüğe de ayrıca idarî para cezası verilir
+  — skor 0.22 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id 58d3c6b3-223f-4bc8-954e-72e36dceb150
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu’na göre, umuma açık istirahat ve eğlence yerlerine ruhsat verilmesine ilişkin aşağıdakilerden hangisi doğrudur?
+    A) Belediye ve mücavir alan sınırları içinde il özel idareleri tarafından ruhsat verilir.
+    B) Ruhsat verilmeden önce, bağlı olunan kolluk kuvvetinin görüşü alınmalıdır.  ✔
+    C) Ruhsat talepleri en geç 10 gün içinde sonuçlandırılmalıdır.
+    D) Mücavir alan sınırları dışında İçişleri Bakanlığı tarafından ruhsat verilir.
+
+## 4250-p1-05
+ADAY: 4250 sayılı Kanun'a göre, alkollü içkilerin perakende veya açık olarak satıldığı yerler ile örgün eğitim kurumları, öğrenci yurtları ve ibadethaneler arasında bulunması gereken mesafe şartı hangi tarih itibarıyla aranır?
+ADAY DOĞRU: Alkollü içki satış belgesinin verildiği tarih
+  — skor 0.22 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 9234e990-82d2-43a9-bea5-036fed1ed73f
+    Bir market işletmecisinin 18 yaşını doldurmamış bir müşteriye alkollü içki sattığı tespit edilmiştir. 2026 idarî para cezası uygulamasına göre bu olayda aşağıdakilerden hangisi doğrudur?
+    A) 4250 sayılı Kanun uyarınca mülkî amir tarafından yüksek miktarda idarî para cezası verilir; fiilin 5 yıl içinde üçüncü defa işlenmesi hâlinde satış belgesi iptal edilir  ✔
+    B) Kabahatler Kanunu m.34 uyarınca kolluk tarafından ceza verilir
+    C) Yalnızca uyarı yapılır; ceza ilk tekrarda verilir
+    D) Ceza sulh ceza hâkimi tarafından verilir ve işyeri süresiz kapatılır
+    E) İçkiyi satın alan küçüğe de ayrıca idarî para cezası verilir

@@ -1,0 +1,98 @@
+# iskence-p2 — bankadaki en benzer sorular (bütün banka, 7779 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## iskence-p2-01
+ADAY: İşkenceye Karşı Sözleşme'ye göre, işkence eylemi sonucunda mağdurun ölmesi hâlinde tazminat almaya yetkili olanlar aşağıdakilerden hangisidir?
+ADAY DOĞRU: Mağdurun bakmakla yükümlü olduğu kişiler
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 2689e9cc-ebe2-4db7-8d63-a28faaec004f
+    Sonucu nedeniyle ağırlaşan suçlarla ilgili, I. Kasten yaralama suçunun üst soya karşı işlenmesi nedeniyle cezanın ağırlaştırılması durumu, sonucu nedeniyle ağırlaşan suç sayılır. II. Kasten yaralama suçunda, mağdur duyu organlarından birini kaybetmişse bu ağır sonuç faile, sonucu nedeniyle ağırlaşan suç esasına göre yüklenir. III. İşkence sonucunda ölümün gerçekleşmesi durumu, sonucu nedeniyle ağı
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve II
+    D) I ve III
+    E) II ve III
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id 8f265f09-ca60-4588-9bd0-4d0ec7474581
+    5237 sayılı Türk Ceza Yasası'na göre aşağıdakilerden hangisi işkence suçunun sonucu nedeniyle ağırlaşmış şekillerinden biri değildir?
+    A) Eylemin mağdurun duyularından veya organlarından birinin işlevinin yitirilmesine neden olması
+    B) Eylemin mağdurun yüzünün sürekli değişikliğine neden olması
+    C) Eylemin gebe bir kadına karşı işlenip de çocuğunun düşmesine neden olması
+    D) Eylemin cinsel yönden taciz şeklinde gerçekleşmesi  ✔
+    E) İşkence sonucunda mağdurun ölmesi
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id 392de9ce-5173-41de-b622-164f627d1b41
+    İşkence suçuyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) İşkence suçu, ancak kamu görevlileri tarafından işlenebilir.
+    B) Bu suçun görevin ifası sırasında işlenmesi mümkün olduğu gibi görev dışında işlenmesi de mümkündür.
+    C) Failin sorgulamaya ve ifade almaya, soruşturmaya yetkili bir memur olması gerekir.  ✔
+    D) İşkence suçunun mağduru ancak gerçek kişiler olabilir.
+    E) İşkence suçunun konusu insan vücududur.
+  — skor 0.20 | Ceza Hukuku / Türk Ceza Kanunu | published | id 5c871d73-ced2-47d1-a86f-846d063d32c9
+    5237 sayılı Türk Ceza Yasası'na göre aşağıdakilerden hangisi işkence suçunun cezasının artırılmasını gerektiren nitelikli şekillerinden biridir?
+    A) Eylemin avukata karşı görevi dolayısıyla işlenmesi  ✔
+    B) Eylemin mağdurun konuşmasında sürekli zorluğa neden olması
+    C) Eylemin mağdurun yüzünde sabit ize neden olması
+    D) Eylemin mağdurun yaşamını tehlikeye sokan bir duruma neden olması
+    E) Eylemin gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına neden olması
+  — skor 0.20 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id e5b80e4b-ea63-4900-9df4-94d203bea405
+    2559 sayılı PVSK'nın 13 üncü maddesinde, polisin eylemin veya durumun niteliğine göre işlem yapabileceği kişiler arasında aşağıdakilerden hangisi AÇIKÇA SAYILMAMIŞTIR?
+    A) Başkalarına saldırmaya yeltenenler ile kavga edenler
+    B) Haklarında sınır dışı etme veya geri verme kararı alınanlar
+    C) Tedavi tedbirinin yerine getirilmesi amacıyla, hastalık bulaştırabilecek kişiler
+    D) Polisin görev yapmasını engelleyenler
+    E) Haklarında zorla getirme kararı verilmiş olanlar  ✔
+
+## iskence-p2-02
+ADAY: İşkence suçunu işlediği iddia edilen vatansız bir kişi, ülkesinde bulunduğu Taraf Devletçe İşkenceye Karşı Sözleşme uyarınca tutuklanmıştır. Sözleşme'ye göre bu kişinin derhal haberleşmesine yardımcı olunacak temsilci aşağıdakilerden hangisidir?
+ADAY DOĞRU: Mutat olarak ikamet ettiği devletin temsilcisi
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 44ca3bcd-7881-4907-ba32-a68e1fda4968
+    Birleşmiş Milletler İşkence ve Diğer Zalimane, İnsanlık Dışı veya Küçültücü Muamele ve Cezaya Karşı Sözleşmeye ek protokolle oluşturulan İşkenceyi Önleme Alt Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Alt Komite 25 üyeden oluşur.
+    B) Alt Komite üyelerinin görev süresi 4 yıldır.
+    C) Alt Komite her yıl İşkenceye Karşı Komiteye rapor sunar.
+    D) Taraf devlet işbirliği içinde bulunmazsa Alt Komitenin doğrudan elindeki raporu kamuoyuyla paylaşma hakkı vardır.  ✔
+    E) Alt Komite, İşkenceye Karşı Komite ile işbirliği hâlinde çalışır.
+  — skor 0.17 | Atatürk İlkeleri ve İnkılap Tarihi / Atatürk İlkeleri ve İnkılap Tarihi | published | id 8b6e2b72-d97c-4ee0-b163-4073ea391f4c
+    1. Mustafa Kemal'in askerî idadiye başladığı ve Balkanlardaki 3. Ordu'nun komuta merkezinin bulunduğu şehirdir. 2. Mustafa Kemal'in İtalyanlara karşı mücadele ettiği bölgedir. Gazeteci kimliği ile gizlice gittiği bu bölgede, savunma savaşının ilk tecrübelerini kazanmıştır. 3. Mustafa Kemal'in uluslararası askerî manevralara Osmanlı Devleti'ni temsilen katıldığı şehirdir. 4. Mustafa Kemal'in askerî
+    A) 1: Selanik, 2: Trablusgarp, 3: Picardie, 4: İstanbul
+    B) 1: Selanik, 2: Trablusgarp, 3: Picardie, 4: Sofya
+    C) 1: Sofya, 2: İstanbul, 3: Trablusgarp, 4: Selanik
+    D) 1: Manastır, 2: Sofya, 3: Selanik, 4: İstanbul
+    E) 1: Manastır, 2: Trablusgarp, 3: Picardie, 4: Sofya  ✔
+  — skor 0.16 | Ceza Hukuku / Türk Ceza Kanunu | published | id 2a6df1f9-bda7-405b-b7da-3432660650df
+    Kişinin, kendi işlediği veya işlenişine iştirak ettiği suçla ilgili delilleri yok etmesi, silmesi, gizlemesi, değiştirmesi veya bozması hâlinde TCK m.281 uyarınca cezalandırılmamasının hukuki niteliği nedir?
+    A) Hukuka uygunluk nedeni
+    B) Şahsi cezasızlık sebebi  ✔
+    C) Kusurluluğu kaldıran neden
+    D) Objektif cezalandırılabilme şartı
+    E) Etkin pişmanlık
+  — skor 0.16 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b1269ad1-2517-458d-87b8-3c0a4cf00c85
+    5271 sayılı CMK'ya göre Ali'nin; I. zorunluluk hâli etkisiyle Bora'ya karşı mala zarar verme suçunu işlemesi, II. kendisine karşı haksız saldırıda bulunan Bora'yı meşru savunma şartları dâhilinde yaralaması, III. kasten öldürme suçundan dolayı gerçekleştirilen yargılaması sonucunda iddia edilen suçu işlediğinin sabit olmaması hâllerinden hangilerinde hakkında beraat kararı verilmesi gerekir?
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.15 | Anayasa Hukuku / T.C. Anayasası | published | id 7b332a16-a632-4945-b89d-742ab2f397e1
+    I. Toplu olarak işlenen suçlarda yakalanan kişilere yakalama sebepleri en geç hâkim huzuruna çıkarılıncaya kadar bildirilir. II. Yakalanan kişi tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç en geç 1 hafta içinde hâkim önüne çıkarılabilir. III. Kişinin yakalandığı veya tutuklandığı yakınlarına derhal bildirilir. IV. Yakalanan kişiye yakalama sebepleri yakalanmasından itibar
+    A) Yalnız II
+    B) Yalnız IV
+    C) I ve II
+    D) I ve III  ✔
+    E) II ve IV
+
+## iskence-p2-03
+ADAY: İşkenceye maruz kaldığını ileri süren bir kişi yetkili mercilere şikâyette bulunmuştur. İşkenceye Karşı Sözleşme'ye göre, bu süreç sonucunda uğrayabilecekleri her türlü kötü muamele veya tehdide karşı korunmaları için önlem alınacak kişiler aşağıdakilerin hangisinde birlikte verilmiştir?
+ADAY DOĞRU: Şikâyetçi ile tanıklar
+  — skor 0.16 | İnsan Hakları / İnsan Hakları | published | id 44ca3bcd-7881-4907-ba32-a68e1fda4968
+    Birleşmiş Milletler İşkence ve Diğer Zalimane, İnsanlık Dışı veya Küçültücü Muamele ve Cezaya Karşı Sözleşmeye ek protokolle oluşturulan İşkenceyi Önleme Alt Komitesi için aşağıdakilerden hangisi yanlıştır?
+    A) Alt Komite 25 üyeden oluşur.
+    B) Alt Komite üyelerinin görev süresi 4 yıldır.
+    C) Alt Komite her yıl İşkenceye Karşı Komiteye rapor sunar.
+    D) Taraf devlet işbirliği içinde bulunmazsa Alt Komitenin doğrudan elindeki raporu kamuoyuyla paylaşma hakkı vardır.  ✔
+    E) Alt Komite, İşkenceye Karşı Komite ile işbirliği hâlinde çalışır.
+  — skor 0.16 | Ceza Hukuku / Türk Ceza Kanunu | published | id f85b7675-8434-49ac-a129-cfb569b8657f
+    I. Kendisine yarar sağlamak amacıyla bir kişinin şerefine zarar verecek hususları açıklayacağı tehdidinde bulunulmasında suçtan ceza verilmez. II. Herkes şantaj suçunun mağduru olabilir. III. Şantaj suçunun soruşturma ve kovuşturması mağdurun şikâyeti üzerine yapılır. IV. Suç sonucunda yararına haksız menfaat sağlanan tüzel kişi hakkında güvenlik tedbiri uygulanır. Şantaj suçuyla ilgili hangileri 
+    A) Yalnız I
+    B) I ve III  ✔
+    C) II ve III
+    D) I ve IV
+    E) I, III ve IV

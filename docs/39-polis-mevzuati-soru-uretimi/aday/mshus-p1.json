@@ -1,0 +1,87 @@
+[
+  {
+    "id": "mshus-p1-01",
+    "articleNo": "4",
+    "kok": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, ulusun hayatını tehdit eden ve varlığı resmen ilan edilmiş olağanüstü bir durumda dahi Taraf Devletin, Sözleşme'den doğan yükümlülüklerinden ayrılan tedbirlerle aykırılık getiremeyeceği hükümler arasında aşağıdakilerden hangisi yer almaz?",
+    "siklar": {
+      "A": "Akdî bir yükümlülüğü yerine getirememe gerekçesiyle hapsedilmeme",
+      "B": "Her yerde kanun önünde kişi olarak tanınma hakkı",
+      "C": "Suçluluğu kesinleşinceye kadar masum sayılma hakkı",
+      "D": "Düşünce, vicdan ve din özgürlüğü",
+      "E": "Köle ya da kul durumunda tutulmama"
+    },
+    "dogru": "C",
+    "aciklama": "Olağanüstü durumda yükümlülüklerden ayrılma imkânının dokunamayacağı hükümleri Sözleşme tek tek SAYAR: yaşam hakkı (md 6), işkence ve kötü muamele yasağı (md 7), kölelik ve kulluk yasağı (md 8'in 1. ve 2. fıkraları), sırf akitten doğan yükümlülüğü yerine getirememe nedeniyle hapsedilmeme (md 11), suç ve cezaların kanuniliği (md 15), kanun önünde kişi olarak tanınma (md 16) ile düşünce, vicdan ve din özgürlüğü (md 18). Masumiyet karinesi Sözleşme'de adil yargılanmaya ilişkin 14. maddenin 2. fıkrasında yer alır ve bu listede SAYILMAMIŞTIR. Soru, komşu iki metni bilen adayı ters yönden yakalar. Anayasa, olağanüstü hâlde de dokunulamayan güvenceler arasında suçluluğu mahkeme kararıyla saptanıncaya kadar suçlu sayılmamayı açıkça anar; bu bilgiyle hareket eden aday C'yi korunan hak sanır. Avrupa İnsan Hakları Sözleşmesi'nin askıya alınamayan haklar listesi ise daha dardır: borç nedeniyle hapsedilmeme, kişi olarak tanınma ve düşünce-vicdan-din özgürlüğü orada yoktur; o listeyle düşünen aday A, B ya da D'yi işaretler. Oysa bu Sözleşme'nin kendi listesi bu üç hakkı açıkça içerir.",
+    "dayanak": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme md 4/2 (md 14/2 ile birlikte)",
+    "zorluk": "hard",
+    "tur": "kavram"
+  },
+  {
+    "id": "mshus-p1-02",
+    "articleNo": "13",
+    "kok": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye Taraf bir Devletin ülkesinde yasal olarak bulunan bir yabancı hakkında, ulusal güvenlik bakımından zorunlu nedenler bulunduğu gerekçesiyle sınır dışı etme işlemi yürütülmektedir. Sözleşme'ye göre bu durumda dahi aranması zorunlu olan husus aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Sınır dışı edilmesine karşı nedenlerini ileri sürmesine izin verilmesi",
+      "B": "Durumunun yetkili makamlarca yeniden gözden geçirilmesi",
+      "C": "Sınır dışı kararının bir mahkeme tarafından verilmesi",
+      "D": "Gözden geçirme için yetkili merciler önünde temsil edilebilmesi",
+      "E": "Sınır dışı işleminin yasalara uygun verilmiş bir karara dayanması"
+    },
+    "dogru": "E",
+    "aciklama": "Hüküm tek cümlede iki katman kurar. Birinci katman koşulsuzdur: ülkede yasal olarak bulunan yabancı ANCAK yasalara uygun olarak verilmiş bir karar uyarınca sınır dışı edilebilir. İkinci katman bir kayda bağlıdır: ulusal güvenlik bakımından zorunlu nedenler aksini gerektirmedikçe yabancının nedenlerini ileri sürmesine, durumunun yetkili makamlarca ya da onların özel olarak atadığı kişilerce yeniden gözden geçirilmesine ve bu amaçla temsil edilmesine izin verilir. Kökteki olayda bu nedenler bulunduğundan A, B ve D kaydın içinde kalır; Sözleşme onları bu durumda zorunlu tutmaz. C ise metinde hiç yoktur: Sözleşme kararı verecek makamın mahkeme olmasını aramaz, gözden geçirmeyi bile 'yetkili makamlar' düzeyinde bırakır.",
+    "dayanak": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme md 13",
+    "zorluk": "hard",
+    "tur": "vaka"
+  },
+  {
+    "id": "mshus-p1-03",
+    "articleNo": "10",
+    "kok": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, özgürlüğünden yoksun bırakılan kişilere yapılacak muameleyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "siklar": {
+      "A": "Özgürlüğünden yoksun bırakılan herkese insanca ve doğuştan sahip olunan onura saygı gösterilerek davranılır.",
+      "B": "Küçük sanıklar, istisnai durumlar bulunduğunda yetişkin sanıklarla aynı yerde tutulabilir.",
+      "C": "Sanık durumundaki kişiler, istisnai durumlar dışında, hüküm giymiş kişilerden ayrı tutulur.",
+      "D": "Küçük sanıklar, durumlarının karara bağlanması için mümkün olan en kısa sürede mahkeme önüne çıkarılır.",
+      "E": "Cezaevi sisteminin asıl amacı, hükümlülerin ıslahı ve topluma yeniden kazandırılmasıdır."
+    },
+    "dogru": "B",
+    "aciklama": "Ayrı tutma kurallarından yalnız biri istisnaya açıktır. Sanık durumundaki kişiler, istisnai durumlar dışında, hüküm giymiş kişilerden ayrı tutulur ve hüküm giymemiş kişilerin statüsüne uygun ayrı işlem görür (C). Küçük sanıklar ise yetişkinlerden ayrı tutulur ve durumlarının karara bağlanması için mümkün olan en kısa sürede mahkeme önüne çıkarılır (D); bu ayrım için Sözleşme HİÇBİR istisna öngörmez. Bu yüzden B yanlıştır: 'istisnai durumlar' kaydını sanık–hükümlü ayrımından küçük–yetişkin ayrımına taşır. Genel ilke herkese insanca ve doğuştan sahip olunan onura saygıyla davranılmasıdır (A); cezaevi sisteminin asıl amacı da mahkûmların ıslahı ve topluma yeniden kazandırılmasıdır (E).",
+    "dayanak": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme md 10/1, 10/2-a, 10/2-b, 10/3",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "mshus-p1-04",
+    "articleNo": "14",
+    "kok": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'ye göre, bir suçla itham edilen kişiye itham edildiği suçla ilgili olarak tanınan asgari güvencelerden biri aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Yakınlarına haber verilmeksizin gözaltında tutulmaması",
+      "B": "Yargılamanın kendi ana dilinde yürütülmesi",
+      "C": "Gözaltında hekim muayenesinden geçirilmesi",
+      "D": "Kendi aleyhine tanıklığa ya da itirafa zorlanmaması",
+      "E": "Yerleşim yeri dışındaki bir mahkemede yargılanmaması"
+    },
+    "dogru": "D",
+    "aciklama": "Suçla itham edilen herkese tam bir eşitlik içinde tanınan asgari güvenceler yedi bent hâlinde sayılır: iddianın niteliği ve nedenleri hakkında anlayacağı dilde ayrıntılı bilgilendirilme, savunmayı hazırlamak ve avukatla temas için yeterli zaman ve kolaylık, gereksiz gecikme olmadan yargılanma, yargılamada hazır bulunma ve avukat yardımı, aleyhindeki tanıklara soru sorabilme, mahkemenin dilini anlamıyorsa tercümanın parasız yardımı ve son bentte kendi aleyhinde tanıklıkta bulunmaya ya da suç itirafına ZORLANMAMA. Doğru cevap bu son benttir. Bu güvencenin Avrupa İnsan Hakları Sözleşmesi'nin adil yargılanma maddesinde lafzen yer almaması onu belgeye özgü kılar. Çeldiricilerin hiçbiri bu listede yoktur. A ve C iç hukukta gözaltı aşamasına ilişkin bilinen güvencelerdir; kolluk uygulamasından tanıdık geldikleri için cazip görünürler, ama Sözleşme'nin asgari güvenceleri arasında sayılmazlar. B'deki tuzak dil güvencesidir: Sözleşme sanığa parasız tercüman güvencesi verir, yargılamanın sanığın ana dilinde yürütülmesini aramaz. E'deki yer bağı da metinde yoktur; aranan, mahkemenin yasayla kurulmuş, yetkili, bağımsız ve tarafsız olmasıdır. Kök yalnız itham edilen suçla ilgili asgari güvencelere kilitlenmiştir.",
+    "dayanak": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme md 14/3-g",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "mshus-p1-05",
+    "articleNo": "22",
+    "kok": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme'de, silahlı kuvvetler ya da polis teşkilatı mensuplarına kullanımında yasal sınırlamalar konulmasının engellenmediği açıkça belirtilen hak aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Başkalarıyla dernek kurma hakkı",
+      "B": "Barışçı amaçla toplantı yapma hakkı",
+      "C": "Oy kullanma ve seçilme hakkı",
+      "D": "Düşüncelerini açıklama ve yayma hakkı",
+      "E": "Din ya da inancını açığa vurma özgürlüğü"
+    },
+    "dogru": "A",
+    "aciklama": "Dernek kurma hakkını düzenleyen madde, sendika kurma ve sendikaya girme hakkını da kapsar ve sonuna ayrı bir cümle ekler: bu madde, silahlı kuvvetler ya da polis teşkilatı mensuplarına bu hakkın kullanılmasında yasal sınırlamalar konulmasını ENGELLEMEZ. Böyle bir cümle yalnız bu haktadır. Barışçı toplantı hakkı ayrı bir maddededir; dernek hakkıyla aynı sınırlama sebeplerini taşır, ama silahlı kuvvetler ve polise ilişkin kayıt içermez. Avrupa İnsan Hakları Sözleşmesi toplantı ve dernek özgürlüğünü tek maddede düzenlediği için bu kaydı ikisine birlikte uygular; o düzenlemeyle düşünen aday B'ye yönelir. Oy kullanma ve seçilme hakkı yalnız 'makul olmayan kısıtlamalara' karşı korunur; düşünceyi açıklama ve din ya da inancı açığa vurma da genel sınırlama sebeplerine bağlıdır. Bu üç hakta meslek grubuna özgü kayıt yoktur. C, D ve E, iç hukukta kolluk mensuplarına getirilen siyasal yasaklar ve disiplin kuralları akla geldiği için cazip görünür.",
+    "dayanak": "Medeni ve Siyasi Haklara İlişkin Uluslararası Sözleşme md 22/2 (md 21 ile birlikte)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "5237o-p3-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%40, 3 canlı şık; kök yankısı ('iletmemiştir' → bilgi vermeme) + 'alımdan sonra öğrenmiş' B'yi eler). Gözcü: ONAY."
+  },
+  {
+    "id": "5237o-p3-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü: Metin doğru (152/1-g), ama soru liste seçimi: dört çeldirici başka suçların bentleri (106, 149), yalnız biri maddeden. B–D 'kamu görevlisinin zararına' ikizi cevabı iki şıkka indiriyor, 'sona ermiş… öç almak' özgül ayrıntısı da D'yi ele veriyor. Analistin açtığı açı koşul → kural idi; kurulan soru bent ezberi."
+  },
+  {
+    "id": "5237o-p3-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü: 146 ikinci cümle doğru ve bankada yok, ama cevap sağduyuyla bulunuyor: bir indirimi kaldıran hâl sorulunca 'malın suç işlemek için kullanılması' ahlaken öne çıkan tek şık (üretici de 'easy' demiş). Kökteki olumsuz ('uygulanmaz') küçük harfle. Hüküm değerli; yuva vaka kurgusuyla yeniden açılabilir."
+  },
+  {
+    "id": "5237o-p3-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör çözücü salt şıkla yanlış şıkka gitti. md 110 lafzıyla doğru; öbür dört koşul kökte aynen. Çeldiriciler gerçek eşikler (168/1, 168/2, 168/5); 'kovuşturma başlamadan önce' alışkanlığı yanlışa götürüyor. Oran ölçülmüyor (kesir yasağına uygun). Aşama ezberi olduğu için değer 3; rehin/alıkoyma olaylarında kolluk bağı var."
+  }
+]

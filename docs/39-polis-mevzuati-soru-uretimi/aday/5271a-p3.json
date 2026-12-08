@@ -1,0 +1,70 @@
+[
+  {
+    "id": "5271a-p3-01",
+    "articleNo": "161",
+    "kok": "5271 sayılı CMK'ya göre, Cumhuriyet savcısının yürüttüğü soruşturmayla ilgili yazılı emrini yerine getirmekte ihmali görülen polis memuru hakkında soruşturma nasıl yapılır?",
+    "siklar": {
+      "A": "4483 sayılı Kanun hükümlerine göre",
+      "B": "Cumhuriyet savcısınca doğrudan doğruya",
+      "C": "Hâkimlerin görevlerinden dolayı tabi oldukları usule göre",
+      "D": "Bölge adliye mahkemesinin bulunduğu yerdeki il Cumhuriyet başsavcılığınca",
+      "E": "Sulh ceza hâkimince"
+    },
+    "dogru": "B",
+    "aciklama": "Kolluk âmir ve memurları, Cumhuriyet savcılarının SÖZLÜ veya YAZILI istem ve emirlerini yapmakta kötüye kullanma veya ihmalleri görüldüğünde Cumhuriyet savcılarınca DOĞRUDAN DOĞRUYA soruşturulur (161/5, birinci cümle). Aynı cümle, adliye ile ilgili görev veya işlerde kötüye kullanma veya ihmalleri görülen kamu görevlilerini de bu usule bağlar. 'Memur hakkında soruşturma izne bağlıdır' alışkanlığı burada yanıltır: fıkranın ikinci cümlesi 4483 sayılı Kanun hükümlerini yalnız VALİ ve KAYMAKAMLAR için, hâkimlerin görevlerinden dolayı tabi oldukları yargılama usulünü de yalnız EN ÜST DERECELİ KOLLUK AMİRLERİ için öngörür; polis memuru bu iki gruptan hiçbirine girmez. Bölge adliye mahkemesinin bulunduğu yerdeki il Cumhuriyet başsavcılığının yetkisi vali ve kaymakamların KİŞİSEL suçlarına ilişkindir (161/6). Sulh ceza hâkiminin soruşturma işlemlerini yapabilmesi ise Cumhuriyet savcısına erişilememesi gibi ayrı şartlara bağlıdır (md 163); emri yerine getirmeyen kolluk görevlisine özgü bir usul değildir.",
+    "dayanak": "5271 sayılı CMK md 161/5",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5271a-p3-02",
+    "articleNo": "156",
+    "kok": "Yakalanan şüpheli, ifadesi kollukça alınmadan önce müdafi seçebilecek durumda olmadığını beyan ederek müdafi istemiştir. 5271 sayılı CMK'ya göre bu şüpheliye müdafi görevlendirilmesini barodan aşağıdakilerden hangisi ister?",
+    "siklar": {
+      "A": "Şüphelinin kendisi",
+      "B": "Şüphelinin kanuni temsilcisi",
+      "C": "Cumhuriyet savcısı",
+      "D": "Sulh ceza hâkimi",
+      "E": "Kolluk"
+    },
+    "dogru": "E",
+    "aciklama": "150 nci maddede yazılı hâllerde müdafi, soruşturma evresinde İFADEYİ ALAN MERCİİN veya SORGUYU YAPAN HÂKİMİN, kovuşturma evresinde MAHKEMENİN istemi üzerine baro tarafından görevlendirilir (156/1). Olayda ifadeyi kolluk alacaktır (ifade alma, şüphelinin kolluk görevlileri veya Cumhuriyet savcısı tarafından dinlenmesidir; md 2); bu yüzden barodan istemde bulunacak merci kolluktur. İki ayrı 'istem' karıştırılır: şüphelinin müdafi istemesi görevlendirmenin ŞARTIDIR (150/1), baroya yöneltilen istem ise işlemi yapan merciden gelir. Şüpheli ya da kanuni temsilcisi müdafi SEÇEBİLİR (149/1), ama baronun görevlendirmesi onların başvurusuna bağlanmamıştır. Cumhuriyet savcısı ancak ifadeyi kendisi alıyorsa istemde bulunan merci olur; sulh ceza hâkimi de yalnız sorguyu yaptığı hâlde bu konumdadır.",
+    "dayanak": "5271 sayılı CMK md 156/1-a",
+    "zorluk": "easy",
+    "tur": "vaka"
+  },
+  {
+    "id": "5271a-p3-03",
+    "articleNo": "154",
+    "kok": "5271 sayılı CMK'ya göre, örgüt faaliyeti çerçevesinde işlenen uyuşturucu madde ticareti suçundan gözaltında bulunan şüphelinin müdafi ile görüşme hakkının hâkim kararıyla kısıtlanmasının sonucu aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Kısıtlama süresince şüphelinin ifadesi alınamaz.",
+      "B": "Kısıtlama süresince ifade ancak Cumhuriyet savcısı tarafından alınabilir.",
+      "C": "İfade, baronun görevlendireceği başka bir müdafi huzurunda alınır.",
+      "D": "İfade alınabilir, ancak hâkim veya mahkeme huzurunda doğrulanmadıkça hükme esas alınamaz.",
+      "E": "İfade ancak şüphelinin açık rızasıyla alınabilir."
+    },
+    "dogru": "A",
+    "aciklama": "Görüşme hakkının kısıtlandığı zaman zarfında İFADE ALINAMAZ; 154 üncü maddenin ikinci fıkrası bu sonucu son cümlesinde açıkça yazar. Fıkrada sayılan suçlarda (örgüt faaliyeti çerçevesinde işlenen uyuşturucu ve uyarıcı madde imal ve ticareti bunlardandır) gözaltındaki şüphelinin müdafi ile görüşme hakkı, Cumhuriyet savcısının istemi üzerine hâkim kararıyla sınırlı bir süre için kısıtlanabilir. Karıştırılan hüküm 148 inci maddededir: müdafi hazır bulunmaksızın kollukça alınan ifade, hâkim veya mahkeme huzurunda doğrulanmadıkça hükme esas alınamaz. O hüküm alınmış bir ifadenin DEĞERİNİ düzenler; 154/2 ise ifadenin ALINMASINI yasaklar. Fıkra ifadeyi alacak makama, hazır bulunacak müdafie ya da şüphelinin rızasına göre bir ayrım yapmaz: ifadeyi Cumhuriyet savcısının alması, başka bir müdafi görevlendirilmesi veya şüphelinin razı olması yasağı kaldırmaz.",
+    "dayanak": "5271 sayılı CMK md 154/2",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "5271a-p3-04",
+    "articleNo": "169",
+    "kok": "5271 sayılı CMK'ya göre, 3713 sayılı Kanun kapsamına giren suçlarla ilgili yürütülen soruşturmalarda kolluk tarafından düzenlenen tutanaklara ilgili görevlilerin kimlikleri nasıl yazılır?",
+    "siklar": {
+      "A": "Açık kimlikleri ve sicil numaraları yazılır.",
+      "B": "Değiştirilmiş kimlikleri yazılır.",
+      "C": "Rütbeleri ve görev yaptıkları birim yazılır.",
+      "D": "Sadece sicil numaraları yazılır.",
+      "E": "Kimlik bilgileri yazılmaz, Cumhuriyet savcısınca ayrıca muhafaza edilir."
+    },
+    "dogru": "D",
+    "aciklama": "Kolluk tarafından düzenlenen tutanaklara ilgili görevlilerin açık kimlikleri YERİNE SADECE SİCİL NUMARALARI yazılır; bu kural Türk Ceza Kanununun İkinci Kitap Dördüncü Kısmının Dört, Beş, Altı ve Yedinci Bölümünde tanımlanan suçlar (fıkrada ayrık tutulan maddeler dışında) ile 3713 sayılı Kanun kapsamına giren suçlarla ilgili soruşturma ve kovuşturmalarda geçerlidir (169/7). Sicil numarası açık kimliğe eklenmez, onun yerini alır. Genel kural farklıdır: arama tutanağına işlemi yapanların açık kimlikleri yazılır (119/3), elkoyma tutanağına da kolluk görevlisinin açık kimliği geçirilir (127/2); 169/7 sayılan suçlara özgü istisnadır. Öbür gizleme biçimleri başka kişiler içindir: KİMLİĞİN DEĞİŞTİRİLMESİ gizli soruşturmacıya özgüdür (139/2); kişisel bilgilerin Cumhuriyet savcısı, hâkim veya mahkeme tarafından muhafaza edilmesi kimliği saklı tutulan TANIK için öngörülmüştür (58/2). Rütbe ve birimle gösterme diye bir usul Kanunda yoktur. Aynı fıkra, bu görevlilerin ifadesine başvurulması gerektiğinde çağrı kâğıdının İŞ YERİ adresine tebliğ edilmesini de öngörür.",
+    "dayanak": "5271 sayılı CMK md 169/7",
+    "zorluk": "easy",
+    "tur": "dogrudan"
+  }
+]

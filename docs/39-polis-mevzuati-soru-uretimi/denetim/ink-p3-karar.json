@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ink-p3-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%40, 3 canlı şık; kronolojik mantık: E (1924) ve A (1922) temel bilgiyle ölü; kalanlardan cumhuriyete en yakın olay). Gözcü: ROTUS."
+  },
+  {
+    "id": "ink-p3-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Medreselerin 11 Mart 1924 tarihli bakanlık işlemiyle kapatıldığı genel bilgiyle örtüşüyor. Ancak 430 sayılı Kanun'un metninde yabancı okul hükmü yoktur; propaganda yasağı gerçekte bakanlık genelgeleriyle getirildi. Bu yüzden E çeldiricisi gerçek tarihe göre savunulabilir, açıklama da onu 'kanunun kendisi' diye anlatıyor. C için pasajlar kendi içinde çelişiyor ve açıklama doğrulanamayan bir tarih taşıyor. Ayrıca kök genelgeyi hazır verdiğinden hedeflenen kanun/genelge ayrımı ölçülmüyor: yaygın ezber de aynı şıkka götürüyor."
+  },
+  {
+    "id": "ink-p3-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%50, 2 canlı şık; kök yankısı ('kisve' = kıyafet → unvanla ilgili C ve E düşer) + kronolojik mantık (şapka 1925)). Gözcü: ONAY."
+  },
+  {
+    "id": "ink-p3-04",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Doğru şık 4.2.1-01'de açık ve doğru. İki kusur: (1) Şık takımı ızgara: 'Ankara antlaşması' ve 'tümü yerleşik' ikişer şıkta geçiyor, kesişimleri doğru şık; iki konum ayrı ayrı sağduyuyla da bulunuyor (ikili sorun ikili antlaşmayla, uzlaşma iki ölçütün dışında). (2) Açıklamanın Lahey cümlesi gerçek tarihle çelişiyor; D çeldiricisi yalnız ikinci yarısıyla yanlış. Şık takımı değişmeden kabul edilemez."
+  },
+  {
+    "id": "ink-p3-05",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Doğru şık 4.2.2-01'de açık. Ancak halk oylamasına itirazın en doğal gerekçesi halkın karar verememesidir; Nasturi çoğunluk şıkkı oylamaya karşı gerekçe olamayacağı için mantıkla düşüyor, kalan üçü usule ilişkin. Sağduyuyla çözülüyor ve ölçülen şey anlatı ayrıntısı. Açıklamadaki 'komisyon kurma Hatay'da izlenen yoldur' cümlesi yanıltıcı: Cemiyet Musul için de komisyon kurmuştu."
+  },
+  {
+    "id": "ink-p3-06",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Mükerrer: bankada Genel Kültür konusundaki yayındaki soru (id 2ec71dce) kökünde bu antlaşmanın Musul sorununda Milletler Cemiyeti'nin tutumu yüzünden 17 Aralık 1925'te imzalandığını yazıyor; aynı bağ tersinden sorulmuş, banka kökü bu sorunun cevabını veriyor. Ayrıca açıklamada 'gerginliğin en yüksek olduğu an' pasajda yazmayan yorum."
+  },
+  {
+    "id": "ink-p3-07",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "kör çözücü salt şık + sağduyuyla doğru şıkka gitti (%50, 2 canlı şık; en sık konum: IV başta (dört şık), III ikinci (B, C), I sonda (A, C, D) → kesişim C). Gözcü: ONAY."
+  },
+  {
+    "id": "ink-p3-08",
+    "karar": "RED",
+    "tur": "yalın denetim (tek tur): birleşik gözcü (kaynak+kalite+dil, P9) + taze kör çözücü; eşikler: salt şıkla doğru ve güven ≥ %40 → RED; bilgiyle anahtardan farklı ve güven ≥ %70 → RED",
+    "gerekce": "gözcü: Değer taşıyan bilgi (üyeliğin başvuruyla değil davetle olması) şık yapısından sızıyor: beş şıkkın dördü 'davet', tek farklı şık kendiliğinden düşüyor. Geriye öneren devlet çiftinin ad ezberi kalıyor; Yunanistan iki şıkta geçtiği için cevap ikiye iniyor. Şık takımı değişmeden kabul edilemez."
+  }
+]

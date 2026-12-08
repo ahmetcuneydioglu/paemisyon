@@ -1,0 +1,84 @@
+[
+  {
+    "id": "iskence-p1-01",
+    "karar": "ROTUS",
+    "sinavDegeri": 4,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: C md 15 lafzıyla doğru ('işkence yapmakla itham olunan kişi aleyhinde delil olarak kullanılması hariç'); C bu kişinin dar bir alt kümesini (ifadeyi alırken işkence yaptığı ileri sürülen) anar, iki metinde de doğru kalır. Özgün metindeki amaç kaydı ('as evidence that the statement was made', çeviride düşmüş) ne şıkta ne açıklamada kullanılmamış; C ifadenin içeriğinin doğruluğunu ima etmiyor (analist listesi md 15: temiz). A (hâkim huzurunda doğrulama), B (lehe kullanım), D (başka delille doğrulama), E (başka sanık aleyhine) metne göre kesin yanlış: kural 'herhangi bir kovuşturmada' kabul etmemedir. Banka: ih-ders'te md 15'e dokunan soru yok ('itham' 0, 'delil' iki ilgisiz satır); 5271-mevcut md 148 soruları kuralı (rıza olsa da delil olmaz; müdafisiz kolluk ifadesi hâkim huzurunda doğrulanmadıkça esas alınmaz) ölçüyor, istisnayı değil; o bilgi A'ya ve 'istisnasız' okumaya götürür (lehte). Anayasa 38/6 aynası da yanlışa götürür. Grup D partileriyle sızıntı yok (mshus-p1-04 D 'kendi aleyhine tanıklığa zorlanmama' farklı ölçüm). Risk (kör çözücüye): C, işkenceden yarar sağlamayan tek kullanım olarak mantıkla seçilebilir; şık uzunlukları dengeli. Dil: açıklamadaki 'Sözleşme lehe ve aleyhe ayrımı yapmaz' cümlesi lafza aykırı (istisna 'aleyhinde' diye kurulmuştur); dar düzeltme.",
+    "rotus": {
+      "aciklama": "15. madde bir kural ve tek bir istisna koyar. Kural: işkence yapılarak alındığı tespit olunan herhangi bir ifade, HERHANGİ BİR kovuşturmada delil olarak kabul edilmez. İstisna: ifadenin İŞKENCE YAPMAKLA İTHAM OLUNAN KİŞİ ALEYHİNE kullanılması. İstisna kişiye bağlıdır; ifadeyi alırken işkence yaptığı ileri sürülen görevli, itham olunan kişinin tipik örneğidir. Doğru cevap C'dir.\n\nTuzak, iç hukuktaki yasak usul bilgisini 'hiçbir istisnası yoktur' diye Sözleşme'ye taşımak ya da tersine ifadeyi sonradan 'temizleyen' yollar aramaktır. A'daki hâkim huzurunda doğrulama, iç hukukta başka bir ifade türü için bilinen bir kalıptır; işkenceyle alınmış ifadeyi geçerli kılan bir yol değildir ve Sözleşme'de yer almaz. D'de ifadenin içeriği başka delillerle desteklense de yasak ifadenin kendisine bağlanır; doğrulanmış olması onu delil yapmaz. B ifadeyi verenin lehine kullanım için bir istisna kurar; Sözleşme böyle bir istisna tanımaz, tek istisnayı işkence yapmakla itham olunan kişi aleyhine kullanım bakımından öngörür. E en güçlü çeldiricidir: ifadeyi verenle aynı suçtan yargılanan başka bir sanık da ifadeden etkilenen 'üçüncü kişi'dir, ama Sözleşme'deki istisna yalnız işkence yapmakla itham olunan kişiyi kapsar; öteki her kovuşturma yasağın içindedir."
+    }
+  },
+  {
+    "id": "iskence-p1-02",
+    "karar": "RED",
+    "sinavDegeri": 4,
+    "zorluk": "easy",
+    "gerekce": "Mevzuat temiz: D md 1/1 lafzıyla doğru ('teşviki veya rızası veya muvafakatıyla uygulanan'), A/B/C/E metne göre yanlış; amaç/kast ve 'bizzat uygulama' çeviri kusurlarına dayanmıyor. Ancak soru elemeyle çözülür (ayırt edicilik 2): A, C, E tanımı daraltan uydurma şartlar (yalnız fiziki acı, kalıcı iz, gözaltı statüsü) ve sağduyuyla düşer; E ayrıca bankadaki TCK md 94 öncüllü sorusunda yanlış önerme olarak basılı ('Suçun mağduru ancak suç şüphesi altında bulunan kişi olabilir'). B 'yasal yaptırım ağırsa işkencedir' sağduyuya ters. D takımda kapsamı daraltmayan tek şık ve 'teşvik, rıza veya muvafakat' üçlüsüyle kanun dilini taşıyan tek şık. Analistin 'TCK 94 bilgisi yanlışa götürür' varsayımı da tutmuyor: bankadaki TCK 94/4 sorusu ('işkence suçunun işlenmesine kamu görevlisi haricindeki kişilerin iştirak etmesi') özel kişiyi kapsama alan bilgiyi veriyor, D'ye götürür. Kurtarmak için üç çeldiricinin değişmesi gerekir; dar rötuş değil.",
+    "rotus": null
+  },
+  {
+    "id": "iskence-p1-03",
+    "karar": "ONAY",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: A md 3/2 lafzı ('sistemli biçimde yaygın, açık seçik veya kütlevi insan hakları ihlalleri'; özgünde 'consistent pattern of gross, flagrant or mass violations'). Kök 'açıkça anmıştır' kilidiyle 'tüm ilgili hususlar' açık ucunu kapatıyor; B (iade antlaşması, md 8/2 ile karıştırma), C (ölüm cezası; 6458 md 55 sezgisi), D (diplomatik güvence), E (önceki işkence) metinde adıyla yok; doğrulandı. Çeviri notu (yeni): 3/2'deki 'mümkün olduğu kadar' özgünde 'where applicable'dır; A bu ibareyi kullanmıyor, etkisiz. Banka: ih-ders'te geri gönderme/iade sorusu yok ('geri gönder|sınır dışı|iade' 0); 6458-mevcut md 55 sorusu (C şıkkı doğru önermesi farklı) cevabı basmıyor; açıklamadaki ölüm cezası anışı o sorunun anahtarını vermiyor. Grup D'de mshus-p1-02 (yabancının sınır dışı usulü) farklı ölçüm. Risk (kör çözücüye): A takımın tek 'devlet geneli' ölçütü ve antlaşma üslubunda; şık uzunlukları dengeli (85–103 krk). Kolluk bağı orta (iade/sınır dışı).",
+    "rotus": null
+  },
+  {
+    "id": "iskence-p1-04",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "zorluk": "hard",
+    "gerekce": "Mevzuat: md 16/1 ikinci cümle yalnız 10, 11, 12 ve 13. maddeleri sayar; E md 12'nin özüdür ve şıklarda dörtlüden başka yükümlülük yok. A (md 3), B (md 4), C (md 15), D (md 14) metinde yalnız işkenceye bağlı; 16/2 başka belgeleri saklı tutar ama md 3'ü genişletmez — 'açıkça belirtilen' kilidi ikinci doğruyu kapatıyor. Çeviri kusuru ('diğer işkence biçimleri') kök, şık ve açıklamada kullanılmamış; kök 'işkence derecesine varmayan' terimini kullanıyor. E, md 12'nin 'ciddi sebepler' eşiğini sözcük olarak taşımıyor (eşik ölçülmüyor) — temiz. Banka: ih-ders ve TCK/CMK'da md 16 listesine dokunan soru yok; benzerlik dosyasındaki 0,33 skor yalnız sözleşme adının ortaklığı (Alt Komite sorusu). Grup D mshus-p2-02 (MSHUS md 7) C şıkkı 'ceza yasalarında suç olarak tanımlanma' bu sorunun B'siyle uyumlu, çatışma yok. Parti içi: C md 15'in kuralını basar, p1-01'in istisna cevabını vermez. Not: E en uzun şık (≈117 krk, A ≈113) ve 'derhal ve tarafsız' ideal ses verir; çeldiricilerin hepsi gerçek yükümlülük olduğu için sağduyu tek şıkkı ayırmıyor.",
+    "rotus": null
+  },
+  {
+    "id": "iskence-p2-01",
+    "karar": "ONAY",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: md 14/1 ikinci cümle 'bakmakla yükümlü olduğu muhtaçları' (özgünde 'his dependants'); D anlamca eşdeğer bugünkü ifade, açıklama resmî ibareyi parantezle anıyor. A (yasal mirasçılar), B, C (akrabalık/birlikte yaşama), E (mahkeme takdiri) metinde yok; 14/2 millî hukuktaki hakları saklı tutar ama Sözleşme'nin kendisinin yetkili kıldığı kişiler sorulduğu için A ikinci doğru değil. Banka: ih-ders ve TCK benzerlerinde ölüm hâlinde tazminat hakkı sahibi ölçülmemiş (TCK benzerleri 'işkence sonucu ölüm' nitelikli hâli; farklı ölçüm). Grup D ile temas yok. Not: kolluk bağı orta-zayıf (sınav değeri 3, sınırda); destekten yoksun kalma tazminatı (iç hukuk) benzetmesi D'ye götürebilir — kör çözümde bakılmalı. A güçlü ve doğal çeldirici.",
+    "rotus": null
+  },
+  {
+    "id": "iskence-p2-02",
+    "karar": "RED",
+    "sinavDegeri": 3,
+    "zorluk": "easy",
+    "gerekce": "Mevzuat temiz: E md 6/3 lafzı ('vatansız ise mutad olarak ikamet ettiği Devletin'); C'nin md 6/4 bildirimiyle karıştırılması açıklamada doğru. Ancak ölçülen unsur Sözleşme'ye özgü değil, genel hukukun yerleşik bağlama noktasıdır (vatansızda mutad mesken/ikamet; MÖHUK ve uluslararası usul) ve sağduyu da vatansız kişinin fiilî bağı olarak 'yaşadığı devlet'e gider: genel hukuk bilgisinin karşıladığı hüküm (09, 21 Kas kuralı). Kolluk bağı dar: yalnız Sözleşme md 6/1 uyarınca (evrensel yetkiyle) tutulan vatansız işkence şüphelisi; komisyonun bu açıdan sorması zayıf. Canlı şık fiilen D (BMMYK) ve E; ayırt edicilik 2. Sınır kararı RED.",
+    "rotus": null
+  },
+  {
+    "id": "iskence-p2-03",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: md 13 ikinci cümle 'Şikayetçinin ve tanıkların' (özgünde 'the complainant and witnesses'); C tam küme. A, D, E (müdafi, aile) ve B (bilirkişi, şikâyetçi eksik) metinde yok. Kök şahadet sözcüğünü kullanmıyor ('bu süreç sonucunda'); md 12 eşiğine ya da çeviri kusurlu ibarelere dayanmıyor. Izgara: şikâyetçi 4 şıkta, müdafi/tanık/aile ikişer, bilirkişi tek (B'de; B şikâyetçisiz olduğu için zaten düşer). Banka: ih-ders'te 'tanık' 0; 5726 (Tanık Koruma) bilgisi tanığın yakınlarını da koruma kapsamına alır, D/E'ye götürür (lehte). p1-04 açıklaması md 13'ü yalnız 'şikâyet hakkı' diye anıyor, koruma kapsamını basmıyor; grup D ile temas yok. Risk (kör çözücüye): 'şikâyet ve tanıklık eden misillemeye uğrar' sezgisi C'yi verebilir; kör çözümde bakılmalı.",
+    "rotus": null
+  },
+  {
+    "id": "eskhus-p1-01",
+    "karar": "ONAY",
+    "sinavDegeri": 3,
+    "zorluk": "medium",
+    "gerekce": "Mevzuat: md 8/1-a ve c 'yasalarda belirtilen ve demokratik bir toplumda ulusal güvenlik ve kamu düzeni menfaati ya da başkalarının hak ve özgürlüklerinin korunması bakımından gerekli' sınırlama; A, B, C, D metinde, E (kamu sağlığı/genel ahlak) yok — özgün 8(1)(a),(c) ile aynı. md 16–22 ve 13/3–4'e dokunmuyor. Açıklamadaki MSHUS md 22/2 iddiası mshus.txt ile doğrulandı ('kamu sağlığının, genel ahlakın korunması'). Ayna lehte: MSHUS 22/2, AİHS 11/2 ve Anayasa md 51 bilgisi E'yi 'sayılmış' gösterir; ayırt edici olan ESKHUS'a özgü dar liste. Banka: ih-ders'te 'ahlak/sağlık/sendika' sınırlama sebebi sorusu yok; benzerlik dosyasındaki Anayasa soruları farklı ölçüm. Çapraz: iheb-p1-02 (İHEB 29/2) 'ahlak' öğesini sınırlama amacı olarak taşır — bu da E'yi doğru gibi gösterir (lehte); mshus-p1-05 (22/2 polis) cevabını basmıyor. Partinin tek olumsuz kökü. Not: açıklamadaki 'MSHUS'un dernek kurma (sendika dahil) hakkına ilişkin hükmü' anışı mshus-p1-05'in cevap öbeğine ('dernek kurma') değiyor ama polis kaydını yazmadığı için sızıntı sayılmadı; orkestratör iki soruyu birlikte alırsa bu ibareyi 'Medeni ve Siyasi Haklar Sözleşmesi'nin örgütlenmeye ilişkin hükmü' diye nötrleştirebilir.",
+    "rotus": null
+  },
+  {
+    "id": "eskhus-p1-02",
+    "karar": "RED",
+    "sinavDegeri": 3,
+    "zorluk": "easy",
+    "gerekce": "Mevzuat temiz (md 4: 'yalnızca demokratik bir toplumda genel refahın arttırılması amacı ile'). Ancak ayna cevabı veriyor: İHEB md 29/2 ('demokratik bir cemiyette ... genel refahın muhik icaplarını karşılamak için') aynı ibareyi taşır ve grup D'nin iheb-p1-02 sorusu E şıkkında 'Genel refahın haklı gereklerini karşılamak'ı doğru öğe olarak basıyor (partiler arası şık → cevap sızıntısı). Ayrıca 'demokratik bir toplumda' sınırlama klişesi (Anayasa md 13'ün eski metni, İHEB 29/2) yalnız doğru şıkta geçiyor; A kökün 'genel sınırlama' ifadesiyle (askıya alma değil) sağduyuyla düşüyor. B'deki üçlü aynı partideki eskhus-p1-01'in C+D şıklarıyla aynı öbek (parti içi ortak öbek). Ayırt edicilik 2; sınır kararı RED.",
+    "rotus": null
+  },
+  {
+    "id": "eskhus-p1-03",
+    "karar": "RED",
+    "sinavDegeri": 3,
+    "zorluk": "easy",
+    "gerekce": "Mevzuat temiz (md 2/3 'Gelişmekte olan ülkeler, insan haklarını ve kendi ulusal ekonomilerini dikkate alarak ... ekonomik hakları hangi ölçüde yabancılara da vereceklerini belirleyebilirler'). Kalite/dil: kök yankısı — kökteki 'ekonomik hakları' doğru şıkta 'ulusal ekonomilerini' ile karşılanıyor; D, takımda 'insan haklarını dikkate alma' dengesini taşıyan tek şık ve tanınmış bir BM kategorisini ('gelişmekte olan ülkeler') anan tek şık. B (olağanüstü hâl) kökteki 'imkân' çerçevesiyle ve ESKHUS'ta askıya alma olmadığı bilgisiyle, A bankadaki AİHS [27] 'karşılıklılık' yanlış önermesinin aynasıyla düşüyor; E (yabancı nüfus yoğunluğu, bulunma süresi) doldurma. Canlı şık C–D; salt şıkla D'ye gidiş güçlü. Kolluk bağı yok (21-ek tuzak 5). Sınır kararı RED.",
+    "rotus": null
+  }
+]

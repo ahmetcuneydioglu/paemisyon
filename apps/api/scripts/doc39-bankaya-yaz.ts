@@ -42,11 +42,29 @@ async function main() {
    * değil kısa bir ad olur (ör. "performans"), bu yüzden ETIKET/ONEK ile
    * ayrıca verilebilir.
    */
-  const leg = await prisma.legislation.findFirstOrThrow({
-    where: kanunNo.match(/^\d+$/) ? { number: kanunNo } : { slug: kanunNo },
-  });
-  if (!leg.topicId) throw new Error(`${kanunNo} mevzuatının bağlı konusu yok`);
-  const kisa = process.env.ETIKET ?? leg.shortName ?? (leg.number ? `${leg.number} sayılı Kanun` : leg.name);
+  /**
+   * KAYNAK kipi (Doc 39/24, 7 Ara 2026): mevzuatı olmayan derste dayanak resmî madde değil kaynak
+   * pasajıdır. `KAYNAK=<source_documents.slug>` verilirse ikinci argüman yalnız dosya adı önekidir;
+   * `articleNo` alanı pasaj numarası sayılır ve `source_passages`'ta aranır. Etiket "Kaynak türetimi —
+   * <ETIKET> psj <no>" olur (kitap adı geçmez). `questions.article_no` BOŞ bırakılır (o alan madde
+   * bağının anahtarıdır) ve künye (`legal_references`) yazılmaz: pasaj kullanıcıya gösterilmez.
+   */
+  const KAYNAK = process.env.KAYNAK;
+  let leg: { id: string; topicId: string | null };
+  let kisa: string;
+  if (KAYNAK) {
+    if (!process.env.ETIKET) throw new Error('KAYNAK kipinde ETIKET zorunlu (ör. ETIKET="İnkılap Tarihi")');
+    const belge = await prisma.sourceDocument.findFirstOrThrow({ where: { slug: KAYNAK, deletedAt: null } });
+    leg = { id: belge.id, topicId: belge.topicId };
+    kisa = process.env.ETIKET;
+  } else {
+    const l = await prisma.legislation.findFirstOrThrow({
+      where: kanunNo.match(/^\d+$/) ? { number: kanunNo } : { slug: kanunNo },
+    });
+    if (!l.topicId) throw new Error(`${kanunNo} mevzuatının bağlı konusu yok`);
+    leg = l;
+    kisa = process.env.ETIKET ?? l.shortName ?? (l.number ? `${l.number} sayılı Kanun` : l.name);
+  }
   const onek = process.env.ONEK ?? kanunNo;
 
   /**
@@ -79,11 +97,12 @@ async function main() {
   if (okunamayan.length) console.log(`! okunamayan aday dosyası (yazılıyor olabilir), atlandı: ${okunamayan.join(' ')}\n`);
 
   // Resmî madde metni yoksa soru dayanaksızdır — yazılmaz.
-  const maddeler = new Set(
-    (await prisma.lawArticle.findMany({
-      where: { legislationId: leg.id, deletedAt: null, status: 'published' },
-      select: { articleNo: true },
-    })).map((a) => a.articleNo),
+  const maddeler = new Set(KAYNAK
+    ? (await prisma.sourcePassage.findMany({ where: { documentId: leg.id }, select: { passageNo: true } })).map((x) => x.passageNo)
+    : (await prisma.lawArticle.findMany({
+        where: { legislationId: leg.id, deletedAt: null, status: 'published' },
+        select: { articleNo: true },
+      })).map((a) => a.articleNo),
   );
 
   const eleme: Record<string, string[]> = { karar: [], maddeYok: [], sikSayisi: [], ayniSik: [], cevapYok: [], aciklamaYok: [] };
@@ -123,14 +142,14 @@ async function main() {
   }));
   await prisma.$transaction(async (tx) => {
     await tx.question.createMany({
-      data: satirlar.map((r) => ({ id: r.questionId, topicId: leg.topicId!, articleNo: r.articleNo })),
+      data: satirlar.map((r) => ({ id: r.questionId, topicId: leg.topicId!, articleNo: KAYNAK ? null : r.articleNo })),
     });
     await tx.questionVersion.createMany({
       data: satirlar.map((r) => ({
         id: r.versionId, questionId: r.questionId, versionNo: 1,
         stem: r.kok.trim(), explanation: r.aciklama.trim(),
         difficulty: r.zorluk as Difficulty,
-        sourceLabel: `Mevzuat türetimi — ${kisa} md ${r.articleNo}`,
+        sourceLabel: KAYNAK ? `Kaynak türetimi — ${kisa} psj ${r.articleNo}` : `Mevzuat türetimi — ${kisa} md ${r.articleNo}`,
         contentHash: r.contentHash, status: 'in_review' as const,
       })),
     });
@@ -142,10 +161,10 @@ async function main() {
         })),
       ),
     });
-    await tx.legalReference.createMany({
+    if (!KAYNAK) await tx.legalReference.createMany({
       data: satirlar.map((r) => ({ questionVersionId: r.versionId, citation: r.dayanak })),
     });
-    console.log(`\n✓ ${satirlar.length} soru onay kuyruğuna (in_review) yazıldı · ${satirlar.length} künye`);
+    console.log(`\n✓ ${satirlar.length} soru onay kuyruğuna (in_review) yazıldı · ${KAYNAK ? 0 : satirlar.length} künye`);
   }, { timeout: 120_000 });
 }
 main().finally(() => prisma.$disconnect());

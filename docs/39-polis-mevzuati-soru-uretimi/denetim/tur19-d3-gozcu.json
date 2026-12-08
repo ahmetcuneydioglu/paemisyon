@@ -1,0 +1,112 @@
+[
+ {
+  "id": "anayasa-p1-01",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "Mevzuat temiz (md 23: I ve II doğru, III 'ancak suç soruşturması veya kovuşturması'). Kalite: bankanın bileşimi. Aynı açı ve aynı kalıp yayında: 8deac0d9 ('suç işlenmesinin önlenmesi sebebiyle sınırlanabilen hürriyetler', seyahat dahil, cevap 'I ve II') ve 15b9f2d1 (seyahat hürriyetinin sebepleri, cevap 'I ve II'). Yerleşme için önleme amacı üç soruda basılı (md 23 'değildir' soruları), yurt dışına çıkma cümlesi md 23 'yanlıştır' sorusunun E şıkkında aynen basılı. Bankayı çalışan aday üç öncülü de kökten alır; rapor §6 'sınırlama sebebi listesi md 23 dolu' kaydı. Analistin yuvası (yurt dışına çıkmanın sebep + usul koşulu) bu biçimle kurulmamış."
+ },
+ {
+  "id": "anayasa-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "hard",
+  "gerekce": "md 39 lafzıyla birebir: isnat görevle ilgili değil → ikinci cümle; şikâyetçi razı değil → geriye kamu yararı kalır. B ve D lafza göre yanlış ('veya'), A görev bağını siliyor, E md 129/6. TCK 127 ile iki doğru doğmuyor: olaydaki isnat 'özel yaşama ilişkin davranış', suç isnadı değil; TCK 127'nin 'suç oluşturan fiil' kolu hiçbir şıkta yok ve TCK 127 ikinci rejimi de aynı sonucu verir. Bankada md 39 ölçülmemiş; 5237 bankasındaki md 129 soruları ispatın SONUCUNU ölçüyor, istemin kabul koşulunu değil. Not: 'kamu yararı' tek şıkta geçiyor; kör çözücü sonucu izlenmeli."
+ },
+ {
+  "id": "anayasa-p2-01",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "Lafız doğru: 'açıkça devamı niteliğini taşıyan her türlü yayın yasaktır; bunlar hakim kararıyla toplatılır'; 'yeni bir süreli yayın' 'her türlü yayın'ın içinde, kök kabul edilebilir. Çeldiriciler gerçek hükümlerden (kapatma 28/son, dağıtımın önlenmesi 28/5, durdurma 29/2, izin 29/1). Bankada kapatma/devam yayını ölçülmemiş. Açıklamadaki 'Anayasa onun için yeniden kapatma öngörmez' cümlesi metinde olmayan olumsuz çıkarım (yeni süreli yayın da mahkûmiyet hâlinde ilk cümleye göre kapatılabilir); düzeltildi. Dayanak fıkra numarası mülga fıkra sayımına bağlı; 'son fıkra' yapıldı. Değer sınırda: tek sözcüklük lafız bilgisi; parti arkadaşı p2-02 RED olduğundan parti içi şık örtüşmesi kalmıyor.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "Devam niteliğindeki yayın yeni bir süreli yayın olsa bile Anayasa onun için yeniden kapatma öngörmez; kapatma, mahkûmiyete bağlı ayrı bir işlemdir.",
+    "yeni": "Devam niteliğindeki yayın için fıkranın öngördüğü işlem toplatmadır; kapatma, mahkûmiyete bağlı ayrı bir işlemdir."
+   },
+   {
+    "alan": "dayanak",
+    "eski": "T.C. Anayasası md 28/9",
+    "yeni": "T.C. Anayasası md 28 son fıkra"
+   }
+  ]
+ },
+ {
+  "id": "anayasa-p2-02",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "gerekce": "Tek cümlelik boşluk doldurma; doğru cevap varsayılan ('genel hükümler uygulanır'). Şık yapısı ele veriyor: dört şık '…ilişkin hüküm(ler)', doğru şık kalıp dışı tek öğe. Muhakeme yok, kolluk açısından ayırt edici değer düşük. p2-01 ile aynı şık havuzu (toplatma, kapatma, dağıtımın önlenmesi). Dayanak 'md 28/8' mülga fıkra sayılarak yazılmış."
+ },
+ {
+  "id": "2577-p1-01",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "md 12 lafzı: 'bu husustaki kararın … tebliği'; kök 'kanun yollarına başvurulmayan' kaydıyla öğreti tartışmasını kapatıyor. B (kesinleşme) yakın ve güçlü; C md 7; D ve E metinde yok. İcra kolu kökte dışlanmamış ama 'icra tarihi' şıklarda yok, D farklı bir an (kararın uygulanması); ikinci doğru doğmuyor. Bankada (2577 + idare-hukuku 446) md 12 ölçülmemiş. Açıklamanın son cümlesi icra kolunu dürüstçe ayırıyor; yayın incelemesinde bilinmeli."
+ },
+ {
+  "id": "2577-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "md 13/1: öğrenmeden bir yıl ve her hâlde eylemden beş yıl; öğrenme üçüncü yılda, bir yıl dördüncü yılda dolar, üst sınır devreye girmez; tek cevap bir yıl. 'İki yıl' hesapla türeyen çeldirici, metinde değer değil ama doğru olma ihtimali yok. A md 7, B md 10/2 (7331 sonrası 'dört ay'; güncel). Kolluk operasyonu vakası, PAEM bağı güçlü. Bankada md 13 süreleri ölçülmemiş. Zorluk hard değil medium: çözüm tek adım."
+ },
+ {
+  "id": "2577-p1-03",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "md 7/4: 'düzenleyici işlem veya uygulanan işlem yahut her ikisi aleyhine birden'. D lafzın ilk seçeneği; B 'birlikte' şartı, C ve E metinde olmayan şart, A 'ancak' cümlesini görmüyor. Bankada 7/4'ün yalnız son cümlesi (310f27af B şıkkı) basılı; bu açı ölçülmemiş. Üç şık 'şartıyla' kalıbında, doğru şık şartsız olan: hafif yapı ipucu, kör çözücü izlenmeli."
+ },
+ {
+  "id": "2577-p1-04",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "gerekce": "md 15/5 birebir: 'aynı yanlışlıklar yapıldığı takdirde dava reddedilir'. Çeldiriciler gerçek kararlar: md 6/4–5 (bildirimin tekrarı, açılmamış sayılma, işlemden kaldırma), md 26 (işlemden kaldırma, dilekçenin iptali). Bankadaki ilk inceleme soruları ilk dilekçe reddini (md 3 vakası, cevap 'dilekçenin reddi') ölçüyor; ikinci dilekçe ölçülmemiş ve o sorunun anahtarıyla çatışmıyor. Mahkeme içi usul olmakla birlikte resmî sınavların bu kümeden (md 3, 6, 15, 26) sorduğu görülüyor; alt sınırda ONAY."
+ },
+ {
+  "id": "2577-p1-05",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "gerekce": "Lafız doğru (18/3) ama: mahkeme içi usul, kolluk bağı yok; idari yargının yazılı usulünü bilen aday 'evrak üzerinde'yi sağduyuyla bulur; D ve E metinde karşılığı olmayan dolgu; A ve C, p1-04 ile ortak çeldirici ve iki açıklamada aynı cümlelerle anlatılıyor. Tek cümle ezberi; bankaya girmese kayıp yok."
+ },
+ {
+  "id": "2577-p2-01",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "gerekce": "Lafız doğru (45/4) ama: mahkeme içi kanun yolu ayrıntısı (dalga 1 kural 7), vakadaki 'naklen atama' süs; istinafın ne olduğunu bilen aday için varsayılan cevap. Şık yapısı: A/E ve B/C çiftleri, doğru şık çiftin yalın olanı. Çeldirici B'nin yanlışlığı 7589 ile yeniden yazılan 45/5'e dayanıyor (üç yılda üç kez değişen, rapor §6'da eskimeye açık küme)."
+ },
+ {
+  "id": "2576-p1-01",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "D bent (c) ile doğru. Ancak A'nın (kınama) yanlışlığı metinde yazmıyor, 'bentte yalnız uyarma anılır' olumsuz çıkarımına ve bent (a) ile ilişkinin bulunmadığı varsayımına dayanıyor; E için de aynı (bent a) sorusu açık. Hüküm dört aylık (7589, 31/7/2026), eski lafız ve geçiş hükmü banka metninden doğrulanamıyor; rapor §6'da eskimeye açık. Mahkeme içi iş dağılımı listesi ezberi, kolluk amiri için değer düşük."
+ },
+ {
+  "id": "5393-p1-01",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "gerekce": "md 51/2 birebir. E (Devlet memuruna karşı gelenler gibi) yakın çeldirici; C md 15 son fıkradan gerçek hüküm; A md 34/e'den; B kurgu ama makul. 51/3'teki iptal ve bakanlık adı soruya girmiyor. Bankada (5393, idare-hukuku, 5326) ölçülmemiş. Kolluk–zabıta ilişkisi PAEM açısından anlamlı. 'Zabıta → kolluk' çağrışımı sağduyu riski; kör çözücü sonucu belirleyici."
+ },
+ {
+  "id": "5393-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "gerekce": "md 57/4 lafzı: 'valilik tarafından belirlenmesi halinde'. D ve B genel rejimin (57/1) makamları, E 57/3 itiraz mercii; bankadaki 5302 md 40 aynası (7d0d8981) genel rejimi bildiği için D gerçek tuzak. Yalnız lafza dayanıyor; açıklamadaki YİKOB, il özel idaresi cümlesi metinde. Hüküm KHK 674 → 6758 ile kanunlaşmış, rapora göre şerhsiz; AYM denetimi bu oturumda ayrıca doğrulanamadı (yayın incelemesine not)."
+ },
+ {
+  "id": "5393-p1-03",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "gerekce": "Lafız doğru (md 81) ama kolluğa dokunmayan kurum içi işleyiş (dalga 1–2'de RED örüntüsü). İç içe merci: C'deki vali de mülki idare amiridir; 'valinin onayı' ile 'mülki idare amirinin onayı' ayrımı merci değil usul ezberine dayanıyor. Ad verme yetkisi bankada iki kez basılı (md 18); onay ezberi bankaya değer katmıyor."
+ }
+]

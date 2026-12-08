@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5271b-p1-01",
+    "karar": "RED",
+    "gerekce": "TUR 2: üretici çıkardı."
+  },
+  {
+    "id": "5271b-p1-02",
+    "karar": "RED",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: Birinci turdaki iki itiraz karşılandı (kökteki 'şikâyete bağlı olsa bile' ipucu kalktı; hırsızlık ve dolandırıcılık çıktı), ama düzeltme yeni bir kusur doğurdu. Kök artık 253/3'e kilitli değil, yalın olumsuz kök: 'hangisinde uzlaştırma yoluna GİDİLEMEZ'. B şıkkı 'Konut dokunulmazlığının ihlali' yalın adla duruyor. Bankada yayındaki #462 ('uzlaştırma kapsamındaki suçlar arasında yer almaz') anahtar olarak tam bunu veriyor: 'Geceleyin birden fazla kişi tarafından işlenen konut dokunulmazlığının ihlali'; aynı soru hırsızlık ve dolandırıcılığı bilerek 'temel şekli' kaydıyla yazıyor. Yani banka adaya bu suçun bir hâlinde uzlaştırma yoluna gidilemediğini öğretiyor; kilitsiz olumsuz kökte B, o adayın savunabileceği ikinci cevap. Birinci turda hırsızlık ve dolandırıcılığın çıkarılma gerekçesi de buydu (nitelikli hâl). #220 aynı suçu yalın adla katalog öğesi sayıyor, en iyi cevap yine D; bu yüzden kusuru 'kesin iki doğru' değil 'tartışılabilir' diye kaydediyorum, ama ölçü 'tek, kesin, tartışmasız doğru' ve sınır kararı bu turda RED. Kusur tek şıkla giderilemiyor: 253/1-b'nin kayıtsız öğeleri altı tane (89, 116, 141, 157, 165, 234); 141 ve 157 nitelikli hâl yüzünden çıkarıldı, 116 aynı sorunu taşıyor, geriye üç temiz çeldirici kalıyor. Dördüncü temiz çeldirici için kayıtlı öğe ya da 253/3 kilidinin köke dönmesi gerekir; ikisi de şık/kök içeriğini değiştirir. Birinci turda konut dokunulmazlığını ben önermiştim; #462 ile çatışmayı o turda görmedim, öneri hatalıydı. Öbür ölçüler temiz: hakaret bankada ölçülmemiş, üç çeldirici bankada katalog öğesi olsa da 'suç eşyası' basılmamış, eleme cevabı vermiyor.",
+    "oneri": "Kayıt için: hüküm değerli, yuva kapanmamalı. Sonraki turda kök 253/3 kilidini ipucu vermeyecek biçimde taşımalı ya da dördüncü çeldirici fıkra kaydıyla birlikte, kanundaki gibi yazılmalı."
+  },
+  {
+    "id": "5271b-p1-03",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: İtiraz karşılandı. 'İki uç + orta' dizilimi kalktı ('iki suçta da uygulanır' ucu ve iki dolgu şık çıktı); kök yankısı tek şıkta değil ('uzlaştırma kapsamındaki suç' üç şıkta geçiyor); doğru şık artık en uzun değil. Yeni üç koşullu şık metne karşı yanlış ve 'bağlıdır' kipiyle yazıldığı için koşulsuz hükmün alt hâli olarak doğru okunamıyor. Bankada karşılıkları yok (benzerlikte en yakın yine #490, ikinci cümleyi ölçüyor). Yeni kusur aradım: D'de 'mağdurun kabulü' uzlaşmanın genel şartı olduğu için bir an doğru görünebilir, ama şık kabule 'iki suçta da uygulanma'yı bağlıyor; yanlış ve iyi çeldirici. Kalan çekince (not): A tek koşulsuz olumlu şık, üç şık aynı 'bağlıdır' kalıbında; kalıp dışı kalan A ve B'ye inen aday yine genel kuralı (B) bilip bilmediğine göre ayrışıyor, soru ayakta.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-04",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: Kök ve şıklar aynen; rötuş yalnız açıklamada ve etiketlerde (dolgu son cümle çıktı, 'medium', 'kavram'), anlam ve doğru şık değişmedi. Parti-kontrol tur 2'deki 'tam metin sızıntı → p2-01' işareti birinci turdaki gibi gerçek değil: doğru şık metni p2-01 açıklamasında yalnız kurum adı olarak geçiyor.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-05",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: Rötuş anlamı değiştirmedi. A 'Kabul eden mağdurlarla sınırlı olarak uzlaştırma yoluna gidilir' oldu; 'yalnız / hiçbir' sözcük ikizi kalktı, anlamca karşıtlık duruyor ama sezgi yine A'yı gösteriyor. B hâlâ partinin tek mutlak ifadeli doğru şıkkı (not). Açıklamaya giren 253/18 cümlesi metne uygun ve E'yi doğru çürütüyor.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-06",
+    "karar": "RED",
+    "sinavDegeri": 3,
+    "gerekce": "TUR 2: Biçim itirazları karşılandı (şıklar ay–yıl dizisine indi, açıklama 173/1 süresini değeriyle yazmıyor), yeni kusur doğmadı. Ama birinci turdaki asıl çekince biçim değil değerdi ve yerinde duruyor: salt süre bilgisi, muhakeme yok, kolluk bağı zayıf, kök 267 karakter. Birinci turda 'eşikte, parti daraltılacaksa ilk çıkacak soru' demiştim; üretici de değeri sınırda sayıyor. Bu turda sınır kararı RED'dir. Hukuki ya da sızıntı kusuru yok; bankadaki 311/1-f sorularıyla mükerrer değil.",
+    "oneri": ""
+  }
+]

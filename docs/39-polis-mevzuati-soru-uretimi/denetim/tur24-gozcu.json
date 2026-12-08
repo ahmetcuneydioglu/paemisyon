@@ -1,0 +1,223 @@
+[
+ {
+  "id": "ink-p1-01",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Doğru şık 2.1.5-02'de açık; dört çeldirici gerçek başka belgelere ait (2.1.6-01, 2.1.8-02, 2.1.7-01) ve rapor için yanlış. 22 Mayıs 1919 ve muhatap genel bilgiyle örtüşüyor. Bankada rapor içeriği ölçülmemiş. Rötuş: açıklamanın son cümlesi pasajda yazmayan üretici yorumu, ayrıca kestirmeyi (rapor = tespit cümlesi) itiraf ediyor. Kestirme notu: C ve D dışındaki şıklar buyurucu kipte; görev gerekçesini bilen aday sağduyuyla C'ye yaklaşabilir, kör çözücü sonucuna bakılmalı.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "belirtilmiştir. Rapor bir durum tespitidir; genelgeler ise harekete geçirmeye dönük çağrılardır.",
+    "yeni": "belirtilmiştir."
+   }
+  ]
+ },
+ {
+  "id": "ink-p1-02",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Üç çare 2.1.5-01'de açık ve Nutuk'un bilinen içeriğiyle örtüşüyor. Çeldiriciler pasajlardaki gerçek görüşler (2.1.4-02 ve devamı), üçlü sayımda yok. Bankada ölçülmemiş. Liste bilgisi olduğundan değer orta; tek cevap kesin.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p1-03",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "P9-komşu sınandı: Rauf için 'paşa' unvanı ve 14 Haziran tarihi hiçbir alanda yok; unvanlar (Ali Fuat Paşa, Refet Bey, Rauf Bey, Kâzım Karabekir Paşa) genel bilgiyle uyumlu. Telgrafla onay 2.1.7-01'de açık ve genel kabulle örtüşüyor. Bekir Sami Bey Amasya'da değildi ama onayı da alınmadı; kökün iki koşulu birlikte tek cevap veriyor. Bankada bu açı yok. Ad bilgisi olduğundan değer orta.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p1-04",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Delegelik yolu 2.1.8-01'de açık, genel bilgiyle örtüşüyor; bankada 'delege' hiç geçmiyor. Çeldiricilerden mebusluk ve Temsil Heyeti başkanlığı gerçek ama sonraki olgular; kolordu temsilciliği pasaj dışı tek kesin yanlış. Rötuş: açıklamadaki 'en sık karıştırılan' nitelemesi pasajda yok.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "sıfatları en sık karıştırılan çifttir",
+    "yeni": "sıfatları birbirine karıştırılmamalıdır"
+   }
+  ]
+ },
+ {
+  "id": "ink-p1-05",
+  "karar": "ONAY",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "P9-komşu sınandı: istifa günü hiçbir alanda yok. Bitiş koşulu 2.1.9-02'de açık ve Nutuk'taki 'meşru hükûmet iş başına gelinceye kadar' anlatımıyla örtüşüyor. Padişahla görüşme şıkkı kararın nedeni, bitiş koşulu değil; savunulabilir ikinci doğru yok. Bankada haberleşmenin kesilmesi yalnız 16 Mart 1920 tedbiri olarak şıkta geçiyor (#149, #474), çatışma yok. Kestirme notu: hükûmetin istifası çok bilinen sonuç olduğundan kör çözücü sonucuna bakılmalı.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p1-06",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "p9": "kuşkulu: yetkinin Kanun-ı Esasi'ye dayandığı iddiası (2.1.12-01) doğrulanamıyor; Nutuk'taki anlatım anayasa hükmüne atıf yapmaz",
+  "gerekce": "Kök, kuşkulu hukuki atfı olgu olarak taşıyor ve beş şıkkı da 'Kanun-ı Esasi'nin tanıdığı yetki' diye sunuyor (dördü öyle değil). Kestirme: padişah onaysız yürürlük, yürütme kuruluna başkanlık ve barış temsilcisi belirleme o anayasada olamayacağından mantıkla düşüyor; geriye toplantıya çağırma kalıyor. Olgu lise düzeyinde herkesin bildiği bilgi. Kökün kurgusu değişmeden kabul edilemez.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p1-07",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Doğru şık 2.2-02'de açık; vekil ve geçici hükûmet başkanı şıkları 2.2-01'deki kararın tersi, saltanatın ayrılması 3.3.1-01'e ait. 24 Nisan 1920 genel bilgiyle örtüşüyor. #92 ve #418 Meclisin genel niteliklerini ölçüyor; padişah-halifenin ertelenen durumu ne inkılap ne anayasa bankasında var. 1920 ile 1922 tutumunu ayırıyor, değeri yüksek. Rötuş: açıklamadaki 'makamın korunmasıyla ilgili değildir' pasajda yazmayan yorum.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "Erzurum Kongresi kararlarında yer alır ve makamın korunmasıyla ilgili değildir.",
+    "yeni": "Erzurum Kongresi kararlarında yer alır."
+   }
+  ]
+ },
+ {
+  "id": "ink-p2-01",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Olgu 1.4.2-01'de açık ve genel bilgiyle örtüşüyor; P9 olan komutanlığın kaldırılış tarihi hiçbir alanda yok. İzmir çeldiricisi yakın (2.1.2-01: karşı konulmaması emri var, komutanlık kararı yok); Musul ve Adana gerçek işgaller. Kök komutanı Mustafa Kemal olarak verdiğinden Musul'daki benzer olay ikinci doğru olmuyor. Bankada İskenderun olayı ölçülmemiş.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p2-02",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "easy",
+  "p9": "temiz",
+  "gerekce": "Onaylanmama 2.5.2-04'te açık. Öteki dört belgenin onayı pasajlarda açık yazmıyor, ancak pasajlar bunları yürürlükteki antlaşmalar olarak anlatıyor ve gerçek tarihte dördü de Meclisçe onaylandı; şıklar arasında onaylanmayan ikinci belge yok. Bankada ikili anlaşmaların reddi ölçülmemiş. Zayıflık: Ankara, Moskova ve Kars antlaşmalarının geçerliliği herkesçe bilindiğinden elemeyle çözülür; iki 'Fransa' şıkkı cevabı ikiye indirir. Rötuş: zorluk etiketi.",
+  "rotus": [
+   {
+    "alan": "zorluk",
+    "eski": "medium",
+    "yeni": "easy"
+   }
+  ]
+ },
+ {
+  "id": "ink-p2-03",
+  "karar": "ROTUS",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "P9-komşu sınandı: 1921 için 'Sovyetler Birliği' adı hiçbir alanda yok. Doğru şık 2.5.2-07'de açık ve antlaşmanın bilinen hükmüyle örtüşüyor. Dört çeldirici gerçek başka belgelerin Boğazlar çözümü (1.4.3-01, Misak-ı Millî, Sevr, Lozan); yakın ve tek tek yanlış. Bankada Moskova'nın Boğazlar hükmü yok. Rötuş: açıklamada pasajda yazmayan sonuç cümlesi ve 'en çok' nitelemesi. Kestirme notu: Rusya'dan 'Karadeniz kıyıdaşı' çağrışımı, kör çözücü sonucuna bakılmalı.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "bırakmıştır; karar yetkisi böylece kıyıdaş devletlerle sınırlanmış, İtilaf Devletleri dışarıda tutulmuştur.",
+    "yeni": "bırakmıştır."
+   },
+   {
+    "alan": "aciklama",
+    "eski": "ve en çok MİSAK-I MİLLÎ ile karıştırılır:",
+    "yeni": "ve özellikle MİSAK-I MİLLÎ ile karıştırılabilir:"
+   }
+  ]
+ },
+ {
+  "id": "ink-p2-04",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "p9": "temiz (kuşkulu Mart tarihi ve yetkinin kapsamı hiçbir alanda yok)",
+  "gerekce": "2.5.5-06 yalnız 'eleştirilerin yanıtlandığını' yazıyor; hangi eleştiri olduğu 2.5.5-05'in akışından çıkarılmış, açık nedensellik yok. Gerçek tarihte o oturumdaki muhalefet eleştirisinin ağırlığı yetkinin kendisine ve kullanımına yönelikti; millî yükümlülük emirleri şıkkı bu yüzden savunulabilir. Kestirme: 1921'e ait iki şık kökteki tarihle, unvan şıkkı 'eleştiri' olmamasıyla düşüyor; 'Sakarya'dan sonra aylar' ifadesi Mayıs 1922'ye uyan tek şık.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p2-05",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Tarihler 2.6.1-02'de ve doğru; ancak ilk olay (dağılma) ve son olay (ikinci dönem) mantıkla yerleşiyor, nota ile ikinci dönem de neden-sonuç olarak bitişik. Geriye yalnız kongre ile notanın sırası kalıyor; bu ayrım kongrenin bitişinden dört gün sonraki nota gününün ezberine dayanıyor. Düşük değerli gün ezberi; kronoloji kurgusu değişmeden kabul edilemez.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-01",
+  "karar": "ROTUS",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Beş tarih pasajlarda (4.1.2-02, 3.3.2-01, 3.3.3-02, 3.3.1-01) ve genel bilgiyle örtüşüyor; kuşkulu 9 Ekim haberi hiçbir alanda yok. #658 başkentin, #94 partinin cumhuriyetten önce olduğunu ayrı ayrı ölçüyor; bu soru ikisinin iç sırasını ve barış antlaşması ile yeni Meclisin partiden önce geldiğini ölçtüğü için mükerrer saymadım, ancak komşuluk yakın ve soru tarih sırasına dayanıyor: değer orta. Rötuş: 'en çok karıştırılan' nitelemesi.",
+  "rotus": [
+   {
+    "alan": "aciklama",
+    "eski": "En çok karıştırılan nokta",
+    "yeni": "Dikkat edilecek nokta"
+   }
+  ]
+ },
+ {
+  "id": "ink-p3-02",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "p9": "kuşkulu: yabancı okullardaki propaganda yasağının kanunun kendi hükmü olduğu (3.5.1-01) ve 9 Şubat 1926 genelge tarihi; 3.5.1-01 ile 4.2.3-01 ders zorunluluğunun dayanağında çelişiyor",
+  "gerekce": "Medreselerin 11 Mart 1924 tarihli bakanlık işlemiyle kapatıldığı genel bilgiyle örtüşüyor. Ancak 430 sayılı Kanun'un metninde yabancı okul hükmü yoktur; propaganda yasağı gerçekte bakanlık genelgeleriyle getirildi. Bu yüzden E çeldiricisi gerçek tarihe göre savunulabilir, açıklama da onu 'kanunun kendisi' diye anlatıyor. C için pasajlar kendi içinde çelişiyor ve açıklama doğrulanamayan bir tarih taşıyor. Ayrıca kök genelgeyi hazır verdiğinden hedeflenen kanun/genelge ayrımı ölçülmüyor: yaygın ezber de aynı şıkka götürüyor.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-03",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "P9-komşu sınandı: gezi günü hiçbir alanda yok. Kanunun tarihi ve içeriği 3.6.1-02'de açık, genel bilgiyle örtüşüyor; öteki kanun tarihleri (şapka, tekkeler, unvanlar) pasajlarda ve doğru. Kadın kıyafeti şıkkı güçlü çeldirici, pasajda açıkça yanlışlanıyor. Bankada bu kanun ölçülmemiş. Kök tarihî kanunun adını konu olarak anıyor, dayanak atfı değil.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-04",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "kuşkulu: açıklama Lahey Adalet Divanı'nın etabli sorununun gündemine gelmediğini söylüyor; gerçekte Divan 1925'te bu konuda danışma görüşü verdi",
+  "gerekce": "Doğru şık 4.2.1-01'de açık ve doğru. İki kusur: (1) Şık takımı ızgara: 'Ankara antlaşması' ve 'tümü yerleşik' ikişer şıkta geçiyor, kesişimleri doğru şık; iki konum ayrı ayrı sağduyuyla da bulunuyor (ikili sorun ikili antlaşmayla, uzlaşma iki ölçütün dışında). (2) Açıklamanın Lahey cümlesi gerçek tarihle çelişiyor; D çeldiricisi yalnız ikinci yarısıyla yanlış. Şık takımı değişmeden kabul edilemez.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-05",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "easy",
+  "p9": "temiz (kök ve açıklama itirazın aşamasını belirtmiyor; iki anlatımla da uyumlu)",
+  "gerekce": "Doğru şık 4.2.2-01'de açık. Ancak halk oylamasına itirazın en doğal gerekçesi halkın karar verememesidir; Nasturi çoğunluk şıkkı oylamaya karşı gerekçe olamayacağı için mantıkla düşüyor, kalan üçü usule ilişkin. Sağduyuyla çözülüyor ve ölçülen şey anlatı ayrıntısı. Açıklamadaki 'komisyon kurma Hatay'da izlenen yoldur' cümlesi yanıltıcı: Cemiyet Musul için de komisyon kurmuştu.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-06",
+  "karar": "RED",
+  "sinavDegeri": 3,
+  "zorluk": "medium",
+  "p9": "temiz (1925 için 'Sovyetler Birliği' doğru ad; iki tarih de genel bilgiyle örtüşüyor)",
+  "gerekce": "Mükerrer: bankada Genel Kültür konusundaki yayındaki soru (id 2ec71dce) kökünde bu antlaşmanın Musul sorununda Milletler Cemiyeti'nin tutumu yüzünden 17 Aralık 1925'te imzalandığını yazıyor; aynı bağ tersinden sorulmuş, banka kökü bu sorunun cevabını veriyor. Ayrıca açıklamada 'gerginliğin en yüksek olduğu an' pasajda yazmayan yorum.",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-07",
+  "karar": "ONAY",
+  "sinavDegeri": 4,
+  "zorluk": "medium",
+  "p9": "temiz",
+  "gerekce": "Dört olayın tarihi 4.2.9-01 ve 4.2.9-02'de, genel bilgiyle örtüşüyor. İlk olay mantıkla yerleşse de (beş dizilişin dördü onunla başlıyor) ordunun girişinin anayasadan sonra, cumhuriyetin ilanından önce geldiğini bilmek gerekiyor; üç diziliş bu noktada ayrışıyor. Bankada Hatay sürecinin iç sırası ölçülmemiş (#436 yalnız cumhurbaşkanı).",
+  "rotus": []
+ },
+ {
+  "id": "ink-p3-08",
+  "karar": "RED",
+  "sinavDegeri": 2,
+  "zorluk": "medium",
+  "p9": "temiz (öneren devletler ve 18 Temmuz 1932 genel bilgiyle örtüşüyor)",
+  "gerekce": "Değer taşıyan bilgi (üyeliğin başvuruyla değil davetle olması) şık yapısından sızıyor: beş şıkkın dördü 'davet', tek farklı şık kendiliğinden düşüyor. Geriye öneren devlet çiftinin ad ezberi kalıyor; Yunanistan iki şıkta geçtiği için cevap ikiye iniyor. Şık takımı değişmeden kabul edilemez.",
+  "rotus": []
+ }
+]

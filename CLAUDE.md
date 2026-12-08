@@ -61,7 +61,36 @@ Bu kurallar her UI kodu yazımında geçerlidir; "sonradan düzeltiriz" yaklaş�
   Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında
   Yönetmelik; Teknik Yöntemlerle Takip Sistemlerinin Kullanılmasına Dair
   Yönetmelik; Emniyet Atama ve Yer Değiştirme Yönetmeliği. (6458 ve 7245'te
-  türetim, resmî metin bankaya aktarıldıktan sonra yapılır.) Şartı:
+  türetim, resmî metin bankaya aktarıldıktan sonra yapılır.) **24 Kas 2026'da
+  kullanıcı onayıyla polis mevzuatı DIŞINA genişletildi (Doc 39/19):** T.C.
+  Anayasası; 5237 sayılı Türk Ceza Kanunu; 5271 sayılı Ceza Muhakemesi Kanunu;
+  İdare Hukuku dersinin bankadaki kanunları (2577 İYUK, 2575, 2576, 5442, 5302,
+  5393, 5018). Bu derslerde bankada çok sayıda çıkmış soru vardır: türetim
+  yalnız bankada ölçülmemiş ya da az ölçülmüş hükümde yapılır, çıkmış sorunun
+  ölçtüğünü yeniden ölçen soru yazılmaz. Öğretiye (maddesiz İdare Hukuku
+  konuları, ceza genel teorisi) dayanan soru bu istisnaya GİRMEZ; dayanak
+  yalnız bankadaki resmî madde metnidir. Anayasa dersine bağlı yan kanunlar
+  (TBMM İçtüzüğü, 2820, 2839, 6271, 6216, 6085, 5275 vb.) bu genişlemede yoktur.
+  **3 Ara 2026'da kullanıcı onayıyla genişletildi (Doc 39/20):** Polis Mevzuatı
+  dersine sonradan alınan 4207, 4250, 5199, 7258 ve 2920 sayılı kanunlar; Özel
+  Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik; Emniyet
+  Rütbe Terfileri ve Değerlendirme Kurulları Yönetmeliği; Terör ve Terörle
+  Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik. **3 Ara 2026'da
+  kullanıcı onayıyla İnsan Hakları dersinin uluslararası belgelerine genişletildi
+  (Doc 39/21):** İnsan Hakları Evrensel Beyannamesi; Medeni ve Siyasi Haklara
+  İlişkin Uluslararası Sözleşme; Ekonomik, Sosyal ve Kültürel Haklara İlişkin
+  Uluslararası Sözleşme; BM İşkenceye Karşı Sözleşme; Birleşmiş Milletler
+  Andlaşması; Avrupa Konseyi Statüsü. Dayanak bankadaki resmî Türkçe metindir
+  (Resmî Gazete nüshası); öğreti, kuşak hakları ve düşünür konuları bu istisnaya
+  GİRMEZ. AİHS ile 3686, 6328, 6701 sayılı kanunlar bu genişlemede yoktur.
+  **3 Ara 2026'da kullanıcı onayıyla AİHS'e genişletildi (Doc 39/23):** Avrupa
+  İnsan Hakları Sözleşmesi ve bankadaki ek protokolleri (1, 4, 6, 7, 12, 13, 16).
+  Dayanak bankadaki metindir: Avrupa Konseyi'nin resmî Türkçe çevirisi
+  (echr.coe.int, 11., 14. ve 15. Protokollerle değişik metin; RG nüshası eski
+  olduğundan kullanılmaz). AİHM içtihadı, Komisyon/Mahkeme kararları, öğreti ve
+  Türkiye'nin onay/çekince durumu (metinde yoksa) bu istisnaya GİRMEZ. 3686,
+  6328 ve 6701 sayılı kanunlar bu genişlemede de yoktur.
+  Şartı:
   soru ayırt edici bir `sourceLabel` taşır ("Mevzuat türetimi — <kanun> md <no>")
   ve doğrudan yayına ÇIKMAZ, `in_review`'a düşer; yayın kararı insanındır.
   Doc 39 hattından geçmiş türetim soruları panelde toplu yayınlanabilir
@@ -132,6 +161,15 @@ Bu kurallar her UI kodu yazımında geçerlidir; "sonradan düzeltiriz" yaklaş�
   `in_review`'a düşer, iki bağımsız denetçiden geçer. Yayın kararı insanındır. Kaynak metin ve künyesi yalnız
   panelde görünür: hiçbir kullanıcı ucu `source_*` tablolarını okumaz, kartta madde bağı satırı çıkmaz. Pasaj metni
   değişirse bağlı kart eskir. Bu istisna soru üretimini KAPSAMAZ; yalnız bilgi kartı içindir.
+  **İSTİSNA (7 Ara 2026, Doc 39/24):** "Atatürk İlkeleri ve İnkılap Tarihi" dersinde KAYNAK PASAJINDAN TÜRETİLMİŞ SORU
+  üretilebilir (kullanıcı onayı 7 Ara 2026; pilot). Dayanak yalnız bankadaki kaynak pasajıdır (`source_passages`,
+  `inkilap-tarihi-meb-12`); pasajda açıkça yazmayan olgu, tarih, neden-sonuç ya da "ilk/tek/en" nitelemesi ne doğru şık
+  ne açıklama dayanağı olur. Kaynak kitabın kendisinde hata bulunduğu için (Doc 56/07 §9, P9 listesi) cevabı tarih ya da
+  sayı olan soru, değer pasajla birlikte genel kabul gören bilgiyle de örtüşüyorsa yazılır; kuşkulu ya da P9 listesindeki
+  yerde soru yazılmaz. Bankada 742 soru vardır: türetim yalnız bankada ölçülmemiş açıda yapılır. Kaynak cümlesi kökte,
+  şıkta ya da açıklamada kopyalanmaz. Soru "Kaynak türetimi — İnkılap Tarihi psj <pasaj no>" biçiminde `sourceLabel`
+  taşır (etikette kitap adı geçmez; pasaj numarası dayanağı kayıtlı kılar), doğrudan yayına ÇIKMAZ, `in_review`'a düşer;
+  yayın kararı insanındır. Silah Bilgisi bu istisnada YOKTUR.
 - **DERS (konu anlatımı) içerik türü (7 Kas 2026, Doc 57) — istisna DEĞİL, tanım:**
   ders, kaynak kitaptan ÖZGÜN anlatımdır; kitabın cümleleri kopyalanmaz. Üretim
   hattı (kullanıcı kararı 7 Kas 2026): kapsam dosyası → MODEL TASLAĞI → insan

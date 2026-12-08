@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rutbe-yon-p1-01",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%45), salt şıkla yanlış (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: ek kör çözücü (denetim/kor-tur20-ek.json) temiz: metin çözümü anahtarla aynı, salt şık kestirmesi yanlış şıkka, puanlar ≥ 3. Gözcü: Mevzuat: 20/1-c ve ç 'Bulunduğu rütbede' kaydı taşır; komiserlikteki kınama bu bentlerin dışında, D (devam eden soruşturma, 20/1-d rütbe sınırsız), A/B (af/erteleme olsa bile), C (taksirli ayrımı yok) dikkate alınır. Ancak mevcut kök 'bu değerlendirmede … dikkate almaz' geneldir: 20/1-b 'Mesleki bilgi, beceri ve davranışları ile geçmiş hizmetlerini' de dikkate alınacaklar arasında sayar ve rütbe kaydı taşımaz; önceki rütbedeki kınamanın 'geçmiş hizmetler' içinde değerlendirileceği savunulabilir → E için iki okuma (görevin özel kontrolü). Kök ceza ve soruşturma bilgisine kilitlenince (c, ç, d) okuma teke iner; anahtar ve şıklar değişmez. Olumsuz kök partide tek. Kanun 55'in taksirli istisnası yalnız C çeldiricisinde ve açıklamada doğru yere bağlanmış. 10/1, 11/ğ, misyon koruma geçmiyor. Not: kökteki yönetmelik adı bankadaki konu adıdır, resmî ad değil (analist M4/Şüpheli 2; karar orkestratörde, bütün rütbe soruları için)."
+  },
+  {
+    "id": "rutbe-yon-p1-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle yanlış (%35), salt şıkla yanlış (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: gözcü RED. Gözcü: Mevzuat temiz (20/5 'Performans Puanına Göre Terfi Eder.' kararı verilir; C erteleme 'verilir' lafzıyla yanlış). Kusur kestirmede: kökteki 'amirlerince düzenlenecek son değerlendirmesi … doldurulmamış' koşulu, şıklardaki tek koşullu ve konuyla eşleşen karar adını ('Performans Puanına …') anlamca yankılar; 'liyakatli' kaydı D ve E'yi, 'eksik bilgi' kaydı A'yı sağduyuyla düşürür; geriye B ve C kalır, B kökle eşleşen tek karar adıdır. Analist bu yankıyı açıkça uyarmıştı. Ayrıca C, 21/2'deki 'Kurullar, Bakan onayı ile yıl içerisinde birden fazla da toplanabilir' hükmüyle uygulamada savunulmaya açık (lafzen yanlış ama itiraz doğurur). Kurul karar türü kurum içi işleyiş; ayırt edicilik düşük."
+  },
+  {
+    "id": "rutbe-yon-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%55), salt şıkla yanlış (%35); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 22/1 '… kurullarca haklarında rütbe terfilerine karar verilmiş olsa dahi Bakan onayı ile durdurulabilir' A'yı doğrular; B (21/3 MDK kararlarının onayı) güçlü ve gerçek değer çeldiricisi; C, D, E maddede merci değil (C ve D 16/1'de MDK üyesi). Kök 'durdurulabilir' takdirini koruyor. md 22'deki dipnot artığı (21/1'e ait 'Genel Müdürlük' ibaresi notu) kullanılmamış. Bankada terfi durdurma ölçülmemiş (7068 meslekten çıkarma onayı farklı hüküm). Risk: 'en üst makam' sezgisi A'yı verebilir; kör çözüme bırakıldı. Not: yönetmelik adı (p1-01 notu)."
+  }
+]

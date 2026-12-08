@@ -1,0 +1,266 @@
+[
+ {
+  "id": "mshus-p1-01",
+  "a": {
+   "sik": "C",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 25,
+   "kestirme": "özgürlükler olağanüstü hâlde kısıtlanır sezgisi; A tuhaf-özgül olduğu için listede olabilir",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "md 4/2 yalnız 6, 7, 8/1-2, 11, 15, 16 ve 18'i sayar; masumiyet karinesi (md 14/2) listede yok. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 5,
+   "ayirtEdicilik": 4,
+   "dogallik": 5
+  },
+  "not": "Kestirme yanlış şıkka (düşünce özgürlüğü) gidiyor; soru lehine. Masumiyet karinesi sağduyuyla 'dokunulmaz' sanılır, iyi çeldirici-doğru ters kurgusu."
+ },
+ {
+  "id": "mshus-p1-02",
+  "a": {
+   "sik": "E",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 60,
+   "kestirme": "A/B/D aynı usul üçlüsü (birlikte düşer); C mahkeme fazla güçlü; kalan asgari şart = yasaya uygun karar",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "md 13: yasaya uygun karar şartı istisnasız; nedenleri ileri sürme, yeniden gözden geçirme ve temsil ulusal güvenlik istisnasıyla düşer; mahkeme kararı aranmaz. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "Üç çeldirici aynı istisna cümlesinin üç öğesi: 'ulusal güvenlik istisnası var' bilgisi yeter, üçü birlikte düşer; kalan iki şıktan mahkeme 'fazla güçlü' sezgisiyle elenir. Salt şık güveni yüksek (b=anahtar adayı, %60)."
+ },
+ {
+  "id": "mshus-p1-03",
+  "a": {
+   "sik": "B",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 45,
+   "kestirme": "'istisnai durumlar' C ile yankı; çocuk-yetişkin ayrımına istisna olmaz sağduyusu; koruyucu önermeler arasında tek izin veren önerme",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "md 10/2-b küçük sanıkları yetişkinlerden istisnasız ayırır; 'istisnai durumlar' kaydı yalnız 10/2-a'da (sanık-hükümlü) var. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "'İstisnai durumlar' ibaresi iki şıkta yankılanıyor (C doğru, B yanlış); bu iyi bir karıştırma çifti ama 'çocuk-yetişkin ayrımına istisna olmaz' sağduyusu B'yi %45 civarı güvenle verir."
+ },
+ {
+  "id": "mshus-p1-04",
+  "a": {
+   "sik": "D",
+   "guven": 95,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 70,
+   "kestirme": "kök 'itham edildiği suçla ilgili' -> A ve C gözaltı kategorisi, düşer; E saçma; B ana dil fazla güçlü; nemo tenetur genel kültür",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "md 14/3-g: kendi aleyhine tanıklığa ya da itirafa zorlanmama. Ana dil değil tercüman (14/3-f); A, C, E metinde yok. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "Kökteki 'itham edildiği suçla ilgili' yargılama güvencesini çağırıyor; A ve C gözaltı kategorisi, E saçma; kalan B (ana dil, aşırı geniş) ve D (nemo tenetur, genel hukuk kültürü). Bilmeyen aday da bulur."
+ },
+ {
+  "id": "mshus-p1-05",
+  "a": {
+   "sik": "A",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 40,
+   "kestirme": "polis sendika/örgütlenme sınırı genel bilgi; C/D/E sağduyuyla zayıf; A ile B arasında",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "md 22/2 son cümle polis/silahlı kuvvetler sınırlamasını yalnız dernek (sendika dahil) hakkı için açıkça söyler; md 21 toplantı hakkında böyle cümle yok. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 5,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "AİHS md 11 toplantı+derneği birlikte düzenlediği için toplantı şıkkı güçlü çeldirici. Salt şık güveni sınırda (%40): 'polis sendikası kurulamaz' genel bilgisi dernek şıkkına çekiyor."
+ },
+ {
+  "id": "mshus-p2-01",
+  "a": {
+   "sik": "B",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 40,
+   "kestirme": "varsayılan merci: BM Genel Sekreteri antlaşma depoziteri; antlaşmada muhatap taraf devletler",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "md 4/3: BM Genel Sekreteri aracılığıyla Taraf diğer Devletlere derhal bildirim. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Izgara: yol {Komite×2, GS×2, ECOSOC×1}, muhatap {Devletler×2, GK×2, Komite×1}; tam kesişim kestirmesi yok. Ama 'antlaşma depoziteri = Genel Sekreter, muhatap = taraflar' varsayılan merci sezgisi doğruya gidiyor (%40, sınırda)."
+ },
+ {
+  "id": "mshus-p2-02",
+  "a": {
+   "sik": "D",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 45,
+   "kestirme": "ikiz şıklar D/E ('rızası olmadan'); A/B/C devlet yükümlülüğü dili (İşkenceye Karşı Sözleşme), birey hakkı dili değil; Nürnberg klasiği",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "md 7 ikinci cümle: özgür rıza olmadan tıbbi ya da bilimsel deney yasağı. Organ alma, zamanaşımı, üst emri, suç tanımı metinde yok. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "D/E ikiz ('rızası olmadan'); A/B/C devlet yükümlülüğü dilinde (İşkenceye Karşı Sözleşme), birey hakkı dili değil; ikizden 'deney' klasik. Salt şık %45."
+ },
+ {
+  "id": "mshus-p2-03",
+  "a": {
+   "sik": "E",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 30,
+   "kestirme": "en ileri/modern hüküm sonraki belgede olur; lehe kanun tek 'fayda veren' önerme",
+   "canli": 4
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "MSHUS md 15/1 son cümle lehe ceza kuralını içerir; İHEB md 11/2 yalnız suçta ve cezada geriye yürümezliği, 11/1 masumiyeti, md 10 bağımsız-tarafsız açık yargılamayı içerir. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 3
+  },
+  "not": "İki belgeyi karşılaştırma ölçüsü PAEM için akademik; sınav değeri sınırda (3). Kestirme ('en ileri hüküm sonraki belgede') doğruya gidiyor ama güveni düşük (%30)."
+ },
+ {
+  "id": "mshus-p2-04",
+  "a": {
+   "sik": "A",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "BM dili 'ulusal'; siyasal nefret yasağı siyasi hak sözleşmesine ters (E düşer); TCK 216 alışkanlığı bölgesel/sınıfsala çeker",
+   "canli": 4
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "md 20/2: ulusal, ırksal ya da dinsel nefret. Diğer dördü metinde yok. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "TCK 216 alışkanlığı (sosyal sınıf, bölge) bölgesel/sınıfsal şıklarını güçlü çeldirici yapıyor; soru lehine. 'Dilsel nefret' biraz yapay."
+ },
+ {
+  "id": "iheb-p1-01",
+  "a": {
+   "sik": "C",
+   "guven": 95,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 55,
+   "kestirme": "kökteki 'zulüm karşısında': adi suç kovuşturması zulüm değildir, mantıkla çıkar; B 1951 Sözleşmesi çağrışımı tek rakip",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "İHEB md 14/2: adi bir cürme veya BM amaçlarına aykırı faaliyetlere dayanan kovuşturmalarda ileri sürülemez; 'siyasi nitelik taşımayan suç' = adi suç. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Kökteki 'zulüm karşısında' ile 'adi suç kovuşturması zulüm değildir' mantığı doğruyu verir; tek ciddi rakip 1951 Sözleşmesi çağrışımlı 'toplum için tehlike'. Salt şık %55."
+ },
+ {
+  "id": "iheb-p1-02",
+  "a": {
+   "sik": "B",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 25,
+   "kestirme": "tek farklı üslup: B–E 'haklı gereklerini karşılamak' yankısı, A farklı",
+   "canli": 5
+  },
+  "metin": {
+   "sik": "B",
+   "gerekce": "İHEB md 29/2: başkalarının hak ve hürriyetleri, ahlak, nizam (kamu düzeni) ve genel refah; ulusal güvenlik sayılmaz. Tek cevap."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Tek farklı üslup kestirmesi yanlış şıkka (başkalarının hakları) gidiyor; ulusal güvenlik AİHS/MSHUS alışkanlığıyla 'var' sanılır; soru lehine. Not: banka metni 'nizam' diyor, şık 'kamu düzeni' — eşdeğer okuma."
+ }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "5271a-p4-01",
+    "articleNo": "76",
+    "kok": "5271 sayılı CMK'ya göre, mağdur çocuğun muayeneden kaçınması konusunda kanuni temsilcisi yerine hâkimin karar vermesi gereken hâlde, bu muayeneyle elde edilen deliller davanın ileri aşamalarında kimin izni olmadıkça kullanılamaz?",
+    "siklar": {
+      "A": "Kaçınma konusunda karar vermiş bulunan hâkimin",
+      "B": "Mağdur çocuk için görevlendirilen vekilin",
+      "C": "Şüpheli veya sanık olmayan kanuni temsilcinin",
+      "D": "Kovuşturma evresinde davayı gören mahkemenin",
+      "E": "Algılama yeteneği bulunan çocuğun kendisinin"
+    },
+    "dogru": "C",
+    "aciklama": "Tanıklıktan çekinme sebepleri, muayeneden veya vücuttan örnek alınmasından kaçınma imkânı da verir (md 76/4). Çocuk ve akıl hastasının bu konudaki kararını kanuni temsilcisi verir; çocuk, tanıklığın hukuki anlam ve sonuçlarını algılayabilecek durumdaysa görüşü de alınır. Kanuni temsilci de şüpheli veya sanıksa kaçınma konusunda hâkim karar verir; md 76/4'te kanuni temsilci yerine hâkimin karar verdiği hâl budur. Fıkranın son cümlesi bu hâle ayrı bir sınır koyar: elde edilen deliller davanın ileri aşamalarında ŞÜPHELİ VEYA SANIK OLMAYAN KANUNİ TEMSİLCİNİN İZNİ olmadıkça kullanılamaz. Hâkimin görevi kaçınma konusunda karar vermekle sınırlıdır; Kanun, delillerin sonraki aşamalarda kullanılmasını ne bu hâkimin ne de davayı gören mahkemenin iznine bağlar. Mağdur çocuğa vekil görevlendirilmesi ayrı bir güvencedir (md 234/2); md 76/4 izni vekile değil kanuni temsilciye tanır. Çocuğun kendisi ise yalnız görüşü alınan kişidir; kaçınma kararı da izin de onun değildir. Tanıklıkta benzer durum md 45/2'de düzenlenir: kanuni temsilci şüpheli veya sanıksa çekinme konusunda karar veremez. Delillerin ileri aşamada kullanılmasını izne bağlayan kural ise beden muayenesi ve örnek alma için md 76/4'te yer alır.",
+    "dayanak": "5271 sayılı CMK md 76/4",
+    "zorluk": "hard",
+    "tur": "22"
+  },
+  {
+    "id": "5271a-p4-02",
+    "articleNo": "137",
+    "kok": "5271 sayılı CMK'ya göre, iletişimin dinlenmesi ve kayda alınması kararı gereğince Cumhuriyet savcısının görevlendirdiği adli kolluk görevlisinin cihaz yerleştirilmesine ilişkin yazılı istemini telekomünikasyon hizmeti veren kuruluşun yetkilisi yerine getirmezse aşağıdakilerden hangisine başvurulabilir?",
+    "siklar": {
+      "A": "Zor kullanılması",
+      "B": "Tedbire son verilmesi",
+      "C": "Disiplin hapsi verilmesi",
+      "D": "Zorla getirme kararı verilmesi",
+      "E": "Cihazlara elkonulması"
+    },
+    "dogru": "A",
+    "aciklama": "İletişimin dinlenmesi ve kayda alınması kararı gereğince Cumhuriyet savcısı veya görevlendireceği adli kolluk görevlisi, telekomünikasyon hizmeti veren kurum ve kuruluşların yetkililerinden bu işlemlerin yapılmasını ve bu amaçla cihazların yerleştirilmesini yazılı olarak ister. İstem derhâl yerine getirilir; YERİNE GETİRİLMEMESİ HÂLİNDE ZOR KULLANILABİLİR (md 137/1). Aynı fıkra, işlemin başladığı ve bitirildiği tarih ve saat ile işlemi yapanın kimliğinin tutanakla saptanmasını da ister. Disiplin hapsi, Kanun'da sebepsiz yere tanıklıktan veya yeminden çekinen tanık (md 60) ile ispat aracı ya da müsadere konusu eşyayı istem üzerine göstermeyen veya teslim etmeyen zilyet (md 124) için öngörülmüştür; md 137/1 bu yaptırıma yollama yapmaz. Sık karıştırılan nokta budur. Zorla getirme şüpheli veya sanık ile çağrıya uymayan tanık, bilirkişi, mağdur ve şikâyetçi içindir (md 146/1, 146/7); yetkilinin bir merci önüne getirilmesi istemi yerine getirmez. Elkoyma, ispat aracı olarak yararlı görülen ya da müsadere konusu eşyaya ilişkindir (md 123); kuruluşun cihazları bu nitelikte değildir. Tedbire Cumhuriyet savcısınca son verilmesi ise kovuşturmaya yer olmadığı kararı ya da hâkim onayının alınamaması hâlleri içindir (md 137/3); istemin yerine getirilmemesi bu hâller arasında sayılmaz.",
+    "dayanak": "5271 sayılı CMK md 137/1",
+    "zorluk": "medium",
+    "tur": "22"
+  }
+]

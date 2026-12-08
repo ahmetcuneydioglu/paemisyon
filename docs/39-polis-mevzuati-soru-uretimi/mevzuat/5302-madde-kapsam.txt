@@ -1,0 +1,83 @@
+# 5302 İl Özel İdaresi Kanunu — madde başına banka kapsamı (2026-11-24)
+# Konudaki soru: 34 · madde etiketi OLMAYAN: 8 (bunlar aşağıda sayılamaz; "0" kesin boş değildir)
+# Madde: 78 · dolu (>200 krkt): 59 · sorusuz dolu: 43 · 1–2 sorulu dolu: 15
+# sütunlar: madde | krkt | çıkmış/diğer soru | türetim sorusu | başlık
+
+md 1          |   150 |   0 |  0 | 
+md 2          |    34 |   0 |  0 | Kapsam
+md 3          |   327 |   1 |  0 | Tanımlar
+md 4          |   104 |   1 |  0 | Kuruluş
+md 5          |    53 |   0 |  0 | İl özel idaresinin görev alanı
+md 6          |  5058 |   1 |  0 | İl özel idaresinin görev ve sorumlulukları
+md 7          |  3069 |   2 |  0 | İl özel idaresinin yetkileri ve imtiyazları
+md 8          |   262 |   0 |  0 | İl özel idaresine tanınan muafiyetler
+md 9          |   158 |   0 |  0 | İl genel meclisi
+md 10         |  2049 |   0 |  0 | İl genel meclisinin görev ve yetkileri
+md 11         |   970 |   1 |  0 | Meclis başkanlık divanı
+md 12         |  1643 |   2 |  0 | Meclis toplantısı
+md 13         |   397 |   0 |  0 | Gündem
+md 14         |  1174 |   1 |  0 | Toplantı ve karar yeter sayısı
+md 15         |   575 |   1 |  0 | Meclis kararlarının kesinleşmesi
+md 16         |  1688 |   1 |  0 | İhtisas komisyonları
+md 17         |  1510 |   0 |  0 | Denetim komisyonu
+md 18         |   907 |   2 |  0 | Meclisin bilgi edinme ve denetim yolları
+md 19         |   189 |   0 |  0 | Başkan ve meclis üyelerinin görüşmelere katılamayacağı durumlar
+md 20         |   240 |   0 |  0 | Meclis üyelerinin yükümlülükleri
+md 21         |   456 |   1 |  0 | Meclis üyeliğinin sona ermesi
+md 22         |   617 |   2 |  0 | Meclisin feshi
+md 23         |   451 |   0 |  0 | Boşalan meclisin görevinin yerine getirilmesi
+md 24         |   454 |   0 |  0 | Meclis üyelerinin huzur hakları ve diğer sosyal hakları
+md 25         |   469 |   0 |  0 | İl encümeni
+md 26         |   913 |   4 |  0 | Encümenin görev ve yetkileri
+md 27         |  1365 |   2 |  0 | Encümen toplantısı
+md 28         |   289 |   0 |  0 | Encümen üyelerine verilecek ödenek
+md 29         |    65 |   0 |  0 | Vali
+md 30         |  1446 |   1 |  0 | Valinin görev ve yetkileri
+md 31         |   578 |   0 |  0 | Stratejik plân ve performans plânı
+md 32         |   181 |   0 |  0 | Yetki devri
+md 33         |   286 |   0 |  0 | İhtilaf halinde temsil yetkisinin devri
+md 34         |   820 |   0 |  0 | Görevden uzaklaştırma
+md 35         |  1260 |   0 |  0 | İl özel idaresi teşkilâtı
+md 36         |  4470 |   0 |  0 | Norm kadro ve personel istihdamı
+md 37         |   557 |   0 |  0 | Denetimin amacı
+md 38         |   622 |   0 |  0 | Denetimin kapsamı ve türleri
+md 39         |   491 |   0 |  0 | Faaliyet raporu
+md 40         |   929 |   1 |  0 | Hizmetlerde aksama
+md 41         |   201 |   0 |  0 | Denetimle ilgili diğer hükümler
+md 42         |   572 |   0 |  0 | İl özel idaresinin gelirleri
+md 43         |  1497 |   0 |  0 | İl özel idaresinin giderleri
+md 44         |   480 |   0 |  0 | İl özel idaresi bütçesi
+md 45         |   599 |   2 |  0 | Bütçenin hazırlanması ve kabulü
+md 46         |   358 |   0 |  0 | Harcama yetkilisi
+md 47         |   288 |   0 |  0 | Kesin hesap
+md 48         |   175 |   0 |  0 | Bütçe
+md 49         |   202 |   0 |  0 | Geçmiş yıl bütçesinin devamı
+md 50         |   412 |   0 |  0 | Gelecek yıllara yaygın hizmet yüklenmeleri
+md 51         |  2839 |   0 |  0 | Borçlanma
+md 52         |   134 |   0 |  0 | Şirket kurulması
+md 53         |   193 |   0 |  0 | İşletme tesisi
+md 54         |   548 |   0 |  0 | Borç ve alacakların takas ve mahsubu
+md 55         |   985 |   0 |  0 | İdarî yaptırımlar
+md 56         |   278 |   0 |  0 | İdarî yaptırım kararı verme yetkisi
+md 57         |   585 |   0 |  0 | Tutanak düzenlenmesi
+md 58         |   360 |   0 |  0 | Tutanağa itiraz ve karara bağlama
+md 59         |    33 |   0 |  0 | Kararların tebliği ve itiraz
+md 60         |   124 |   0 |  0 | İşyeri kapatma yaptırımının uygulanması
+md 61         |   389 |   0 |  0 | Toplatma ve yok etme
+md 62         |   475 |   0 |  0 | Yurt dışı ilişkileri
+md 63         |   247 |   0 |  0 | Görev ve ek ödenek
+md 64         |  1411 |   0 |  0 | Diğer kuruluşlarla ilişkiler
+md 65         |   469 |   0 |  0 | İl özel idaresi hizmetlerine gönüllü katılım
+md 66         |    66 |   0 |  0 | Yazışma
+md 67         |   396 |   0 |  0 | Avukatlık ücretinin dağıtımı
+md 68         |   192 |   0 |  0 | Yeniden değerleme oranının uygulanması
+md 69         |   758 |   0 |  0 | Acil durum plânlaması
+md 70         |   707 |   0 |  0 | Uygulanmayacak hükümler
+md 71         |   107 |   0 |  0 | Yürürlükten kaldırılan hükümler
+md 72         |    42 |   0 |  0 | Yürürlük
+md 73         |    45 |   0 |  0 | Yürütme
+md Geçici 1   |   251 |   0 |  0 | 
+md Geçici 2   |   428 |   0 |  0 | 
+md Geçici 3   |   198 |   0 |  0 | 
+md Geçici 4   |   288 |   0 |  0 | 
+md Geçici 5   |   797 |   0 |  0 | 

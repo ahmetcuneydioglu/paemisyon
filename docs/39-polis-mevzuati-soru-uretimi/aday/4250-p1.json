@@ -1,0 +1,87 @@
+[
+  {
+    "id": "4250-p1-01",
+    "articleNo": "7",
+    "kok": "4250 sayılı Kanun'a göre, aşağıdaki fiillerden hangilerine idarî para cezası vermeye mahallî mülkî amir yetkilidir?\nI. Alkollü içkinin otomatik satış makinesiyle satılması\nII. Alkollü içkinin saat 22.00 ile 06.00 arasında perakende olarak satılması\nIII. Akaryakıt istasyonunun mağazasında alkollü içki satılması",
+    "siklar": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru": "D",
+    "aciklama": "Cevap 7 nci maddenin iki fıkrasının birlikte okunmasıyla bulunur. Birinci fıkra, 6 ncı maddedeki yasakların yaptırımını bentlere ayırır; dördüncü fıkra merciyi bent bent gösterir: (a), (ç) ve (e) bentlerindeki cezaları vermeye metinde Tütün ve Alkol Piyasası Düzenleme Kurumu, televizyon ve radyolara uygulanacak cezaları vermeye Radyo ve Televizyon Üst Kurulu, birinci fıkranın DİĞER bentlerindeki cezaları vermeye mahallî mülkî amir yetkilidir. I, 6/5'in birinci cümlesidir; yaptırımı (e) bendine bağlanmıştır ve bu bent mülkî amire bırakılmamıştır. II, 6/5'in üçüncü cümlesidir; yaptırımı 2020'de eklenen (f) bendindedir. 11/6/2026 tarihli 7584 sayılı Kanun'la yapılan değişiklikle (f) bendi dördüncü fıkrada Kurumun yetkili olduğu bentler arasından çıkarılmıştır; değişiklik 20/6/2026'da yürürlüğe girmiştir ve bu cezayı bugün mahallî mülkî amir verir. III, 6/11'in ikinci cümlesindeki satış yasağıdır; yaptırımı satıcılara yönelik (d) bendindedir ve mülkî amirin yetkisindedir. Doğru cevap D'dir. B, değişiklikten önceki düzenin cevabıdır: 7584 sayılı Kanun'dan önce (f) bendindeki ceza da mülkî amirin yetkisi dışındaydı. Tuzak, aynı fıkranın (6/5) cümlelerinin aynı merciye bağlandığını sanmaktır: otomatik makineyle satışın yaptırımı ile saat yasağının yaptırımı ayrı bentlerde, ayrı mercilerdedir.",
+    "dayanak": "4250 sayılı Kanun md 7/1-d, -e, -f ve md 7/4 (karş. md 6/5, 6/11)",
+    "zorluk": "hard",
+    "tur": "onerme"
+  },
+  {
+    "id": "4250-p1-02",
+    "articleNo": "7",
+    "kok": "4250 sayılı Kanun'a göre, on sekiz yaşını doldurmamış bir kişiye alkollü içki satan fail hakkında, idarî para cezasının yanında Türk Ceza Kanunu hükmüne göre de ayrıca cezaya hükmolunabilmesi için aşağıdakilerden hangisi gerekir?",
+    "siklar": {
+      "A": "Satıcının daha önce aynı fiilden dolayı idarî para cezası almış olması",
+      "B": "Satışın gece saatlerinde perakende olarak yapılmış olması",
+      "C": "İçkiyi alan çocuğun on beş yaşını doldurmamış olması",
+      "D": "İçkinin satış yeri dışında tüketilmek üzere satılmış olması",
+      "E": "Fiil sonucunda çocuğun sağlığının tehlikeye sokulmuş olması"
+    },
+    "dogru": "E",
+    "aciklama": "6 ncı maddenin üçüncü fıkrası alkollü içkilerin tüketilmek veya beraberinde götürülmek üzere on sekiz yaşını doldurmamış kişilere satılmasını veya sunulmasını yasaklar; bu yasağın genel yaptırımı 7/1-b'deki idarî para cezasıdır. 7 nci maddenin ikinci fıkrası ise ceza kanununu ancak bir SONUÇ gerçekleşirse devreye sokar: yasağa aykırılık sonucunda çocuğun sağlığı tehlikeye sokulmuşsa fail hakkında AYRICA Türk Ceza Kanunu'nun 194 üncü maddesine göre cezaya hükmolunur. 'Ayrıca' kaydı önemlidir: idarî para cezası ceza kanunu yaptırımıyla ortadan kalkmaz, ikisi birlikte uygulanır. Doğru cevap E'dir. A, tekrar fikrine dayanır; Kanunda bu yasağın tekrarlanmasının sonucu ceza kanunu yaptırımı değil, belirli süre içinde üçüncü fiilde satış belgelerinin iptalidir (7/3). B, 6/5'in üçüncü cümlesindeki saat yasağını anıştırır; o ayrı bir kabahattir ve 7/2'nin şartı değildir. D, 6/6'daki dışarıya satış yasağından gelir; üstelik 6/3 küçüğe satışı içki yerinde tüketilecek olsa da beraberinde götürülecek olsa da yasaklar, yani satışın amacı ayırt edici değildir. C'deki yaş eşiği metinde yoktur; Kanun bu yasakta yalnız on sekiz yaş sınırını kullanır.",
+    "dayanak": "4250 sayılı Kanun md 7/2 (karş. md 6/3, 7/1-b, 7/3)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "4250-p1-03",
+    "articleNo": "7",
+    "kok": "4250 sayılı Kanun'a göre, alkollü içkileri saat 22.00 ile 06.00 arasında perakende olarak satma kabahatini kanunda öngörülen süre içinde üçüncü kez işlediği için perakende ve açık alkollü içki satış belgelerinin tamamı iptal edilen satıcıya, yeni satış belgesi verilmesi yasağı kaç yıl sürer?",
+    "siklar": {
+      "A": "Bir",
+      "B": "İki",
+      "C": "Üç",
+      "D": "Dört",
+      "E": "Beş"
+    },
+    "dogru": "B",
+    "aciklama": "7 nci maddenin 2020'de 7255 sayılı Kanun'la eklenen üçüncü fıkrası iki aşamalıdır. Önce, küçüklere satış yasağı (6/3) ile 22.00–06.00 arası perakende satış yasağı (6/5 üçüncü cümle) bakımından, kabahatin ilk fiilin işlenmesinden sonraki BEŞ YIL içinde üçüncü defa işlenmesi hâlinde satıcıya ait tüm perakende ve açık alkollü içki satış belgelerinin ayrıca iptaline karar verilir. Sonra, satış belgesi iptal edilen kişiye İKİ YIL süreyle yeni perakende ve açık alkollü içki satış belgesi verilemez. Doğru cevap B'dir. Tuzak, fıkradaki iki süreyi karıştırmaktır: beş yıl (E) fiillerin sayıldığı penceredir, yeni belge yasağının süresi değildir. Bir ve üç yıl (A, C), 6487 sayılı Kanun'la eklenen Geçici 1 inci maddedeki uyum ve geçiş süreleridir (tabelaların uygun hâle getirilmesi için bir yıl, mevcut soğutucuların kullanımı için üç yıl); iptal sonrasıyla ilgisi yoktur.",
+    "dayanak": "4250 sayılı Kanun md 7/3 (karş. Geçici 1)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "4250-p1-04",
+    "articleNo": "9",
+    "kok": "4250 sayılı Kanun'a göre, belediye veya il özel idaresi, alkollü içki satışı yapılacak iş yerine ruhsat vermeden önce yetkili kolluk kuvvetinin görüşünü alır. Kolluk kuvveti bu görüşü kaç gün içinde verir?",
+    "siklar": {
+      "A": "Üç",
+      "B": "Beş",
+      "C": "Yedi",
+      "D": "On",
+      "E": "On beş"
+    },
+    "dogru": "C",
+    "aciklama": "9 uncu maddenin birinci fıkrası satış belgesine giden yolu sıralar: satış belgesi almak isteyen kişi öncelikle belediye veya il özel idaresinden iş yeri açma ruhsatı ya da Kültür ve Turizm Bakanlığından turizm belgesi almak zorundadır; belediye veya il özel idaresi ruhsatı vermeden önce yetkili kolluk kuvvetinin görüşünü alır ve kolluk kuvveti görüşünü YEDİ GÜN içinde verir. Doğru cevap C'dir. Görüşü isteyenin kolluk değil, ruhsatı verecek idare olduğuna da dikkat edilmelidir. Çeldiriciler kolluğun karşılaştığı başka sürelerdir: on beş gün (E), 4207 sayılı Kanun'da tütün ürünleri firmalarının istenen bilgileri ilgili kurumlara verme süresidir; on gün (D), aynı Kanunda üçüncü tekerrürde iş yeri kapatmanın alt sınırıdır; beş iş günü (B), PVSK'nın 8 inci maddesinde faaliyetten men edilen iş yerinin ruhsatının iptali için öngörülen süredir. Hiçbiri alkollü içki satış yerine ilişkin kolluk görüşünün süresi değildir.",
+    "dayanak": "4250 sayılı Kanun md 9/1 son cümle",
+    "zorluk": "easy",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "4250-p1-05",
+    "articleNo": "9",
+    "kok": "4250 sayılı Kanun'a göre, alkollü içkilerin perakende veya açık olarak satıldığı yerler ile örgün eğitim kurumları, öğrenci yurtları ve ibadethaneler arasında bulunması gereken mesafe şartı hangi tarih itibarıyla aranır?",
+    "siklar": {
+      "A": "Alkollü içki satış belgesinin verildiği tarih",
+      "B": "İş yeri açma ruhsatı için başvuru yapıldığı tarih",
+      "C": "Kolluk kuvvetinin görüşünü bildirdiği tarih",
+      "D": "İş yeri açma ruhsatının verildiği tarih",
+      "E": "İş yerinde satışa fiilen başlanıldığı tarih"
+    },
+    "dogru": "A",
+    "aciklama": "Hüküm 9 uncu maddenin üçüncü fıkrasındadır: 'Mesafe şartı, satış belgesinin verildiği tarih itibarıyla aranır.' İkinci fıkra, bu Kanun kapsamındaki ürünlerin perakende veya açık satıldığı yerler ile örgün eğitim kurumları ve dershaneler, öğrenci yurtları ve ibadethaneler arasında kapıdan kapıya asgari bir mesafe arar ve turizm belgeli işletmeleri bu şartın dışında tutar; üçüncü fıkra şartın hangi an itibarıyla değerlendirileceğini belirler. Doğru cevap A'dır. En güçlü çeldirici D'dir: birinci fıkraya göre iş yeri açma ruhsatı satış belgesinden ÖNCE alınır ve aday şartın ilk izin anında aranacağını düşünür. Oysa mesafe şartı ruhsata değil, satış belgesine bağlanmıştır; ruhsat ile satış belgesi ayrı idarî belgelerdir. B ve C, ruhsat sürecinin aşamalarıdır (başvuru ve ruhsattan önce alınan kolluk görüşü). E, belgenin verilmesinden sonraki fiilî durumdur ve Kanunda bir ölçüt olarak geçmez. Ayrıca Kanunun Geçici 1 inci maddesi, o maddenin yayımından önce iş yeri açma ruhsatı ve satış belgesi almış işletmeler için ikinci fıkrayı hiç uygulamaz; bu, şartın aranacağı andan ayrı bir geçiş hükmüdür.",
+    "dayanak": "4250 sayılı Kanun md 9/3 (karş. md 9/1, 9/2, Geçici 1)",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  }
+]

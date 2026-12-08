@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rutbe-yon-p2-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 2); kör: bilgiyle doğru (%45), salt şıkla doğru (%45); puan {'sinavDegeri': 3, 'ayirtEdicilik': 2, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; makul orta değer (iki uç + orta: aynı rütbe / bir üst / iki üst)); gözcü sınav değeri 2; kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat doğru (28/2 'sınava girecek personelden en az bir üst rütbede'). Kalite: sözlü sınav komisyonu üyelerinin rütbesi kolluğa dokunmayan kurum içi sınav işleyişidir (09 kural 23 Kas/7, 24 Kas/7). Şık takımında B 'en az aynı' – E 'en az bir üst' – C 'en az iki üst' dizisi var; 'sınav yapan sınava girenden üst olur' sağduyusu A/B'yi, 'aşırı şart' sezgisi C/D'yi düşürür, doğru şık orta yol olarak kalır. Bilmeyen de bulur."
+  },
+  {
+    "id": "rutbe-yon-p2-02",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle doğru (%55), salt şıkla doğru (%45); puan {'sinavDegeri': 3, 'ayirtEdicilik': 2, 'dogallik': 3}. RED/ROTUS: salt şıkla doğru (%45; ızgara: yazılı × maddi hata; idari sınavlarda yaygın itiraz kalıbı); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat: md 31/1 'Yazılı sınav sonuçlarına, maddi hata bulunduğu iddiasıyla … itirazda bulunulabilir' D'yi doğrular; sözlü sınav için itiraz yolu öngörülmemiş (A, E), konu maddi hatayla sınırlı (B, C). Kök 'öngörülen itiraz yolu' dediği için genel idari yargı yolu ikinci doğru doğurmaz. Saat/gün değerleri şıklara girmemiş (analistin iki doğru uyarısı karşılanmış). Izgara: A, B, D {Sözlü, Yazılı} × {maddi hata, içerik} ızgarasının üç köşesi, C ve E dışarıda; doğru şık ızgara içinde, kesişim tek başına vermiyor. Adayın kendi terfi sınavındaki hak arama yolu; değer 3 (sınırda, kurum içi). Risk: 'itiraz yazılıya olur' sağduyusu bir konumu verir; kör çözüme bırakıldı. Not: yönetmelik adı."
+  },
+  {
+    "id": "rutbe-yon-p2-03",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 3); kör: bilgiyle doğru (%50), salt şıkla doğru (%45); puan {'sinavDegeri': 3, 'ayirtEdicilik': 2, 'dogallik': 3}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; B/C/E üç şıkta ortak öbek 'emsalleri gibi' + mali hak doğurmaz orta yolu); kör puan < 3: {'ayirtEdicilik': 2}. Gözcü: Mevzuat temiz (33/1: terfi tarihi emsalleri gibi, 'ancak bu durum geriye yönelik olarak herhangi bir mali hak doğurmaz'; kök 'yurt dışı kurs' ile kurulmuş, misyon koruma geçmiyor). Kusur kestirmede: B, C, E aynı öbekle açılıyor ('Rütbe terfi tarihi emsalleri gibi değerlendirilir'), en sık öbek doğruyu üçe indirir; B ↔ C ikiz (mali hak ödenir / doğurmaz); E kıdem tanımıyla (md 4/ğ) kendi içinde çelişik olduğu için sağduyuyla düşer. Kalan B–C'de doğru şık kamu personel mevzuatının kalıp cümlesidir ('geriye yönelik mali hak doğurmaz'); test bilen aday onu seçer. Tek şık değişikliği ikizi ve kalıbı birlikte çözmez."
+  },
+  {
+    "id": "rutbe-yon-p2-04",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 3); kör: bilgiyle yanlış (%45), salt şıkla yanlış (%30); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: md 38 (2020 değişik) 'Yazılı, sözlü ve hizmetiçi eğitim sınav sonuçları, sınava girilen yıla ilişkin terfi değerlendirmesi için geçerlidir' A'yı doğrular; B, C metinde yok; D ve E üç sonucu ayıran karma çözümler, metin üçünü aynı kurala bağlar. Yıl içinde birden fazla kurul toplanması (21/2) A ile çelişmez ('yıla ilişkin'). C'deki 'beş yıl' 23/2'deki beş defa sınırını çağrıştırır; açıklama değeri yazmamış. Bankada sınav sonucunun geçerliliği ölçülmemiş. Polis amirinin kendi terfi statüsü; değer 3. Not: yönetmelik adı."
+  }
+]

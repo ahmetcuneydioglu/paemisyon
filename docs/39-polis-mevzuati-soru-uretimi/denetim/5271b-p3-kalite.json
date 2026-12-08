@@ -1,0 +1,21 @@
+[
+  {
+    "id": "5271b-p3-01",
+    "karar": "RED",
+    "gerekce": "TUR 2: üretici çıkardı."
+  },
+  {
+    "id": "5271b-p3-02",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: Yeniden yazım kusur doğurmadı. Kök tek konuya indi (yalnız kayıtlar), beş önerme aynı özneyle paralel. 236/9 önermesi çıktı, yerine 236/7'nin gizlilik cümlesi geldi; bankada basılmamış (236 soruları #129 ve #284 yalnız 236/1–3'ü ölçüyor). Birinci turda değer verdiğim yapı korunmuş: aday C ('kimseye verilmez') ile D'yi ('tutanağı şüpheliye verilir') çelişik sanar, yanlış önerme B korumacı sezgiyle doğru görünür. B 'şüpheliye izletilemez' 236/8 son cümlesine göre kesin yanlış; tek cevap. Not: A, C ve E aynı fıkranın tek cümlesinden üç parça; cümleyi bilen üçünü birden eler, bu bilgiyle eleme, kestirme değil.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p3-03",
+    "karar": "ONAY",
+    "sinavDegeri": 4,
+    "gerekce": "TUR 2: Kök ve şıklar aynen; doğru şık aynı. Açıklamadan birinci turda işaret ettiğim yorum cümlesi çıktı, kalan cümleler 332/1–2 lafzına uygun. Birinci turdaki notlar geçerli: bankadaki #23 A şıkkı (161/5) aynı sonucu doğru önerme olarak basıyor ama ölçmüyor; A–B aynı eksenin iki ucu.",
+    "oneri": ""
+  }
+]

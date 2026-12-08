@@ -1,0 +1,194 @@
+# 5237g-p3 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5237g-p3-01
+ADAY: 5237 sayılı TCK'ya göre, hapis cezasının ertelenmesine karar verilebilmesi için kişinin, daha önce kasıtlı bir suçtan dolayı aşağıdaki sürelerden hangisinden fazla hapis cezasına mahkûm edilmemiş olması gerekir?
+ADAY DOĞRU: Üç ay
+  — skor 0.50 | Ceza Hukuku / Türk Ceza Kanunu | published | id 008be4f4-1df7-46c3-9bbc-f43718958c1e
+    5237 sayılı Türk Ceza Yasası'na göre suçta tekerrür hakkında, I. Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi ve cezanın infaz edilmiş olması durumunda, tekerrür hükümleri uygulanır. II. Tekerrür hükümleri, önceden işlenen suçtan dolayı 5 yıldan fazla süreyle hapis cezasına mahkûmiyet durumunda, bu cezanın infaz edildiği tarihten itibaren 5 yıl, 5 yıl v
+    A) I ve III
+    B) Yalnız IV
+    C) I ve IV  ✔
+    D) I, II ve IV
+    E) I, III ve IV
+  — skor 0.49 | Ceza Hukuku / Türk Ceza Kanunu | published | id cba5a5c8-9c01-4762-838a-d07ea7edaad8
+    5237 sayılı Türk Ceza Yasası'na göre hapis cezası hakkında, I. Müebbet hapis cezası, hükümlünün yaşamı boyunca devam eder; yasa ve Cumhurbaşkanınca çıkarılan yönetmelikte belirtilen sıkı güvenlik rejimine göre çektirilir. II. Süreli hapis cezası, yasada aksi belirtilmeyen durumlarda 3 aydan az, 20 yıldan fazla olamaz. III. Süreli hapis cezası, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yarg
+    A) I ve II
+    B) I ve III
+    C) II ve III
+    D) I, II ve III  ✔
+    E) II, III ve IV
+  — skor 0.47 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b8fd6be4-7147-486b-9c19-04f4c7a7e0ee
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdakilerden hangisi kamu davasının açılmasının ertelenmesine karar verilebilmesi için gereken koşullar arasında yer almaz?
+    A) Soruşturma sonucunda şüphelinin suç işlemekten çekineceği kanısının oluşması
+    B) Kamu davasının açılmasının ertelenmesinin toplum açısından davanın açılmasından daha yararlı olması
+    C) Şüphelinin daha önce herhangi bir suçtan dolayı hapis cezasıyla mahkûm olmamış bulunması  ✔
+    D) Mağdurun veya kamunun uğradığı zararın tamamen giderilmesi
+    E) Kamu davasının açılmasının ertelenmesinin şüpheli açısından davanın açılmasından daha yararlı olması
+  — skor 0.39 | Ceza Hukuku / Türk Ceza Kanunu | published | id 338c929b-cbc7-4acd-9f60-66d2e6af1999
+    5237 sayılı TCK'ya göre, özel yaş gruplarına ilişkin istisna saklı kalmak üzere, bir hapis cezasının ertelenebilmesi için mahkûm olunan ceza en fazla ne kadar olmalıdır?
+    A) Bir yıl
+    B) İki yıl  ✔
+    C) Üç yıl
+    D) Beş yıl
+    E) On yıl
+  — skor 0.38 | Ceza Hukuku / Türk Ceza Kanunu | published | id 8ab55a36-7486-462d-a977-d8f438a4f8ae
+    I. Erteleme sonucunda olaysız geçen deneme süresi II. Gözlem altında geçen süre III. Tutuklulukta geçen süre IV. Hükümlülükte geçen süre 5237 sayılı Türk Ceza Yasası'na göre bir suçtan dolayı yabancı ülkede geçirilen yukarıdaki sürelerden hangileri aynı suçtan dolayı Türkiye'de verilecek cezadan mahsup edilmez?
+    A) Yalnız I  ✔
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) II ve IV
+
+## 5237g-p3-02
+ADAY: 5237 sayılı TCK'ya göre, Kanunda belirlenen dava zamanaşımı süresi sekiz yıl olan bir suçta bu süre, zamanaşımının kesilmesi hâlinde en fazla kaç yıla kadar uzar?
+ADAY DOĞRU: On iki
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99eb8f70-a3e6-445d-a860-245502772e28
+    I. Müsadereye ilişkin hüküm, kesinleşmeden itibaren 5 yıl geçtikten sonra infaz edilmez. II. Ceza zamanaşımı, kamu davasının açıldığı veya sanığın herhangi bir biçimde yakalandığı günden itibaren işlemeye başlar. III. Dava ve ceza zamanaşımı resen uygulanır ve bundan şüpheli, sanık ve hükümlü vazgeçemez. IV. Dava zamanaşımını kesen birden fazla nedenin bulunması durumunda, zamanaşımı süresi ilk ke
+    A) Yalnız I
+    B) Yalnız IV
+    C) II ve III
+    D) III ve IV
+    E) I, II ve IV  ✔
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 338c929b-cbc7-4acd-9f60-66d2e6af1999
+    5237 sayılı TCK'ya göre, özel yaş gruplarına ilişkin istisna saklı kalmak üzere, bir hapis cezasının ertelenebilmesi için mahkûm olunan ceza en fazla ne kadar olmalıdır?
+    A) Bir yıl
+    B) İki yıl  ✔
+    C) Üç yıl
+    D) Beş yıl
+    E) On yıl
+  — skor 0.24 | Ceza Hukuku / Türk Ceza Kanunu | published | id 39ae2019-24ac-412c-bd1c-ce8f6305800d
+    5237 sayılı Türk Ceza Kanunu’na göre kanunda başka türlü yazılmış olan hâller dışında kamu davası, beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda kaç yıl geçmesiyle düşer?
+    A) On beş  ✔
+    B) On
+    C) Sekiz
+    D) Beş
+  — skor 0.24 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id e02a0df8-f443-4f81-9002-ec9be5550a46
+    2577 sayılı İdari Yargılama Usulü Kanunu’na göre dava açma süresi, özel kanunlarında ayrı süre gösterilmeyen hâllerde Danıştay’da en fazla kaç gündür?
+    A) On beş
+    B) Otuz
+    C) Altmış  ✔
+    D) Yetmiş beş
+  — skor 0.23 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a15438fb-357f-4519-a397-d7230949bbfe
+    Normal gözaltı süresi ile toplumsal olaylar sırasında toplu olarak işlenen suçlarda mülki amirce belirlenen kolluk amirinin verebileceği gözaltı süresi karşılaştırıldığında hangisi doğrudur?
+    A) Normal gözaltı 48 saat, toplumsal olaylarda 24 saattir
+    B) İkisi de 24 saattir
+    C) Normal gözaltı 12 saat, toplumsal olaylarda 48 saattir
+    D) Normal gözaltı 24 saat, toplumsal olaylarda toplu suçta kolluk amiri kararı kırk sekiz saate kadardır  ✔
+    E) İkisi de 48 saattir
+
+## 5237g-p3-03
+ADAY: 5237 sayılı TCK'ya göre, hükmedilen yirmi yıl ve daha fazla süreli hapis cezaları, kural olarak kaç yıllık ceza zamanaşımı süresinin geçmesiyle infaz edilmez?
+ADAY DOĞRU: Yirmi dört
+  — skor 0.40 | Ceza Hukuku / Türk Ceza Kanunu | published | id 66a44f65-2dc8-46a1-93a5-93fdac9d1fa3
+    I. Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla mahkûm olunan 30 gün ve daha az süreli hapis cezası ile eylemi işlediği tarihte 18 yaşını doldurmamış veya 65 yaşını bitirmiş bulunanların mahkûm edildiği 1 yıl veya daha az süreli hapis cezası, yargıç uygun görürse seçenek yaptırımlardan birine çevrilebilir. II. Uygulamada asıl mahkûmiyet çevrilen adli para cezası veya tedbirdir. III. H
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II
+    E) II ve III
+  — skor 0.39 | Ceza Hukuku / Türk Ceza Kanunu | published | id 39ae2019-24ac-412c-bd1c-ce8f6305800d
+    5237 sayılı Türk Ceza Kanunu’na göre kanunda başka türlü yazılmış olan hâller dışında kamu davası, beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda kaç yıl geçmesiyle düşer?
+    A) On beş  ✔
+    B) On
+    C) Sekiz
+    D) Beş
+  — skor 0.37 | Ceza Hukuku / Türk Ceza Kanunu | published | id e6edd0aa-c10b-4bca-9f63-de3bdda37867
+    Ahmet, kasten işlediği bir suç dolayısı ile 4 yıl süreli hapis cezasına mahkûm ediliyor ve bu karar kesinleşiyor. 5237 sayılı Türk Ceza Kanunu'na göre Ahmet hakkında, bu cezanın infaz edildiği tarihten itibaren en fazla kaç yıl içinde kasten işlenen suçlar dolayısı ile tekerrür hükümleri uygulanır?
+    A) 1
+    B) 2
+    C) 3  ✔
+    D) 4
+    E) 5
+  — skor 0.35 | Ceza Hukuku / Türk Ceza Kanunu | published | id da7c4245-c310-4732-a2d3-1cafbb2c0532
+    I. Suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü durumlarda, hapis cezasına hükmedilmişse bu ceza artık adli para cezasına çevrilmez. II. Bilinçli taksirle işlenen suçlardan dolayı hükmolunan hapis cezası uzun süreli de olsa bu ceza, diğer koşulların varlığı durumunda adli para cezasına çevrilebilir. III. Hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan te
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) Yalnız III
+    D) I ve II
+    E) II ve III
+  — skor 0.34 | Ceza Hukuku / Türk Ceza Kanunu | published | id c05bb972-d705-40de-bd50-8004ab058d5c
+    5237 sayılı Türk Ceza Kanunu'na göre hükmedilen en fazla ne kadar süreli hapis cezası, kısa süreli hapis cezasıdır?
+    A) 2 ay
+    B) 3 ay
+    C) 6 ay
+    D) 1 yıl  ✔
+    E) 2 yıl
+
+## 5237g-p3-04
+ADAY: 5237 sayılı TCK'ya göre, hapis cezasının bir kısmını çektikten sonra infaz kurumundan kaçan hükümlü hakkında ceza zamanaşımı süresi aşağıdakilerden hangisi esas alınarak hesaplanır?
+ADAY DOĞRU: Kalan ceza miktarı
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id 093eb188-5260-4138-8a49-530725fb65a4
+    5237 sayılı Türk Ceza Yasası'na göre kasten işlenen bir suçtan dolayı mahkûm olunan hapis cezası infaz edilemezse cezaya bağlı hak yoksunlukları bundan nasıl etkilenir?
+    A) Hak yoksunlukları uygulanmaz.
+    B) Hükmün kesinleşmesinden itibaren 3 yıl uygulanır.
+    C) Hükmün kesinleşmesinden itibaren 5 yıl uygulanır.
+    D) Dava zamanaşımı süresi doluncaya kadar uygulanır.
+    E) Ceza zamanaşımı süresi doluncaya kadar uygulanır.  ✔
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id c5e807ea-c81c-4622-9a57-07149d890fa3
+    I. Kendi altsoyu üzerinde kayyımlık yapabilme II. Vakıf veya dernek yöneticisi olabilme III. Sürekli, süreli veya geçici bir kamu görevinde istihdam edilme IV. Bir kamu kurumunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etme 5237 sayılı Türk Ceza Yasası'na göre mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri u
+    A) Yalnız I  ✔
+    B) Yalnız II
+    C) I ve III
+    D) I ve IV
+    E) III ve IV
+  — skor 0.28 | Ceza Hukuku / Türk Ceza Kanunu | published | id 008be4f4-1df7-46c3-9bbc-f43718958c1e
+    5237 sayılı Türk Ceza Yasası'na göre suçta tekerrür hakkında, I. Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi ve cezanın infaz edilmiş olması durumunda, tekerrür hükümleri uygulanır. II. Tekerrür hükümleri, önceden işlenen suçtan dolayı 5 yıldan fazla süreyle hapis cezasına mahkûmiyet durumunda, bu cezanın infaz edildiği tarihten itibaren 5 yıl, 5 yıl v
+    A) I ve III
+    B) Yalnız IV
+    C) I ve IV  ✔
+    D) I, II ve IV
+    E) I, III ve IV
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id f448cc28-ed66-42e7-9b9d-69a75ea8be37
+    5237 sayılı Türk Ceza Yasası'na göre temel cezanın hesaplanması hakkında aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir.
+    B) 1 gün, 24 saat; 1 ay, 30 gündür.
+    C) Yıl, resmi takvime göre hesap edilir.
+    D) Hapis cezası için bir günün, adli para cezası için 10 Türk lirasının arta kalanı hesaba katılmaz ve bu cezalar infaz edilmez.  ✔
+    E) Süreli hapis cezasını gerektiren bir suçtan dolayı belirlenen sonuç ceza, 30 yıldan fazla olamaz.
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99eb8f70-a3e6-445d-a860-245502772e28
+    I. Müsadereye ilişkin hüküm, kesinleşmeden itibaren 5 yıl geçtikten sonra infaz edilmez. II. Ceza zamanaşımı, kamu davasının açıldığı veya sanığın herhangi bir biçimde yakalandığı günden itibaren işlemeye başlar. III. Dava ve ceza zamanaşımı resen uygulanır ve bundan şüpheli, sanık ve hükümlü vazgeçemez. IV. Dava zamanaşımını kesen birden fazla nedenin bulunması durumunda, zamanaşımı süresi ilk ke
+    A) Yalnız I
+    B) Yalnız IV
+    C) II ve III
+    D) III ve IV
+    E) I, II ve IV  ✔
+
+## 5237g-p3-05
+ADAY: 5237 sayılı TCK'ya göre, özel işaret ve kıyafetleri usulsüz kullanma suçundan dolayı önödemede bulunan kişinin, ilk suçtan iki yıl sonra aynı suçu yeniden işlemesi hâlinde ikinci suç nedeniyle aşağıdakilerden hangisi geçerlidir?
+ADAY DOĞRU: Fail hakkında önödeme hükümleri uygulanmaz.
+  — skor 0.36 | Ceza Hukuku / Türk Ceza Kanunu | published | id c84a4b9c-8976-4607-8612-5f9a5cb148f3
+    5237 sayılı Türk Ceza Yasası'na göre I. 3 aydan 1 yıla kadar hapis cezasını gerektiren özel işaret ve kıyafetleri usulsüz kullanma II. 3 aydan 2 yıla kadar hapis veya adli para cezası ile cezasını gerektiren sesli, yazılı veya görüntülü bir iletiyle işlenen hakaret suçu III. 3 aydan 2 yıla kadar hapis veya adli para cezasını gerektiren kişinin hatırasına hakaret suçlarından hangileri bakımından ön
+    A) Yalnız I
+    B) Yalnız III  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 9339dd71-d756-4fa6-a43d-47f52fd79665
+    Yurt dışında işlediği yağma suçundan dolayı yabancı mahkemeler tarafından 2016 yılında 5 yıl hapis cezasına mahkûm edilen Türk vatandaşı Ahmet, cezanın infazına başlanmadan 2023 yılında Türkiye'de kasten yaralama suçu işler. Buna göre Ahmet'in işlemiş olduğu ikinci suçtan dolayı tekerrür hükümlerinin uygulanması bakımından aşağıdaki ifadelerden hangisi doğrudur?
+    A) Yurt dışında işlenen yağma suçu tekerrüre esas olmadığından tekerrür hükümleri uygulanmaz.
+    B) Yurt dışında işlenen yağma tekerrüre esas olmakla birlikte ikinci suçla aynı türden olmadığından tekerrür hükümleri uygulanmaz.
+    C) İkinci suç tekerrür süresi dolduktan sonra işlendiğinden tekerrür hükümleri uygulanmaz.
+    D) İlk suçun cezası henüz infaz edilmediği için tekerrür hükümleri uygulanmaz.
+    E) Tekerrür hükümleri uygulanır.  ✔
+  — skor 0.24 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99eb8f70-a3e6-445d-a860-245502772e28
+    I. Müsadereye ilişkin hüküm, kesinleşmeden itibaren 5 yıl geçtikten sonra infaz edilmez. II. Ceza zamanaşımı, kamu davasının açıldığı veya sanığın herhangi bir biçimde yakalandığı günden itibaren işlemeye başlar. III. Dava ve ceza zamanaşımı resen uygulanır ve bundan şüpheli, sanık ve hükümlü vazgeçemez. IV. Dava zamanaşımını kesen birden fazla nedenin bulunması durumunda, zamanaşımı süresi ilk ke
+    A) Yalnız I
+    B) Yalnız IV
+    C) II ve III
+    D) III ve IV
+    E) I, II ve IV  ✔
+  — skor 0.24 | Ceza Hukuku / Türk Ceza Kanunu | published | id c5e45152-9399-42e0-b9d1-bffced5e5898
+    (A), (B)'ye ateş etmiş ancak kurşunlar (B)'nin eşi (C)'ye isabet etmiş ve ölmüştür. (A), daha sonra tekrar ateş ederek (B)'yi de öldürmüştür. İlk derece mahkemesi failin hedeflediği kişinin (B) olması nedeni ile fikri içtima hükümlerini uygulayarak tek suçtan dolayı faile ceza vermiştir. Buna göre olayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) İlk derece mahkemesinin kararı, eylem tek olmadığı için yanlıştır.
+    B) İlk derece mahkemesinin kararı, birbirinden farklı suçlar oluşmadığı için yanlıştır.
+    C) Olayda gerçek içtima hükümleri uygulanmalıdır.
+    D) Failin tek bir hedefinin olması fikri içtima hükümlerinin uygulanmasını gerektirir.  ✔
+    E) İlk durumda tek sonuçlu sapma vardır.
+  — skor 0.22 | Ceza Hukuku / Türk Ceza Kanunu | published | id 02d90bbb-195e-4333-88ca-bf7a51020cd2
+    (F), aynı suç işleme kararıyla birer gün arayla (X) aşiretine mensup 10 kişiyi öldürmüş, 3 kişiyi de yaralamıştır. Cumhuriyet savcısı (C), zincirleme kasten öldürme ve yaralama suçlarından dolayı (F) hakkında iddianame düzenlemiş ancak mahkeme (F)'yi 10 kişiyi öldürmek ve 3 kişiyi yaralamaktan dolayı ayrı ayrı mahkûm etmiştir. Sanığın avukatının ve (C)'nin karara karşı yasa yoluna başvurması üzeri
+    A) Olayda öldürme ve yaralama suçları zincirleme suç olarak işlendiğinden Cumhuriyet savcısının iddianamede yaptığı nitelendirme doğrudur.
+    B) Aynı suç işleme kararıyla yasanın aynı hükmünün birden fazla ihlal edildiği durumlarda ihlal sayısı kadar suç olduğundan Yargıtay'ın bozma kararı yanlıştır.
+    C) Failde aynı suç işleme kararı olsa bile olayda yasanın aynı hükmünü birden fazla ihlal söz konusu olmadığından Yargıtay'ın bozma kararı yanlıştır.
+    D) Kasten öldürme ve yaralama suçlarında zincirleme suç hükümlerinin uygulanması mümkün olmadığından mahkemenin kararı doğrudur.  ✔
+    E) Mahkeme, Cumhuriyet savcısının iddianamesindeki nitelendirmeyle bağlı olduğundan verdiği karar yanlıştır.

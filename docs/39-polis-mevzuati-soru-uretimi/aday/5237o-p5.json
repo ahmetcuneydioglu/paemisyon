@@ -1,0 +1,70 @@
+[
+  {
+    "id": "5237o-p5-01",
+    "articleNo": "228",
+    "kok": "Bir iş yeri sahibi, iş yerinin bir odasını kumar oynanması için müşterilerine ayırmış, kendisi oyunlara katılmamıştır. 5237 sayılı TCK'ya göre bu olayda aşağıdakilerden hangisi suç işlemiştir?",
+    "siklar": {
+      "A": "Yalnız iş yeri sahibi",
+      "B": "Yalnız kumar oynayanlar",
+      "C": "İş yeri sahibi ve kumar oynayanların tümü",
+      "D": "İş yeri sahibi ve oyundan kazanç sağlayanlar",
+      "E": "Yalnız oyundan kazanç sağlayanlar"
+    },
+    "dogru": "A",
+    "aciklama": "TCK md 228/1 tek bir fiili cezalandırır: kumar oynanması için YER VE İMKÂN SAĞLAMAK. Maddenin öbür fıkraları da hep bu fiilin ağırlaşmış biçimleridir (çocuklar için yer sağlama, bilişim sistemi, örgüt, tüzel kişi); hiçbir fıkra kumar OYNAYANI fail olarak göstermez. Bu yüzden odayı ayıran iş yeri sahibi oyuna katılmasa da suç işlemiştir; masadaki oyuncular için TCK'da tanımlanmış bir suç yoktur. Md 228/6'daki tanım (kazanç amacıyla icra edilen, kâr ve zararı talihe bağlı oyun) yalnız bir oyunun kumar sayılıp sayılmayacağını belirler; oyundan kazanç sağlamış olmak oyuncuyu bu suçun faili yapmaz. Oynayan kişi hakkındaki yaptırım TCK'da değil başka bir kanunda düzenlenmiştir ve TCK'daki suçla sık karıştırılır.",
+    "dayanak": "5237 sayılı TCK md 228/1, 228/6",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237o-p5-02",
+    "articleNo": "229",
+    "kok": "5237 sayılı TCK'ya göre “dilencilik” suçuyla ilgili,\nI. Sokakta kendisi dilenen kişi bu suçun failidir.\nII. Suçun eş tarafından işlenmesi hâlinde ceza artırılır.\nIII. Ruh bakımından kendini idare edemeyecek durumdaki bir kişiyi dilencilikte araç olarak kullanmak bu suçu oluşturur.\nifadelerinden hangileri doğrudur?",
+    "siklar": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru": "D",
+    "aciklama": "Suçun adı “dilencilik” olsa da md 229/1'in cezalandırdığı kişi dilenen değil, BAŞKASINI DİLENCİLİKTE ARAÇ OLARAK KULLANAN kişidir. Araç olarak kullanılanlar iki gruptur: çocuklar ile beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseler; III. ifade ikinci grubu anlatır ve doğrudur. Md 229/2, suçun üçüncü derece dâhil kan veya kayın hısımları ya da EŞ tarafından işlenmesini cezayı artıran hâl sayar; II. ifade doğrudur. I. ifade yanlıştır: kendisi dilenen kişi bu maddede fail olarak gösterilmemiştir. Madde başlığının çağrıştırdığı ile maddenin tanımladığı fiil aynı değildir.",
+    "dayanak": "5237 sayılı TCK md 229/1, 229/2",
+    "zorluk": "medium",
+    "tur": "onerme"
+  },
+  {
+    "id": "5237o-p5-03",
+    "articleNo": "234",
+    "kok": "5237 sayılı TCK'ya göre çocuğun kaçırılması ve alıkonulması suçunda aşağıdakilerden hangisi cezanın artırılmasını gerektirir?",
+    "siklar": {
+      "A": "Fiilin hile kullanılarak işlenmesi",
+      "B": "Çocuğun kendini savunamayacak durumda olması",
+      "C": "Failin velayet yetkisi elinden alınmış ana veya baba olması",
+      "D": "Fiilin kamu görevinin sağladığı nüfuz kötüye kullanılarak işlenmesi",
+      "E": "Çocuğun on iki yaşını bitirmemiş olması"
+    },
+    "dogru": "E",
+    "aciklama": "Md 234/2 iki artırım nedeni sayar: fiilin CEBİR VEYA TEHDİT kullanılarak işlenmesi ve çocuğun henüz ON İKİ YAŞINI BİTİRMEMİŞ olması. Fıkrada hile yoktur; hile, nüfuzun kötüye kullanılması ve mağdurun kendini savunamayacak durumda bulunması md 109'daki kişiyi hürriyetinden yoksun kılma suçunun hükümleridir ve bu suça taşınamaz. Velayet yetkisi elinden alınmış ana veya baba ise artırım nedeni değil, md 234/1'de suçun failidir (üçüncü derece dâhil kan hısmıyla birlikte); temel hâl zaten onların, on altı yaşını bitirmemiş çocuğu cebir veya tehdit kullanmaksızın kaçırması ya da alıkoymasıdır.",
+    "dayanak": "5237 sayılı TCK md 234/1, 234/2",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5237o-p5-04",
+    "articleNo": "294",
+    "kok": "5237 sayılı TCK'ya göre, tutuklunun kaçmasını sağlama suçunun tutuklunun kardeşi tarafından işlenmesi hâlinde aşağıdakilerden hangisi uygulanır?",
+    "siklar": {
+      "A": "Cezaya hükmolunmaz.",
+      "B": "Ceza verilmekten vazgeçilebilir.",
+      "C": "Verilecek ceza indirilir.",
+      "D": "Cezada değişiklik yapılmaz.",
+      "E": "Verilecek ceza artırılır."
+    },
+    "dogru": "C",
+    "aciklama": "Gözaltına alınanın, tutuklunun ya da hükümlünün kaçmasını sağlama suçunda yakınlık cezayı ortadan KALDIRMAZ. Md 294/6'ya göre suç üstsoy, altsoy, eş veya kardeş tarafından işlenirse fail yine cezalandırılır; yalnız verilecek ceza İNDİRİLİR. İndirim hâkimin takdirine bırakılmamıştır, fıkra “indirilir” der. Adliyeye karşı kimi suçlarda aynı yakınlık cezayı tümüyle kaldırdığı için bu fıkra en çok o hükümlerle karıştırılır; kaçmayı sağlamada kanun koyucu yakını cezasız bırakmamıştır.",
+    "dayanak": "5237 sayılı TCK md 294/6",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  }
+]

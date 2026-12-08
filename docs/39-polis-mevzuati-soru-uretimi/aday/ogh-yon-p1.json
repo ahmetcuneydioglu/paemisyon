@@ -1,0 +1,104 @@
+[
+  {
+    "id": "ogh-yon-p1-01",
+    "articleNo": "9",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, toplantı, konser, sahne gösterileri ve benzeri etkinliklerde geçici özel güvenlik izni kim tarafından alınır?",
+    "siklar": {
+      "A": "Etkinliği düzenleyen kişi veya kuruluş",
+      "B": "Etkinliğin yapılacağı yerin maliki veya işleteni",
+      "C": "Hizmeti yerine getirecek güvenlik şirketi",
+      "D": "Etkinliğin yapılacağı yerin belediyesi",
+      "E": "Etkinliğin güvenliğinden sorumlu genel kolluk amiri"
+    },
+    "dogru": "C",
+    "aciklama": "Geçici ve acil hâllerde özel güvenlik izni, 9 uncu maddenin ikinci fıkrasına göre HİZMETİ YERİNE GETİRECEK GÜVENLİK ŞİRKETİ tarafından alınır; başvuruda koruma ve güvenlik hizmeti verilecek alan, istihdam edilecek özel güvenlik görevlileri ve kullanılacak teçhizat belirtilir. Tuzak, sürekli özel güvenlik izninin mantığını geçici izne taşımaktır. Sürekli izinde başvuruyu korunacak kişi ve kuruluşlar yapar (md 8/1); bu yüzden aday etkinliği düzenleyeni (A) ya da mekânın sahibini (B) seçer. Geçici izinde ise muhatap, hizmeti fiilen verecek şirkettir: valilik gerekli gördüğü ek önlemleri ister, şirketin öngördüğü tedbirleri yetersiz bulursa ilave tedbir alınmasını ya da güvenlik planının değiştirilmesini yine bu şirketten ister (9/3). Belediye (D) etkinliğin başka izinleriyle ilgili olabilir, özel güvenlik iznini alan taraf değildir. Genel kolluk amiri (E) izni alan değil, etkinlikte genel güvenliği sağlayan taraftır. Ayrıca izni VEREN makam ile izni ALAN taraf karıştırılmamalıdır: Kanunun 3 üncü maddesi bu hâllerde komisyon kararı aranmaksızın iznin valilikçe verilebileceğini söyler; soru izni kimin verdiğini değil, kimin aldığını ölçmektedir.",
+    "dayanak": "ÖGH Yön. md 9/2 (karş. md 8/1, 9/3; 5188 sayılı Kanun md 3/1)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "ogh-yon-p1-02",
+    "articleNo": "10",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik şirketinin bir kuruluşa sağlayacağı koruma ve güvenlik hizmeti için düzenlenen yazılı sözleşmenin bir sureti, şirket tarafından valiliğe ne zaman verilir?",
+    "siklar": {
+      "A": "Hizmetin başladığı gün mesai saati bitimine kadar",
+      "B": "Hizmetin başlamasından en az kırk sekiz saat önce",
+      "C": "Hizmetin başlamasından en geç yirmi dört saat önce",
+      "D": "Hizmetin başladığı tarihten itibaren on beş gün içinde",
+      "E": "Sözleşmenin imzalandığı tarihten itibaren on iş günü içinde"
+    },
+    "dogru": "A",
+    "aciklama": "Hizmet sözleşmesinin bildirimi 10 uncu maddede düzenlenir: özel güvenlik şirketlerinin kişi ve kuruluşlara sağlayacakları hizmet için YAZILI sözleşme düzenlenir ve sözleşmenin bir sureti, koruma ve güvenlik hizmetinin BAŞLADIĞI GÜN MESAİ SAATİ BİTİMİNE KADAR ilgili şirket tarafından valiliğe verilir. Bildirim, sorumluluk esasına göre il emniyet müdürlüğüne ya da il jandarma komutanlığına bizzat da yapılabilir; böylece kolluk, kendi bölgesinde hangi şirketin hangi yerde hizmet verdiğini hizmetin ilk günü öğrenir. En güçlü tuzak aynı fıkranın son cümlesidir: istihdam edilen özel güvenlik personelinin LİSTESİ ile mali sorumluluk SİGORTASI poliçelerinin suretleri, personelin göreve başladığı tarihten itibaren ON BEŞ GÜN içinde verilir (D). Yani sözleşme aynı gün, personel listesi ve sigorta on beş gün içinde bildirilir. Etkinlik öncesine saat hesabıyla yerleşen şıklar (B, C) geçici ve acil izin başvurusunun usulünden gelir; sözleşme bildirimi hizmetten önce değil, hizmetin başladığı gün yapılır. İş günüyle hesaplanan süre (E) ise özel güvenlik izni başvurularının sonuçlandırılmasına ilişkindir ve başvuranın değil idarenin yükümlülüğüdür.",
+    "dayanak": "ÖGH Yön. md 10 (sözleşme bildirimi; karş. aynı fıkra son cümle, md 8/4, 9/2)",
+    "zorluk": "hard",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "ogh-yon-p1-03",
+    "articleNo": "12",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre özel güvenlik birimleri ve özel güvenlik şirketleri, hizmet verecekleri tesis ve alanlara ilişkin koruma ve güvenlik planlarını hizmetin başladığı tarihten itibaren en geç otuz gün içinde hazırlar. Bu planla ilgili yükümlülük aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Planı valiliğin onayına sunmak ve onaydan önce uygulamamak",
+      "B": "Planın güncel bir örneğini ibraz edilmek üzere hazır bulundurmak",
+      "C": "Planın bir örneğini il emniyet müdürlüğüne veya il jandarma komutanlığına teslim etmek",
+      "D": "Planı özel güvenlik komisyonunun onayına sunmak",
+      "E": "Planı her yıl yenileyerek bir örneğini Bakanlığa göndermek"
+    },
+    "dogru": "B",
+    "aciklama": "Koruma ve güvenlik planına ilişkin 12 nci madde 5/7/2024 tarihli değişiklikle bugünkü biçimini almıştır. Özel güvenlik birimleri ve şirketleri planı hizmetin başladığı tarihten itibaren en geç otuz gün içinde hazırlar ve GÜNCEL BİR ÖRNEĞİNİ, valiliğin talep etmesi veya Bakanlık/valilik denetimlerinde İBRAZ EDİLMEK ÜZERE HAZIR HÂLDE BULUNDURUR. Yükümlülük bir onay ya da teslim yükümlülüğü değil, hazır bulundurma ve istendiğinde gösterme yükümlülüğüdür. Tuzak, planı bir izin belgesi gibi düşünmektir: aday, özel güvenlikle ilgili kararların çoğunun valilik ya da komisyon onayından geçtiğini bildiği için A veya D'ye yönelir; oysa Yönetmelik plan için bir onay mercii öngörmez. Planın kolluğa teslimi (C) de öngörülmemiştir; kolluk planı denetim sırasında ya da valiliğin talebi üzerine görür. Yıllık yenileme ve Bakanlığa gönderme (E) metinde yoktur; metin yalnız ibraz edilecek örneğin GÜNCEL olmasını ister.",
+    "dayanak": "ÖGH Yön. md 12 (Değişik: RG-5/7/2024)",
+    "zorluk": "medium",
+    "tur": "kavram"
+  },
+  {
+    "id": "ogh-yon-p1-04",
+    "articleNo": "14",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, kamuya açık alanlarda özel güvenlik görevlilerince yapılacak üst araması aşağıdakilerden hangisine uygun olarak yapılır?",
+    "siklar": {
+      "A": "Cumhuriyet savcısının yazılı emriyle",
+      "B": "Genel kolluğa önceden bildirilerek",
+      "C": "Hizmet alınan kuruluşun yazılı talebiyle",
+      "D": "Genel kolluğun gözetim ve denetiminde",
+      "E": "Özel güvenlik komisyonunun kararıyla"
+    },
+    "dogru": "D",
+    "aciklama": "Kamuya açık alanlarda üst araması, 14 üncü maddenin ikinci fıkrasına göre Adli ve Önleme Aramaları Yönetmeliği hükümlerine göre yapılır ve bu alanlarda özel güvenlik görevlilerince yapılacak üst araması GENEL KOLLUĞUN GÖZETİM VE DENETİMİNDE yapılır; arama sırasında yakalanan kişiler veya el konulan madde ve cisimler, yasal işlemi yapılmak üzere bir tutanakla genel kolluğa teslim edilir. Hüküm, kamuya açık alandaki aramanın özel güvenliğe bırakılmış bağımsız bir yetki olmadığını, sorumluluğun genel kollukta kaldığını gösterir. Önceden bildirim (B) yetmez; aranan, arama süresince gözetim ve denetimdir. Bildirim kalıbı Kanunun 7 nci maddesinde aramalarda rastlanan eşyanın emanete alınmasının şartı olarak geçer; buraya taşınınca tuzak olur. Cumhuriyet savcısının yazılı emri (A) adli aramaya ait bir kalıptır. Hizmet alınan kuruluşun talebi (C) özel güvenlik görevlisine kamuya açık alanda arama yetkisi vermez. Komisyon (E) izin, yöntem, personel ve silah sayısına karar veren organdır; tek tek aramaların yapılış biçimini belirlemez. Spor alanlarındaki önleme aramalarına ilişkin mülki amir izni ise Adli ve Önleme Aramaları Yönetmeliğinin ayrı bir kuralıdır.",
+    "dayanak": "ÖGH Yön. md 14/2 (karş. 5188 sayılı Kanun md 7/g; AÖAY md 23)",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "ogh-yon-p1-05",
+    "articleNo": "16",
+    "kok": "Bir alışveriş merkezinde görevli özel güvenlik görevlileri, görev alanlarında işlenen bir hırsızlık suçunun şüphelisini yakalamış, olay yerini ve delilleri muhafaza altına almıştır. Ardından genel kolluk olaya el koymuştur. Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre özel güvenlik görevlileri, bu andan itibaren araştırma ve delil toplama faaliyetinde nasıl bir konumda bulunur?",
+    "siklar": {
+      "A": "Genel kolluğun talebi olmasa da bu faaliyete kendiliğinden yardımcı olurlar.",
+      "B": "Cumhuriyet savcısının talebi hâlinde bu faaliyete yardımcı olurlar.",
+      "C": "Olay yerini teslim ettikleri için bu faaliyette yer alamazlar.",
+      "D": "Mülki amirin izniyle bu faaliyete yardımcı olurlar.",
+      "E": "Genel kolluğun talebi hâlinde bu faaliyete yardımcı olurlar."
+    },
+    "dogru": "E",
+    "aciklama": "Olay yerinde iki kolluğun sırasını 16 ncı madde kurar. Birinci cümleye göre özel güvenlik birimleri ve görevlileri görev alanında bir suçla karşılaştığında suça el koymak, suçun devamını önlemek, sanığı tespit ve yakalamak, olay yerini ve suç delillerini muhafaza etmek ve yetkili genel kolluğa teslim etmekle görevli ve yetkilidir. İkinci cümle, genel kolluğun olaya EL KOYMASINDAN İTİBAREN özel güvenliğin rolünü daraltır: araştırma ve delil toplama faaliyetine GENEL KOLLUĞUN TALEBİ HÂLİNDE yardımcı olurlar. Ayırt edici unsur talep koşuludur. Kendiliğinden yardım (A) bu koşulu atlar; Yönetmelik inisiyatifi genel kolluğa bırakmıştır. Faaliyetten tamamen dışlanma (C) da yanlıştır; talep varsa yardım mümkündür. Cumhuriyet savcısı (B) soruşturmayı yöneten makam olsa da hüküm, yardımı isteyen olarak genel kolluğu anar. Mülki amirin izni (D) bu hükümde yer almaz; özel güvenliğin mülki idare amirinin ve genel kolluk amirinin emirlerini yerine getirme yükümlülüğü, can ve mal güvenliğinin ciddi şekilde tehlikeye düştüğü ve mülki amirin genel kolluğu görevlendirdiği ayrı bir durumda doğar.",
+    "dayanak": "ÖGH Yön. md 16 (karş. md 13/3; 5188 sayılı Kanun md 7/j)",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "ogh-yon-p1-06",
+    "articleNo": "22",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik birimlerince belirlenen üniforma ve teçhizat ile özel güvenlik şirketlerince kullanılacak üniforma ve teçhizat sırasıyla hangi mercilerin onayına tabidir?",
+    "siklar": {
+      "A": "Komisyon – Bakanlık",
+      "B": "Bakanlık – Komisyon",
+      "C": "Valilik – Bakanlık",
+      "D": "Valilik – Komisyon",
+      "E": "Bakanlık – İl emniyet müdürlüğü"
+    },
+    "dogru": "A",
+    "aciklama": "Üniforma ve teçhizat için 22 nci maddenin birinci fıkrası iki ayrı onay rejimi kurar. Özel güvenlik BİRİMLERİ, yani kurum ve kuruluşların kendi bünyesinde kurulan birimler, üniforma, üniformayı tamamlayan unsurlar ve teçhizatı belirler ve bunları KOMİSYONUN onayına sunar. Özel güvenlik ŞİRKETLERİNCE kullanılacak üniforma, tamamlayıcı unsurlar ve teçhizat ise BAKANLIKÇA onaylanır. Aday iki merciyi ters çevirdiğinde B'ye, ildeki her işi valiliğe bağladığında C veya D'ye düşer. İl emniyet müdürlüğü komisyonda temsil edilir ama bu maddede bir onay mercii olarak geçmez (E). Aynı maddeye göre üniforma ve tamamlayıcı unsurlar Türk Silahlı Kuvvetleri, genel kolluk kuvvetleri ve kanunlarla kurulan özel kolluk kuvvetlerinde kullanılan renk, biçim ve motifte olamaz ve üniformada şirketi tanıtıcı isim, işaret veya logo bulunur. Gece görevinde, spor müsabakalarında, konser ve sahne gösterilerinde ise görevliler üniformanın üzerine arkasında ışığı yansıtan 'ÖZEL GÜVENLİK' ibareli yeleği giyer. Sivil kıyafetle görev yapılmasına izin, Kanunun kıyafete ilişkin 13 üncü maddesinde düzenlenen ayrı bir konudur.",
+    "dayanak": "ÖGH Yön. md 22/1",
+    "zorluk": "hard",
+    "tur": "kavram"
+  }
+]

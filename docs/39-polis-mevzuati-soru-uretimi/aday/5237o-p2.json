@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5237o-p2-01",
+    "articleNo": "268",
+    "kok": "Hırsızlık suçundan yakalanan kişi, kendisi hakkında soruşturma yapılmasını engellemek amacıyla kolluk görevlilerine karşı bir arkadaşına ait kimlik bilgilerini kullanmıştır. 5237 sayılı TCK'ya göre bu kişi, kimlik bilgilerini kullanması nedeniyle hangi suça ilişkin hükümlere göre cezalandırılır?",
+    "siklar": {
+      "A": "Suç uydurma",
+      "B": "Suç üstlenme",
+      "C": "Resmî belgede sahtecilik",
+      "D": "İftira",
+      "E": "Resmî belgenin düzenlenmesinde yalan beyan"
+    },
+    "dogru": "D",
+    "aciklama": "İşlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla BAŞKASINA AİT kimliği veya kimlik bilgilerini kullanan kimse, md 268 uyarınca İFTİRA suçuna ilişkin hükümlere göre cezalandırılır. Olayda maddenin aradığı üç unsur da vardır: işlenmiş bir suç (hırsızlık), soruşturmayı engelleme amacı ve gerçek bir kişiye ait kimlik bilgisi. Fiil çoğu kez “resmî belgenin düzenlenmesinde yalan beyan” sanılır; md 206 resmî belgeyi düzenlemeye yetkili kamu görevlisine yalan beyanda bulunmayı cezalandırır, ancak o maddede ne soruşturmayı engelleme amacı ne de başkasına ait kimlik unsuru yer alır. Bu iki unsuru taşıyan fiil için kanun doğrudan md 268'i öngörmüştür. Suç uydurma, işlenmediği bilinen bir suçun işlenmiş gibi ihbar edilmesidir (md 271). Suç üstlenme, kişinin işlemediği bir suçu işlediğini yetkili makamlara bildirmesidir (md 270); olaydaki kişi suç üstlenmemekte, kendi suçunun soruşturulmasını önlemeye çalışmaktadır. Resmî belgede sahtecilik (md 204) belgenin sahte düzenlenmesine, değiştirilmesine ya da sahte belgenin kullanılmasına ilişkindir.",
+    "dayanak": "5237 sayılı TCK md 268/1",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237o-p2-02",
+    "articleNo": "283",
+    "kok": "Birlikte yağma suçu işlediği kişinin yakalanmaktan kurtulması için ona saklanacağı bir yer sağlayan suç ortağı hakkında, 5237 sayılı TCK'ya göre “suçluyu kayırma” suçu yönünden aşağıdakilerden hangisi uygulanır?",
+    "siklar": {
+      "A": "Cezaya hükmolunmaz.",
+      "B": "Verilecek ceza indirilir.",
+      "C": "Ceza indirilebilir ya da tamamen kaldırılabilir.",
+      "D": "Bu suçtan ayrıca cezalandırılır.",
+      "E": "Verilecek ceza artırılır."
+    },
+    "dogru": "A",
+    "aciklama": "Suçluyu kayırma, suç işleyen bir kişiye araştırma, yakalanma, tutuklanma veya hükmün infazından kurtulması için imkân sağlamaktır (md 283/1). Aynı maddenin üçüncü fıkrasına göre bu suçun üstsoy, altsoy, eş, kardeş VEYA DİĞER SUÇ ORTAĞI tarafından işlenmesi hâlinde CEZAYA HÜKMOLUNMAZ. Fıkra çoğunlukla yalnız yakın akraba hükmü olarak akılda kalır; oysa sayımın son öğesi akraba değil, kayrılan kişinin suç ortağıdır. Fıkra yalnız kayırma fiiline ilişkindir. Cezanın artırılması md 283/2'de düzenlenmiştir ve suçun KAMU GÖREVLİSİ tarafından göreviyle bağlantılı olarak işlenmesine bağlıdır; olayda böyle bir sıfat yoktur. Cezanın indirilmesi ya da hâkime indirme ve kaldırma arasında takdir tanınması md 283'te yer almayan sonuçlardır; takdire dayalı düzenleme, yakınını cezadan kurtarmak için suç üstlenen kişi hakkındadır (md 270).",
+    "dayanak": "5237 sayılı TCK md 283/3",
+    "zorluk": "medium",
+    "tur": "vaka"
+  },
+  {
+    "id": "5237o-p2-03",
+    "articleNo": "265",
+    "kok": "5237 sayılı TCK'ya göre, aşağıdakilerden hangisi “görevi yaptırmamak için direnme” suçunda daha ağır cezayı gerektiren hâllerden biri DEĞİLDİR?",
+    "siklar": {
+      "A": "Suçun silahla işlenmesi",
+      "B": "Suçun yargı görevi yapan kişilere karşı işlenmesi",
+      "C": "Suçun imzasız mektupla veya özel işaretlerle işlenmesi",
+      "D": "Suçun birden fazla kişi tarafından birlikte işlenmesi",
+      "E": "Suçun var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak işlenmesi"
+    },
+    "dogru": "C",
+    "aciklama": "Kamu görevlisine karşı, görevini yapmasını engellemek amacıyla cebir veya tehdit kullanılması md 265/1'deki suçu oluşturur; daha ağır cezayı gerektiren hâller sonraki üç fıkradadır. Suçun YARGI GÖREVİ YAPAN KİŞİLERE karşı işlenmesi (265/2), kişinin kendisini tanınmayacak bir hâle koyması suretiyle veya BİRDEN FAZLA KİŞİ tarafından birlikte işlenmesi (265/3), SİLAHLA ya da var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak işlenmesi (265/4) bu hâllerdir. “İmzasız mektupla veya özel işaretlerle” işleme ise md 265'te YER ALMAZ. Bu ibare tehdit suçunun nitelikli hâlleri (md 106/2-b) ile hürriyete karşı bazı suçların ortak hükmünde (md 119/1-b) “kişinin kendisini tanınmayacak bir hâle koyması” ile aynı bentte sayılmıştır; md 265/3 o bentten yalnız tanınmayacak hâle koymayı almıştır. Tehdit de direnme suçunun araçlarından biri olduğu için iki liste kolayca birbirine karıştırılır. Yargı görevi yapan kişilere karşı işleme ise öteki listelerde bulunmayan, bu maddeye özgü bir hâldir.",
+    "dayanak": "5237 sayılı TCK md 265/2, 265/3, 265/4",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  }
+]

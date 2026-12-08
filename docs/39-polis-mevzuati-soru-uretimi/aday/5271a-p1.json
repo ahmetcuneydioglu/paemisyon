@@ -1,0 +1,53 @@
+[
+  {
+    "id": "5271a-p1-01",
+    "articleNo": "91",
+    "kok": "5271 sayılı CMK'ya göre, mülki amirlerce belirlenecek kolluk amirlerinin kanunda sayılan suçlarda gözaltına alma kararı verebilmesi aşağıdakilerden hangisiyle sınırlıdır?",
+    "siklar": {
+      "A": "Gecikmesinde sakınca bulunan hâllerle",
+      "B": "Suçüstü hâlleriyle",
+      "C": "Cumhuriyet savcısına ulaşılamayan hâllerle",
+      "D": "Toplu olarak işlenen suçlarla",
+      "E": "Yakalama emri düzenlenmesini gerektiren hâllerle"
+    },
+    "dogru": "B",
+    "aciklama": "Yakalanan kişi Cumhuriyet savcılığınca bırakılmazsa gözaltına alınmasına karar verilebilir (md 91/1). 91 inci maddenin dördüncü fıkrası kolluğa da sınırlı bir karar yetkisi tanır: mülki amirlerce belirlenecek kolluk amirleri, fıkrada sayılan suçlarda ve SUÇÜSTÜ HÂLLERİYLE SINIRLI olmak kaydıyla gözaltına alma kararı verebilir. Fıkra, Cumhuriyet savcısına ulaşılamamasını ya da gecikmesinde sakınca bulunmasını şart olarak aramaz. Bu iki ölçüt kolluğun başka yetkilerine aittir: gecikmesinde sakınca bulunması ve Cumhuriyet savcısına veya âmirlere derhâl başvurma olanağının bulunmaması, kolluk görevlisinin kendiliğinden yakalama yetkisinin şartıdır (md 90/2); bu fıkra ayrıca tutuklama kararı veya yakalama emri düzenlenmesini gerektiren bir hâl arar. Cumhuriyet savcısına ulaşılamaması ise kolluk amirinin yazılı emriyle arama ve elkoyma yapılabilmesinin ölçütüdür (md 119/1, 127/1). Suçun toplu olarak işlenmesi kolluk amirinin yetkisini doğurmaz; yalnız verilebilecek kararın süresini etkiler. Kolluk amirinin kararıyla gözaltına alınan kişi hakkında da gözaltına ilişkin öbür hükümler uygulanır.",
+    "dayanak": "5271 sayılı CMK md 91/4",
+    "zorluk": "medium",
+    "tur": "dogrudan"
+  },
+  {
+    "id": "5271a-p1-02",
+    "articleNo": "117",
+    "kok": "5271 sayılı CMK'ya göre, şüpheli veya sanık dışındaki bir kişiye ait yerde arama, aranılan kişinin veya suç delillerinin orada bulunduğunun kabulüne olanak sağlayan olayların varlığına bağlıdır. Bu sınırlama aşağıdaki hâllerden hangisinde geçerli DEĞİLDİR?",
+    "siklar": {
+      "A": "Aramanın suçüstü hâlinde yapılması",
+      "B": "Aramanın firar eden şüphelinin yakalanması amacıyla yapılması",
+      "C": "Aramanın hâkim kararına dayanması",
+      "D": "Aramada o yerin sahibinin hazır bulunması",
+      "E": "Şüphelinin izlendiği sırada o yere girmesi"
+    },
+    "dogru": "E",
+    "aciklama": "Şüphelinin veya sanığın yakalanabilmesi ya da suç delillerinin elde edilebilmesi amacıyla başka bir kişinin de üstü, eşyası, konutu, işyeri veya ona ait diğer yerler aranabilir (md 117/1). Bu arama, şüphelinin kendisine ilişkin aramadan ayrı bir ölçüte bağlıdır: aranılan kişinin veya delilin o yerde bulunduğunun kabul edilebilmesine olanak sağlayan OLAYLARIN VARLIĞI gerekir (md 117/2). Üçüncü fıkra bu sınırlamayı yalnız iki yer için kaldırır: şüphelinin veya sanığın bulunduğu yerler ile İZLENDİĞİ SIRADA GİRDİĞİ yerler. Suçüstü hâli ile yakalanmış veya gözaltına alınmış olup da firar eden kişinin tekrar yakalanması amacı başka bir hükmün, konutta, işyerinde ve diğer kapalı yerlerde gece arama yasağının istisnalarıdır (md 118/2); başka kişiye ait yerde arama için aranan ölçütü kaldırmaz. Aramanın hâkim kararına dayanması da bu ölçütü ortadan kaldırmaz. Yer sahibinin aramada hazır bulunabilmesi (md 120/1) ise aramanın yapılış usulüne ilişkindir; aramanın bağlı olduğu ölçütle ilgisi yoktur.",
+    "dayanak": "5271 sayılı CMK md 117/2, 117/3",
+    "zorluk": "medium",
+    "tur": "ayrinti"
+  },
+  {
+    "id": "5271a-p1-03",
+    "articleNo": "129",
+    "kok": "Uyuşturucu madde ticareti suçundan yürütülen bir soruşturmada, postada bulunan bir pakete hâkim kararıyla elkonulmuştur. 5271 sayılı CMK'ya göre, elkoyma işlemini yerine getiren kolluk memurlarının bu paketi açabilmesi aşağıdakilerden hangisine bağlıdır?",
+    "siklar": {
+      "A": "Cumhuriyet savcısının talimatına",
+      "B": "Hâkimin ayrıca karar vermesine",
+      "C": "Kolluk amirinin yazılı emrine",
+      "D": "Posta görevlilerinin hazır bulunmasına",
+      "E": "Paketin sahibinin hazır bulunmasına"
+    },
+    "dogru": "A",
+    "aciklama": "Postada elkoymada kural, kolluğun gönderiyi AÇAMAMASIDIR: elkoyma işlemini yerine getiren kolluk memurları zarfları veya paketleri açamaz; gönderiler ilgili posta görevlilerinin huzuru ile mühür altına alınır ve derhâl kararı veya emri veren hâkime ya da Cumhuriyet savcısına teslim edilir (md 129/2). Üçüncü fıkra bu kurala sınırlı bir istisna getirir: elkoyma kararı veya emri fıkrada sayılan suçlarla ilgili olarak verilmişse, zarf veya paketler CUMHURİYET SAVCISININ TALİMATIYLA kolluk memurları tarafından açılabilir. Uyuşturucu veya uyarıcı madde imal ve ticareti bu suçlardandır. Elkoymaya hâkimin karar vermiş olması sonucu değiştirmez; kanun açma için ayrı bir hâkim kararı aramaz, yetkiyi savcının talimatına bağlar. Sayılan suçlar elkoyma kararının değil, yalnız paketin kolluk tarafından açılabilmesinin şartıdır; postada elkoyma kararı (md 129/1) belirli suçlarla sınırlanmamıştır. Posta görevlilerinin huzuru açmanın değil, mühür altına almanın usulüdür. Kolluk amirinin yazılı emri genel elkoyma hükmünde (md 127/1) öngörülmüştür; postadaki gönderinin açılmasında böyle bir yetki tanınmamıştır. Aramada hazır bulunabilecek kişilere ilişkin kural (md 120) ise paketin açılması için getirilmiş bir şart değildir.",
+    "dayanak": "5271 sayılı CMK md 129/2, 129/3",
+    "zorluk": "medium",
+    "tur": "vaka"
+  }
+]

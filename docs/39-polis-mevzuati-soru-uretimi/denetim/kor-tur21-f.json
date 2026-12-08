@@ -1,0 +1,212 @@
+[
+ {
+  "id": "bm-andlasmasi-p1-01",
+  "a": {
+   "sik": "D",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 35,
+   "kestirme": "ızgara: 1. konumda en sık değer 'GK tavsiyesi + GA kararı' (3 şık); 'ağır işlem iki organ, lehe işlem tek organ' asimetri sezgisi D'yi A'nın önüne koyar ama A/C de canlı",
+   "canli": 3
+  },
+  "metin": "D — md 5: menetme GK tavsiyesiyle Genel Kurulca, yeniden kullanmaya Güvenlik Meclisi müsaade eder; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "A çeldiricisi md 4/2 ve md 6'daki 'tavsiye + GA kararı' kalıbını yankılar; kalıbı ezberleyen adayı yakalar (lehe). Izgara 2×2+1 değil, sağduyu kestirmesi zayıf."
+ },
+ {
+  "id": "bm-andlasmasi-p1-02",
+  "a": {
+   "sik": "C",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "en kapsamlı yetki genel organda; B/D yetkilendiren organ ters çevrilmiş ikiz görünümü; ama 'herhangi bir' mutlak ifadesi aleyhe sinyal, D ve E canlı",
+   "canli": 3
+  },
+  "metin": "C — md 96/1: Genel Kurul veya Güvenlik Meclisi hukuki her hangi bir mesele hakkında istişari rey isteyebilir; B/D yetkilendiren organı ters çevirir, E md 99 kalıbı; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "'herhangi bir' mutlak ifadesi salt şık çözücüyü doğru şıktan uzaklaştırır (lehe)."
+ },
+ {
+  "id": "bm-andlasmasi-p1-03",
+  "a": {
+   "sik": "B",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 30,
+   "kestirme": "kök yankısı ('Andlaşma' / 'uyuşmazlık için'); A ile ikiz (önceden taahhüt); D varsayılan aracı da canlı",
+   "canli": 3
+  },
+  "metin": "B — md 35/2: barış yoluyla çözme mükellefiyetini bu uyuşmazlık için önceden kabul şartı; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Kolluk bağı zayıf, salt usul hükmü; A ikizi güçlü çeldirici. Md 35/2 Genel Kurulu da sayar, kök yalnız Konseyi anıyor — tek cevaplılığı etkilemez."
+ },
+ {
+  "id": "bm-andlasmasi-p1-04",
+  "a": {
+   "sik": "E",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 45,
+   "kestirme": "A/B/C geçersizlik iddiası; tescil biçimsel yük olduğundan geçersizlik sağduyuyla düşer; D/E 'ileri sürme' ikizi, D'nin Divan ayrımı keyfi görünür → genel olan E",
+   "canli": 2
+  },
+  "metin": "E — md 102/2: tescil edilmemiş andlaşmayı taraflardan hiçbiri Teşkilatın bir uzvu önünde ileri süremez; Divan da uzuv olduğundan D yanlış; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Salt şıkla %45: A/B/C geçersizlik üçlüsü 'biçimsel yük geçersizlik doğurmaz' sezgisiyle birlikte düşüyor, D/E ikizinde genel olan E. Kestirme riski."
+ },
+ {
+  "id": "bm-andlasmasi-p2-01",
+  "a": {
+   "sik": "A",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 50,
+   "kestirme": "tek farklı kategori: yalnız A zorlayıcı, öbürleri tavsiye/davet; karışmama ilkesine istisna ancak zorlayıcı müdahale olabilir; D canlı kalır",
+   "canli": 2
+  },
+  "metin": "A — md 2/7: ilke VII. bölümdeki zorlama tedbirlerinin uygulanmasına halel getirmez; D md 2/7'nin ikinci yarısının tersidir; tek doğru.",
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Salt şıkla %50: A tek zorlayıcı şık, öbür üçü (B, C, E) tavsiye/davet kategorisinde; tek farklı kategori kestirmesi. Çeldiricilerden en az biri zorlayıcı nitelikte olmalı."
+ },
+ {
+  "id": "bm-andlasmasi-p2-02",
+  "a": {
+   "sik": "D",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 70,
+   "kestirme": "tek farklı kategori: abluka doğası gereği askerî/deniz kuvveti gerektirir; kökteki 'silahlı kuvvet gerektirmeyen' ölçütü onu doğrudan dışlar",
+   "canli": 1
+  },
+  "metin": "D — abluka md 41'de değil md 42'de (silahlı kuvvet tedbirleri) sayılır; A, B, C, E md 41'de var; tek doğru.",
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "Salt şıkla %70: 'abluka' kavramı askerî zorlamayı çağırır, kökteki 'silahlı kuvvet gerektirmeyen' ölçütü onu doğrudan dışlar; madde bilmeyen de bulur. Ayırt edicilik 2 → puan eşiği altı. Öneri: md 42'deki 'nümayişler' ile değiştirmek de aynı kestirmeyi taşır; hüküm bu açıyla zayıf, ters kök (md 41'de sayılan hangisi) ve askerî çağrışımsız çeldirici gerekir."
+ },
+ {
+  "id": "bm-andlasmasi-p2-03",
+  "a": {
+   "sik": "B",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 55,
+   "kestirme": "A/E önceden izin/tespit şartı meşru müdafaanın aciliyetiyle çelişir; D kolektif savunma genel bilgisiyle düşer (NATO); B ile C arasında güvenlik meselesi Konseyin işi sezgisi B",
+   "canli": 2
+  },
+  "metin": "B — md 51: Güvenlik Meclisi gerekli tedbirleri alıncaya kadar münferit veya müşterek meşru müdafaa; tedbirler derhal Güvenlik Meclisine bildirilir; tek doğru.",
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Salt şıkla %55: A/E 'önceden izin/tespit' ikilisi meşru müdafaanın aciliyetiyle birlikte düşer, D kolektif savunma genel bilgisiyle düşer; kalan B/C. Kestirme riski."
+ },
+ {
+  "id": "bm-andlasmasi-p2-04",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "A/C ikizi (bildirim mi izin mi); B/D/E ek şartlar keyfi; zorlayıcı eylem → üst merciin izni varsayılanı C'yi hafif öne alır, A meşru müdafaa kalıbıyla güçlü",
+   "canli": 2
+  },
+  "metin": "C — md 53/1: Güvenlik Meclisinin müsaadesi olmaksızın bölge teşkillerince hiçbir zorlayıcı harekete teşebbüs edilmez; A md 51/54 kalıbının yanlış aktarımı; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "A çeldiricisi p2-03'teki meşru müdafaa kalıbını (girişip bildir) taşır; aynı partide iki soru birlikte çözülürse A güçlenir (lehe)."
+ },
+ {
+  "id": "ak-statusu-p1-01",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 35,
+   "kestirme": "C/D 'çekilmeye davet' ikizi; D'deki 'kendiliğinden' ve uydurma görünen üç ay aleyhe; C kademeli orta yol; A ve E canlı",
+   "canli": 3
+  },
+  "metin": "C — Statü md 8: temsil hakkından mahrumiyet, Bakanlar Komitesinin çekilmeye daveti, uyulmazsa Komitenin tayin edeceği tarihten itibaren üyelik sona erer; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "D'deki 'üç ay' md 7'deki 'son üç ay' ibaresini yankılar, iyi çeldirici. B'nin ikinci yarısı md 8'in 'temsil hakkından mahrumiyet' kısmına yakın; ilk yarısı açıkça yanlış olduğundan iki doğru doğmaz."
+ },
+ {
+  "id": "ak-statusu-p1-02",
+  "a": {
+   "sik": "E",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 45,
+   "kestirme": "D/E 'katılma belgesi' ikizi; andlaşma hukukunda üyelik belgenin depoziterliğe tevdiiyle doğar (genel kalıp); kök yankısı 'Statü'",
+   "canli": 2
+  },
+  "metin": "E — Statü md 4: davet edilen devlet Statüye katıldığına dair belgeyi Umumi Kâtibe tevdi etmekle üye sıfatını kazanır; tek doğru.",
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Salt şıkla %45: D/E 'katılma belgesi' ikizi ve genel andlaşma kalıbı (üyelik belge tevdiiyle doğar) E'yi verir. Kestirme riski sınırda."
+ }
+]

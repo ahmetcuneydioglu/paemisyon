@@ -1,0 +1,242 @@
+[
+ {
+  "id": "iskence-p1-01",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 40,
+   "kestirme": "mutlak yasak sezgisi A/D/E'yi (sonradan doğrulama, başka delil, başka sanık) düşürür; kalan B ile C, C tek farklı kategori ve uzun, özgül ibare (işkenceciye karşı kullanım mağdura zarar vermez)",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "md 15: işkenceyle alınan ifade yalnız işkence yapmakla itham olunan kişi aleyhinde delil olabilir; iki doğru/cevapsızlık şüphesi yok (Türkçe metinde İngilizcedeki 'ifadenin alındığının delili olarak' kaydı yok, cevabı etkilemez)."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Tam kör çözücü: hükmü tanıyorum. Salt şıkla A/D/E 'mutlak yasak' sezgisiyle düşüyor, C tek farklı kategori ve özgül ibare; b güveni sınırda (40). B (lehe kullanım) iyi çeldirici. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p1-02",
+  "a": {
+   "sik": "D",
+   "guven": 90,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 55,
+   "kestirme": "dört şık tanımı daraltan şart/sınır ekliyor (yalnız fiziki, kalıcı iz, gözaltı şartı) ya da yasal yaptırımı işkence sayıyor; tek genişletici/koruyucu önerme D; koruyucu sözleşmede en kapsamlı okuma",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "md 1/1: acı kamu görevlisinin veya bu sıfatla hareket edenin teşviki, rızası veya muvafakatıyla uygulanınca tanıma girer; A, B, C, E metne aykırı."
+  },
+  "puan": {
+   "sinavDegeri": 4,
+   "ayirtEdicilik": 2,
+   "dogallik": 4
+  },
+  "not": "Kestirme güçlü: dört şık tanımı daraltan şart ekliyor (yalnız fiziki, kalıcı iz, gözaltı) ya da yasal yaptırımı işkence sayıyor; tek genişletici/koruyucu önerme doğru şık. Koruyucu sözleşmede 'en kapsamlı okuma' sezgisiyle bulunur. Çeldiricilerden biri ya da ikisi genişletici yöne çevrilmeli (ör. 'kamu görevlisinin bilgisi dışında özel kişinin verdiği acı da tanıma girer'). Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p1-03",
+  "a": {
+   "sik": "A",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 35,
+   "kestirme": "antlaşma dili (sistemli, açık, kitlesel ihlal) ve genel ölçüt; E (kişinin geçmişi) ve D (diplomatik güvence) de sağduyuca canlı",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "A",
+   "gerekce": "md 3/2: yetkili merciler, o devlette sistemli biçimde yaygın, açık seçik veya kütlevi insan hakları ihlalleri bulunup bulunmadığı dahil tüm ilgili hususları gözönünde tutar; yalnız bu husus açıkça anılmış."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 3
+  },
+  "not": "Şıktaki 'açık' ↔ metindeki 'açık seçik', 'kitlesel' ↔ 'kütlevi' yakın; antlaşma dili şıkkı ele veriyor ama E ve D sağduyuca canlı. 'Açıkça anmıştır' kökü E/D'nin 'ilgili husus' sayılabileceği itirazını kapatıyor. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p1-04",
+  "a": {
+   "sik": "E",
+   "guven": 75,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 30,
+   "kestirme": "en hafif/usuli yükümlülük (soruşturma) daha geniş kapsama yayılır; geri göndermeme, suç sayma, delil yasağı ağır sonuçlar; tazminat (D) de canlı",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "md 16/1: 10, 11, 12 ve 13. maddedeki yükümlülükler diğer kötü muameleye de uygulanır; md 12 derhal ve tarafsız soruşturmadır. A (md 3), B (md 4), C (md 15), D (md 14) listede yok."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 3
+  },
+  "not": "Çeldiriciler sözleşmenin gerçek yükümlülükleri; md 16 listesini bilmeyen eksik bilen aday D ya da C'ye kayar. Salt şıkla 'en hafif usuli yükümlülük' sezgisi zayıf (30). Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p2-01",
+  "a": {
+   "sik": "D",
+   "guven": 75,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "A",
+   "guven": 30,
+   "kestirme": "varsayılan hukuk kategorisi: ölümde tazminat mirasçılara",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "md 14/1: mağdurun ölmesi hâlinde bakmakla yükümlü olduğu muhtaçları tazminat almaya yetkilidir."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Salt şık kestirmesi (varsayılan: mirasçılar) yanlış şıkka gidiyor; soru lehine kanıt. Şık 'muhtaçları' yerine 'kişiler' diyor, sorun değil. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p2-02",
+  "a": {
+   "sik": "E",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 35,
+   "kestirme": "vatansızda bağlama noktası mutat ikamet (genel hukuk sezgisi); B ve D de canlı",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "md 6/3: tutuklanan kişi vatansız ise mutad olarak ikamet ettiği Devletin temsilcisiyle haberleşir."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 4
+  },
+  "not": "Genel hukuk sezgisi (vatansızda bağlama noktası mutat ikamet) doğruya yaklaştırıyor; b 35. B ve D iyi çeldirici. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "iskence-p2-03",
+  "a": {
+   "sik": "C",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "C",
+   "guven": 50,
+   "kestirme": "en sık değer (şikâyetçi dört şıkta) + 'şikâyet ya da verilen delil sonucu' sağduyusunda doğal ikinci kişi tanık; B şikâyetçisiz diye düşer, E en kapsamlı ama müdafi/aile zayıf",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "md 13: şikâyetçinin ve tanıkların şikâyet veya şahadet sonucu kötü muamele ve tehdide karşı korunması için önlem alınır."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 2,
+   "dogallik": 3
+  },
+  "not": "Kestirme: 'şikâyetçi' dört şıkta (en sık değer), kökteki 'bu süreç' + koruma sağduyusu ikinci kişiyi tanık yapar; B şikâyetçisiz diye düşer. Bilmeyen de büyük olasılıkla bulur. Şık takımı ikinci kişi ekseninde dağıtılmalı (şikâyetçi her şıkta ya da hiçbirinde aynı sıklıkta). Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "eskhus-p1-01",
+  "a": {
+   "sik": "E",
+   "guven": 70,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "E",
+   "guven": 30,
+   "kestirme": "kamu sağlığı/genel ahlak sendika hakkıyla en ilgisiz sebep; A ve B şart, C ve D klasik sebepler",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "E",
+   "gerekce": "md 8/1-a ve c: sınırlama yasada belirtilmiş, demokratik toplumda gerekli, ulusal güvenlik ve kamu düzeni ya da başkalarının hak ve özgürlükleri için olabilir; kamu sağlığı/genel ahlak sayılmaz."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 4
+  },
+  "not": "Çeldirici ölçüt iyi: AİHS/MSHS'deki 'kamu sağlığı ve genel ahlak' alışkanlığı eksik bilen adayı yakalar. Şıkta 'ya da', metinde 've' (C) — cevabı etkilemez. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "eskhus-p1-02",
+  "a": {
+   "sik": "C",
+   "guven": 75,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "B",
+   "guven": 40,
+   "kestirme": "en tanıdık/klasik sınırlama sebepleri öbeği (AİHS dili)",
+   "canli": 3
+  },
+  "metin": {
+   "sik": "C",
+   "gerekce": "md 4: sınırlama yalnızca demokratik bir toplumda genel refahın arttırılması amacıyla yapılabilir."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 4,
+   "dogallik": 3
+  },
+  "not": "Salt şık kestirmesi (klasik sınırlama sebepleri öbeği) yanlış şıkka gidiyor; soru lehine kanıt. Kök uzun, md 4'ü cevap hariç neredeyse tümüyle tekrarlıyor; kısaltılabilir. Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ },
+ {
+  "id": "eskhus-p1-03",
+  "a": {
+   "sik": "D",
+   "guven": 85,
+   "tanidik": "evet"
+  },
+  "b": {
+   "sik": "D",
+   "guven": 40,
+   "kestirme": "kök yankısı ('ekonomik haklar' ↔ 'ulusal ekonomileri'); A karşılıklılık varsayılanı da canlı; C/E uydurma görünümlü",
+   "canli": 2
+  },
+  "metin": {
+   "sik": "D",
+   "gerekce": "md 2/3: gelişmekte olan ülkeler, insan haklarını ve ulusal ekonomilerini dikkate alarak ekonomik hakları hangi ölçüde yabancılara vereceklerini belirleyebilir."
+  },
+  "puan": {
+   "sinavDegeri": 3,
+   "ayirtEdicilik": 3,
+   "dogallik": 3
+  },
+  "not": "Kök yankısı: kökteki 'ekonomik haklar' doğru şıktaki 'ulusal ekonomileri' ile eşleşiyor; C ve E uydurma görünümlü, canlı şık A ile D. b güveni sınırda (40). Yasak dizinler (aday/, analiz/, denetim/) açılmadı; tur 20 ekinden yalnız 'Kör çözücü brifi' okundu."
+ }
+]

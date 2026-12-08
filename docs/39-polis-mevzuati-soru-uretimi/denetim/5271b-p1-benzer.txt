@@ -1,0 +1,197 @@
+# 5271b-p1 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271b-p1-02
+ADAY: 5271 sayılı CMK'ya göre aşağıdaki suçların hangisinde uzlaştırma yoluna GİDİLEMEZ?
+ADAY DOĞRU: Hakaret
+  — skor 0.53 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id d83144d2-3c26-46b5-8a2f-80d4f603a634
+    Aşağıdakilerden hangisi 5271 sayılı CMK'da şikâyete bağlı olup olmadığına bakılmaksızın uzlaştırma girişiminde bulunulacak suçlar arasında sayılmamıştır?
+    A) Konut dokunulmazlığının ihlali
+    B) Hırsızlık
+    C) Şantaj  ✔
+    D) Dolandırıcılık
+    E) Çocuğun kaçırılması ve alıkonulması
+  — skor 0.42 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id edd07c16-24f5-4ccc-8384-2cde31d5706b
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, “görev” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Adli yargı içerisindeki mahkemeler bakımından verilen görevsizlik kararlarına karşı itiraz yoluna gidilemez.  ✔
+    B) Görev konusunda mahkemeler arasında uyuşmazlık çıktığında, görevli mahkemeyi ortak yüksek görevli mahkeme belirler.
+    C) Duruşmada suçun hukuki niteliğinin değiştiğinden bahisle görevsizlik kararı verilerek dosya alt dereceli mahkemeye gönderilemez.
+    D) Yenilenmesi mümkün olmayanlar dışında, görevli olmayan hâkim veya mahkemece yapılan işlemler hükümsüzdür.
+    E) İddianamenin kabulünden sonra; işin, davayı gören mahkemenin görevini aştığı veya dışında kaldığı anlaşılırsa, mahkeme bir kararla işi görevli mahkemeye gönderir.
+  — skor 0.42 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b181003b-51b1-4bdb-acfc-9632a2ff6709
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdaki kararlardan hangisine karşı itiraz yasa yoluna gidilemez?
+    A) Hükmün açıklanmasının geri bırakılması kararları
+    B) Naip yargıç kararları
+    C) Sulh ceza yargıçlığının kararları
+    D) Kamu davasına katılma isteğinin reddine ilişkin kararlar  ✔
+    E) Asliye ceza mahkemesi yargıcının kararları
+  — skor 0.42 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 028755d7-c151-4f18-ad3a-a3ff95670b5a
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdaki durumlardan hangisinde kovuşturma sırasında istinabe yoluna gidilemez?
+    A) Keşif yapılması için
+    B) Duruşmadan bağışık tutulan sanığın tekrar sorgusu için
+    C) Kasten öldürme suçundan sanık olup mahkemenin yargı çevresi dışında oturan kişinin sorgusunun yapılması için  ✔
+    D) Hastalık nedeniyle duruşmada bulunamayacak tanık veya bilirkişinin dinlenmesi için
+    E) Konutunun uzaklığı nedeniyle duruşmaya getirilmesi zor olan tanık veya bilirkişinin dinlenmesi için
+  — skor 0.42 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id c6a34f99-a43f-490e-a994-3d717ebd3ff2
+    Aşağıdakilerden hangisi 5271 sayılı CMK'da uzlaştırma müzakerelerine katılabilecek kişiler arasında sayılmamıştır?
+    A) Mağdur
+    B) Suçtan zarar gören
+    C) Müdafi
+    D) Malen sorumlu  ✔
+    E) Şüpheli
+
+## 5271b-p1-03
+ADAY: 5271 sayılı CMK'ya göre, önödeme kapsamına giren bir suç ile uzlaştırma kapsamına giren bir suçun aynı mağdura karşı birlikte işlenmiş olması hâlinde uzlaşma hükümleri nasıl uygulanır?
+ADAY DOĞRU: Uzlaştırma kapsamındaki suç bakımından uygulanır.
+  — skor 0.57 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a89ce6d5-5cce-4d38-b467-9ef7eae882d8
+    5271 sayılı Ceza Muhakemesi Yasası'na göre uzlaştırmayla ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Israrlı takip suçunda uzlaştırma yoluna gidilemez.
+    B) Aralarında iştirak ilişkisi olsun veya olmasın birden çok kişi tarafından işlenen suçlarda ancak uzlaşan kişi uzlaştırmadan yararlanır.
+    C) Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte farklı mağdurlara karşı işlenmiş olması durumunda, uzlaştırma hükümleri uygulanmaz.  ✔
+    D) Uzlaştırma kurumu, kural olarak soruşturulması ve kovuşturulması şikâyete bağlı suçlarda uygulama alanı bulur.
+    E) Dolandırıcılık suçlarında uzlaştırma yoluna başvurulabilir.
+  — skor 0.37 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 73ee114e-c9c1-4a4d-af2a-e927126280e8
+    5271 sayılı CMK'ya göre basit yargılama usulü ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Basit yargılama usulü kapsamına giren bir suçun, kapsamına girmeyen başka bir suçla birlikte işlenmesi hâlinde basit yargılama usulüne göre karar verilir.  ✔
+    B) Basit yargılama usulünde mahkumiyet kararı verildiğinde takdirde sonuç ceza 1/4 oranında indirilir.
+    C) Soruşturma veya kovuşturma yapılmasına izne bağlı veya talebe bağlı olan suçlarda basit yargılama usulü uygulanmaz.
+    D) Basit yargılama usulünde verilen hükümlere itiraz edilebilir, süresi içerisinde itiraz edilmeyen hükümler kesinleşir.
+    E) Mahkemece gerekli görülürse basit yargılama usulünde hüküm verilinceye kadar her aşamada duruşma açılarak genel hükümler uyarınca yargılamaya devam edilebilir.
+  — skor 0.37 | Ceza Hukuku / Türk Ceza Kanunu | published | id 92574abd-1201-4265-8232-0debd1838bd5
+    5237 sayılı Türk Ceza Kanunu hükümlerine göre bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun en az kaç kez işlenmesi durumunda zincirleme suç hükümleri uygulanır?
+    A) Bir
+    B) İki  ✔
+    C) Üç
+    D) Dört
+    E) Beş
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 07c315cd-d964-4f56-8c65-bd14cf3e8536
+    5237 sayılı Türk Ceza Kanunu'na göre bir suç işleme kararının icrası kapsamında; I. birer gün arayla aynı kişiye karşı 3 defa kasten yaralama, II. A adlı kişiye karşı farklı zamanlarda 3 defa hırsızlık, III. aynı kişiye karşı birer gün arayla yağma suçlarının işlenmesi hâllerinin hangilerinde zincirleme suç hükümleri uygulanır?
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve III
+    D) I ve II
+    E) I, II ve III
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 1d0d510a-d1e4-4635-bf8a-a14e4b34a13e
+    5237 sayılı Türk Ceza Yasası'na göre bir suç işleme kararının icrası kapsamında; I. aynı spor salonuna giden farklı kişilere ait dolaplarda aynı gece peş peşe hırsızlık, II. aynı kişiye karşı birer gün arayla işkence, III. birer hafta arayla aynı marketin deposundan beş kez hırsızlık suçlarının işlenmesi durumunda, hangi eylemler yönünden zincirleme suç hükümleri uygulanır?
+    A) Yalnız II
+    B) Yalnız III  ✔
+    C) I ve II
+    D) I ve III
+    E) II ve III
+
+## 5271b-p1-04
+ADAY: 5271 sayılı CMK'ya göre, soruşturma evresinde sağlanan uzlaşma sonucunda edimin yerine getirilmesinin takside bağlanması hâlinde şüpheli hakkında aşağıdaki kararlardan hangisi verilir?
+ADAY DOĞRU: Kamu davasının açılmasının ertelenmesi
+  — skor 0.37 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2717a2b8-2e40-45d5-bea9-aed2c1f56b07
+    Aşağıdakilerden hangisi kamu davasının açılmasının ertelenmesi kararı verilebilmesi için aranan şartlardan biri değildir?
+    A) Şüphelinin daha önceden kasıtlı bir suçtan dolayı hapis cezasına mahkûmiyetinin olmaması
+    B) Kamu davasının açılmasının ertelenmesi hâlinde şüphelinin bir daha suç işlemekten çekineceği kanaatinin oluşması
+    C) Kamu davasının açılmasının ertelenmesinin, şüpheli ve toplum açısından kamu davası açılmasından daha yararlı olacağı kanaatinin oluşması
+    D) Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın tamamen giderilmesi
+    E) Şüpheli ile suçtan zarar gören arasında uzlaşmanın sağlanmış olması  ✔
+  — skor 0.37 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b4b5ef85-d0cb-48b8-91b2-606efe0da04d
+    Şüpheli (A) hakkında mağdur (B)'ye karşı 5237 sayılı Türk Ceza Yasası'nda üst sınırı 2 yıl olarak belirlenen tehdit suçunu işlediği iddiasıyla soruşturma başlatılmış ve soruşturma sonucunda kamu davasının açılmasının ertelenmesine karar verilmiştir. Erteleme süresi içinde (A), mağdur (C)'ye karşı kasten yaralama suçunu işlemiştir. 5271 sayılı Ceza Muhakemesi Yasası'na göre (A) hakkında nasıl bir i
+    A) Kamu davası açılması gerekir.  ✔
+    B) Yeniden soruşturma açılması gerekir.
+    C) Mahkûmiyet kararı verilmesi gerekir.
+    D) Ceza verilmesine yer olmadığı kararı verilmesi gerekir.
+    E) İşlem yapılması gerekmez.
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 645d95c4-ba1d-4dd7-b065-9b46eff6b73e
+    5237 sayılı Türk Ceza Kanunu'na göre ön ödemeyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Uzlaştırma kapsamındaki suçlar ön ödemeye tâbi değildir.
+    B) Kural olarak yalnız adli para cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının üst sınırı altı ayı aşmayan suçlar ön ödemeye tâbidir.
+    C) Ön ödeme nedeniyle kamu davasının açılmaması veya ortadan kaldırılması, müsadereye ilişkin hükümlerin uygulanmasını etkilemez.
+    D) Şüpheli, soruşturma giderleriyle birlikte ön ödeme miktarını belirlenen sürede ödediği takdirde hakkında kamu davasının açılmasının ertelenmesi kararı verilir.  ✔
+    E) Cumhuriyet savcılığınca madde kapsamına giren suç nedeniyle ön ödeme işlemi yapılmadan dava açılması hâlinde de ön ödeme hükümleri uygulanır.
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b6b488a6-ae1d-4e5f-a855-fa318f8fb878
+    5271 sayılı CMK'ya göre tutuklama ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Yabancı ülkede bulunan kaçaklar hakkında yokluklarında tutuklama kararı verilebilir.
+    B) Vücut dokunulmazlığına karşı kasten işlenenler hariç olmak üzere hapis cezasının üst sınırı iki yıldan fazla olmayan suçlarda tutuklama kararı verilemez.
+    C) Adli kontrol hükümlerini isteyerek yerine getirmeyen şüpheli veya sanık hakkında hükmedilebilecek hapis cezasının süresi ne olursa olsun tutuklama kararı verilebilir.
+    D) Soruşturma evresinde Cumhuriyet savcısı, tutuklamanın artık gereksiz olduğu kanısına varırsa şüpheliyi ancak sulh ceza hâkimliğinden alınacak kararla serbest bırakabilir.  ✔
+    E) Ağır ceza mahkemesinin görevine girmeyen işlerde tutukluluk süresi, uzatma hariç en fazla bir yıldır.
+  — skor 0.28 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id b8fd6be4-7147-486b-9c19-04f4c7a7e0ee
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdakilerden hangisi kamu davasının açılmasının ertelenmesine karar verilebilmesi için gereken koşullar arasında yer almaz?
+    A) Soruşturma sonucunda şüphelinin suç işlemekten çekineceği kanısının oluşması
+    B) Kamu davasının açılmasının ertelenmesinin toplum açısından davanın açılmasından daha yararlı olması
+    C) Şüphelinin daha önce herhangi bir suçtan dolayı hapis cezasıyla mahkûm olmamış bulunması  ✔
+    D) Mağdurun veya kamunun uğradığı zararın tamamen giderilmesi
+    E) Kamu davasının açılmasının ertelenmesinin şüpheli açısından davanın açılmasından daha yararlı olması
+
+## 5271b-p1-05
+ADAY: 5271 sayılı CMK'ya göre, birden fazla kişinin mağduriyetine sebebiyet veren bir suçta mağdurlardan birinin uzlaşmayı kabul etmemesinin sonucu aşağıdakilerden hangisidir?
+ADAY DOĞRU: Hiçbir mağdur için uzlaştırma yoluna gidilemez.
+  — skor 0.22 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id 97371b25-41eb-42d3-a38c-5744359d5be3
+    Hakkında 10.000 TL idarî para cezası verilen kişinin sulh ceza hâkimliğine başvurusu reddedilmiştir. 5326 sayılı Kabahatler Kanunu'na göre bu kişinin ret kararına karşı durumu aşağıdakilerden hangisidir?
+    A) Karar kesindir; hiçbir kanun yoluna gidilemez  ✔
+    B) Kararın tebliğinden itibaren iki hafta içinde itiraz edebilir
+    C) Kararın tebliğinden itibaren yedi gün içinde istinafa başvurabilir
+    D) Otuz gün içinde idare mahkemesinde iptal davası açabilir
+    E) Doğrudan Yargıtaya temyiz başvurusunda bulunabilir
+  — skor 0.21 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id d8e377fd-6aef-4fca-ba7b-cd5628896b16
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdakilerden hangisi uzlaştırma kapsamındaki suçlar arasında yer almaz?
+    A) Taksirle yaralama
+    B) Hırsızlık suçunun temel şekli
+    C) Geceleyin birden fazla kişi tarafından işlenen konut dokunulmazlığının ihlali  ✔
+    D) Dolandırıcılık suçunun temel şekli
+    E) Çocuğun kaçırılması ve alıkonulması
+  — skor 0.21 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 028755d7-c151-4f18-ad3a-a3ff95670b5a
+    5271 sayılı Ceza Muhakemesi Yasası'na göre aşağıdaki durumlardan hangisinde kovuşturma sırasında istinabe yoluna gidilemez?
+    A) Keşif yapılması için
+    B) Duruşmadan bağışık tutulan sanığın tekrar sorgusu için
+    C) Kasten öldürme suçundan sanık olup mahkemenin yargı çevresi dışında oturan kişinin sorgusunun yapılması için  ✔
+    D) Hastalık nedeniyle duruşmada bulunamayacak tanık veya bilirkişinin dinlenmesi için
+    E) Konutunun uzaklığı nedeniyle duruşmaya getirilmesi zor olan tanık veya bilirkişinin dinlenmesi için
+  — skor 0.21 | Ceza Hukuku / Türk Ceza Kanunu | published | id bade2a74-37c2-47b5-b234-ff8e89b7dfbc
+    5237 sayılı Türk Ceza Kanunu'na göre, "İşlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır." ifadesi aşağıdakilerden hangisinin tanımıdır?
+    A) Zincirleme suç
+    B) Bileşik suç
+    C) Fikri içtima  ✔
+    D) Tekerrür
+    E) Aynı neviden fikri içtima
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 3a05e10e-71ab-4d47-9d27-23a680a8b9a0
+    5271 sayılı Ceza Muhakemesi Yasası'na göre uzlaştırma görüşmeleri ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Uzlaştırma görüşmelerine yasal temsilci katılabilir.
+    B) Şüpheli, mağdur veya suçtan zarar görenin kendisi veya vekilinin müzakerelere katılmaktan kaçınması durumunda, uzlaştırmayı kabul etmemiş sayılır.
+    C) Cumhuriyet savcısı, uzlaştırmacıya talimat verebilir.
+    D) Uzlaştırma teklifinin reddedilmesine rağmen, şüpheli ile mağdur veya suçtan zarar gören uzlaştıklarını gösteren belge ile en geç iddianamenin kabul edildiği tarihe kadar Cumhuriyet savcısına başvurarak uzlaştıklarını beyan edebilirler.  ✔
+    E) Uzlaştırma süreci sonunda soruşturma dosyaları, uzlaştırma bürosunda görevli cumhuriyet savcıları tarafından sonuçlandırılır.
+
+## 5271b-p1-06
+ADAY: 5271 sayılı CMK'ya göre, kovuşturmaya yer olmadığına dair kararın etkin soruşturma yapılmadan verildiği Avrupa İnsan Hakları Mahkemesi kararıyla tespit edilmişse, yeniden soruşturma açılması bu kararın kesinleşmesinden itibaren ne kadar süre içinde talep edilmelidir?
+ADAY DOĞRU: Üç ay
+  — skor 0.55 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 7006b693-fd36-44c9-b577-1adb65d02f23
+    5271 sayılı CMK'ya göre kesinleşen ceza hükmünün İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşme'nin veya eki protokollerin ihlali suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının aşağıdakilerden hangisinin kesinleşmiş kararıyla tespit edilmiş olması hâlinde kararın kesinleştiği tarihten itibaren bir yıl içinde yargılamanın yenilenmesi istenebilir?
+    A) Avrupa İnsan Hakları Mahkemesi  ✔
+    B) Anayasa Mahkemesi
+    C) Yargıtay
+    D) Birleşmiş Milletler Mahkemesi
+    E) Uluslararası Adalet Divanı
+  — skor 0.43 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 32d36bdd-85ad-4eaf-97cd-643d906fab56
+    İdari Yargılama Usulü Kanununda 2003 yılında yapılan değişiklikle, mahkeme hükmünün insan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin ihlali suretiyle verildiği AİHM'nin kesinleşmiş kararıyla tespit edilmiş olması durumu yargılamanın yenilenmesi sebeplerinden birisi olarak kabul edilmiştir. Bu durumda, hangi süre içinde yargılamanın yenilenmesi isteminde bulunulması gerekir?
+    A) 60 gün
+    B) 6 ay
+    C) 1 yıl  ✔
+    D) 2 yıl
+    E) 10 yıl
+  — skor 0.41 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a535342b-8cab-4ce5-94f6-7ad443cc6b76
+    I. Yargılamanın hükümlü lehine yenilenmesi önceki kararın kesinleşmesinden itibaren 1 yıl içinde istenebilir. II. Ceza hükmünün, Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesi'nin kesinleşmiş kararıyla saptanmış olması durumunda yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kar
+    A) Yalnız I
+    B) I ve II
+    C) II ve III
+    D) I ve IV  ✔
+    E) I, III ve IV
+  — skor 0.39 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6388bf4e-5aed-4a9f-85ba-0e3008505678
+    5271 sayılı Ceza Muhakemesi Yasası'na göre kesinleşen ceza hükmünün Avrupa İnsan Hakları Sözleşmesi'nin veya eki protokollerinin ihlal edilerek verildiğinin ve hükmün bu aykırılığa dayandığının hangi yargısal makamın kesinleşmiş kararıyla tespit edilmiş olması durumunda, yargılamanın yenilenmesi istenebilir?
+    A) Anayasa Mahkemesi
+    B) Yargıtay
+    C) Avrupa İnsan Hakları Mahkemesi  ✔
+    D) Bölge adliye mahkemesi
+    E) Kararı veren mahkeme
+  — skor 0.37 | İnsan Hakları / İnsan Hakları | published | id c053f5d1-8de1-435c-9c71-63ac41307893
+    Avrupa İnsan Hakları Mahkemesinin, Anayasa Mahkemesinin siyasi parti kapatma veya Yüce Divan sıfatıyla verdiği bir kararının Avrupa İnsan Hakları Sözleşmesi ve eki protokollerin ihlali suretiyle verildiğine hükmetmesi hâlinde, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren ne kadar süre içinde Anayasa Mahkemesinden yargılamanın yenilenmesi talebinde bulunulabilir?
+    A) Bir ay
+    B) Üç ay
+    C) Bir yıl  ✔
+    D) Beş ay
+    E) Otuz gün

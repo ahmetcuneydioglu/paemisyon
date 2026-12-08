@@ -1,0 +1,74 @@
+[
+  {
+    "id": "5271b-p1-01",
+    "karar": "RED",
+    "korCevap": "B",
+    "metinCevap": "B",
+    "sinavDegeri": 5,
+    "ayirtEdicilik": 3,
+    "dogallik": 3,
+    "zorluk": "easy",
+    "gerekce": "TUR 2: birinci turda REVIZYON aldı, üretici çıkardı (dosyada yok). Gerekçesi yerinde: yaş eşiği biçimi 5395 md 35 sorusuyla mükerrer, 'eksik iddianame → iade' varsayılanı kırılamıyor.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-02",
+    "karar": "ONAY",
+    "korCevap": "C",
+    "metinCevap": "D",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 5,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: sınav kalitesi yönünden kısa görüş (soru kalite gözcüsünün RED'iyle zaten düştü; o karar bankayla çakışmaya dayanıyorsa belirleyicidir, benim ölçüm onu kapsamaz). Yeni biçim birinci turdakinden iyi: 'şikâyete bağlı olsa bile' ipucu kalktı, dört çeldirici kayıtsız katalog öğesi. Canlandırmam C'ye (~%40) gitti; taze çözücünün (b) tahmini de C %40, D yalnız %15: kestirme YANLIŞ şıkka gidiyor, hakaret 'tipik uzlaşılan suç' diye eleniyor. Çözücü (a)'da D'ye ancak 2024 sonrası değişikliği hatırlayarak %65 ile ulaştı: güncel bilgiyi ölçüyor. Çözücünün B itirazı (konut dokunulmazlığının nitelikli hâli) bugünkü lafızda karşılıksız, ama bankadaki #462 aksi yönde bir iz taşıyor; bu çelişki bankanın sorunudur.",
+    "oneri": "Not: soru bir sonraki turda yeniden ele alınırsa B yerine bankada tartışma izi olmayan bir katalog öğesi seçilsin."
+  },
+  {
+    "id": "5271b-p1-03",
+    "karar": "RED",
+    "korCevap": "A",
+    "metinCevap": "A",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 2,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: yeni şık takımı kestirmeyi kapatmadı, biçim değiştirdi. Canlandırmam: C, D, E üçü de koşullu ('… bağlıdır', '… ise') ve kurgu görünüyor, birlikte düşüyor; A tek yalın olumlu şık, B tek olumsuz; A–B çiftinde 'her suç kendi rejiminde' sağduyusu A'yı gösteriyor (~%45–50). Taze çözücü bağımsız olarak aynı yere vardı: (b) A %40, B %35; 'iki şıkka indi', 'C, D, E şartlı ve uydurma görünüyor, E ölü', ayrıca 'kökün özellikle önödemeyi adlandırması istisnayı sezdiriyor' (kök çıkarımı). Çözücü toplu gözlemde de bu soruyu 'salt şıkla doğruya ≥%40 gidilenler' arasında saydı. Yani üç kestirme üst üste biniyor: tek farklı üslup, en yalın şık, kök çıkarımı. Lehte kanıt (eski kuralı bilen B'ye gider) sürüyor, ama hiçbir şey bilmeyen aday doğruyu yarı yarıya buluyor: ters ayırt etme. Dar çifte inip sağduyunun doğruyu gösterdiği soru bu turda RED; sınır kararı da RED'dir. Hüküm iki seçenekli bir istisna ('uygulanır / uygulanmaz') olduğundan gerçek üçüncü değer yok; biçimle kurtarılamıyor.",
+    "oneri": "Bırakılsın. Hüküm ileride ancak 'uzlaştırma' başlıklı bir YANLIŞTIR sorusunda tek doğru önerme olarak kullanılabilir."
+  },
+  {
+    "id": "5271b-p1-04",
+    "karar": "ONAY",
+    "korCevap": "E",
+    "metinCevap": "E",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 5,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: kök ve şıklar aynen; rötuş yalnız açıklama, zorluk ve tür etiketinde. Birinci tur değerlendirmem değişmedi (C ve A güçlü çeldirici, tek karar uzayı). Zorluk 'medium' benim önerimle uyumlu.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-05",
+    "karar": "ONAY",
+    "korCevap": "A",
+    "metinCevap": "B",
+    "sinavDegeri": 4,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: iki şık rötuşu anlamı ve tek cevaplılığı değiştirmedi: A artık 'kabul eden mağdurlarla sınırlı olarak uzlaştırma yoluna gidilir' (md 255 aynasını daha açık taşıyor, sağduyu yine buraya gider), B 'hiçbir mağdur için … gidilemez' (253/7 ile örtüşüyor). A–B artık sözcük ikizi değil, bu iyileşme. Birinci turdaki kör çözümümde kestirme A'ya gitmişti; değerlendirme aynı.",
+    "oneri": ""
+  },
+  {
+    "id": "5271b-p1-06",
+    "karar": "RED",
+    "korCevap": "C",
+    "metinCevap": "C",
+    "sinavDegeri": 3,
+    "ayirtEdicilik": 4,
+    "dogallik": 4,
+    "zorluk": "medium",
+    "gerekce": "TUR 2: biçim önerdiğim gibi düzeldi (ay–yıl dizisi, kök 267 krkt) ve taze çözücüde salt şıkla şans düzeyinde (C %25, E %25; 'bir yıl' güçlü çeldirici). Ayırt edicilik sorun değil; sorun değer. Salt süre ezberi, kolluk bağı dolaylı, sınav değeri 3'te kaldı ve biçim bunu yükseltmez. Birinci turda 'bırakılırsa bankada boşluk doğmaz' yazmıştım; bu turda sınır kararı RED. Kalite gözcüsünün RED'iyle aynı yönde.",
+    "oneri": ""
+  }
+]

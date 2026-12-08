@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ogh-yon-p1-01",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, toplantı, konser, sahne gösterileri ve benzeri etkinliklerde geçici özel güvenlik izni kim tarafından alınır?",
+    "siklar": {
+      "A": "Etkinliği düzenleyen kişi veya kuruluş",
+      "B": "Etkinliğin yapılacağı yerin maliki veya işleteni",
+      "C": "Hizmeti yerine getirecek güvenlik şirketi",
+      "D": "Etkinliğin yapılacağı yerin belediyesi",
+      "E": "Etkinliğin güvenliğinden sorumlu genel kolluk amiri"
+    }
+  },
+  {
+    "id": "ogh-yon-p1-02",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik şirketinin bir kuruluşa sağlayacağı koruma ve güvenlik hizmeti için düzenlenen yazılı sözleşmenin bir sureti, şirket tarafından valiliğe ne zaman verilir?",
+    "siklar": {
+      "A": "Hizmetin başladığı gün mesai saati bitimine kadar",
+      "B": "Hizmetin başlamasından en az kırk sekiz saat önce",
+      "C": "Hizmetin başlamasından en geç yirmi dört saat önce",
+      "D": "Hizmetin başladığı tarihten itibaren on beş gün içinde",
+      "E": "Sözleşmenin imzalandığı tarihten itibaren on iş günü içinde"
+    }
+  },
+  {
+    "id": "ogh-yon-p1-03",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre özel güvenlik birimleri ve özel güvenlik şirketleri, hizmet verecekleri tesis ve alanlara ilişkin koruma ve güvenlik planlarını hizmetin başladığı tarihten itibaren en geç otuz gün içinde hazırlar. Bu planla ilgili yükümlülük aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Planı valiliğin onayına sunmak ve onaydan önce uygulamamak",
+      "B": "Planın güncel bir örneğini ibraz edilmek üzere hazır bulundurmak",
+      "C": "Planın bir örneğini il emniyet müdürlüğüne veya il jandarma komutanlığına teslim etmek",
+      "D": "Planı özel güvenlik komisyonunun onayına sunmak",
+      "E": "Planı her yıl yenileyerek bir örneğini Bakanlığa göndermek"
+    }
+  },
+  {
+    "id": "ogh-yon-p1-04",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, kamuya açık alanlarda özel güvenlik görevlilerince yapılacak üst araması aşağıdakilerden hangisine uygun olarak yapılır?",
+    "siklar": {
+      "A": "Cumhuriyet savcısının yazılı emriyle",
+      "B": "Genel kolluğa önceden bildirilerek",
+      "C": "Hizmet alınan kuruluşun yazılı talebiyle",
+      "D": "Genel kolluğun gözetim ve denetiminde",
+      "E": "Özel güvenlik komisyonunun kararıyla"
+    }
+  },
+  {
+    "id": "ogh-yon-p1-05",
+    "kok": "Bir alışveriş merkezinde görevli özel güvenlik görevlileri, görev alanlarında işlenen bir hırsızlık suçunun şüphelisini yakalamış, olay yerini ve delilleri muhafaza altına almıştır. Ardından genel kolluk olaya el koymuştur. Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre özel güvenlik görevlileri, bu andan itibaren araştırma ve delil toplama faaliyetinde nasıl bir konumda bulunur?",
+    "siklar": {
+      "A": "Genel kolluğun talebi olmasa da bu faaliyete kendiliğinden yardımcı olurlar.",
+      "B": "Cumhuriyet savcısının talebi hâlinde bu faaliyete yardımcı olurlar.",
+      "C": "Olay yerini teslim ettikleri için bu faaliyette yer alamazlar.",
+      "D": "Mülki amirin izniyle bu faaliyete yardımcı olurlar.",
+      "E": "Genel kolluğun talebi hâlinde bu faaliyete yardımcı olurlar."
+    }
+  },
+  {
+    "id": "ogh-yon-p1-06",
+    "kok": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik'e göre, özel güvenlik birimlerince belirlenen üniforma ve teçhizat ile özel güvenlik şirketlerince kullanılacak üniforma ve teçhizat sırasıyla hangi mercilerin onayına tabidir?",
+    "siklar": {
+      "A": "Komisyon – Bakanlık",
+      "B": "Bakanlık – Komisyon",
+      "C": "Valilik – Bakanlık",
+      "D": "Valilik – Komisyon",
+      "E": "Bakanlık – İl emniyet müdürlüğü"
+    }
+  }
+]

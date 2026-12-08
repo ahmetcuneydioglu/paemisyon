@@ -1,0 +1,195 @@
+# 2577-p1 — bankadaki en benzer sorular (bütün banka, 7777 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 2577-p1-01
+ADAY: 2577 sayılı İYUK'a göre, haklarını ihlal eden bir idari işleme karşı ilk önce iptal davası açan ve bu davada verilen karara karşı kanun yollarına başvurulmayan ilgilinin, aynı işlem dolayısıyla açacağı tam yargı davasında dava süresi aşağıdakilerden hangisinden itibaren işler?
+ADAY DOĞRU: İptal davasında verilen kararın tebliği
+  — skor 0.35 | İdare Hukuku / İdare Hukuku | published | id 6dd27fd1-7a3a-492e-abd9-fa454a3b67da
+    2577 sayılı İdari Yargılama Usul Kanunu'na göre Danıştay Vergi Dava Daireleri tarafından ilk derece mahkemesi sıfatıyla görülen iptal davası sonucu verilen kararlara karşı temyiz başvurusu süresi kararın tebliğinden itibaren kaç gündür?
+    A) 60 gün
+    B) 30 gün  ✔
+    C) 15 gün
+    D) 7 gün
+    E) 10 gün
+  — skor 0.31 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 310f27af-53be-47b2-91a0-5c92ffe99948
+    Sinop İl Özel İdaresi tarafından tesis edilen ruhsat talebinin reddi işlemine karşı Samsun İdare Mahkemesinde iptal davası açılıyor. Yargılama sonucunda Mahkeme, dava konusu işlemin iptaline hükmediyor. Samsun İdare Mahkemesi tarafından verilen iptal kararının, davacıya ruhsat verilmiş olduğu anlamına gelmemesi 2577 sayılı İdari Yargılama Usulü Kanunu'nun aşağıdaki hükümlerinden hangisinin sonucud
+    A) İdari mahkemeler, idari eylem ve işlem niteliğinde yargı kararı veremez.  ✔
+    B) Düzenleyici işlemin iptal edilmemiş olması bu düzenlemeye dayalı işlemin iptaline engel olmaz.
+    C) İlgililer, haklarında idari davaya konu olabilecek bir işlem veya eylemin yapılması için idari makamlara başvurabilirler.
+    D) Temyiz incelemesi sonucunda verilen bozma kararı üzerine ilgili merci, dosyayı öncelikle inceler ve yeniden karar verir.
+    E) İdari mahkemelerde dava açılması dava edilen idari işlemin yürütülmesini durdurmaz.
+  — skor 0.30 | İdare Hukuku / İdare Hukuku | published | id dd7bef03-cb2f-4080-add7-5ef3f5193523
+    Belediyece çıkarılan çöp toplama yönetmeliğine karşı açılan iptal davası sonucunda verilen karara karşı istinaf başvurusunda bulunulmuştur. İstinaf incelemesi sonucunda Bölge İdare Mahkemesi tarafından çöp toplama yönetmeliği iptal edilmiştir. Mahkemece verilen iptal kararına karşı 2577 sayılı İdari Yargılama Usul Kanunu'na göre temyiz başvurusunun son günü aşağıdakilerden hangisidir?
+    A) Mahkeme kararından itibaren 15. gün
+    B) Mahkeme kararından itibaren 30. gün
+    C) Mahkeme kararının tebliğinden itibaren 15. gün
+    D) Mahkeme kararının tebliğinden itibaren 30. gün  ✔
+    E) Mahkeme kararının öğrenilmesinden itibaren 30. gün
+  — skor 0.28 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.27 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 76ba2772-ab8d-45ac-a6a7-db1418624664
+    İstanbul'da ikamet eden Kubilay, merkezi Ankara'da bulunan bir kamu tüzel kişisinin işlemine karşı idari yargıda iptal davası açıyor. İlk derece yargılamasında savcının esas hakkındaki yazılı düşüncesi taraflara tebliğ ediliyor. 2577 sayılı İYUK'a göre bu davanın aşağıdakilerden hangisinde görüldüğü söylenebilir?
+    A) İstanbul İdare Mahkemesi
+    B) Ankara İdare Mahkemesi
+    C) Ankara Bölge İdare Mahkemesi
+    D) İstanbul Bölge İdare Mahkemesi
+    E) Danıştay  ✔
+
+## 2577-p1-02
+ADAY: Bir kolluk biriminin yürüttüğü operasyon sırasında, yurt dışında yaşayan (A)'nın boş duran evinin kapı ve pencereleri kırılmıştır. (A), bu idari eylemi eylem tarihinden üç yıl sonra öğrenmiştir. 2577 sayılı İYUK'a göre (A), dava açmadan önce haklarının yerine getirilmesi için ilgili idareye, eylemi 
+ADAY DOĞRU: Bir yıl
+  — skor 0.20 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 94cc6555-e33c-40cf-a524-24f15a1e08a9
+    Ahmet'in açtığı iptal davası sırasında gösterdiği adrese tebligat yapılamaması üzerine yeni adresini bildirmesine kadar dava dosyası işlemden kaldırılıyor. 2577 sayılı İYUK'a göre Ahmet, dosyanın işlemden kaldırıldığı tarihten itibaren en fazla ne kadar süre içinde yeni adres bildirerek dosyanın yeniden işleme konulmasını talep etmezse davanın açılmamış sayılmasına karar verilir?
+    A) Üç ay
+    B) Dört ay
+    C) Altı ay
+    D) Bir yıl  ✔
+    E) İki yıl
+  — skor 0.18 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.16 | Polis Mevzuatı / 3713 Sayılı Terörle Mücadele Kanunu | published | id 0a233854-2e1c-44a0-ad18-16cf019028df
+    I. Yurt dışındaki görevi sırasında terör eylemine muhatap olarak yaralanan kamu görevlisi II. Terör örgütüne yönelik operasyona giderken trafik kazasında hayatını kaybeden polis memuru III. Emekli olduktan sonra, terörle mücadele görevini yapmış olması nedeniyle terör örgütü mensuplarınca yaralanan eski polis memuru 3713 sayılı Kanun'a göre, verilenlerden hangileri “yardım” başlıklı 21 inci madded
+    A) Yalnız I
+    B) I ve II
+    C) I ve III
+    D) II ve III
+    E) I, II ve III  ✔
+  — skor 0.16 | Polis Mevzuatı / 5326 Sayılı Kabahatler Kanunu | published | id a8b8faed-0d2a-4fc4-9e66-96a2a2d9dd80
+    İdarî para cezası ve mülkiyetin kamuya geçirilmesine ilişkin idarî yaptırım kararına karşı, kararın - - - - tarihinden itibaren en geç - - - - içinde, sulh ceza mahkemesine (hâkimliğine) başvurulabilir. 5326 sayılı Kabahatler Kanunu’na göre, boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?
+    A) tebliği veya tefhimi - on beş gün  ✔
+    B) tebliği veya tefhimi - otuz gün
+    C) tebliği - yedi gün
+    D) tefhimi - bir hafta
+  — skor 0.15 | Polis Mevzuatı / 2918 Sayılı Karayolları Trafik Kanunu | published | id a01338e9-53dc-44d4-b599-9174128c88fa
+    Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak - - - - yıl ve herhâlde, kaza gününden başlayarak - - - - yıl içinde zamanaşımına uğrar. 2918 sayılı Karayolları Trafik Kanunu’na göre yukarıdaki hükümde boş bırakılan yerlere sırasıyla hangileri getirilmelidir?
+    A) iki - on  ✔
+    B) iki - beş
+    C) bir - beş
+    D) bir - üç
+
+## 2577-p1-03
+ADAY: İlanı gereken bir düzenleyici işlemin ilan tarihini izleyen günden itibaren işleyen dava süresi geçtikten sonra, bu düzenleyici işleme dayanan bir işlem ilgiliye uygulanmıştır. 2577 sayılı İYUK'a göre ilgilinin düzenleyici işlem aleyhine dava açması ile ilgili aşağıdakilerden hangisi söylenebilir?
+ADAY DOĞRU: Uygulanan işlemi dava etmeksizin de düzenleyici işlem aleyhine dava açabilir.
+  — skor 0.32 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id 99eb8f70-a3e6-445d-a860-245502772e28
+    I. Müsadereye ilişkin hüküm, kesinleşmeden itibaren 5 yıl geçtikten sonra infaz edilmez. II. Ceza zamanaşımı, kamu davasının açıldığı veya sanığın herhangi bir biçimde yakalandığı günden itibaren işlemeye başlar. III. Dava ve ceza zamanaşımı resen uygulanır ve bundan şüpheli, sanık ve hükümlü vazgeçemez. IV. Dava zamanaşımını kesen birden fazla nedenin bulunması durumunda, zamanaşımı süresi ilk ke
+    A) Yalnız I
+    B) Yalnız IV
+    C) II ve III
+    D) III ve IV
+    E) I, II ve IV  ✔
+  — skor 0.22 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 2a39bf9e-ab83-4e5b-b572-27a29930c1ca
+    2577 sayılı İYUK'a göre dava açma süresinin son gününün çalışmaya ara verme zamanına rastlaması hâlinde süre, ara vermenin sona erdiği günü izleyen tarihten itibaren kaç gün uzamış sayılır?
+    A) 1
+    B) 5
+    C) 7  ✔
+    D) 10
+    E) 15
+  — skor 0.18 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 94cc6555-e33c-40cf-a524-24f15a1e08a9
+    Ahmet'in açtığı iptal davası sırasında gösterdiği adrese tebligat yapılamaması üzerine yeni adresini bildirmesine kadar dava dosyası işlemden kaldırılıyor. 2577 sayılı İYUK'a göre Ahmet, dosyanın işlemden kaldırıldığı tarihten itibaren en fazla ne kadar süre içinde yeni adres bildirerek dosyanın yeniden işleme konulmasını talep etmezse davanın açılmamış sayılmasına karar verilir?
+    A) Üç ay
+    B) Dört ay
+    C) Altı ay
+    D) Bir yıl  ✔
+    E) İki yıl
+  — skor 0.18 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 148cb0e7-7f38-49bc-9227-a7a7bf632639
+    Türkiye Barolar Birliği, avukatlara yönelik reklam yasağının esaslarını düzenleyen yönetmelikte değişiklik yapıyor. Avukat Aslı'nın görevli ve yetkili idari yargı yerinde bu işlemin iptali istemiyle açtığı dava kabul ediliyor. 2577 sayılı İYUK'a göre verilen bu kararda aşağıdaki hususlardan hangisinin belirtilmesi gerekmez?
+    A) Aslı'nın adresi
+    B) Türkiye Barolar Birliğinin savunmasının özeti
+    C) Tetkik hâkiminin düşüncesi
+    D) Hükmedilen tazminatın miktarı  ✔
+    E) Dosyanın esas ve karar numarası
+
+## 2577-p1-04
+ADAY: 2577 sayılı İYUK'a göre, dava dilekçesi Kanun'da aranan biçim şartlarına uygun olmadığı için yeniden düzenlenmek üzere reddedilen davacının yeniden verdiği dilekçede aynı yanlışlıkların yapıldığı görülürse aşağıdaki kararlardan hangisi verilir?
+ADAY DOĞRU: Davanın reddine
+  — skor 0.26 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 94cc6555-e33c-40cf-a524-24f15a1e08a9
+    Ahmet'in açtığı iptal davası sırasında gösterdiği adrese tebligat yapılamaması üzerine yeni adresini bildirmesine kadar dava dosyası işlemden kaldırılıyor. 2577 sayılı İYUK'a göre Ahmet, dosyanın işlemden kaldırıldığı tarihten itibaren en fazla ne kadar süre içinde yeni adres bildirerek dosyanın yeniden işleme konulmasını talep etmezse davanın açılmamış sayılmasına karar verilir?
+    A) Üç ay
+    B) Dört ay
+    C) Altı ay
+    D) Bir yıl  ✔
+    E) İki yıl
+  — skor 0.26 | İdare Hukuku / İdare Hukuku | published | id 14c18fd5-ac0d-4386-a9b5-51958936536b
+    2577 sayılı İdari Yargılama Usul Kanunu'na göre Danıştay'ın kamu hizmeti imtiyaz sözleşmesi konusundaki görüşü hakkında dava açılması halinde ilk incelemede mahkeme tarafından aşağıdaki kararlardan hangisi verilir?
+    A) Dilekçenin davalıya tebliğine
+    B) Dilekçenin reddine
+    C) Dilekçenin gerçek hasma tebliğine
+    D) Davanın reddine  ✔
+    E) Dava dosyasının görevli ve yetkili mahkemeye gönderilmesine
+  — skor 0.23 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 02bd5a53-d671-44aa-b0ee-3e8ee1d7618e
+    Adana İdare Mahkemesinde açılan bir iptal davasında, davacı gerçek kişinin T.C. kimlik numarasının dilekçede yer almadığı ilk incelemede tespit ediliyor. 2577 sayılı İYUK'a göre Adana İdare Mahkemesinin aşağıdaki kararlardan hangisini vermesi gerekir?
+    A) Davanın reddi
+    B) Dilekçenin reddi  ✔
+    C) Dilekçenin iptali
+    D) Davanın açılmamış sayılması
+    E) Dosyanın işlemden kaldırılması
+  — skor 0.23 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 738163fe-ff53-4c8a-931c-adfc49fb2ef2
+    Konya Vergi Mahkemesinde açılması gereken bir davanın Konya İdare Mahkemesinde açıldığı ilk incelemede tespit ediliyor. 2577 sayılı İYUK'a göre Konya İdare Mahkemesinin aşağıdaki kararlardan hangisini vermesi gerekir?
+    A) Yalnızca davanın görev yönünden reddi
+    B) Davanın görev yönünden reddedilerek dosyanın Konya Vergi Mahkemesine gönderilmesi  ✔
+    C) Davanın görev yönünden reddi ve davacıya Konya Vergi Mahkemesinde dava açması için otuz gün süre verilmesi
+    D) Dilekçenin reddedilerek dosyanın Konya Vergi Mahkemesine gönderilmesi
+    E) Konya Vergi Mahkemesinde dava açılana kadar dosyanın işlemden kaldırılması
+  — skor 0.22 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 5527cabd-8012-4a82-817e-9d5420258ba2
+    2577 sayılı İYUK'a göre ilk inceleme üzerine verilen aşağıdaki kararlardan hangisine karşı ilgisine göre istinaf veya temyiz yoluna başvurulabilir?
+    A) İdari yargının görevli olduğu konuda görevsiz mahkemede açılan davanın görev yönünden reddedilerek dosyanın görevli mahkemeye gönderilmesi
+    B) Davanın yanlış hasım gösterilerek açılması üzerine dilekçenin gerçek hasma tebliği
+    C) Dilekçenin Kanunun 3 ve 5. maddelerine uygun olmaması nedeniyle yeniden düzenlenmek üzere reddi
+    D) Ehliyetli kişinin avukat olmayan vekilince açılan davada, usulüne uygun yeniden dava açılmak üzere dilekçenin reddi
+    E) Davanın zorunlu idari başvuru yolu tüketilmeden açılması nedeniyle dilekçenin görevli idare merciine tevdi edilmesi  ✔
+
+## 2577-p1-05
+ADAY: 2577 sayılı İYUK'a göre, duruşma yapılmasına karar verilen bir davada duruşma günü taraflardan hiçbiri gelmezse aşağıdakilerden hangisi yapılır?
+ADAY DOĞRU: Duruşma açılmaz, inceleme evrak üzerinde yapılır.
+  — skor 0.37 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 4d241633-c2be-452c-bb44-8f77d626df7d
+    Millî Eğitim Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğe karşı iptal davası açılmıştır. 2577 sayılı İYUK'a göre bu davada gerçekleşecek muhtemel duruşma ve taleple ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Millî Eğitim Bakanlığı ikinci savunma dilekçesinde duruşma talebinde bulunabilir
+    B) Davacının talepte bulunması hâlinde duruşma yapılması zorunludur
+    C) Duruşma davetiyeleri duruşma gününden en az yedi gün önce taraflara gönderilir  ✔
+    D) Duruşmada savcının bulunması ve taraflar dinlendikten sonra yazılı düşüncesini açıklaması gerekir
+    E) Duruşma yapıldıktan sonra en geç on beş gün içinde karar verilir
+  — skor 0.36 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 5527cabd-8012-4a82-817e-9d5420258ba2
+    2577 sayılı İYUK'a göre ilk inceleme üzerine verilen aşağıdaki kararlardan hangisine karşı ilgisine göre istinaf veya temyiz yoluna başvurulabilir?
+    A) İdari yargının görevli olduğu konuda görevsiz mahkemede açılan davanın görev yönünden reddedilerek dosyanın görevli mahkemeye gönderilmesi
+    B) Davanın yanlış hasım gösterilerek açılması üzerine dilekçenin gerçek hasma tebliği
+    C) Dilekçenin Kanunun 3 ve 5. maddelerine uygun olmaması nedeniyle yeniden düzenlenmek üzere reddi
+    D) Ehliyetli kişinin avukat olmayan vekilince açılan davada, usulüne uygun yeniden dava açılmak üzere dilekçenin reddi
+    E) Davanın zorunlu idari başvuru yolu tüketilmeden açılması nedeniyle dilekçenin görevli idare merciine tevdi edilmesi  ✔
+  — skor 0.34 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id a79f9b1a-2629-453a-9cc6-37124886d9f1
+    Hatice, Ticaret Bakanlığı tarafından çıkarılan ve ülke çapında uygulanacak bir yönetmeliğin iptaline ilişkin Danıştayda açılması gereken davasını Ankara asliye ticaret mahkemesinde açıyor. Bunun üzerine Ankara asliye ticaret mahkemesi, ilgili davada Danıştayın görevli olduğundan bahisle davayı görev yönünden reddediyor. Ankara asliye ticaret mahkemesinin başvurduğu tarihin Danıştaya başvuru tarihi
+    A) 3
+    B) 7
+    C) 15
+    D) 30  ✔
+    E) 60
+  — skor 0.31 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 94cc6555-e33c-40cf-a524-24f15a1e08a9
+    Ahmet'in açtığı iptal davası sırasında gösterdiği adrese tebligat yapılamaması üzerine yeni adresini bildirmesine kadar dava dosyası işlemden kaldırılıyor. 2577 sayılı İYUK'a göre Ahmet, dosyanın işlemden kaldırıldığı tarihten itibaren en fazla ne kadar süre içinde yeni adres bildirerek dosyanın yeniden işleme konulmasını talep etmezse davanın açılmamış sayılmasına karar verilir?
+    A) Üç ay
+    B) Dört ay
+    C) Altı ay
+    D) Bir yıl  ✔
+    E) İki yıl
+  — skor 0.29 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id 62e74b3e-6efb-4aee-8fdd-fa35f6f0f0e1
+    2577 sayılı İYUK'a göre aşağıdakilerden hangisi ilk inceleme üzerine verilecek kararlar arasında yer almaz?
+    A) Davanın reddi
+    B) Bozma  ✔
+    C) Dilekçenin reddi
+    D) Gerçek hasma tebliğ
+    E) Görevli idare merciine tevdi

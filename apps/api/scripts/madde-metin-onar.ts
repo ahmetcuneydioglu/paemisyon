@@ -7,6 +7,8 @@
  * o hâller içindir. Hukuki değişiklik İŞLEMEZ: LawArticleVersion açılmaz, bağlı özet ve
  * kartlar eskitilmez. Yeni metin resmî konsolide metinden elle doğrulanmış olmalıdır.
  *
+ * Aynı maddeye birden çok işlem verilebilir; sırayla uygulanır, yedek ve defter madde başına tektir.
+ *
  * Güvenlik: varsayılan KURU; `eski` ibare / `isaret` metinde TAM BİR KEZ geçmezse durur;
  * yazmadan önce eski satır yedeğe alınır (docs/32-yayin-denetimi/onarim-yedek-<tarih>.json),
  * her işlem docs/32-yayin-denetimi/mevzuat-tazeleme.jsonl defterine düşer.
@@ -43,7 +45,9 @@ type Is = { mevzuat: string; no: string; gerekce: string } &
     const a = await p.lawArticle.findFirstOrThrow({
       where: { legislationId: leg.id, articleNo: is.no, deletedAt: null }, select: { id: true, text: true },
     });
-    const metin = a.text ?? '';
+    // Aynı maddeye birden çok işlem sırayla uygulanır: sonraki işlem öncekinin sonucunu görür.
+    const onceki = hazir.find((h) => h.id === a.id);
+    const metin = onceki ? onceki.yeni : (a.text ?? '');
     const aranan = is.tur === 'degistir' ? is.eski : is.isaret;
     const kac = metin.split(aranan).length - 1;
     if (kac !== 1) throw new Error(`${leg.name} md ${is.no}: aranan ibare ${kac} kez geçiyor (tam bir kez olmalı) — DURDU`);
@@ -51,7 +55,8 @@ type Is = { mevzuat: string; no: string; gerekce: string } &
       ? metin.replace(is.eski, is.yeni)
       : metin.slice(0, metin.indexOf(is.isaret)).replace(/\s+$/, '');
     if (!yeni.trim() || yeni === metin) throw new Error(`${leg.name} md ${is.no}: sonuç boş ya da değişmedi — DURDU`);
-    hazir.push({ id: a.id, mevzuat: leg.name, no: is.no, eski: metin, yeni, gerekce: is.gerekce });
+    if (onceki) { onceki.yeni = yeni; onceki.gerekce += ' · ' + is.gerekce; }
+    else hazir.push({ id: a.id, mevzuat: leg.name, no: is.no, eski: metin, yeni, gerekce: is.gerekce });
     const i = is.tur === 'degistir' ? metin.indexOf(is.eski) : metin.indexOf(is.isaret);
     console.log(`\n~ ${leg.name} md ${is.no} [${is.tur}] ${metin.length} → ${yeni.length} krkt`);
     console.log(`  ESKİ: …${metin.slice(Math.max(0, i - 70), i + aranan.length + 40).replace(/\n/g, ' ⏎ ')}`);

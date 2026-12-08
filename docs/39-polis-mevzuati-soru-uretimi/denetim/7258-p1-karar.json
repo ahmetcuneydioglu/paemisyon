@@ -1,0 +1,20 @@
+[
+  {
+    "id": "7258-p1-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%45), salt şıkla doğru (%40); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: salt şıkla doğru (%40; varsayılan merci (mülki amir) + E'nin kanun diline benzeyen uzun ifadesi; A kolluk rakip; B, C, D sağduyuyla zayıf). Gözcü: Mevzuat: E, 5/1-d ('mahallin en büyük mülki idare amiri tarafından ... idari para cezası'); md 5'in son değişikliği 7405 (2022), AYM 2023/213 md 5'e dokunmuyor. A 5326 md 34/2 (kumar → kolluk), B 5326 md 33 (mülkiyetin kamuya geçirilmesi: mülkî amir veya belediye encümeni), C itiraz mercii, D 5/7 (başsavcılığa başvuru) — hiçbiri 7258'e göre İPC mercii değil. TL yok. Açıklama metinle uyumlu. Kalite: suç/kabahat ayrımı ve kumarla karıştırma gerçek; kök kolluk sezgisini olguyla tetikliyor (§8 kural 6). Bankada 7258 5/1-d merci sorusu yok (7068 soruları disiplin cezası ölçer). Not: 'varsayılan merci = mülkî amir' kestirmesi E'ye götürebilir; kökteki kolluk denetimi ve A'nın kumar alışkanlığı bunu dengeler, kör çözücü belirleyicidir. 4250-p1-01 ile aynı oturumda mülkî amir doğru cevabın parçası (analistin uyarısı)."
+  },
+  {
+    "id": "7258-p1-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%30), salt şıkla doğru (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: B, 5/5 birinci cümle ('ihtarda bulunmaksızın üç ay süreyle mühürlenerek kapatılır'). A ve C PVSK md 8 kalıbı (otuz gün geçici men; 8/E yazılı ihtar), D 4207 5/16 tekerrür, E metinde yok; 7258'e göre hiçbiri doğru değil. Ruhsat iptali (beş iş günü) şıklarda yok, mühürleme mercii kökte ve şıkta yok (7258-p1-01'e ipucu yok). Kök olgusu (a) bendindeki suçla tutarlı. Açıklama PVSK md 8 ve 7258 5/5 ile uyumlu. Kalite: PVSK md 8'i bilen polis adayının gerçek karıştırması; bankadaki PVSK md 8 soruları 7258'in ihtarsız ve sabit üç aylık kapatmasını ölçmüyor. Şık uzunlukları dengeli, B en uzun değil. Dil temiz."
+  },
+  {
+    "id": "7258-p1-03",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 20): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ONAY (sınav değeri 4); kör: bilgiyle doğru (%40), salt şıkla yanlış (%25); puan {'sinavDegeri': 3, 'ayirtEdicilik': 4, 'dogallik': 4}. Gözcü: Mevzuat: 5/6 sayımı (CMK 128, 135, 139 örgüt kaydıyla, 140) B, C, D, E ile birebir; A (CMK 134) sayımda yok. Kök 'ayrıca hükme bağlanan ... arasında sayılmamıştır' diyerek CMK 134'ün genel uygulanabilirliği tartışmasını kapatıyor. Açıklamadaki CMK 139/7-a-1 kaydı ('örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın' yalnız md 188 için) 5271 metniyle doğru. KHK 694 / 7078 künyesi doğru. Kalite: kolluk soruşturma tedbirleri, değer yüksek; internet bahsiyle en ilgili görünen tedbirin sayımda olmaması çeldirici mantığını tersine kurar. Partinin tek olumsuz kökü. Bankadaki CMK 139/140 soruları 7258 bağını ölçmüyor. D en uzun şıktır ama anahtar değildir (sayımda geçen önerme); 'garip özel kayıt yanlıştır' kestirmesi D'ye, yani yanlış şıkka gider (lehe)."
+  }
+]

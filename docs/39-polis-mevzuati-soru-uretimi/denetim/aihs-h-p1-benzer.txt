@@ -1,0 +1,80 @@
+# aihs-h-p1 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## aihs-h-p1-01
+ADAY: Hakkında derdest bir sınır dışı etme işlemi bulunan yabancı uyruklu bir kişi, bu nedenle yasaya uygun olarak tutulmaktadır. Avrupa İnsan Hakları Sözleşmesi'ne göre, özgürlük ve güvenlik hakkı kapsamında bu kişiye açıkça tanınan güvence aşağıdakilerden hangisidir?
+ADAY DOĞRU: Tutulmanın yasaya uygunluğu hakkında mahkemeye başvurma
+  — skor 0.26 | Anayasa Hukuku / T.C. Anayasası | published | id bac5555a-3853-487e-9377-5b2dfe51ce25
+    T.C. Anayasası’na göre, “bireysel başvuru” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir.  ✔
+    B) Herkes, Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Anayasa Mahkemesine başvurabilir.
+    C) Herkes, kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet Meclisi İçtüzüğü’nün veya bunların belirli madde ve hükümlerinin şekil ve esas bakımından Anayasaya aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    D) Herkes, yasama dokunulmazlığının kaldırılmasına veya milletvekilliğinin düşmesine 84’üncü maddenin birinci, üçüncü veya dördüncü fıkralarına göre karar verilmiş olması hâllerinde, Meclis Genel Kurulu kararının alındığı tarihten başlayarak yedi gün içerisinde, kararın, Anayasaya, kanuna veya içtüzüğe aykırılığı iddiasıyla iptali için Anayasa Mahkemesine başvurabilir.
+    E) Bireysel başvuruya ilişkin usul ve esaslar Cumhurbaşkanı kararı ile düzenlenir.
+  — skor 0.25 | İnsan Hakları / İnsan Hakları | published | id b3a03b01-584e-4d43-8cf3-d8217d3c0e9e
+    Türkiye; Avrupa İnsan Hakları Sözleşmesi’ni 1954’te onaylamış, sözleşme kapsamında ---- bireysel başvuru hakkını kabul etmiş, ---- ise Avrupa İnsan Hakları Mahkemesinin zorunlu yarı yetkisi kabul etmiştir. Türkiye ile ilgili olarak verilen boş yerlere uygun olan tarihler aşağıdakilerin hangisinde doğru verilmiştir?
+    A) 1986, bireysel başvuru hakkı, 1989 zorunlu yargı yetkisi
+    B) 1987, bireysel başvuru hakkı, 1989 zorunlu yargı yetkisi
+    C) 1987, bireysel başvuru hakkı, 1990 zorunlu yargı yetkisi  ✔
+    D) 1986, bireysel başvuru hakkı, 1991 zorunlu yargı yetkisi
+    E) 1987, bireysel başvuru hakkı, 1995 zorunlu yargı yetkisi
+  — skor 0.24 | İnsan Hakları / İnsan Hakları | published | id 58a9cdd6-5daa-406c-9600-7ca87aee745f
+    Türkiye Cumhuriyeti Anayasası ile Avrupa İnsan Hakları Sözleşmesi ve bunlara ek olarak Türkiye’nin taraf olduğu protokollerin ortaklaşa güvence altına aldığı temel hak ve özgürlüklerden herhangi birinin kamu gücüyle ihlal edildiğini iddia eden herkesin Anayasa Mahkemesine başvurabildiği hak arama yolu aşağıdakilerden hangisidir?
+    A) İptal davası
+    B) Somut norm denetimi
+    C) Bireysel başvuru  ✔
+    D) Soyut norm denetimi
+    E) İtiraz def’i
+  — skor 0.20 | İnsan Hakları / İnsan Hakları | published | id cf4c7147-0429-431c-8c8a-e0dc9c364dcb
+    1982 Anayasası’na göre anayasada yer alan hakların kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapmak için korunan hakkın aynı zamanda hangi sözleşme ile de güvence altında olması zorunludur?
+    A) İnsan Hakları Evrensel Beyannamesi
+    B) Avrupa Sosyal Şartı
+    C) Avrupa İnsan Hakları Sözleşmesi  ✔
+    D) Medeni ve Siyasal Hakları Sözleşmesi
+    E) Irkçılığa Dayalı Her Türlü Ayrımcılığın Yok Edilmesi Sözleşmesi
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 17ea54b9-e26b-4026-a527-3cf6b52798e5
+    Anayasa ve Avrupa İnsan Hakları Sözleşmesi kapsamındaki bir hakkın kamu gücüyle ihlali nedeniyle Anayasa Mahkemesine bireysel başvuru yapabilecekler arasında aşağıdakilerden hangisi yer almaz?
+    A) Kamu tüzel kişileri  ✔
+    B) Gerçek kişiler
+    C) Özel hukuk tüzel kişileri
+    D) Anayasanın kendilerine tanıdığı haklarla sınırlı olmak üzere Türkiye’de ikamet eden yabancılar
+    E) Tüzel kişi olmayan özel hukuk kişileri
+
+## aihs-h-p1-02
+ADAY: Avrupa İnsan Hakları Sözleşmesi'ne göre, bir suç ile itham edilen kişinin bir avukatın yardımından ücretsiz olarak yararlanabilmesi hangi koşullara bağlanmıştır?
+ADAY DOĞRU: Maddi olanaklardan yoksun olması ve adaletin yerine gelmesi için gerekli görülmesi
+  — skor 0.22 | Anayasa Hukuku / T.C. Anayasası | published | id 1e595a14-08ec-41b6-98b9-4636e200634a
+    Aşağıdakilerden hangisi Avrupa İnsan Hakları Mahkemesine yapılan başvurunun kabul edilebilirlik koşullarından biri değildir?
+    A) Hakkı ihlal edilen kişinin, Sözleşme'ye taraf devletlerin vatandaşı olması gerekir.  ✔
+    B) Başvuru süresi geçirilmemiş olmalıdır.
+    C) Başvuru, açıkça temelden yoksun olmamalıdır.
+    D) Başvuru, Sözleşme ile bağdaşır nitelikte olmalıdır.
+    E) Başvuranın kimliği belirtilmiş olmalıdır.
+  — skor 0.22 | İnsan Hakları / İnsan Hakları | published | id ea4f0ca9-393c-4ed8-b996-2e537fbcad86
+    • Kişilere, toplumun hayat veya refahını tehdit eden kriz veya afet hâllerinde gerekli görülen her hizmet yaptırılabilir. • Askerî nitelikli herhangi bir hizmet veya vicdanî reddin meşru sayıldığı ülkelerde, vicdanî reddi seçen kişilere zorunlu askerlik hizmeti yerine gördürülebilecek başkaca bir hizmet yaptırılabilir. Bu istisnai durumlar, Avrupa İnsan Hakları Sözleşmesi’nde yer alan aşağıdaki ha
+    A) İfade özgürlüğü
+    B) Adil yargılanma hakkı
+    C) Özel ve aile hayatına saygı hakkı
+    D) Kölelik ve zorla çalıştırma yasağı  ✔
+    E) Düşünce, vicdan ve din özgürlüğü
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 5603f398-008c-4373-a683-300ab1d76cc0
+    Osmanlı İmparatorluğu'nda insan hakları konusunda ilk dikkat çeken belgeler arasında yer alan, can, mal, ırz güvenliğini sağlamaya yönelik ifadeler içeren, vergi ve askerlik işlerinin adaletle görülmesi gerektiğini belirten ve kanunsuz suç ve ceza olmaz ilkesine yer veren belge aşağıdakilerden hangisidir?
+    A) Kanun-u Esasi
+    B) Tanzimat Fermanı  ✔
+    C) II. Meşrutiyet
+    D) Islahat Fermanı
+    E) Sened-i İttifak
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id c03126d5-73e9-4fa4-bf88-a90e7ae0da8a
+    Aşağıdakilerden hangisi Avrupa Konseyi İnsan Hakları Komiserinin görevleri arasında yer almaz?
+    A) Avrupa Konseyi İnsan hakları standardının yerine getirilmesi için üye devletlere yardım sağlamak.
+    B) Avrupa Konseyi üye devletlerinde insan hakları eğitimi ve farkındalığını desteklemek.
+    C) İnsan haklarıyla ilgili hukuk ve uygulama konusunda eksiklikleri tespit etmek.
+    D) Ulusal ombudsmanlıkların ve diğer insan hakları yapılarının etkinliklerini kolaylaştırmak.
+    E) İnsan haklarının korunmasına ilişkin üye devletlere maddi yardımda bulunmak  ✔
+  — skor 0.19 | İnsan Hakları / İnsan Hakları | published | id 9d3d083f-44ea-4981-86df-fd22511aa378
+    6701 sayılı Türkiye İnsan Hakları ve Eşitlik Kurumu Kanunu hükümlerine göre bir gerçek veya tüzel kişinin, görünüşte ayrımcı olmayan her türlü eylem, işlem ve uygulamalar sonucunda, bu Kanunda sayılan ayrımcılık temelleriyle bağlantılı olarak, hukuken tanınmış hak ve hürriyetlerden yararlanma bakımından nesnel olarak haklılaştırılamayan dezavantajlı bir konuma sokulması şeklinde tanımı yapılan kav
+    A) Ayrımcılık talimatı
+    B) Ayrı tutma
+    C) Çoklu ayrımcılık
+    D) Doğrudan ayrımcılık
+    E) Dolaylı ayrımcılık  ✔

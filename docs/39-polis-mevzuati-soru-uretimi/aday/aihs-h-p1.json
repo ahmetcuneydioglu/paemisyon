@@ -1,0 +1,36 @@
+[
+  {
+    "id": "aihs-h-p1-01",
+    "articleNo": "5",
+    "kok": "Hakkında derdest bir sınır dışı etme işlemi bulunan yabancı uyruklu bir kişi, bu nedenle yasaya uygun olarak tutulmaktadır. Avrupa İnsan Hakları Sözleşmesi'ne göre, özgürlük ve güvenlik hakkı kapsamında bu kişiye açıkça tanınan güvence aşağıdakilerden hangisidir?",
+    "siklar": {
+      "A": "Derhal bir yargıç ya da adli görev yapan kamu görevlisi önüne çıkarılma",
+      "B": "Makul sürede yargılanma ya da yargılama süresince salıverilme",
+      "C": "Tutulmanın yasaya uygunluğu hakkında mahkemeye başvurma",
+      "D": "Yakalandığının yakınlarına derhal bildirilmesi",
+      "E": "Teminat karşılığında salıverilmeyi isteme"
+    },
+    "dogru": "C",
+    "aciklama": "Sözleşme'nin özgürlük ve güvenlik hakkını düzenleyen hükmü güvenceleri KİŞİ KAPSAMI bakımından ayırır. Yakalama veya tutulma yoluyla özgürlüğünden yoksun kılınan HERKES, tutulma işleminin yasaya uygunluğu hakkında kısa bir süre içinde karar verilmesi ve tutulma yasaya aykırıysa serbest bırakılması için bir mahkemeye başvurma hakkına sahiptir. Sınır dışı etme işlemi derdest olduğu için tutulan yabancı da Sözleşme'nin saydığı yoksun bırakma hâllerinden birine dayanılarak tutulduğundan bu güvenceden yararlanır. A, B ve E aynı maddenin YALNIZ suç işlediğinden şüphelenmek için inandırıcı sebepler bulunan ya da suç işlemesine veya suçtan sonra kaçmasına engel olmak amacıyla yetkili adli merci önüne çıkarılmak üzere yakalanan veya tutulan kişilere özgü fıkrasından gelir: derhal bir yargıç ya da yasayla adli görev yapmaya yetkili kılınmış bir kamu görevlisi önüne çıkarılma ve makul bir süre içinde yargılanma ya da yargılama süresince serbest bırakılma. Teminat da aynı fıkrada geçer, ama kişiye tanınmış bir istem hakkı olarak değil, salıverilmenin bağlanabileceği bir şart olarak. Vakadaki kişi suç şüphesiyle tutulmadığından bu fıkra ona uygulanmaz. Tuzak Anayasa'dan gelir: Anayasa md 19, yakalanan veya tutuklanan kişinin hâkim önüne çıkarılmasını ve yakalandığının yakınlarına derhal bildirilmesini tutulma nedenine bakmadan düzenler. Sözleşme'de hâkim önüne çıkarılma yalnız suç şüphesiyle yakalananlar içindir; yakınlara bildirim ise Sözleşme'nin bu maddesinde hiç yer almaz.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 5/4 (md 5/1-f ve md 5/3 ile birlikte)",
+    "zorluk": "hard",
+    "tur": "23"
+  },
+  {
+    "id": "aihs-h-p1-02",
+    "articleNo": "6",
+    "kok": "Avrupa İnsan Hakları Sözleşmesi'ne göre, bir suç ile itham edilen kişinin bir avukatın yardımından ücretsiz olarak yararlanabilmesi hangi koşullara bağlanmıştır?",
+    "siklar": {
+      "A": "Maddi olanaklardan yoksun olması ve suçun alt sınırının beş yıldan fazla hapis olması",
+      "B": "Adaletin yerine gelmesi için gerekli görülmesi ve bu yönde istemde bulunması",
+      "C": "Maddi olanaklardan yoksun olması ve bu yönde istemde bulunması",
+      "D": "Maddi olanaklardan yoksun olması ve adaletin yerine gelmesi için gerekli görülmesi",
+      "E": "Bu yönde istemde bulunması ve suçun alt sınırının beş yıldan fazla hapis olması"
+    },
+    "dogru": "D",
+    "aciklama": "Sözleşme'nin adil yargılanma hakkını düzenleyen hükmü, suç ile itham edilen kişiye kendisini bizzat savunma ya da seçeceği bir müdafinin yardımından yararlanma hakkı tanır; ücretsiz avukat yardımını ise İKİ KOŞULUN BİRLİKTE gerçekleşmesine bağlar: kişinin avukat tutmak için gerekli maddi olanaklardan yoksun olması VE adaletin yerine gelmesi için bunun gerekli görülmesi. Koşullar birikimlidir; maddi yoksunluk tek başına yetmez. A ve C maddi yoksunluğu, B adaletin gerektirmesini doğru olarak anar, ama her biri hükümde bulunmayan bir koşul ekler; E'deki iki koşulun ikisi de hükümde yoktur. Bu eklemeler CMK md 150'den gelir: orada müdafi seçebilecek durumda olmadığını beyan eden şüpheli veya sanığa İSTEMİ HÂLİNDE müdafi görevlendirilir; alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlarda ise istem aranmaksızın müdafi görevlendirilir. Sözleşme ücretsiz avukatı ne bir isteme ne de isnat edilen suçun cezasının belli bir alt sınırı aşmasına bağlar. İç hukuk bilgisinin adayı ters yöne çektiği nokta şudur: CMK'da maddi olanaktan yoksunluk tek başına zorunlu müdafilik hâli değildir; Sözleşme'de ise ücretsiz avukatın iki koşulundan biridir. Bu yüzden CMK'yı iyi bilen aday maddi yoksunluk içeren şıklardan uzaklaşıp istem ya da beş yıl sınırı taşıyan şıklara yönelir.",
+    "dayanak": "Avrupa İnsan Hakları Sözleşmesi md 6/3-c",
+    "zorluk": "medium",
+    "tur": "23"
+  }
+]

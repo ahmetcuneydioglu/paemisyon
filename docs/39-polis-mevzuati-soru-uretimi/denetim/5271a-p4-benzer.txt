@@ -1,0 +1,80 @@
+# 5271a-p4 — bankadaki en benzer sorular (bütün banka, 7782 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5271a-p4-01
+ADAY: 5271 sayılı CMK'ya göre, mağdur çocuğun muayeneden kaçınması konusunda kanuni temsilcisi yerine hâkimin karar vermesi gereken hâlde, bu muayeneyle elde edilen deliller davanın ileri aşamalarında kimin izni olmadıkça kullanılamaz?
+ADAY DOĞRU: Şüpheli veya sanık olmayan kanuni temsilcinin
+  — skor 0.20 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 90c6eecd-50eb-4e8f-b777-d746ecc6ae32
+    5271 sayılı CMK'ya göre, mağdurun beden muayenesine ve vücudundan örnek alınmasına rıza göstermesine rağmen aşağıdaki hâllerden hangisinde karar alınması gerekir?
+    A) İşlemin gecikmesinde sakınca bulunan bir hâlde yapılması
+    B) Muayenenin cinsel organlar bölgesinde yapılması
+    C) Suçun, üst sınırı iki yıldan az hapis cezasını gerektiren bir suç olması
+    D) Çocuğun soybağının araştırılmasına gerek duyulması  ✔
+    E) Mağdurun tanıklıktan çekinebilecek kişilerden olması
+  — skor 0.18 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id fc8a6457-4534-4099-987e-514aecf9a48f
+    5271 sayılı Ceza Muhakemesi Yasası'na göre ölünün kimliğini belirleme ve adli muayene hakkında; I. Elde edilmiş bir şüpheli veya sanık varsa teşhis edilmek üzere ölü ona gösterilebilir. II. Adli muayenede ölünün tıbbî kimliği, ölüm zamanı ve ölüm nedenini belirlemek için tüm bulgular saptanır. Bu muayene, yargıç veya mahkemenin huzurunda ve bir hekim görevlendirilerek yapılır. III. Yeni doğanın ce
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id def472e0-ccbd-41c0-a6e4-f96bd94ed0f1
+    5271 sayılı CMK'ya göre şüpheli veya sanık üzerinde iç beden muayenesi yapılabilmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Mahkeme, sanık hakkında iç beden muayenesi yapılabilmesine re'sen karar verebilir.
+    B) Cumhuriyet savcısı, gecikmesinde sakınca bulunan hâllerde şüpheli hakkında iç beden muayenesi yapılabilmesine karar verebilir.
+    C) Sanık üzerinde iç beden muayenesi yapılabilmesine ilişkin mahkeme kararına itiraz edilemez.  ✔
+    D) İç beden muayenesi yapılabilmesi için müdahalenin, kişinin sağlığına zarar verme tehlikesinin bulunmaması gerekir.
+    E) Üst sınırı iki yıldan az hapis cezasını gerektiren suçlarda kişi üzerinde iç beden muayenesi yapılamaz.
+  — skor 0.17 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 2365d520-5afe-4e93-97ce-b0effffb5aa3
+    5271 sayılı CMK'ya göre kovuşturma evresinde ileri sürülen hâkimin reddi isteminin geri çevrilmesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Ret isteminin süresinde yapılmaması hâlinde istem geri çevrilir.
+    B) Kanunda sayılan sebeplerin varlığı hâlinde ret istemi, tek hâkimli mahkemelerde hâkimin kendisi tarafından geri çevrilir.
+    C) Kanunda sayılan sebeplerin varlığı hâlinde ret istemi, toplu mahkemelerde reddedilen hâkimin müzakereye katılmasıyla geri çevrilir.
+    D) Ret isteminin duruşmayı uzatmak amacıyla yapıldığının açıkça anlaşılması hâlinde istem geri çevrilir.
+    E) Ret isteminin geri çevrilmesi konusundaki kararlar kesindir.  ✔
+  — skor 0.17 | İdare Hukuku / 2577 İdari Yargılama Usulü Kanunu (İYUK) | published | id d40e77b1-c36f-4f20-a09d-2768fb26e349
+    Orhan'ın idare mahkemesinde açtığı iptal davasında, dava açıldıktan sonra tebliğ işlemlerini engelleyecek ölçüde posta ücreti azalıyor. Otuz gün içinde ücretin tamamlanması kendisine tebliğ edilmesine rağmen gereğini yerine getirmiyor. Aynı bildirim tekrarlandığı hâlde Orhan ikinci kez verilen sürede de kalan tutarı tamamlamıyor. Buna göre idare mahkemesinin ilk olarak vermesi gereken karar aşağıd
+    A) Dilekçenin reddi
+    B) Dosyanın işlemden kaldırılması  ✔
+    C) Davanın açılmamış sayılması
+    D) Eksik posta ücretinin resen tahsili
+    E) Eksik posta ücretinin genel bütçeden karşılanması
+
+## 5271a-p4-02
+ADAY: 5271 sayılı CMK'ya göre, iletişimin dinlenmesi ve kayda alınması kararı gereğince Cumhuriyet savcısının görevlendirdiği adli kolluk görevlisinin cihaz yerleştirilmesine ilişkin yazılı istemini telekomünikasyon hizmeti veren kuruluşun yetkilisi yerine getirmezse aşağıdakilerden hangisine başvurulabil
+ADAY DOĞRU: Zor kullanılması
+  — skor 0.27 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 98727f60-e1fd-4ced-b9f9-afdb8cc91964
+    5271 sayılı CMK'ya göre aşağıdakilerden hangisi şüpheli veya sanığın adli kontrol kapsamında tabi tutulacağı yükümlülükler arasında yer almaz?
+    A) Yurt dışına çıkamamak
+    B) Her türlü veya bazı taşıtları kullanamamak ve gerektiğinde sürücü belgesini kaleme makbuz karşılığında teslim etmek
+    C) Konutunu terk etmemek
+    D) Hâkim tarafından belirlenen yerlere belirtilen süreler içerisinde düzenli olarak başvurmak
+    E) İletişimin tespiti, dinlenmesi ve kayda alınması  ✔
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 5eefe8c3-47c0-459b-814c-9beb1014f600
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, “Cumhuriyet savcısının görev ve yetkileri” ile ilgili aşağıdakilerden hangisi yanlıştır?
+    A) Kanun tarafından kendilerine verilen veya kanun dairesinde kendilerinden istenen adliye ile ilgili görev veya işlerde kötüye kullanma veya ihmalleri görülen kamu görevlileri hakkında Cumhuriyet savcılarınca doğrudan doğruya soruşturma yapılır.
+    B) Cumhuriyet savcısı, adli kolluk görevlilerine emirleri sözlü olarak verir, yazılı olarak bildirme zorunluluğu yoktur.  ✔
+    C) Seçimden önce veya sonra bir suç işlediği ileri sürülen milletvekili hakkında soruşturma ve kovuşturma yapma yetkisi, Ankara Cumhuriyet Başsavcılığı ve bu yer ağır ceza mahkemesine aittir.
+    D) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir.
+    E) Vali ve kaymakamların kişisel suçları hakkında soruşturma ve kovuşturma yapma yetkisi, ilgilinin görev yaptığı yerin bağlı olduğu bölge adliye mahkemesinin bulunduğu yerdeki il Cumhuriyet başsavcılığı ve aynı yer ağır ceza mahkemesine aittir.
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a9f318c9-3142-45f9-850a-98a43352c467
+    I. Gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısının yazılı emriyle de askeri makamların katılımıyla adli kolluk görevlileri tarafından arama yapılabilir. II. Eşya müsaderesinin konusunu oluşturan mal varlığı değerlerini yanında bulunduran ve istem üzerine teslim etmekten kaçınan şüpheli hakkında disiplin hapsine ilişkin hükümler uygulanabilir. III. Hakkında arama işlemi uygulanan kims
+    A) Yalnız II
+    B) Yalnız III
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+  — skor 0.22 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 639a1c54-c093-4066-add5-791c380e74b3
+    İletişimin tespiti, dinlenmesi ve kayda alınması tedbirine aşağıdaki mercilerden hangisi karar verebilir?
+    A) Yalnızca hâkim
+    B) Yalnızca cumhuriyet savcısı
+    C) Ağır ceza mahkemesi oy birliği ile ya da gecikmesinde sakınca bulunan hâllerde ise cumhuriyet savcısı
+    D) Cumhuriyet savcısı, gecikmesinde sakınca bulunan hâllerde ise kolluk amiri
+    E) Hâkim, gecikmesinde sakınca bulunan hâllerde ise cumhuriyet savcısı  ✔
+  — skor 0.22 | Polis Mevzuatı / Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği | published | id 78f4487d-0fff-4353-a5aa-266cff0dab25
+    Suçüstü hâlinde yakalanan bir kişi ve olay hakkında kolluk görevlileri Cumhuriyet savcısına hemen bilgi vermiş, Cumhuriyet savcısı da sözlü emir vermiştir. Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre bu emrin yerine getirilmesi bakımından aşağıdakilerden hangisi doğrudur?
+    A) Emrin yazılı hâle getirilmesi beklenmeden sözlü emrin gereği yerine getirilir  ✔
+    B) Sözlü emrin gereği, en yakın sulh ceza hâkimine bilgi verildikten sonra yerine getirilir
+    C) Sözlü emir, ancak gecikmesinde sakınca bulunan hâllerde yerine getirilebilir
+    D) Sözlü emrin gereği, ilgili kolluk âmirinin yazılı onayı alındıktan sonra yerine getirilir
+    E) Sözlü emir tutanağa geçirilip yakalanan kişiye imzalatıldıktan sonra yerine getirilir

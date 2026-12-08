@@ -1,0 +1,14 @@
+[
+  {
+    "id": "aihs-m-p3-01",
+    "karar": "RED",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü RED (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla doğru (%45); puan {'sinavDegeri': 4, 'ayirtEdicilik': 3, 'dogallik': 4}. RED/ROTUS: gözcü RED; salt şıkla doğru (%45; B/D/E 'önem/ciddi sorun' kümesi birlikte düşer (biri doğruysa öbürleri de savunulur); kalan iki şıktan A en kapsamlı temel ilke şıkkı, C olumsuz kipli tek farklı). Gözcü: Mevzuat temiz (A md 35/3-b istisnası; B AYM 6216 md 48/2 aynası, bankada [286]-A; C md 28/1-b, D md 43/2, E md 30 başka işlemlerin ölçütleri; eski iç mahkeme güvencesi yok). Ancak kestirme ağır: B ('yorum/uygulama bakımından önem') ile D ('genel nitelikte ciddi sorun') aynı 'sorunun önemi' sezgisinde, C ('yerleşik içtihat konusu değil') ile E ('önceki kararla çelişme') aynı 'içtihat' sezgisinde ikiz; 2+2+1 düzeninde çiftler düşünce tek kalan A, üstelik kökteki 'Avrupa İnsan Hakları Sözleşmesi' adını 'insan haklarına saygı' ile yankılayan tek değer yüklü ('en yüce') şık. Kendi salt şık tahminim ≥ %45; analist kontrol listesi 5 bu durumda RED diyor. Dar rötuşla kurtarılamaz (çeldiricilerin en az ikisi değer yüklü yeni kaynaktan yeniden yazılmalı)."
+  },
+  {
+    "id": "aihs-m-p3-02",
+    "karar": "KABUL",
+    "tur": "yalın denetim (tur 23): birleşik gözcü (mevzuat+kalite+dil) + taze kör çözücü; eşik: salt şıkla doğru ve güven ≥ %40 → RED; puan < 3 → RED",
+    "gerekce": "gözcü ROTUS (sınav değeri 4); kör: bilgiyle doğru (%85), salt şıkla yanlış (%25); puan {'sinavDegeri': 4, 'ayirtEdicilik': 4, 'dogallik': 4}. RED/ROTUS: rötuş uygulandı; ek kör kontrol: gerekmedi, yalnız açıklama, gözcü metni orkestratörce aynen işlendi. Gözcü: Mevzuat: A md 34 ikinci cümle ('hiçbir surette engel olmamayı taahhüt'), B md 38 ('gerekli tüm kolaylıkları sağlayacakları'), D md 15/3 (Genel Sekretere tam bilgi; başlık 'Olağanüstü hallerde'), E md 46/1 lafza uygun. Yanlış önerme C: md 52 yalnız Genel Sekreterin talebi üzerine açıklama öngörür; dönemsellik ve Bakanlar Komitesi metinde yok; 52'nin 'tüm hükümler' çeviri kayması kullanılmamış. 15/3 yalnız doğru önerme (orkestratör kararına uygun); G grubunda md 15 sorusu yok, sızıntı yok. Bankada 46/1 yalnız öğreti şıklarıyla ([149]); 34/2, 38, 52 ölçülmemiş; benzer dosyadaki BK infaz soruları farklı ölçüm. Kestirme: A'daki mutlak ifade ve C'deki BK varsayılanı adayı yanlış yöne çekiyor (lehte). Rötuş yalnız açıklamada: 'dönemsel rapor sistemi MSHUS'un denetim yoludur' cümlesi MSHUS md 40 lafzına uymuyor (ilk rapor bir yıl içinde, sonra Komite istedikçe; dönemsellik lafızda yok); lafızda dönemsel olan İşkenceye Karşı Sözleşme md 19 (dört yılda bir tamamlayıcı rapor) örneğiyle değiştirilir. Şık değişmez, ek kör gerekmez."
+  }
+]

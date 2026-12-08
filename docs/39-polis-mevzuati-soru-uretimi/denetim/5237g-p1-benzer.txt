@@ -1,0 +1,158 @@
+# 5237g-p1 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5237g-p1-01
+ADAY: 5237 sayılı TCK'ya göre, yabancı ülkede Türkiye namına görev üstlenmiş olup bundan dolayı orada bir suç işleyen ve bu fiilden o ülkede mahkûm edilen kişinin Türkiye'de yargılanmasıyla ilgili aşağıdakilerden hangisi geçerlidir?
+ADAY DOĞRU: Bu fiilden dolayı Türkiye'de yeniden yargılanır.
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id 87833813-d823-4c67-a191-9d4ae06b31ce
+    5237 sayılı Türk Ceza Kanunu'na göre, aşağıdakilerden hangisi yabancı bir ülkede suç işleyip yargılanarak mahkûmiyet hükmü almasına rağmen Türkiye'de tekrar yargılanabilir?
+    A) Alman vatandaşı Hans
+    B) Turistik gezi için Almanya'ya giden Türk vatandaşı Figen
+    C) Almanya'da yaşayan Türk vatandaşı Ayşe
+    D) Türk vatandaşı Ahmet
+    E) Almanya'ya görevlendirilen Türk vatandaşı polis memuru Mert  ✔
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id 8a8c5d43-8601-465d-b404-c38f31981d4a
+    Türkiye'de işlediği suçtan dolayı yabancı ülkede hakkında hüküm verilen kimsenin Türkiye'de yeniden yargılanmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Yabancı ülkede mahkûmiyet alması halinde Türkiye'de yargılanamaz
+    B) Yabancı ülkede beraat kararı verilmiş olması koşuluyla Türkiye'de yeniden yargılanır
+    C) Ancak Cumhurbaşkanının izni ile Türkiye'de yargılanabilir
+    D) Türkiye'de yargılanması hiçbir koşulda mümkün değildir
+    E) Türkiye'de yeniden yargılanır  ✔
+  — skor 0.27 | Ceza Hukuku / Türk Ceza Kanunu | published | id d624d942-7ade-4ab3-bd80-929ee20e4de4
+    Türkiye'de işlediği suçtan dolayı yabancı ülkede hakkında hüküm verilen kimsenin Türkiye'de yeniden yargılanması ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Türkiye'de yeniden yargılanmaz.
+    B) Yabancı ülkede beraat etmişse yargılanır.
+    C) Cezasını yabancı ülkede çekmemişse yargılanır.
+    D) Türkiye'de yeniden yargılanır.  ✔
+    E) Adalet Bakanının izniyle yargılanır.
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 58a27aca-fa13-4c0e-837f-599ad07063c2
+    5237 sayılı Türk Ceza Kanunu'na göre kanunun uygulama alanıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Hakkında Türkiye'de işlediği çevrenin kasten kirletilmesi suçundan dolayı yabancı ülkede hüküm verilmiş olan yabancı, Türkiye'de yeniden yargılanamaz.
+    B) Hakkında Türkiye'de işlediği fuhuş suçundan dolayı yabancı ülkede hüküm verilmiş olan Türk vatandaşı, Türkiye'de yeniden yargılanamaz.
+    C) Hakkında yabancı ülkede işlediği bir suçtan dolayı yabancı ülkede mahkumiyet kararı verilmiş olan bir yabancı, hiçbir surette Türkiye'de yeniden yargılanamaz.
+    D) Hakkında yabancı ülkede işlediği herhangi bir suçtan dolayı yabancı ülkede hüküm verilmiş olan bir Türk vatandaşı, hiçbir surette Türkiye'de yeniden yargılanamaz.
+    E) Hakkında yabancı ülkede işlediği parada sahtecilik suçundan dolayı yabancı ülkede mahkumiyet verilmiş olan yabancı, Türkiye'de yargılanamaz.  ✔
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 04fb24df-1546-42da-bb0d-a6cdc3364655
+    5237 sayılı Türk Ceza Yasası'na göre kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit bir platformda işlenen suçlar bakımından aşağıdaki ifadelerden hangisi yanlıştır?
+    A) Türkiye'nin münhasır ekonomik bölgesinde tesis edilmiş sabit platformlarda işlenen suç, Türkiye'de işlenmiş sayılır.
+    B) Bu suçun faili yabancı bir ülkede yargılanmış ve bu fail hakkında hüküm verilmiş olsa bile fail Türkiye'de yeniden yargılanır.
+    C) Bu suçu işleyen fail yabancı ise ve vatandaşı olduğu devlet failin yargılanması için Türkiye'den geri verilmesini isterse Türkiye bu istemi reddedebilir.
+    D) Sabit platformun işgali sırasında kişiyi özgürlüğünden yoksun kılma suçuna maruz kalan kişilerin vatandaş veya yabancı olmasının 5237 sayılı Türk Ceza Yasası'nın uygulanmasına bir etkisi yoktur.
+    E) Bu suçtan dolayı Türkiye'de yeniden yargılama söz konusu olduğunda, yurt dışında özgürlüğü bağlayıcı bir tedbire başvurulması durumunda bu tedbir kapsamında geçen süre Türkiye'de verilen mahkûmiyetten mahsup edilmez.  ✔
+
+## 5237g-p1-02
+ADAY: 5237 sayılı TCK'ya göre, bir Türk vatandaşının yabancı ülkede işlediği ve aşağı sınırı bir yıldan az hapis cezasını gerektiren suçta yargılama yapılması için aranan şikâyet, aşağıdakilerden hangisinden itibaren altı ay içinde yapılmalıdır?
+ADAY DOĞRU: Vatandaşın Türkiye'ye girdiği tarih
+  — skor 0.51 | Ceza Hukuku / Türk Ceza Kanunu | published | id 862b864d-91b0-40a1-a3f2-2c5eb582834e
+    5237 sayılı Türk Ceza Kanunu'na göre bir yabancı, Türk kanunlarınca aşağı sınırı en az 1 yıl hapis cezasını gerektiren bir suçu yabancı ülkede Türkiye'nin zararına işlediği ve kendisi Türkiye'de bulunduğu takdirde yargılama yapılması aşağıdakilerden hangisinin talebine kural olarak bağlıdır?
+    A) Yargıtay
+    B) Adalet Bakanı  ✔
+    C) Şüphelinin yakalandığı yer Cumhuriyet Başsavcılığının
+    D) Şüphelinin Türkiye'de en son adresinin bulunduğu yer Cumhuriyet Savcılığının
+    E) Şüpheli hakkında ilk usul işlemlerinin yapıldığı yer Cumhuriyet Başsavcılığının
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 53b1ad78-5884-488a-8eda-271b95064b89
+    Türk Ceza Yasası'nın 11. maddesinde, yurt dışında işlenen suçlardan 1 yıldan az olmayan hapis cezasını gerektirenler hakkında ülkede resen kovuşturma yapılacağı, daha az süreli olanlar için şikâyet aranacağı düzenlenirken, ağırlaştırılmış müebbet hapis cezasını gerektiren suçlar hakkında bir düzenleme bulunmamaktadır. Bu durumda yurt dışında işlenen ve ağırlaştırılmış müebbet hapis cezasını gerekt
+    A) Lehe kıyas
+    B) Geniş yorum  ✔
+    C) Aleyhe kıyas
+    D) Dar yorum
+    E) Serbest yorum
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 008be4f4-1df7-46c3-9bbc-f43718958c1e
+    5237 sayılı Türk Ceza Yasası'na göre suçta tekerrür hakkında, I. Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi ve cezanın infaz edilmiş olması durumunda, tekerrür hükümleri uygulanır. II. Tekerrür hükümleri, önceden işlenen suçtan dolayı 5 yıldan fazla süreyle hapis cezasına mahkûmiyet durumunda, bu cezanın infaz edildiği tarihten itibaren 5 yıl, 5 yıl v
+    A) I ve III
+    B) Yalnız IV
+    C) I ve IV  ✔
+    D) I, II ve IV
+    E) I, III ve IV
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 025c44cf-0b37-473e-af46-18c1759bf8a3
+    5237 sayılı Türk Ceza Kanunu'na göre; I. takibi şikâyete bağlı, 6 aydan 2 yıla kadar hapis cezasını gerektiren konut dokunulmazlığının ihlali, II. 3 aydan 1 yıla kadar hapis cezasını gerektiren genel güvenliğin taksirle tehlikeye sokulması, III. 1 yıldan 3 yıla kadar hapis veya adli para cezasını gerektiren gizliliğin ihlali suçlarından hangileri bakımından ön ödeme hükümleri uygulanabilir?
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) I ve III
+    D) II ve III
+    E) I, II ve III
+  — skor 0.25 | Ceza Hukuku / Türk Ceza Kanunu | published | id 6f5ced52-ba5a-4173-802d-0da55bd8e5ad
+    Yurt dışında işlediği dolandırıcılık suçundan dolayı Alman mahkemesi tarafından 2018 yılında 4 yıl hapis cezasına mahkûm edilen Türk vatandaşı (A), henüz cezasının infazına başlanmadan önce 2024 yılında Türkiye'de kasten öldürme suçunu işler. Olayla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Dolandırıcılık suçu yurt dışında işlense bile tekerrüre esas alınamayacağından tekerrür hükümleri uygulanmaz.
+    B) Yurt dışında işlenen suç tekerrüre esas olmakla birlikte ikinci suçla aynı türden olmadığından tekerrür hükümleri uygulanmaz.
+    C) Sonraki suçta tekerrür hükümleri uygulanır.  ✔
+    D) İlk suçun cezası henüz infaz edilmediği için tekerrür hükümleri uygulanmaz.
+    E) İkinci suç tekerrür süresi dolduktan sonra işlendiğinden tekerrür hükümleri uygulanmaz.
+
+## 5237g-p1-03
+ADAY: Bir yabancı, yabancı ülkede mağduru Türk vatandaşı olan ve aşağı sınırı en az bir yıl hapis cezasını gerektiren bir suç işlemiş, orada hüküm verilmeden Türkiye'ye gelmiştir. 5237 sayılı TCK'ya göre bu kişi aşağıdakilerden hangisi üzerine cezalandırılır?
+ADAY DOĞRU: Suçtan zarar görenin şikâyeti
+  — skor 0.38 | Ceza Hukuku / Türk Ceza Kanunu | published | id 862b864d-91b0-40a1-a3f2-2c5eb582834e
+    5237 sayılı Türk Ceza Kanunu'na göre bir yabancı, Türk kanunlarınca aşağı sınırı en az 1 yıl hapis cezasını gerektiren bir suçu yabancı ülkede Türkiye'nin zararına işlediği ve kendisi Türkiye'de bulunduğu takdirde yargılama yapılması aşağıdakilerden hangisinin talebine kural olarak bağlıdır?
+    A) Yargıtay
+    B) Adalet Bakanı  ✔
+    C) Şüphelinin yakalandığı yer Cumhuriyet Başsavcılığının
+    D) Şüphelinin Türkiye'de en son adresinin bulunduğu yer Cumhuriyet Savcılığının
+    E) Şüpheli hakkında ilk usul işlemlerinin yapıldığı yer Cumhuriyet Başsavcılığının
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id 9339dd71-d756-4fa6-a43d-47f52fd79665
+    Yurt dışında işlediği yağma suçundan dolayı yabancı mahkemeler tarafından 2016 yılında 5 yıl hapis cezasına mahkûm edilen Türk vatandaşı Ahmet, cezanın infazına başlanmadan 2023 yılında Türkiye'de kasten yaralama suçu işler. Buna göre Ahmet'in işlemiş olduğu ikinci suçtan dolayı tekerrür hükümlerinin uygulanması bakımından aşağıdaki ifadelerden hangisi doğrudur?
+    A) Yurt dışında işlenen yağma suçu tekerrüre esas olmadığından tekerrür hükümleri uygulanmaz.
+    B) Yurt dışında işlenen yağma tekerrüre esas olmakla birlikte ikinci suçla aynı türden olmadığından tekerrür hükümleri uygulanmaz.
+    C) İkinci suç tekerrür süresi dolduktan sonra işlendiğinden tekerrür hükümleri uygulanmaz.
+    D) İlk suçun cezası henüz infaz edilmediği için tekerrür hükümleri uygulanmaz.
+    E) Tekerrür hükümleri uygulanır.  ✔
+  — skor 0.29 | Ceza Hukuku / Türk Ceza Kanunu | published | id e0bdb562-f936-45ec-89f8-9c8e873698ab
+    Yabancı ülkede Türkiye'nin zararına suç işleyip de Türkiye'de bulunan bir yabancının Türk yasalarına göre cezalandırılabilmesi için ona yüklenen suçun cezasının en az ne kadar hapis cezası olması gerekir?
+    A) 3 ay
+    B) 4 ay
+    C) 6 ay
+    D) 1 yıl  ✔
+    E) 2 yıl
+  — skor 0.28 | Ceza Hukuku / Türk Ceza Kanunu | published | id f85b7675-8434-49ac-a129-cfb569b8657f
+    I. Kendisine yarar sağlamak amacıyla bir kişinin şerefine zarar verecek hususları açıklayacağı tehdidinde bulunulmasında suçtan ceza verilmez. II. Herkes şantaj suçunun mağduru olabilir. III. Şantaj suçunun soruşturma ve kovuşturması mağdurun şikâyeti üzerine yapılır. IV. Suç sonucunda yararına haksız menfaat sağlanan tüzel kişi hakkında güvenlik tedbiri uygulanır. Şantaj suçuyla ilgili hangileri 
+    A) Yalnız I
+    B) I ve III  ✔
+    C) II ve III
+    D) I ve IV
+    E) I, III ve IV
+  — skor 0.26 | Ceza Hukuku / Türk Ceza Kanunu | published | id 907c5ab6-89a0-4e52-ab75-57687a5e1bb4
+    5237 sayılı Türk Ceza Kanunu'na göre; I. 25 yaşındaki Burak'ın işlemiş olduğu suçtan dolayı mahkûm olduğu 3 ay süreli hapis cezası II. 16 yaşındaki Ahmet'in işlemiş olduğu suçtan dolayı mahkûm olduğu 9 ay süreli hapis cezası III. 67 yaşındaki Cem'in işlemiş olduğu suçtan dolayı mahkûm olduğu 1 yıl süreli hapis cezası cezalarından hangileri diğer koşulların varlığı hâlinde seçenek yaptırıma çevrilm
+    A) Yalnız I
+    B) Yalnız II
+    C) I ve III
+    D) II ve III  ✔
+    E) I, II ve III
+
+## 5237g-p1-04
+ADAY: 5237 sayılı TCK'ya göre, yabancı ülkede suç işleyip Türkiye'de bulunan bir Türk vatandaşı hakkında, bu suçun yer aldığı kanun maddesinde hapis cezası ile adli para cezasından birinin uygulanması seçimlik sayılmışsa aşağıdakilerden hangisi geçerlidir?
+ADAY DOĞRU: Soruşturma veya kovuşturma açılmaz.
+  — skor 0.40 | Ceza Hukuku / Türk Ceza Kanunu | published | id e0bdb562-f936-45ec-89f8-9c8e873698ab
+    Yabancı ülkede Türkiye'nin zararına suç işleyip de Türkiye'de bulunan bir yabancının Türk yasalarına göre cezalandırılabilmesi için ona yüklenen suçun cezasının en az ne kadar hapis cezası olması gerekir?
+    A) 3 ay
+    B) 4 ay
+    C) 6 ay
+    D) 1 yıl  ✔
+    E) 2 yıl
+  — skor 0.34 | Ceza Hukuku / Türk Ceza Kanunu | published | id 008be4f4-1df7-46c3-9bbc-f43718958c1e
+    5237 sayılı Türk Ceza Yasası'na göre suçta tekerrür hakkında, I. Önceden işlenen suçtan dolayı verilen hüküm kesinleştikten sonra yeni bir suçun işlenmesi ve cezanın infaz edilmiş olması durumunda, tekerrür hükümleri uygulanır. II. Tekerrür hükümleri, önceden işlenen suçtan dolayı 5 yıldan fazla süreyle hapis cezasına mahkûmiyet durumunda, bu cezanın infaz edildiği tarihten itibaren 5 yıl, 5 yıl v
+    A) I ve III
+    B) Yalnız IV
+    C) I ve IV  ✔
+    D) I, II ve IV
+    E) I, III ve IV
+  — skor 0.33 | Ceza Hukuku / Türk Ceza Kanunu | published | id 855c1392-229e-493f-a64a-d638fdcbf792
+    5237 sayılı Türk Ceza Kanunu'na göre diğer koşulların varlığı hâlinde; I. önceki mahkûmiyetin taksirle işlenen, sonraki mahkûmiyetin kasten işlenen bir suç olması, II. önceki mahkûmiyetin hapis cezasına, sonraki mahkûmiyetin adli para cezasına ilişkin olması, III. önceki mahkûmiyete ilişkin suçun 17 yaşında, sonraki mahkûmiyete ilişkin suçun yetişkinken işlenen bir suç olması durumlarının hangiler
+    A) Yalnız I
+    B) Yalnız II  ✔
+    C) Yalnız III
+    D) I ve II
+    E) II ve III
+  — skor 0.32 | Ceza Hukuku / Türk Ceza Kanunu | published | id 87833813-d823-4c67-a191-9d4ae06b31ce
+    5237 sayılı Türk Ceza Kanunu'na göre, aşağıdakilerden hangisi yabancı bir ülkede suç işleyip yargılanarak mahkûmiyet hükmü almasına rağmen Türkiye'de tekrar yargılanabilir?
+    A) Alman vatandaşı Hans
+    B) Turistik gezi için Almanya'ya giden Türk vatandaşı Figen
+    C) Almanya'da yaşayan Türk vatandaşı Ayşe
+    D) Türk vatandaşı Ahmet
+    E) Almanya'ya görevlendirilen Türk vatandaşı polis memuru Mert  ✔
+  — skor 0.30 | Ceza Hukuku / Türk Ceza Kanunu | published | id ea67e30d-2f34-4061-9c13-bfbf303b44fe
+    Yabancı bir devlette yürütülen soruşturma veya kovuşturmanın Türk adli mercileri tarafından devralınabilmesi için aşağıdaki koşullardan hangisi aranmaz?
+    A) Yurt dışında işlenen bir suç nedeniyle yabancı bir devlette yürütülen soruşturma veya kovuşturma söz konusu olmalıdır.
+    B) Suç, Türk hukukuna göre zamanaşımına veya affa uğramamış olmalıdır.
+    C) Suçun üst sınırı 3 yıl veya daha fazla hapis cezasını gerektirmelidir.  ✔
+    D) Kişi, Türkiye'de mutat olarak bulunmalıdır veya Türk vatandaşı olmalıdır.
+    E) Devir istemine konu eylem nedeniyle kişi daha önce Türkiye'de yargılanmamalıdır.

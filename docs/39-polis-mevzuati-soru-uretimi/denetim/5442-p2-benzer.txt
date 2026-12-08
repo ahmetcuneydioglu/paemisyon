@@ -1,0 +1,91 @@
+# 5442-p2 — bankadaki en benzer sorular (bütün banka, 7740 soru; eşik 0.15, aday başına 5)
+# skor = aday kök+doğru şık sözcüklerinin (IDF ağırlıklı) ne kadarının o soruda geçtiği. Yüksek skor mükerrer DEMEK DEĞİLDİR; karar gözcünündür.
+
+## 5442-p2-01
+ADAY: 5442 sayılı Kanun'a göre, ilçede kişilerin can ve mal emniyetini sağlamak amacıyla aldığı bir tedbirin uygulanması için belediyenin iş makinesine ihtiyaç duyan kaymakam, bu araçtan aşağıdaki usullerden hangisiyle yararlanır?
+ADAY DOĞRU: Kendi emir ve talimatıyla
+  — skor 0.32 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id b68e6e82-d016-442f-83c0-3f74c1ce7e1f
+    5442 sayılı İl İdaresi Kanunu’na göre, kamu düzenini ve güvenliğini veya kişilerin can ve mal emniyetini tehlikeye düşürecek toplumsal olayların baş göstermesi hâlinde vali tarafından kamu düzenini sağlamak amacıyla alınan ve usulüne göre ilan olunan karar ve tedbirlere aykırı davrananlar, ne kadar hapis cezasıyla cezalandırılır?
+    A) Bir aydan altı aya kadar
+    B) Üç aydan bir yıla kadar  ✔
+    C) Altı aydan iki yıla kadar
+    D) Altı aydan üç yıla kadar
+    E) Bir yıldan üç yıla kadar
+
+## 5442-p2-02
+ADAY: Cumhurbaşkanı kararıyla görevlendirilen Türk Silahlı Kuvvetlerinin operasyonunda güvenlik kuvvetlerinden kaçan bir kişi, izlenirken bir konuta girmiştir. 5442 sayılı Kanun'a göre, gecikmesinde sakınca bulunan bu hâlde kişinin yakalanması amacıyla konuta aşağıdakilerden hangisinin yazılı emriyle giri
+ADAY DOĞRU: Birlik komutanı
+  — skor 0.27 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a871d3ad-5af6-4718-9b74-7082bba55a4c
+    Koruma tedbiri olan yakalamayla ilgili I. Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler. II. Kişiye suçu işlerken rastlanması veya suçüstü bir eylemden dolayı izlenen kişinin kaçması olasılığının bulunması v
+    A) Yalnız II  ✔
+    B) Yalnız III
+    C) I ve II
+    D) I ve III
+    E) I, II ve III
+  — skor 0.25 | Polis Mevzuatı / 2559 Sayılı Polis Vazife ve Salâhiyet Kanunu (PVSK) | published | id 14d0ac8c-e3c7-495c-9f05-0f08d9768da0
+    2559 sayılı Polis Vazife ve Salâhiyet Kanunu'na göre, suçların işlenmesinin önlenmesi amacıyla telekomünikasyon yoluyla yapılan iletişimin tespiti ve dinlenmesine, gecikmesinde sakınca bulunan hâllerde aşağıdakilerden hangisinin yazılı emriyle başvurulabilir?
+    A) Mahallin en büyük mülkî amiri
+    B) İçişleri Bakanı
+    C) Emniyet Genel Müdürü  ✔
+    D) İl emniyet müdürü
+    E) Cumhuriyet başsavcısı
+  — skor 0.24 | Polis Mevzuatı / Adli ve Önleme Aramaları Yönetmeliği | published | id 9084a8e8-e7dc-40af-bc84-5464305bd94a
+    Suç ihbarı üzerine olay yerine gelen adlî kolluk görevlilerinin, delillerin toplanması amacıyla olay yerinin dışındaki bir binanın içinde arama yapmaları gerekmiştir. Bu arama işlemi için hangi merciin kararı veya emri gereklidir?
+    A) Sadece kolluk amirinin yazılı emri
+    B) Hakim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri  ✔
+    C) İçişleri Bakanının kararı
+    D) İl Emniyet Müdürünün emri
+    E) Mahallin en büyük mülki idare amirinin emri
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id 6846ae03-d038-4d08-b075-a50d752b377d
+    5271 sayılı Ceza Muhakemesi Kanunu’na göre, “yakalama ve yakalanan kişi hakkında yapılacak işlemler” ile ilgili aşağıdakilerden hangisi doğrudur?
+    A) Soruşturma ve kovuşturması şikâyete bağlı olmakla birlikte; çocuklara, beden veya akıl hastalığı, malullük veya güçsüzlükleri nedeniyle kendilerini idareden aciz bulunanlara karşı işlenen suçüstü hâllerinde kişinin yakalanması şikâyete bağlıdır.
+    B) Cumhuriyet savcısı; yakalandığı sırada kaçmasını, kendisine veya başkalarına zarar vermesini önleyecek tedbirleri aldıktan sonra, yakalanan kişiye kanunî haklarını bildirir.
+    C) Yakalama emrine konu işlemin yerine getirilmesi nedeniyle yakalama emrinin çıkarılma amacının ortadan kalkması durumunda, emniyet amiri tarafından yakalama emrinin derhâl iadesi istenir.
+    D) Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan hâllerde; Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler.  ✔
+    E) Suçüstü bir fiilden dolayı izlenen kişinin kaçması olasılığının bulunması veya hemen kimliğini belirleme olanağının bulunmaması hâlinde, olay hakkında emniyet amirine hemen bilgi verilerek emri doğrultusunda işlem yapılır.
+  — skor 0.24 | Ceza Muhakemesi Hukuku / 5271 Sayılı Ceza Muhakemesi Kanunu (CMK) | published | id a9f318c9-3142-45f9-850a-98a43352c467
+    I. Gecikmesinde sakınca bulunan durumlarda Cumhuriyet savcısının yazılı emriyle de askeri makamların katılımıyla adli kolluk görevlileri tarafından arama yapılabilir. II. Eşya müsaderesinin konusunu oluşturan mal varlığı değerlerini yanında bulunduran ve istem üzerine teslim etmekten kaçınan şüpheli hakkında disiplin hapsine ilişkin hükümler uygulanabilir. III. Hakkında arama işlemi uygulanan kims
+    A) Yalnız II
+    B) Yalnız III
+    C) I ve II
+    D) II ve III  ✔
+    E) I, II ve III
+
+## 5442-p2-03
+ADAY: 5442 sayılı Kanun'a göre, il idare kurulunda kurula dâhil olmayan bir idare şubesine ait idari bir iş görüşülürken bu şubenin başkanı hakkında aşağıdakilerden hangisi uygulanır?
+ADAY DOĞRU: Üye sıfatıyla çağrılır, izahat verir ve oya katılır.
+  — skor 0.21 | Polis Mevzuatı / 7068 Sayılı Genel Kolluk Disiplin Hükümleri Kanunu | published | id 9a4c7f1c-3ed7-44fe-a13d-90429e0b07fa
+    7068 sayılı Kanun'a göre, kanuna uygun olarak bir sendikaya üye olan personelin soruşturma dosyasının disiplin kurulunda görüşülmesi sırasında yetkili sendika temsilcisinin kurula katılması bakımından aşağıdakilerden hangisi doğrudur?
+    A) Kurul başkanının uygun görmesi hâlinde, kurula üye olarak katılır.
+    B) Sendikanın talebi hâlinde, kurula oy hakkı olmaksızın katılır.
+    C) Personelin talebi hâlinde, kurula gözlemci olarak katılır.
+    D) Personelin talebi hâlinde, kurula üye olarak katılır.  ✔
+    E) Her hâlde ve talep aranmaksızın kurula üye olarak katılır.
+  — skor 0.20 | Anayasa Hukuku / T.C. Anayasası | published | id a58dd31a-d618-4b6d-b248-d005e7819805
+    Anayasa Mahkemesi Genel Kurulu, görevini sağlık bakımından yerine getiremeyeceği sağlık kurulu raporuyla kesin olarak anlaşılan üye A'nın, üyeliğine son verilmesinin görüşülmesi amacıyla Başkan dâhil 12 üye ile toplanmıştır. 1982 Anayasasına göre bu toplantıda üyeliğe son vermeye karar verilebilmesi için en az kaç oy gerekir?
+    A) 12
+    B) 10
+    C) 8  ✔
+    D) 7
+    E) 6
+  — skor 0.20 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id fcfdf768-4302-40ae-b883-2a5558d864ac
+    I. Uyarma II. Kınama III. Aylıktan kesme IV. Kademe ilerlemesinin durdurulması 5442 sayılı İl İdaresi Kanunu’na göre; kaymakam, ilçenin idare şube başkanlarıyla ikinci derecedeki memurlarına, genel ve özel kolluk amir ve memurlarına Memurin Kanundaki usulüne uygun olarak savunmasını aldıktan sonra numaralanmış cezalardan hangilerini verir ve uygular?
+    A) I ve II  ✔
+    B) I ve III
+    C) II ve III
+    D) II ve IV
+    E) III ve IV
+  — skor 0.17 | İdare Hukuku / 5442 İl İdaresi Kanunu | published | id 9e2c7a3d-2ddd-4156-9c85-f67857d01bd2
+    5442 sayılı İl İdaresi Kanunu’na göre, valiler, hesabata ve teknik hususlara ait işlerde aşağıdakilerden hangisine vali adına imza yetkisi verebilir?
+    A) İl genel meclisi üyelerine
+    B) Belediye başkanlarına
+    C) Kaymakamlara
+    D) İdare şube başkanlarına  ✔
+    E) Belediye meclis üyelerine
+  — skor 0.17 | İdare Hukuku / İdare Hukuku | published | id 0978309e-813a-452f-949c-df499eaf1a1c
+    5355 sayılı Mahallî İdare Birlikleri Kanunu’na göre belediyelerin, ülke düzeyinde kurulan mahallî idare birliklerinden kendilerine ait olanına üye olma usulüyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
+    A) Belediye meclisinin kararı ve cumhurbaşkanının onayıyla olur.
+    B) Belediye meclisinin kararı ve birlik meclisinin kabulüyle olur.
+    C) Belediye meclisinin kararı ve İçişleri bakanının onayıyla olur.
+    D) Belediyeler bu birliğin doğal üyesi olduğundan herhangi bir işleme gerek yoktur.  ✔
+    E) Belediye meclisinin kararı dışında herhangi bir işleme gerek yoktur.
