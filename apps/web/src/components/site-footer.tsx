@@ -41,7 +41,14 @@ const GROUPS: {
   },
 ];
 
-/** Alt bilgi (L1 Kapı) — iç bağlantı örgüsünün son halkası + yasal zorunluluklar. */
+/**
+ * Alt bilgi (L1 Kapı) — iç bağlantı örgüsünün son halkası + yasal zorunluluklar.
+ *
+ * prefetch={false}: footer her sayfada render edildiği için varsayılan ön
+ * yükleme, her sayfa görüntülemesini ~11 ek CDN isteğine çeviriyordu
+ * (16 Kasım zirvesinde en çok istenen yol /kosullar idi). Bu bağlantılara
+ * nadiren tıklanıyor; tıklamada sayfa normal şekilde yüklenir.
+ */
 export function SiteFooter() {
   return (
     <footer className="border-t border-line bg-surface">
@@ -68,6 +75,7 @@ export function SiteFooter() {
                   ) : (
                     <Link
                       href={l.href}
+                      prefetch={false}
                       className="text-ink-soft hover:text-ink"
                     >
                       {l.label}
